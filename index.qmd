@@ -1,0 +1,49 @@
+---
+title: "Escucha Expandida y Percepción Más Allá de los Umbrales Auditivos"
+subtitle: "Una organología crítica de la transducción en la investigación artística practice-led"
+---
+
+## La Cadena de Transducción — Enfoque Ontológico-Material
+
+La investigación artística *practice-led* se articula a través del principio físico, electrónico y perceptual de la transducción: la transformación continua de la energía entre diferentes dominios materiales y perceptivos. Este proceso opera como un marco epistemológico que desconfía de la opacidad de los dispositivos comerciales e indaga en las fronteras de la sensibilidad corporal[cite: 2].
+
+| Fase 1 | Fase 2 | Fase 3 | Fase 4 | Fase 5 |
+| :--- | :--- | :--- | :--- | :--- |
+| **Presión Mecánica** | **Voltaje** | **Flujo de Datos** | **Vibración Somática** | **Cognición** |
+| Fenómeno físico / Campo | Modulación eléctrica / Captación | Procesamiento / Algoritmo | Re-emisión material | Experiencia *embodied*[cite: 2] |
+
+El corpus teórico-práctico se despliega a lo largo de cuatro bandas espectrales específicas más un módulo de síntesis[cite: 2, 3, 4]:
+
+* **Banda I:** Lo Telúrico / Sub-20 Hz (`C01`)[cite: 2, 3]
+* **Banda II:** Lo Somático / Conducción Ósea y Táctil (`C02`)[cite: 2, 3]
+* **Banda III:** Lo Electromagnético / Radio natural (`C03`)[cite: 2, 3]
+* **Banda IV:** Lo Ultrasónico / Espectros de Control (`C04`)[cite: 2, 3]
+* **Capítulo 5:** Síntesis Espectral — La Ecología de lo Imperceptible (`C05`)[cite: 3, 4]
+
+Cada capítulo se estructura internamente mediante una secuencia recurrente de cinco fases epistémicas[cite: 2]:
+
+1. **Umbral de Inaudibilidad (`UMB`):** La Pregunta e Hipótesis. Explora la frontera teórica y fenomenológica del espectro no audible[cite: 2].
+2. **El Órgano Prostético (`PRO`):** El Dispositivo como Instrumento Epistémico. Diseño y fabricación de hardware/software *customizado*[cite: 2].
+3. **Acoplamiento y Deriva (`DER`):** El Proceso de Campo, Fricción y Colaboración. Interacción situada entre cuerpo, espacio y espectro[cite: 2].
+4. **Resonancia Espacial (`RES`):** La Obra y su Fenomenología Arquitectónico-Somática. Manifestación instalativa y experiencial[cite: 2].
+5. **Inducción (`IND`):** La Mediación y el Bucle de Retroalimentación. Pedagogía crítica, código abierto y transferencia comunitaria[cite: 2].
+
+---
+
+## Guía de Lectura y Escucha Expandida
+
+Este manuscrito opera bajo una dualidad orgánica entre el soporte impreso y la infraestructura digital alojada en servidor propio (`[http://infra.soy](http://infra.soy)` y `/tesis/c0x/`). El libro físico alberga la argumentación teórica, el marco crítico y la fenomenología conceptual; el servidor funciona como laboratorio vivo con registros de audio, análisis de *noise floor*, espectrogramas FFT, esquemas de hardware y *scripts* en Python[cite: 6, 7].
+
+### Sistema de Códigos de Referencia (`C0X-YYY-01`)
+
+| Código Base | Componente | Significado | Función Epistémica |
+| :--- | :--- | :--- | :--- |
+| **C0X** | Capítulo | Número de capítulo (`C01` a `C05`) | Delimita la banda perceptual o el régimen energético analizado |
+| **YYY** | Fase Interna | `UMB`, `PRO`, `DER`, `RES`, `IND` | Sitúa la etapa precisa dentro de la cadena de transducción |
+| **01** | Nodo | Ficha correlativa incremental | Enlaza el margen del texto impreso con la ruta del servidor (`/tesis/c0x/yyy-01`)[cite: 2, 3, 4, 6] |
+
+### Pautas para la Escucha Expandida
+
+* Utiliza auriculares de respuesta amplia o sistemas de reproducción con subgraves y transductores táctiles de conducción ósea cuando corresponda.
+* Mantén protocolos de precaución acústica con señales de baja frecuencia y altas frecuencias moduladas.
+* Conserva siempre una copia espejo local *offline* para sesiones de revisión, trabajo de campo o defensa sin depender de red externa.
