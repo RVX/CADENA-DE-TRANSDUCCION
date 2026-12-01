@@ -1,35 +1,89 @@
-/* Ritmo vertical en listas y enlaces */
-ul, ol {
-  padding-left: 1.35rem;
-  margin-top: 0.4rem;
-  margin-bottom: 1.2rem;
+/* Soporte explícito para interruptor Claro / Oscuro de Quarto */
+body.quarto-dark {
+  --bg-page: #121417;
+  --bg-card: #191d22;
+  --bg-surface: #16191e;
+  --ink-main: #e6e8eb;
+  --ink-soft: #adb4be;
+  --ink-muted: #868e99;
+  --line-soft: #2a2f37;
+  --line-accent: #6b9ac4;
+  --accent: #7aa7cf;
+  background-color: var(--bg-page);
+  color: var(--ink-main);
 }
 
-li {
-  margin-bottom: 0.45rem;
-  line-height: 1.68;
+body.quarto-dark .navbar {
+  background-color: #16191e !important;
+  color: var(--ink-main) !important;
+  border-bottom-color: var(--line-soft) !important;
 }
 
-li a {
-  font-family: var(--sans);
-  font-size: 0.92rem;
-  font-weight: 500;
-  text-decoration: none;
-  border-bottom: 1px solid rgba(44, 76, 107, 0.3);
-  padding-bottom: 1px;
+body.quarto-dark .navbar a,
+body.quarto-dark .navbar-brand,
+body.quarto-dark .nav-link {
+  color: var(--ink-main) !important;
 }
 
-li a:hover {
-  border-bottom-color: var(--accent);
+body.quarto-dark .navbar .dropdown-menu {
+  background-color: #191d22;
+  border-color: var(--line-soft);
 }
 
-/* Etiquetas de código inline más suaves */
-:not(pre) > code {
-  font-family: var(--mono);
-  font-size: 0.82em;
-  background-color: #ecebe6;
+body.quarto-dark .navbar .dropdown-item {
+  color: var(--ink-main);
+}
+
+body.quarto-dark .navbar .dropdown-item:hover {
+  background-color: #222730;
+}
+
+body.quarto-dark h1,
+body.quarto-dark h2,
+body.quarto-dark h3,
+body.quarto-dark h4,
+body.quarto-dark .ficha-nodo strong {
+  color: var(--ink-main);
+}
+
+body.quarto-dark h3 {
+  color: var(--accent);
+}
+
+body.quarto-dark .ficha-nodo {
+  background-color: var(--bg-card);
+  border-left-color: var(--line-accent);
+  border-color: var(--line-soft);
   color: var(--ink-soft);
-  padding: 0.1rem 0.38rem;
-  border-radius: 3px;
-  border: 1px solid var(--line-soft);
+}
+
+body.quarto-dark table {
+  background-color: var(--bg-surface);
+  border-color: var(--line-soft);
+}
+
+body.quarto-dark thead th {
+  background-color: var(--bg-card);
+  color: var(--ink-main);
+  border-bottom-color: var(--line-soft);
+}
+
+body.quarto-dark tbody td {
+  background-color: var(--bg-surface);
+  color: var(--ink-main);
+  border-bottom-color: var(--line-soft);
+}
+
+body.quarto-dark tbody tr:hover td {
+  background-color: #1d2128;
+}
+
+body.quarto-dark :not(pre) > code {
+  background-color: #20252d;
+  color: #9ec2e6;
+  border-color: #2f3641;
+}
+
+body.quarto-dark a {
+  color: var(--accent);
 }

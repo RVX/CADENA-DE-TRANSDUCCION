@@ -41,15 +41,12 @@ website:
             text: "C02-RES-01 · Resonancia"
           - href: c02/ind-01.qmd
             text: "C02-IND-01 · Inducción"
-  page-footer:
-    left: "© Diciembre de 2026, Víctor Mazón Gardoqui"
-    right:
-      - text: "Licencia CC BY-SA 4.0"
-        href: "https://creativecommons.org/licenses/by-sa/4.0/deed.es"
 
 format:
   html:
-    theme: cosmo
+    theme:
+      light: litera
+      dark: darkly
     css: assets/css/tesis.css
     toc: true
     toc-location: right
