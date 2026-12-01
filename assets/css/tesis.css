@@ -1,0 +1,22 @@
+/* Ancho de lectura cómodo y jerarquía limpia */
+.page-columns .content {
+  max-width: 78ch;
+}
+
+.sidebar-navigation .sidebar-item-text {
+  font-size: 0.88rem;
+  line-height: 1.35;
+}
+
+.sidebar-navigation .sidebar-section > .sidebar-item-container .sidebar-item-text {
+  font-weight: 700;
+  font-size: 0.82rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--ink-secondary);
+}
+
+table th,
+table td {
+  min-width: 110px;
+}

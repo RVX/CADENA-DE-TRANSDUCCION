@@ -3,66 +3,58 @@ project:
   output-dir: docs
 
 website:
-  title: "Cadena de Transducción"
+  title: "CADENA DE TRANSDUCCIÓN"
   site-url: "https://rvx.github.io/CADENA-DE-TRANSDUCCION/"
   repo-url: "https://github.com/RVX/CADENA-DE-TRANSDUCCION"
   navbar:
     left:
       - href: index.qmd
-        text: Inicio
+        text: "Inicio"
       - href: indice.qmd
-        text: Índice
-      - text: C01 · Infrasonidos
-        menu:
-          - href: c01/umb-01.qmd
-            text: C01-UMB-01 · Umbral
-          - href: c01/pro-01.qmd
-            text: C01-PRO-01 · Prótesis
-          - href: c01/der-01.qmd
-            text: C01-DER-01 · Deriva
-          - href: c01/res-01.qmd
-            text: C01-RES-01 · Resonancia
-          - href: c01/ind-01.qmd
-            text: C01-IND-01 · Inducción
-      - text: C02 · I N F R A
-        menu:
-          - href: c02/index.qmd
-            text: Capítulo C02
-          - href: c02/umb-01.qmd
-            text: C02-UMB-01 · Umbral
-          - href: c02/pro-01.qmd
-            text: C02-PRO-01 · Prótesis
-          - href: c02/der-01.qmd
-            text: C02-DER-01 · Deriva
-          - href: c02/res-01.qmd
-            text: C02-RES-01 · Resonancia
-          - href: c02/ind-01.qmd
-            text: C02-IND-01 · Inducción
+        text: "Índice"
+      - href: c02/index.qmd
+        text: "C02 · INFRA"
   sidebar:
     style: docked
+    collapse-level: 2
     contents:
       - section: "Preliminares"
         contents:
-          - index.qmd
-          - indice.qmd
-      - section: "C01 · < 20 Hz: Lo Telúrico y lo Abisal"
+          - href: index.qmd
+            text: "Portada y Cadena"
+          - href: indice.qmd
+            text: "Mapa General"
+      - section: "C01 · < 20 Hz Telúrico"
         contents:
-          - c01/umb-01.qmd
-          - c01/pro-01.qmd
-          - c01/der-01.qmd
-          - c01/res-01.qmd
-          - c01/ind-01.qmd
-      - section: "C02 · Lo Somático (I N F R A)"
+          - href: c01/umb-01.qmd
+            text: "C01-UMB-01 · Umbral"
+          - href: c01/pro-01.qmd
+            text: "C01-PRO-01 · Prótesis"
+          - href: c01/der-01.qmd
+            text: "C01-DER-01 · Deriva"
+          - href: c01/res-01.qmd
+            text: "C01-RES-01 · Resonancia"
+          - href: c01/ind-01.qmd
+            text: "C01-IND-01 · Inducción"
+      - section: "C02 · Somático (INFRA)"
         contents:
-          - c02/index.qmd
-          - c02/umb-01.qmd
-          - c02/pro-01.qmd
-          - c02/der-01.qmd
-          - c02/res-01.qmd
-          - c02/ind-01.qmd
+          - href: c02/index.qmd
+            text: "C02 · Cabecera"
+          - href: c02/umb-01.qmd
+            text: "C02-UMB-01 · Umbral"
+          - href: c02/pro-01.qmd
+            text: "C02-PRO-01 · Prótesis"
+          - href: c02/der-01.qmd
+            text: "C02-DER-01 · Deriva"
+          - href: c02/res-01.qmd
+            text: "C02-RES-01 · Resonancia"
+          - href: c02/ind-01.qmd
+            text: "C02-IND-01 · Inducción"
 
 format:
   html:
-    theme: cosmo
+    theme: litera
     css: assets/css/tesis.css
     toc: true
+    toc-title: "En esta ficha"
+    mainfont: Georgia, serif

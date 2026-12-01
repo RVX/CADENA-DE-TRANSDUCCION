@@ -5,45 +5,40 @@ subtitle: "Una organología crítica de la transducción en la investigación ar
 
 ## La Cadena de Transducción — Enfoque Ontológico-Material
 
-La investigación artística *practice-led* se articula a través del principio físico, electrónico y perceptual de la transducción: la transformación continua de la energía entre diferentes dominios materiales y perceptivos. Este proceso opera como un marco epistemológico que desconfía de la opacidad de los dispositivos comerciales e indaga en las fronteras de la sensibilidad corporal[cite: 2].
+Esta investigación artística *practice-led* se articula a través del principio físico, electrónico y perceptual de la transducción: la transformación continua de la energía entre diferentes dominios materiales y perceptivos. El proceso opera como marco epistemológico que cuestiona la opacidad de las cajas negras técnicas e indaga en las fronteras de la sensibilidad corporal.
 
-| Fase 1 | Fase 2 | Fase 3 | Fase 4 | Fase 5 |
-| :--- | :--- | :--- | :--- | :--- |
-| **Presión Mecánica** | **Voltaje** | **Flujo de Datos** | **Vibración Somática** | **Cognición** |
-| Fenómeno físico / Campo | Modulación eléctrica / Captación | Procesamiento / Algoritmo | Re-emisión material | Experiencia *embodied*[cite: 2] |
+| Fase | Dominio | Función en la Cadena |
+| :--- | :--- | :--- |
+| **1. Presión Mecánica** | Fenómeno físico / Campo | Oscilación, onda, campo o vibración inicial |
+| **2. Voltaje** | Captación / Modulación | Conversión eléctrica mediante sensor o transductor |
+| **3. Flujo de Datos** | Procesamiento / Algoritmo | Escalado, filtrado, análisis o mapeo en software |
+| **4. Vibración Somática** | Re-emisión material | Traducción a sonido, subgraves, luz o vibración física |
+| **5. Cognición** | Experiencia *embodied* | Percepción somática, arquitectónica y conceptual |
 
-El corpus teórico-práctico se despliega a lo largo de cuatro bandas espectrales específicas más un módulo de síntesis[cite: 2, 3, 4]:
+### Regímenes y Capítulos
 
-* **Banda I:** Lo Telúrico / Sub-20 Hz (`C01`)[cite: 2, 3]
-* **Banda II:** Lo Somático / Conducción Ósea y Táctil (`C02`)[cite: 2, 3]
-* **Banda III:** Lo Electromagnético / Radio natural (`C03`)[cite: 2, 3]
-* **Banda IV:** Lo Ultrasónico / Espectros de Control (`C04`)[cite: 2, 3]
-* **Capítulo 5:** Síntesis Espectral — La Ecología de lo Imperceptible (`C05`)[cite: 3, 4]
+* **C01 · < 20 Hz:** Lo Telúrico y lo Abisal (Infrasonidos)
+* **C02 · Conducción Ósea y Táctil:** Lo Somático (Escucha No Coclear)
+* **C03 · 3 kHz – 30 kHz:** El Espectro Electromagnético Cercano (VLF)
+* **C04 · > 18 kHz:** Infraestructuras Silenciosas (Ultrasonidos y Dispositivos Móviles)
+* **C05 · Síntesis Espectral:** La Ecología de lo Imperceptible
 
-Cada capítulo se estructura internamente mediante una secuencia recurrente de cinco fases epistémicas[cite: 2]:
+### Secuencia Interna de Cada Capítulo
 
-1. **Umbral de Inaudibilidad (`UMB`):** La Pregunta e Hipótesis. Explora la frontera teórica y fenomenológica del espectro no audible[cite: 2].
-2. **El Órgano Prostético (`PRO`):** El Dispositivo como Instrumento Epistémico. Diseño y fabricación de hardware/software *customizado*[cite: 2].
-3. **Acoplamiento y Deriva (`DER`):** El Proceso de Campo, Fricción y Colaboración. Interacción situada entre cuerpo, espacio y espectro[cite: 2].
-4. **Resonancia Espacial (`RES`):** La Obra y su Fenomenología Arquitectónico-Somática. Manifestación instalativa y experiencial[cite: 2].
-5. **Inducción (`IND`):** La Mediación y el Bucle de Retroalimentación. Pedagogía crítica, código abierto y transferencia comunitaria[cite: 2].
+Cada capítulo se organiza en cinco nodos secuenciales:
+
+1. **UMB** — Umbral de Inaudibilidad (pregunta, límite perceptual e hipótesis).
+2. **PRO** — El Órgano Prostético (hardware/software propio como instrumento epistémico).
+3. **DER** — Acoplamiento y Deriva (trabajo de campo, fricción material y colaboración).
+4. **RES** — Resonancia Espacial (obra, instalación o pieza y su lectura fenomenológica).
+5. **IND** — Inducción (mediación, pedagogía crítica, código abierto y archivo).
 
 ---
 
 ## Guía de Lectura y Escucha Expandida
 
-Este manuscrito opera bajo una dualidad orgánica entre el soporte impreso y la infraestructura digital alojada en servidor propio (`[http://infra.soy](http://infra.soy)` y `/tesis/c0x/`). El libro físico alberga la argumentación teórica, el marco crítico y la fenomenología conceptual; el servidor funciona como laboratorio vivo con registros de audio, análisis de *noise floor*, espectrogramas FFT, esquemas de hardware y *scripts* en Python[cite: 6, 7].
+El trabajo combina el texto estructurado en nodos (`C0X-YYY-01`) con un archivo técnico y sonoro vinculado en el servidor (`/tesis/c0x/` y `http://infra.soy`).
 
-### Sistema de Códigos de Referencia (`C0X-YYY-01`)
-
-| Código Base | Componente | Significado | Función Epistémica |
-| :--- | :--- | :--- | :--- |
-| **C0X** | Capítulo | Número de capítulo (`C01` a `C05`) | Delimita la banda perceptual o el régimen energético analizado |
-| **YYY** | Fase Interna | `UMB`, `PRO`, `DER`, `RES`, `IND` | Sitúa la etapa precisa dentro de la cadena de transducción |
-| **01** | Nodo | Ficha correlativa incremental | Enlaza el margen del texto impreso con la ruta del servidor (`/tesis/c0x/yyy-01`)[cite: 2, 3, 4, 6] |
-
-### Pautas para la Escucha Expandida
-
-* Utiliza auriculares de respuesta amplia o sistemas de reproducción con subgraves y transductores táctiles de conducción ósea cuando corresponda.
-* Mantén protocolos de precaución acústica con señales de baja frecuencia y altas frecuencias moduladas.
-* Conserva siempre una copia espejo local *offline* para sesiones de revisión, trabajo de campo o defensa sin depender de red externa.
+* **Lectura secuencial o nodal:** Puedes leer un capítulo completo de `UMB` a `IND` o saltar directamente a un código concreto (`C02-PRO-01`, `C02-DER-01`, etc.).
+* **Escucha y documentación:** Usa sistemas de reproducción con buena respuesta en graves o transductores táctiles cuando corresponda, y trata los registros de audio o vídeo como documentación analítica, nunca como sustituto de la experiencia física en sala.
+* **Respaldo local:** Mantén una copia actualizada del repositorio y sus archivos multimedia en local para trabajar sin depender de conexión a red.
