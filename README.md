@@ -1,9 +1,15 @@
 # CADENA DE TRANSDUCCIÓN
 
-Sitio web de tesis doctoral construido con **[Quarto](https://quarto.org/)**, que documenta el proyecto *I N F R A — Variaciones para Cuerpo, Espacio y Sistema de amplificación* a través de capítulos temáticos sobre percepción sonora, infrasonido, conducción ósea y mediación comunitaria.
+Sitio web de tesis doctoral que documenta el proyecto de investigacion y tesos de Víctor Mazón Gardoqui a través de capítulos temáticos sobre percepción sonora, infrasonido, conducción ósea y mediación comunitaria.
 
-🔗 **Sitio publicado:** https://rvx.github.io/CADENA-DE-TRANSDUCCION/
-📦 **Repositorio:** https://github.com/RVX/CADENA-DE-TRANSDUCCION
+
+**Sitio publicado:** https://rvx.github.io/CADENA-DE-TRANSDUCCION/
+
+
+**Repositorio:** https://github.com/RVX/CADENA-DE-TRANSDUCCION
+
+
+Construido con **[Quarto](https://quarto.org/)** 
 
 ---
 
@@ -15,21 +21,29 @@ El HTML publicado (carpeta `docs/`) **se genera automáticamente** a partir de l
 
 ---
 
-## 🗂️ Estructura del repositorio
+##  Estructura del repositorio
 
-```
-_quarto.yml          # Configuración del sitio: navegación, tema, carpeta de salida
-index.qmd            # Página de inicio del sitio
-indice.qmd           # Índice general del proyecto
-c01/                  # Capítulo 1 — Infrasonidos
-  umb-01.qmd …        #   Umbral, Prótesis, Deriva, Resonancia, Inducción
-c02/                  # Capítulo 2 — Conducción ósea y táctil (lo somático)
-  index.qmd, umb-01.qmd …
+```text
+_quarto.yml              # Configuración del sitio y la navegación
+index.qmd                # Página de inicio
+indice.qmd               # Índice general
+README.md                # Información y mantenimiento del repositorio
+LICENSE                  # Licencia del contenido
+.gitignore               # Archivos locales excluidos de Git
+c01/                     # Capítulo 1: nodos en archivos .qmd
+c02/                     # Capítulo 2: índice y nodos en archivos .qmd
 assets/
-  css/tesis.css       # Hoja de estilos del sitio
-  img/                # Imágenes de apoyo por capítulo (ej. c02/)
-  audio/               # Archivos de audio de apoyo por capítulo (ej. c02/)
-docs/                 # Sitio HTML ya renderizado — NO editar a mano, se publica con GitHub Pages
+  css/tesis.css          # Estilos del sitio
+  head-theme.html        # Cabecera para el tema
+  js/theme-toggle.js     # Cambio de tema
+  img/c02/               # Imágenes del capítulo 2
+  audio/c02/             # Audio del capítulo 2
+docs/                    # Sitio generado por Quarto
+  c01/, c02/             # Páginas de los capítulos
+  assets/, site_libs/    # Recursos del sitio generado
+  search.json            # Índice de búsqueda
+  sitemap.xml            # Mapa del sitio
+  robots.txt             # Indicaciones para rastreadores
 ```
 
 > `docs/` es un artefacto de compilación: cada vez que se vuelve a renderizar el sitio, su contenido se sobrescribe por completo.
@@ -111,8 +125,21 @@ Flujo recomendado para cada actualización:
 3. **Renderiza el sitio completo** para regenerar `docs/` a partir de los fuentes:
    ```powershell
    quarto render
+   if ($LASTEXITCODE -ne 0) {
+       throw "El renderizado falló; no se actualizó la fecha."
+   }
+   $readme = (Resolve-Path .\README.md).Path
+   $contenido = [System.IO.File]::ReadAllText($readme)
+   $patron = '(?m)^Fecha de preparación: [^\r\n]*'
+   if (-not [regex]::IsMatch($contenido, $patron)) {
+       throw "No se encontró la fecha de preparación en el README."
+   }
+   $fecha = Get-Date -Format 'yyyy-MM-dd'
+   $contenido = [regex]::Replace($contenido, $patron, "Fecha de preparación: $fecha")
+   [System.IO.File]::WriteAllText($readme, $contenido, [System.Text.UTF8Encoding]::new($false))
    ```
    Esto actualiza todo el contenido de `docs/` según lo definido en `project: output-dir: docs` de [_quarto.yml](/C:/Users/ubema/OneDrive/Documents/000000_PHD/CADENA-DE-TRANSDUCCION/_quarto.yml).
+   La fecha del README corresponde al día en que se prepara la publicación en este equipo; no se actualiza al consultar el documento ni confirma que el envío a GitHub haya terminado.
 4. **Revisa los cambios generados** antes de subirlos:
    ```powershell
    git status
@@ -146,13 +173,15 @@ Flujo recomendado para cada actualización:
 
 ## 📄 Licencia y uso
 
-© Diciembre de 2026, **Víctor Mazón Gardoqui**.
+© 2026, **Víctor Mazón Gardoqui**.
+
+Fecha de preparación: pendiente de registrar.
 
 Todo el contenido de este repositorio (textos, imágenes, audio y demás materiales de la tesis "Cadena de Transducción" / proyecto *I N F R A*) se publica bajo licencia **Creative Commons Atribución-CompartirIgual 4.0 Internacional (CC BY-SA 4.0)**.
 
 Eres libre de compartir y adaptar el material, incluso con fines comerciales, siempre que:
 
-- **Atribuyas** la autoría a Víctor Mazón Gardoqui, enlazando a la licencia e indicando si se hicieron cambios.
-- **Compartas igual**: cualquier obra derivada debe distribuirse bajo esta misma licencia.
+- **Atribución** la autoría a Víctor Mazón Gardoqui, enlazando a la licencia e indicando si se hicieron cambios.
+- **Compartir igual**: cualquier obra derivada debe distribuirse bajo esta misma licencia.
 
 Consulta el texto completo en [LICENSE](/C:/Users/ubema/OneDrive/Documents/000000_PHD/CADENA-DE-TRANSDUCCION/LICENSE) o el resumen legible en https://creativecommons.org/licenses/by-sa/4.0/deed.es
