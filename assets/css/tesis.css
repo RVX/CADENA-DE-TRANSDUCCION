@@ -172,19 +172,6 @@ li {
   line-height: 1.68;
 }
 
-li a {
-  font-family: var(--font-sans);
-  font-size: 0.92rem;
-  font-weight: 500;
-  text-decoration: none;
-  border-bottom: 1px solid rgba(39, 73, 109, 0.3);
-  padding-bottom: 1px;
-}
-
-li a:hover {
-  border-bottom-color: var(--accent);
-}
-
 a {
   color: var(--accent);
   text-decoration: none;
@@ -192,6 +179,22 @@ a {
 }
 
 a:hover {
+  border-bottom-color: var(--accent);
+}
+
+/* Enlaces discretos dentro de listas de índice */
+main.content ul li a {
+  font-family: var(--font-serif);
+  font-size: 1.02rem;
+  font-weight: 400;
+  color: var(--ink-main);
+  border-bottom: 1px solid rgba(39, 73, 109, 0.25);
+  padding-bottom: 1px;
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+main.content ul li a:hover {
+  color: var(--accent);
   border-bottom-color: var(--accent);
 }
 
@@ -421,6 +424,16 @@ body.modo-oscuro #TOC a:hover {
 
 body.modo-oscuro a {
   border-bottom-color: rgba(155, 179, 201, 0.35);
+}
+
+body.modo-oscuro main.content ul li a {
+  color: var(--ink-main);
+  border-bottom-color: rgba(155, 179, 201, 0.25);
+}
+
+body.modo-oscuro main.content ul li a:hover {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
 }
 
 body.modo-oscuro .ficha-nodo,
