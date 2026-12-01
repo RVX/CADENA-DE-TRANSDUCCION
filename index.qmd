@@ -1,44 +1,22 @@
 ---
-title: "Escucha Expandida y Percepción Más Allá de los Umbrales Auditivos"
-subtitle: "Una organología crítica de la transducción en la investigación artística practice-led"
+title: "C02 | Conducción Ósea y Táctil: Lo Somático (Escucha No Coclear)"
+subtitle: "I N F R A — Variaciones para Cuerpo, Espacio y Sistema de amplificación"
 ---
 
-## La Cadena de Transducción — Enfoque Ontológico-Material
+::: {.ficha-nodo}
+**CAPÍTULO:** C02 | Conducción Ósea y Táctil: Lo Somático (Escucha No Coclear)  
+**PROYECTO:** I N F R A — Variaciones para Cuerpo, Espacio y Sistema de amplificación  
+**BANDA:** Infrasonido (< 20 Hz), Presión Acústica y Conducción Ósea/Somática  
+**NODOS:** C02-UMB-01 · C02-PRO-01 · C02-DER-01 · C02-RES-01 · C02-IND-01  
+**SERVER:** `/tesis/c02/` · `http://infra.soy` (`/dispositivos/` · `/mediadores/`)
+:::
 
-Esta investigación artística *practice-led* se articula a través del principio físico, electrónico y perceptual de la transducción: la transformación continua de la energía entre diferentes dominios materiales y perceptivos. El proceso opera como marco epistemológico que cuestiona la opacidad de las cajas negras técnicas e indaga en las fronteras de la sensibilidad corporal.
+El Capítulo 2 examina los regímenes de vibración mecánica, presión acústica y conducción ósea que operan más allá del umbral coclear convencional o en estrecha continuidad con él, tomando como eje el proyecto *I N F R A: Variaciones para Cuerpo, Espacio y Sistema de amplificación*[cite: 6, 10]. El dispositivo técnico, el cuerpo perceptivo y el entorno arquitectónico configuran un circuito en el que el instrumento opera como agente epistémico y la vibración se vuelve materia de escucha compartida[cite: 2, 10, 11].
 
-| Fase | Dominio | Función en la Cadena |
-| :--- | :--- | :--- |
-| **1. Presión Mecánica** | Fenómeno físico / Campo | Oscilación, onda, campo o vibración inicial |
-| **2. Voltaje** | Captación / Modulación | Conversión eléctrica mediante sensor o transductor |
-| **3. Flujo de Datos** | Procesamiento / Algoritmo | Escalado, filtrado, análisis o mapeo en software |
-| **4. Vibración Somática** | Re-emisión material | Traducción a sonido, subgraves, luz o vibración física |
-| **5. Cognición** | Experiencia *embodied* | Percepción somática, arquitectónica y conceptual |
-
-### Regímenes y Capítulos
-
-* **C01 · < 20 Hz:** Lo Telúrico y lo Abisal (Infrasonidos)
-* **C02 · Conducción Ósea y Táctil:** Lo Somático (Escucha No Coclear)
-* **C03 · 3 kHz – 30 kHz:** El Espectro Electromagnético Cercano (VLF)
-* **C04 · > 18 kHz:** Infraestructuras Silenciosas (Ultrasonidos y Dispositivos Móviles)
-* **C05 · Síntesis Espectral:** La Ecología de lo Imperceptible
-
-### Secuencia Interna de Cada Capítulo
-
-Cada capítulo se organiza en cinco nodos secuenciales:
-
-1. **UMB** — Umbral de Inaudibilidad (pregunta, límite perceptual e hipótesis).
-2. **PRO** — El Órgano Prostético (hardware/software propio como instrumento epistémico).
-3. **DER** — Acoplamiento y Deriva (trabajo de campo, fricción material y colaboración).
-4. **RES** — Resonancia Espacial (obra, instalación o pieza y su lectura fenomenológica).
-5. **IND** — Inducción (mediación, pedagogía crítica, código abierto y archivo).
-
----
-
-## Guía de Lectura y Escucha Expandida
-
-El trabajo combina el texto estructurado en nodos (`C0X-YYY-01`) con un archivo técnico y sonoro vinculado en el servidor (`/tesis/c0x/` y `http://infra.soy`).
-
-* **Lectura secuencial o nodal:** Puedes leer un capítulo completo de `UMB` a `IND` o saltar directamente a un código concreto (`C02-PRO-01`, `C02-DER-01`, etc.).
-* **Escucha y documentación:** Usa sistemas de reproducción con buena respuesta en graves o transductores táctiles cuando corresponda, y trata los registros de audio o vídeo como documentación analítica, nunca como sustituto de la experiencia física en sala.
-* **Respaldo local:** Mantén una copia actualizada del repositorio y sus archivos multimedia en local para trabajar sin depender de conexión a red.
+| Código | Apartado del Capítulo | Eje Principal | Ruta en Servidor |
+| :--- | :--- | :--- | :--- |
+| **C02-UMB-01** | 2.1 Umbral | Límites de la percepción coclear, conducción ósea y fisicalidad vibratoria | `/tesis/c02/umb-01` |
+| **C02-PRO-01** | 2.2 Prótesis | Módulos generadores de onda/ruido, amplificación de bajas frecuencias y señales | `/tesis/c02/pro-01` |
+| **C02-DER-01** | 2.3 Acoplamiento y Deriva | Metodología recursiva, tarima resonante, Sonandes / A.S.O.R.C.O y El Alto | `/tesis/c02/der-01` |
+| **C02-RES-01** | 2.4 Resonancia | *I N F R A — Variaciones para Cuerpo, Espacio y Sistema de amplificación* | `/tesis/c02/res-01` |
+| **C02-IND-01** | 2.5 Inducción | Mediación con comunidades sordas, laboratorios abiertos y banco de herramientas | `/tesis/c02/ind-01`[cite: 6, 10, 11]
