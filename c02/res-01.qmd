@@ -1,0 +1,17 @@
+---
+title: "C02-RES-01 · 2.4 Resonancia: I N F R A — Variaciones para Cuerpo, Espacio y Sistema de amplificación"
+---
+
+```text
+------------------------------------------------------------------------------------------
+NODO:     C02-RES-01 | 2.4 Resonancia: I N F R A — Variaciones para Cuerpo, Espacio y Amplificación
+PROYECTO: I N F R A — Variaciones para Cuerpo, Espacio y Sistema de amplificación
+SERVER:   /tesis/c02/res-01 | http://infra.soy/
+------------------------------------------------------------------------------------------
+```
+
+Como obra, *I N F R A: Variaciones para Cuerpo, Espacio y Sistema de amplificación* constituye un dispositivo escénico-espacial donde la vibración de baja frecuencia, la presión acústica y la arquitectura resonante articulan una experiencia de escucha profunda (*deep listening*) centrada en la fisicalidad del sonido[cite: 10]. Sobre la tarima flotante de madera, la interacción entre las ondas y ruidos generados en directo, la amplificación de subgraves, el desplazamiento de las fuentes y la presencia de intérpretes y asistentes configura un campo vibratorio continuo[cite: 10].
+
+Desde una lectura fenomenológica, la obra subvierte la convención de un sistema de sonido relegado a la periferia invisible de la sala: al situarse sobre las cajas, asirlas o trasladarlas a puntos determinados del escenario, la vibración se transmite al cuerpo, al esqueleto y a la estructura arquitectónica, haciendo perceptible una dimensión energética que escapa al oído convencional[cite: 10]. A su vez, la presencia física de los cuerpos en escena y en el público modifica la absorción acústica y el comportamiento resonante del espacio durante toda la duración de la pieza[cite: 10].
+
+En términos metodológicos, es necesario señalar los límites de la documentación: ni un registro audiovisual ni una mezcla estéreo o binaural pueden reproducir íntegramente la presión física en el pecho, la vibración transmitida por el suelo o la copresencia espacial de la sala[cite: 10]. Por ello, los archivos alojados en `[http://infra.soy](http://infra.soy)` y en el repositorio de la tesis (`/tesis/c02/res-01`) se presentan como registros analíticos y guías de escucha que requieren ser leídos junto con el análisis arquitectónico y somático[cite: 10].
