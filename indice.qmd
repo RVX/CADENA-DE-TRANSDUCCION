@@ -1,26 +1,39 @@
 ---
 title: "Índice General y Mapa de Nodos"
-subtitle: "Cadena de Transducción — C01 a C05"
+subtitle: "Arquitectura de capítulos y fases epistémicas (C01–C05)"
 ---
 
 ::: {.ficha-nodo}
-**ESTRUCTURA:** 5 Capítulos (C01–C05) · 5 Nodos por Capítulo (UMB · PRO · DER · RES · IND)  
+**ESTRUCTURA:** 5 Capítulos (C01–C05) · 5 Fases por Capítulo (UMB · PRO · DER · RES · IND)  
 **PROYECTO PRINCIPAL (C02):** I N F R A — Variaciones para Cuerpo, Espacio y Sistema de amplificación  
 **REPOSITORIO:** `https://github.com/RVX/CADENA-DE-TRANSDUCCION` · `/tesis/c0x/`
 :::
 
-Cada capítulo recorre una banda o régimen energético y perceptual a través de cinco fases epistémicas: **UMB** (Umbral), **PRO** (Prótesis), **DER** (Deriva/Proceso), **RES** (Resonancia) e **IND** (Inducción/Mediación).
+Cada capítulo recorre una banda o régimen perceptual a través de cinco fases epistémicas secuenciales: **UMB** (Umbral), **PRO** (Prótesis), **DER** (Deriva/Proceso), **RES** (Resonancia) e **IND** (Inducción/Mediación).
 
-| Capítulo | Banda / Eje | Nodos |
-| :--- | :--- | :--- |
-| **C01** | Infrasonidos (< 20 Hz) — Lo Telúrico y lo Abisal | `umb-01`, `pro-01`, `der-01`, `res-01`, `ind-01` |
-| **C02** | Conducción Ósea y Táctil — Lo Somático (*I N F R A*) | `index`, `umb-01`, `pro-01`, `der-01`, `res-01`, `ind-01` |
-| **C03** | Espectro Electromagnético Cercano (VLF) | `umb-01`, `pro-01`, `der-01`, `res-01`, `ind-01` |
-| **C04** | Ultrasonidos y Espectros de Control | `umb-01`, `pro-01`, `der-01`, `res-01`, `ind-01` |
-| **C05** | Síntesis Espectral — Ecología de lo Imperceptible | `umb-01`, `pro-01`, `der-01`, `res-01`, `ind-01` |
+---
 
-### Acceso Directo a Nodos Activos
+## Capítulos y Nodos
 
-* **Preliminares:** [Inicio](index.qmd) · [Índice](indice.qmd)
-* **Capítulo C02 (*I N F R A*):** [C02 Cabecera](c02/index.qmd) · [C02-UMB-01](c02/umb-01.qmd) · [C02-PRO-01](c02/pro-01.qmd) · [C02-DER-01](c02/der-01.qmd) · [C02-RES-01](c02/res-01.qmd) · [C02-IND-01](c02/ind-01.qmd)
-* **Capítulo C01:** [C01-UMB-01](c01/umb-01.qmd) · [C01-PRO-01](c01/pro-01.qmd) · [C01-DER-01](c01/der-01.qmd) · [C01-RES-01](c01/res-01.qmd) · [C01-IND-01](c01/ind-01.qmd)
+### C01 · Infrasonidos (< 20 Hz) — Lo Telúrico y lo Abisal
+* Nodos: `umb-01` · `pro-01` · `der-01` · `res-01` · `ind-01`
+
+### C02 · Conducción Ósea y Táctil — Lo Somático (*I N F R A*)
+* **Cabecera y nodos activos:** [Cabecera C02](c02/index.qmd) · [UMB-01](c02/umb-01.qmd) · [PRO-01](c02/pro-01.qmd) · [DER-01](c02/der-01.qmd) · [RES-01](c02/res-01.qmd) · [IND-01](c02/ind-01.qmd)
+
+### C03 · Espectro Electromagnético Cercano (VLF)
+* Nodos: `umb-01` · `pro-01` · `der-01` · `res-01` · `ind-01`
+
+### C04 · Ultrasonidos y Espectros de Control
+* Nodos: `umb-01` · `pro-01` · `der-01` · `res-01` · `ind-01`
+
+### C05 · Síntesis Espectral — Ecología de lo Imperceptible
+* Nodos: `umb-01` · `pro-01` · `der-01` · `res-01` · `ind-01`
+
+---
+
+## Preliminares y Navegación Rápida
+
+* [Portada y Cadena de Transducción](index.qmd)
+* [Índice General](indice.qmd)
+* [Capítulo C02 — *I N F R A*](c02/index.qmd)
