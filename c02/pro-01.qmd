@@ -1,23 +1,13 @@
 ---
-title: "C02-PRO-01 · 2.2 Prótesis: Módulos generadores de onda/ruido, amplificación de bajas frecuencias y transducción de campos/señales"
+title: "C02-PRO-01 · 2.2 Prótesis"
+subtitle: "Módulos generadores de onda/ruido, amplificación de bajas frecuencias y transducción de campos/señales"
 ---
 
-==========================================================================================
-NODO:     C02-PRO-01 | 2.2 Prótesis: Módulos generadores de onda/ruido, amplificación y señales
-PROYECTO: I N F R A — Variaciones para Cuerpo, Espacio y Sistema de amplificación
-SERVER:   /tesis/c02/pro-01 | [https://infra.soy/dispositivos/](https://infra.soy/dispositivos/)
-==========================================================================================
+::: {.ficha-nodo}
+**NODO:** C02-PRO-01 | 2.2 Prótesis: Módulos de onda/ruido, amplificación y señales  
+**PROYECTO:** I N F R A — Variaciones para Cuerpo, Espacio y Sistema de amplificación  
+**BANDA:** Infrasonido (< 20 Hz), Presión Acústica y Conducción Ósea/Somática  
+**SERVER:** `/tesis/c02/pro-01` · `https://infra.soy/dispositivos/`
+:::
 
 Desde una perspectiva de organología crítica en la investigación artística, diseñar y ensamblar dispositivos propios —apoyándose en prototipado rápido y recursos abiertos— evita depender de soluciones cerradas que ocultan sus criterios de filtrado, escalado y ganancia. En *I N F R A*, el dispositivo funciona como **instrumento epistémico**: cada etapa de la cadena de señal condiciona qué oscilaciones o intensidades se vuelven accesibles y qué transformaciones sufren al pasar de un dominio físico a otro.
-
-La arquitectura instrumental se organiza mediante un conjunto de módulos independientes e interconectados de construcción propia, concebidos para generar formas de onda simples —sinusoidal, triangular, cuadrada y rampa— así como distintos colores de ruido, mezclados y ordenados en el tiempo para su ejecución y modificación en directo. Esta señal se conduce hacia etapas de amplificación de potencia y cajas acústicas especializadas en bajas frecuencias, pensadas no como meros emisores estáticos en los márgenes del escenario, sino como cuerpos vibrátiles capaces de transmitir energía mecánica directa a la arquitectura y a los cuerpos en contacto.
-
-En la dimensión vinculada al emplazamiento en contenedor y al análisis del espectro electromagnético, el sistema incorpora sensores y antenas orientados a registrar la intensidad de señales de radiofrecuencia y microondas presentes en el entorno (como Wi-Fi, Bluetooth, GPS, GSM y radio natural) y convertir dichos niveles en presión acústica. La decisión técnica de desplazar el sistema de amplificación sobre superficies resonantes sin perder el acoplamiento vibratorio responde directamente a una intención estética y fenomenológica: hacer que la infraestructura de amplificación deje de ser un soporte oculto y pase a operar como mediador material de frecuencias y campos imperceptibles.
-
-| Etapa de la Cadena | Elemento Técnico | Función en *I N F R A* |
-| :--- | :--- | :--- |
-| Generación | Módulos propios (ondas y ruido) | Síntesis de ondas simples (sinusoidal, triangular, cuadrada, rampa) y colores de ruido en vivo |
-| Captación de campo | Sensores y antenas | Registro de intensidad de RF/microondas (Wi-Fi, Bluetooth, GPS, GSM) y radio natural |
-| Transducción | Amplificación + cajas de bajas frecuencias | Acoplamiento vibratorio móvil sobre tarima resonante y conversión a presión acústica |
-
-En el repositorio vinculado (`[https://infra.soy/dispositivos/](https://infra.soy/dispositivos/)` y `/tesis/c02/pro-01`) se alojan los esquemas, fotografías de montaje, registros de comportamiento de señal y documentación técnica de los dispositivos generados.

@@ -7,25 +7,16 @@ website:
   site-url: "https://rvx.github.io/CADENA-DE-TRANSDUCCION/"
   repo-url: "https://github.com/RVX/CADENA-DE-TRANSDUCCION"
   navbar:
+    background: "#fafaf8"
+    foreground: "#181a1d"
+    border: true
     left:
       - href: index.qmd
         text: "Inicio"
       - href: indice.qmd
         text: "Índice"
-      - href: c02/index.qmd
-        text: "C02 · INFRA"
-  sidebar:
-    style: docked
-    collapse-level: 2
-    contents:
-      - section: "Preliminares"
-        contents:
-          - href: index.qmd
-            text: "Portada y Cadena"
-          - href: indice.qmd
-            text: "Mapa General"
-      - section: "C01 · < 20 Hz Telúrico"
-        contents:
+      - text: "C01 · Infrasonidos"
+        menu:
           - href: c01/umb-01.qmd
             text: "C01-UMB-01 · Umbral"
           - href: c01/pro-01.qmd
@@ -36,10 +27,10 @@ website:
             text: "C01-RES-01 · Resonancia"
           - href: c01/ind-01.qmd
             text: "C01-IND-01 · Inducción"
-      - section: "C02 · Somático (INFRA)"
-        contents:
+      - text: "C02 · INFRA"
+        menu:
           - href: c02/index.qmd
-            text: "C02 · Cabecera"
+            text: "Capítulo C02"
           - href: c02/umb-01.qmd
             text: "C02-UMB-01 · Umbral"
           - href: c02/pro-01.qmd
@@ -53,8 +44,10 @@ website:
 
 format:
   html:
-    theme: litera
+    theme: cosmo
     css: assets/css/tesis.css
     toc: true
-    toc-title: "En esta ficha"
-    mainfont: Georgia, serif
+    toc-location: right
+    toc-title: "Contenido"
+    page-layout: article
+    code-overflow: wrap
