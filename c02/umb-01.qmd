@@ -1,0 +1,21 @@
+---
+title: "C02-UMB-01 · 2.1 Umbral: Límites de la percepción coclear, conducción ósea y fisicalidad vibratoria"
+---
+
+::: {.ficha-nodo}
+**NODO:** C02-UMB-01 | 2.1 Umbral: Límites de la percepción coclear, conducción ósea y vibración  
+**PROYECTO:** I N F R A — Variaciones para Cuerpo, Espacio y Sistema de amplificación  
+**SERVER:** `/tesis/c02/umb-01` | <http://infra.soy/>
+:::
+
+¿Qué ocurre cuando el sonido deja de depender exclusivamente del tímpano y opera como presión acústica, vibración somática y transducción de campos/frecuencias imperceptibles en el cuerpo, la arquitectura y la comunidad?
+
+La apertura del capítulo mediante la inscripción en Braille (`.. ...`) establece desde el primer gesto tipográfico una declaración metodológica: la percepción acústica y espacial no puede reducirse a la recepción visual del texto ni al funcionamiento exclusivo del oído medio y externo. En condiciones auditivas de referencia, el oído humano suele situarse entre los 20 Hz y los 20.000 Hz, con una atenuación progresiva en las frecuencias agudas asociada tanto al envejecimiento como a la exposición prolongada a altas intensidades sonoras. Por debajo de los 20 Hz, el dominio del infrasonido corresponde a ondas mecánicas longitudinales cuya magnitud física se experimenta menos como tono definido que como presión atmosférica o vibración corporal —en fenómenos cotidianos como el desplazamiento de un ascensor, el tránsito de motores pesados o las obras de construcción—.
+
+A esta frontera espectral se suma la **conducción ósea**, mediante la cual las vibraciones mecánicas se propagan a través del esqueleto —desde un punto de apoyo como la mandíbula o las extremidades— hasta el hueso temporal y la membrana basilar del oído interno, activando procesos de decodificación auditiva y somática sin depender únicamente de la vía aérea timpánica. Tanto el célebre recurso de Ludwig van Beethoven al transmitir la vibración del piano a través de una varilla apoyada entre los dientes como las investigaciones contemporáneas del Imperial College London y el Instituto Max Planck sobre transmisión ósea y procesamiento temporal permiten situar este fenómeno en una genealogía doble: histórica y neurofisiológica.
+
+De modo análogo, el análisis microscópico mediante *focus stacking* (a 400 aumentos sobre un punto de impresión láser de 0,7 mm) y el registro sonoro con teléfono móvil y lente de aumento —observados en su envolvente lineal, su escala logarítmica en decibelios y su espectrograma FFT— revelan que incluso una superficie aparentemente lisa o un gesto táctil mínimo contienen micro-relieves y variaciones energéticas que desbordan la percepción ordinaria.
+
+La pregunta perceptual que articula este capítulo interroga cómo se reconfigura la escucha cuando el sonido se aborda como presión acústica, vibración somática y transducción de señales no audibles directamente por el oído, y cómo la evolución tecnológica —desde los ordenadores de navegación con núcleos de ferrita y 4 KB de memoria RAM en la misión lunar de 1969 y la trayectoria de la ley de Moore hasta los dispositivos móviles actuales y las comunidades de hardware y software libre— habilita hoy una construcción autónoma de instrumentos frente a la opacidad de las cajas negras comerciales. En un registro de escucha situada, el instante en que cesa una vibración de fondo o en que la yema recorre el relieve del tóner hace visible aquello que el cuerpo ya estaba registrando de forma latente.
+
+En el repositorio vinculado a `http://infra.soy` y `/tesis/c02/umb-01` se reúne la documentación visual del análisis de *focus stacking* y espectrograma FFT junto con el mapa comparativo de umbrales perceptuales.
