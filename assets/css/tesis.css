@@ -1,3 +1,295 @@
+/* assets/css/tesis.css — Diseño editorial sobrio con interruptor Claro / Oscuro */
+
+:root {
+  --bg-page: #f7f6f2;
+  --bg-surface: #ffffff;
+  --bg-card: #efede6;
+  --bg-hover: #f3f1eb;
+  --ink-main: #1d2024;
+  --ink-soft: #4d535c;
+  --ink-muted: #6c737d;
+  --border-subtle: #dedbd2;
+  --accent: #27496d;
+  --accent-soft: #e6eef6;
+  --font-sans: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-serif: "Newsreader", "Georgia", serif;
+  --font-mono: "JetBrains Mono", Consolas, monospace;
+}
+
+/* Base tipográfica y fondo */
+html,
+body {
+  background-color: var(--bg-page);
+  color: var(--ink-main);
+  font-family: var(--font-serif);
+  font-size: 1.05rem;
+  line-height: 1.76;
+}
+
+/* Barra de navegación superior limpia */
+.navbar {
+  background-color: var(--bg-surface);
+  border-bottom: 1px solid var(--border-subtle);
+  font-family: var(--font-sans);
+  font-size: 0.92rem;
+  padding-top: 0.55rem;
+  padding-bottom: 0.55rem;
+}
+
+.navbar .navbar-brand {
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  font-size: 0.95rem;
+  color: var(--ink-main);
+}
+
+.navbar .nav-link,
+.navbar .dropdown-toggle {
+  color: var(--ink-soft);
+  font-weight: 500;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link:focus,
+.navbar .dropdown-toggle:hover {
+  color: var(--accent);
+}
+
+.navbar .dropdown-menu {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: 6px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  padding: 0.35rem;
+}
+
+.navbar .dropdown-item {
+  border-radius: 4px;
+  font-size: 0.88rem;
+  padding: 0.42rem 0.75rem;
+  color: var(--ink-main);
+}
+
+.navbar .dropdown-item:hover {
+  background-color: var(--bg-card);
+  color: var(--accent);
+}
+
+/* Ocultar enlace residual si existiera y estilizar el botón claro / oscuro */
+a[href="#toggle-dark"] {
+  display: none !important;
+}
+
+.navbar .btn-modo-visual {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  appearance: none;
+  background-color: #efede6;
+  color: #1d2024;
+  border: 1px solid #c9c4b8;
+  border-radius: 5px;
+  padding: 0.25rem 0.65rem;
+  margin-left: 0.6rem;
+  font-family: var(--font-sans);
+  font-size: 0.78rem;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.navbar .btn-modo-visual:hover {
+  background-color: #27496d;
+  border-color: #27496d;
+  color: #ffffff;
+}
+
+/* Columna principal y ritmo de lectura */
+main.content {
+  max-width: 70ch;
+  margin: 0 auto;
+  padding-top: 1.2rem;
+}
+
+#title-block-header .title {
+  font-family: var(--font-sans);
+  font-size: clamp(1.65rem, 2.8vw, 2.2rem);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  color: var(--ink-main);
+  margin-bottom: 0.45rem;
+}
+
+#title-block-header .subtitle {
+  font-family: var(--font-sans);
+  font-size: 1.02rem;
+  font-weight: 400;
+  line-height: 1.45;
+  color: var(--ink-soft);
+  margin-top: 0;
+}
+
+h2 {
+  font-family: var(--font-sans);
+  font-size: 1.3rem;
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--ink-main);
+  margin-top: 2.2rem;
+  margin-bottom: 0.85rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+h3 {
+  font-family: var(--font-sans);
+  font-size: 1.06rem;
+  font-weight: 600;
+  color: var(--accent);
+  margin-top: 1.6rem;
+  margin-bottom: 0.55rem;
+}
+
+p,
+li {
+  max-width: 68ch;
+  overflow-wrap: break-word;
+}
+
+ul,
+ol {
+  padding-left: 1.3rem;
+  margin-top: 0.4rem;
+  margin-bottom: 1.2rem;
+}
+
+li {
+  margin-bottom: 0.45rem;
+  line-height: 1.68;
+}
+
+li a {
+  font-family: var(--font-sans);
+  font-size: 0.92rem;
+  font-weight: 500;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(39, 73, 109, 0.3);
+  padding-bottom: 1px;
+}
+
+li a:hover {
+  border-bottom-color: var(--accent);
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+  border-bottom: 1px solid rgba(39, 73, 109, 0.35);
+}
+
+a:hover {
+  border-bottom-color: var(--accent);
+}
+
+/* Ficha técnica de capítulo o nodo — sin scroll horizontal */
+.ficha-nodo {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-left: 3.5px solid var(--accent);
+  border-radius: 6px;
+  padding: 0.9rem 1.15rem;
+  margin: 1.25rem 0 1.8rem 0;
+  font-family: var(--font-sans);
+  font-size: 0.84rem;
+  line-height: 1.6;
+  color: var(--ink-soft);
+  white-space: normal;
+  overflow-x: hidden;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.ficha-nodo strong {
+  color: var(--ink-main);
+  font-weight: 600;
+}
+
+/* Tablas limpias */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: 6px;
+  margin: 1.5rem 0;
+  font-family: var(--font-sans);
+  font-size: 0.88rem;
+}
+
+thead th {
+  background-color: var(--bg-card);
+  color: var(--ink-main);
+  font-weight: 600;
+  text-align: left;
+  padding: 0.65rem 0.85rem;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+tbody td {
+  padding: 0.6rem 0.85rem;
+  border-bottom: 1px solid var(--border-subtle);
+  color: var(--ink-main);
+  vertical-align: top;
+}
+
+tbody tr:last-child td {
+  border-bottom: none;
+}
+
+tbody tr:hover {
+  background-color: var(--bg-hover);
+}
+
+/* Código inline */
+:not(pre) > code {
+  font-family: var(--font-mono);
+  font-size: 0.82em;
+  background-color: var(--bg-card);
+  color: var(--accent);
+  border: 1px solid var(--border-subtle);
+  border-radius: 4px;
+  padding: 0.1rem 0.36rem;
+}
+
+/* Índice lateral derecho */
+#TOC .toc-title {
+  font-family: var(--font-sans);
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--ink-muted);
+}
+
+#TOC a {
+  border-bottom: none;
+  font-family: var(--font-sans);
+  font-size: 0.85rem;
+  color: var(--ink-soft);
+}
+
+#TOC a.active,
+#TOC a:hover {
+  color: var(--accent);
+  font-weight: 600;
+}
+
 /* ==========================================================================
    MODO OSCURO — Gris carbón / casi negro neutro y alto contraste
    ========================================================================== */
@@ -85,13 +377,13 @@ body.modo-oscuro .aa-Item[aria-selected="true"] {
   background-color: var(--bg-hover);
 }
 
-body.modo-oscuro .btn-modo-visual {
+body.modo-oscuro .navbar .btn-modo-visual {
   background-color: var(--bg-card);
   color: var(--ink-main);
   border-color: #343840;
 }
 
-body.modo-oscuro .btn-modo-visual:hover {
+body.modo-oscuro .navbar .btn-modo-visual:hover {
   background-color: #2a2e36;
   border-color: #4c525e;
   color: #ffffff;

@@ -1,18 +1,17 @@
 ---
 title: "C02 | Conducción Ósea y Táctil: Lo Somático (Escucha No Coclear)"
+subtitle: "I N F R A — Variaciones para Cuerpo, Espacio y Sistema de amplificación"
 ---
 
-```text
-==========================================================================================
-CAPÍTULO: C02 | Conducción Ósea y Táctil: Lo Somático (Escucha No Coclear)
-PROYECTO: I N F R A — Variaciones para Cuerpo, Espacio y Sistema de amplificación
-BANDA:    Infrasonido (< 20 Hz), Presión Acústica y Conducción Ósea/Somática
-NODOS:    C02-UMB-01 · C02-PRO-01 · C02-DER-01 · C02-RES-01 · C02-IND-01
-SERVER:   /tesis/c02/ | http://infra.soy (/dispositivos/ · /mediadores/)
-==========================================================================================
-```[cite: 6]
+::: {.ficha-nodo}
+**CAPÍTULO:** C02 | Conducción Ósea y Táctil: Lo Somático (Escucha No Coclear)<br>
+**PROYECTO:** I N F R A — Variaciones para Cuerpo, Espacio y Sistema de amplificación<br>
+**BANDA:** Infrasonido (< 20 Hz), Presión Acústica y Conducción Ósea/Somática<br>
+**NODOS:** C02-UMB-01 · C02-PRO-01 · C02-DER-01 · C02-RES-01 · C02-IND-01<br>
+**SERVER:** `/tesis/c02/` · `http://infra.soy` (`/dispositivos/` · `/mediadores/`)
+:::
 
-El Capítulo 2 examina los regímenes de vibración mecánica, presión acústica y conducción ósea que operan más allá del umbral coclear convencional o en estrecha continuidad con él, tomando como eje el proyecto *I N F R A: Variaciones para Cuerpo, Espacio y Sistema de amplificación*[cite: 6, 10]. El dispositivo técnico, el cuerpo perceptivo y el entorno arquitectónico configuran un circuito en el que el instrumento opera como agente epistémico y la vibración se vuelve materia de escucha compartida[cite: 2, 10, 11].
+El Capítulo 2 examina los regímenes de vibración mecánica, presión acústica y conducción ósea que operan más allá del umbral coclear convencional o en estrecha continuidad con él, tomando como eje el proyecto *I N F R A: Variaciones para Cuerpo, Espacio y Sistema de amplificación*. El dispositivo técnico, el cuerpo perceptivo y el entorno arquitectónico configuran un circuito en el que el instrumento opera como agente epistémico y la vibración se vuelve materia de escucha compartida.
 
 | Código | Apartado del Capítulo | Eje Principal | Ruta en Servidor |
 | :--- | :--- | :--- | :--- |
@@ -20,4 +19,4 @@ El Capítulo 2 examina los regímenes de vibración mecánica, presión acústic
 | **C02-PRO-01** | 2.2 Prótesis | Módulos generadores de onda/ruido, amplificación de bajas frecuencias y señales | `/tesis/c02/pro-01` |
 | **C02-DER-01** | 2.3 Acoplamiento y Deriva | Metodología recursiva, tarima resonante, Sonandes / A.S.O.R.C.O y El Alto | `/tesis/c02/der-01` |
 | **C02-RES-01** | 2.4 Resonancia | *I N F R A — Variaciones para Cuerpo, Espacio y Sistema de amplificación* | `/tesis/c02/res-01` |
-| **C02-IND-01** | 2.5 Inducción | Mediación con comunidades sordas, laboratorios abiertos y banco de herramientas | `/tesis/c02/ind-01`[cite: 6, 10, 11] |
+| **C02-IND-01** | 2.5 Inducción | Mediación con comunidades sordas, laboratorios abiertos y banco de herramientas | `/tesis/c02/ind-01` |

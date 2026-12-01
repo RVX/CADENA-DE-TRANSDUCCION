@@ -1,39 +1,50 @@
 ---
-title: "Índice General y Mapa de Nodos"
-subtitle: "Arquitectura de capítulos y fases epistémicas (C01–C05)"
+title: "Índice General"
+subtitle: "Una organología crítica de la transducción en la investigación sobre las ecologías de la escucha"
 ---
 
-::: {.ficha-nodo}
-**ESTRUCTURA:** 5 Capítulos (C01–C05) · 5 Fases por Capítulo (UMB · PRO · DER · RES · IND)  
-**PROYECTO PRINCIPAL (C02):** I N F R A — Variaciones para Cuerpo, Espacio y Sistema de amplificación  
-**REPOSITORIO:** `https://github.com/RVX/CADENA-DE-TRANSDUCCION` · `/tesis/c0x/`
-:::
+* **Introducción: Hacia una Organología de lo Inaudible**
+  * Marco metodológico *practice-led*: epistemología de la transducción y crítica a la caja negra tecnológica
+  * Motivación, hipótesis y objetivos
+  * Guía de lectura y escucha expandida
 
-Cada capítulo recorre una banda o régimen perceptual a través de cinco fases epistémicas secuenciales: **UMB** (Umbral), **PRO** (Prótesis), **DER** (Deriva/Proceso), **RES** (Resonancia) e **IND** (Inducción/Mediación).
+* **Capítulo 1 | < 20 Hz: Lo Telúrico y lo Abisal (Infrasonidos)**
+  * `C01-UMB-01` · 1.1 Umbral: La escucha geológica temporal de la Tierra y el límite coclear
+  * `C01-PRO-01` · 1.2 Prótesis: Geófonos, hidrófonos de ultra bajo ruido y algoritmos de compresión temporal en Python
+  * `C01-DER-01` · 1.3 Acoplamiento: Sonificación sísmica y bioacústica submarina en diálogo con las ciencias de la Tierra
+  * `C01-RES-01` · 1.4 Resonancia: Instalación multicanal y arquitectura vibracional
+  * `C01-IND-01` · 1.5 Inducción: Seminarios y transferencia metodológica
 
----
+* **Capítulo 2 | Conducción Ósea y Táctil: Lo Somático (Escucha No Coclear)**
+  * [Cabecera del Capítulo C02](c02/index.qmd)
+  * [C02-UMB-01 · 2.1 Umbral: Límites de la percepción coclear, conducción ósea y fisicalidad vibratoria](c02/umb-01.qmd)
+  * [C02-PRO-01 · 2.2 Prótesis: Módulos generadores de onda/ruido, amplificación de bajas frecuencias y transducción de campos/señales](c02/pro-01.qmd)
+  * [C02-DER-01 · 2.3 Acoplamiento y Deriva: Metodología recursiva, deriva entre cuerpos, arquitectura y espectro](c02/der-01.qmd)
+  * [C02-RES-01 · 2.4 Resonancia: *I N F R A — Variaciones para Cuerpo, Espacio y Sistema de amplificación*](c02/res-01.qmd)
+  * [C02-IND-01 · 2.5 Inducción: Mediación con comunidades sordas, laboratorios abiertos y banco de herramientas](c02/ind-01.qmd)
 
-## Capítulos y Nodos
+* **Capítulo 3 | 3 kHz – 30 kHz: El Espectro Electromagnético Cercano (VLF)**
+  * `C03-UMB-01` · 3.1 Umbral: Campos electromagnéticos de muy baja frecuencia y umbrales de percepción mediada
+  * `C03-PRO-01` · 3.2 Prótesis: Receptores, antenas y preamplificación para el rango VLF
+  * `C03-DER-01` · 3.3 Acoplamiento: Registro de señales atmosféricas/electromagnéticas y derivas de escucha
+  * `C03-RES-01` · 3.4 Resonancia: Traducción espacial y sonora del espectro VLF
+  * `C03-IND-01` · 3.5 Inducción: Seminarios, talleres y transferencia abierta
 
-### C01 · Infrasonidos (< 20 Hz) — Lo Telúrico y lo Abisal
-* Nodos: `umb-01` · `pro-01` · `der-01` · `res-01` · `ind-01`
+* **Capítulo 4 | > 18 kHz: Infraestructuras Silenciosas (Ultrasonidos y Dispositivos Móviles)**
+  * `C04-UMB-01` · 4.1 Umbral: Frecuencias ultrasónicas, atenuación coclear y emisiones silenciosas de dispositivos
+  * `C04-PRO-01` · 4.2 Prótesis: Sensores, captación de alta frecuencia y procesamiento en Python
+  * `C04-DER-01` · 4.3 Acoplamiento: Ecosistemas tecnológicos cotidianos y procesos de escucha crítica
+  * `C04-RES-01` · 4.4 Resonancia: Arquitectura acústica y espacialización de alta frecuencia
+  * `C04-IND-01` · 4.5 Inducción: Mediación pedagógica, laboratorios y publicaciones
 
-### C02 · Conducción Ósea y Táctil — Lo Somático (*I N F R A*)
-* **Cabecera y nodos activos:** [Cabecera C02](c02/index.qmd) · [UMB-01](c02/umb-01.qmd) · [PRO-01](c02/pro-01.qmd) · [DER-01](c02/der-01.qmd) · [RES-01](c02/res-01.qmd) · [IND-01](c02/ind-01.qmd)
+* **Capítulo 5 | Síntesis Espectral: La Ecología de lo Imperceptible**
+  * `C05-UMB-01` · 5.1 Umbral: Continuidad entre bandas perceptuales y ecología de lo inaudible
+  * `C05-PRO-01` · 5.2 Prótesis: Interoperabilidad instrumental y arquitectura de sistemas abiertos
+  * `C05-DER-01` · 5.3 Acoplamiento: Cruces disciplinarios entre arte, ciencia y prácticas situadas
+  * `C05-RES-01` · 5.4 Resonancia: Dispositivos integradores y espacialidad expandida
+  * `C05-IND-01` · 5.5 Inducción: Pedagogías de la escucha expandida y archivo vivo
 
-### C03 · Espectro Electromagnético Cercano (VLF)
-* Nodos: `umb-01` · `pro-01` · `der-01` · `res-01` · `ind-01`
+* **Conclusiones: El Cuerpo como Transductor**
+  * Aportaciones al campo del arte-ciencia, código abierto y nuevas pedagogías de la escucha
 
-### C04 · Ultrasonidos y Espectros de Control
-* Nodos: `umb-01` · `pro-01` · `der-01` · `res-01` · `ind-01`
-
-### C05 · Síntesis Espectral — Ecología de lo Imperceptible
-* Nodos: `umb-01` · `pro-01` · `der-01` · `res-01` · `ind-01`
-
----
-
-## Preliminares y Navegación Rápida
-
-* [Portada y Cadena de Transducción](index.qmd)
-* [Índice General](indice.qmd)
-* [Capítulo C02 — *I N F R A*](c02/index.qmd)
+* **Glosario**
