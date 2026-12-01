@@ -4,7 +4,6 @@ project:
 
 website:
   title: "Cadena de Transducción"
-  subtitle: "Una organología crítica de la transducción en la investigación artística practice-led"
   site-url: "https://rvx.github.io/CADENA-DE-TRANSDUCCION/"
   repo-url: "https://github.com/RVX/CADENA-DE-TRANSDUCCION"
   navbar:
