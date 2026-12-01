@@ -182,22 +182,6 @@ a:hover {
   border-bottom-color: var(--accent);
 }
 
-/* Enlaces discretos dentro de listas de índice */
-main.content ul li a {
-  font-family: var(--font-serif);
-  font-size: 1.02rem;
-  font-weight: 400;
-  color: var(--ink-main);
-  border-bottom: 1px solid rgba(39, 73, 109, 0.25);
-  padding-bottom: 1px;
-  transition: color 0.15s ease, border-color 0.15s ease;
-}
-
-main.content ul li a:hover {
-  color: var(--accent);
-  border-bottom-color: var(--accent);
-}
-
 /* Ficha técnica de capítulo o nodo — sin scroll horizontal */
 .ficha-nodo {
   background-color: var(--bg-card);
@@ -426,16 +410,6 @@ body.modo-oscuro a {
   border-bottom-color: rgba(155, 179, 201, 0.35);
 }
 
-body.modo-oscuro main.content ul li a {
-  color: var(--ink-main);
-  border-bottom-color: rgba(155, 179, 201, 0.25);
-}
-
-body.modo-oscuro main.content ul li a:hover {
-  color: var(--accent);
-  border-bottom-color: var(--accent);
-}
-
 body.modo-oscuro .ficha-nodo,
 body.modo-oscuro thead th {
   background-color: var(--bg-card);
@@ -454,4 +428,44 @@ body.modo-oscuro :not(pre) > code {
   background-color: var(--bg-card);
   color: #c5d4e3;
   border-color: var(--border-subtle);
+}
+
+/* Enlaces integrados en listas del índice (mayor especificidad para Quarto/Litera) */
+#quarto-document-content ul li a,
+main.content ul li a,
+.page-columns main ul li a {
+  color: var(--ink-main);
+  font-family: var(--font-serif);
+  font-size: 1.02rem;
+  font-weight: 400;
+  text-decoration: none;
+  border-bottom: 1px solid rgba(29, 32, 36, 0.22);
+  padding-bottom: 1px;
+}
+
+#quarto-document-content ul li a em,
+main.content ul li a em {
+  font-style: italic;
+  color: inherit;
+}
+
+#quarto-document-content ul li a:hover,
+main.content ul li a:hover,
+.page-columns main ul li a:hover {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+}
+
+body.modo-oscuro #quarto-document-content ul li a,
+body.modo-oscuro main.content ul li a,
+body.modo-oscuro .page-columns main ul li a {
+  color: var(--ink-main);
+  border-bottom-color: rgba(232, 234, 237, 0.22);
+}
+
+body.modo-oscuro #quarto-document-content ul li a:hover,
+body.modo-oscuro main.content ul li a:hover,
+body.modo-oscuro .page-columns main ul li a:hover {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
 }
