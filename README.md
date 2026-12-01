@@ -44,11 +44,33 @@ docs/                 # Sitio HTML ya renderizado — NO editar a mano, se publi
 
 No se requieren paquetes adicionales de Python, R ni Node: el sitio es HTML/CSS estático generado directamente desde Markdown/Quarto.
 
-Verifica la instalación con:
+### Instalación y actualización de Quarto con Scoop (Windows)
+
+En esta máquina (Windows 11), Quarto se instala y actualiza mediante el gestor de paquetes **[Scoop](https://scoop.sh/)**, en lugar del instalador `.msi` manual.
+
+Instalación inicial (si Scoop ya está instalado):
+
+```powershell
+scoop bucket add extras
+scoop install quarto
+```
+
+Para actualizar Quarto a la última versión disponible en Scoop:
+
+```powershell
+scoop update
+scoop update quarto
+```
+
+Verifica la instalación y la ruta del ejecutable con:
 
 ```powershell
 quarto check
+quarto --version
+where.exe quarto
 ```
+
+> Si `quarto` no se reconoce como comando, abre una **nueva** ventana de PowerShell después de instalar/actualizar (Scoop modifica el `PATH` de la sesión) o revisa que `shims` de Scoop esté en el `PATH` del usuario.
 
 ---
 
@@ -124,4 +146,13 @@ Flujo recomendado para cada actualización:
 
 ## 📄 Licencia y uso
 
-Este repositorio corresponde a un trabajo de tesis doctoral en curso. Todos los derechos están reservados por su autor/a salvo que se indique explícitamente lo contrario. Si deseas definir una licencia específica de reutilización (por ejemplo Creative Commons), añade un archivo `LICENSE` en la raíz del repositorio.
+© Diciembre de 2026, **Víctor Mazón Gardoqui**.
+
+Todo el contenido de este repositorio (textos, imágenes, audio y demás materiales de la tesis "Cadena de Transducción" / proyecto *I N F R A*) se publica bajo licencia **Creative Commons Atribución-CompartirIgual 4.0 Internacional (CC BY-SA 4.0)**.
+
+Eres libre de compartir y adaptar el material, incluso con fines comerciales, siempre que:
+
+- **Atribuyas** la autoría a Víctor Mazón Gardoqui, enlazando a la licencia e indicando si se hicieron cambios.
+- **Compartas igual**: cualquier obra derivada debe distribuirse bajo esta misma licencia.
+
+Consulta el texto completo en [LICENSE](/C:/Users/ubema/OneDrive/Documents/000000_PHD/CADENA-DE-TRANSDUCCION/LICENSE) o el resumen legible en https://creativecommons.org/licenses/by-sa/4.0/deed.es
