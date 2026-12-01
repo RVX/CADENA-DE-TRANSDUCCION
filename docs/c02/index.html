@@ -74,6 +74,201 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+<style>
+
+  a[href="#toggle-dark"] {
+
+    display: none !important;
+
+  }
+
+
+
+  .navbar .btn-modo-visual {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background-color: #efede6;
+
+    color: #1d2024;
+
+    border: 1px solid #c9c4b8;
+
+    border-radius: 5px;
+
+    padding: 0.25rem 0.65rem;
+
+    margin-left: 0.6rem;
+
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+
+    font-size: 0.78rem;
+
+    font-weight: 600;
+
+    line-height: 1.2;
+
+    cursor: pointer;
+
+    white-space: nowrap;
+
+  }
+
+
+
+  .navbar .btn-modo-visual:hover {
+
+    background-color: #27496d;
+
+    border-color: #27496d;
+
+    color: #ffffff;
+
+  }
+
+
+
+  body.modo-oscuro .navbar .btn-modo-visual {
+
+    background-color: #252b34;
+
+    color: #e4e7ec;
+
+    border-color: #3d4654;
+
+  }
+
+
+
+  body.modo-oscuro .navbar .btn-modo-visual:hover {
+
+    background-color: #7ca9d4;
+
+    border-color: #7ca9d4;
+
+    color: #13161a;
+
+  }
+
+</style>
+
+
+
+<script>
+
+document.addEventListener("DOMContentLoaded", function () {
+
+  var STORAGE_KEY = "cadena-transduccion-theme";
+
+  var body = document.body;
+
+
+
+  var existingLink = document.querySelector('a[href="#toggle-dark"]');
+
+  if (existingLink && existingLink.parentElement) {
+
+    existingLink.parentElement.remove();
+
+  }
+
+
+
+  var btn = document.createElement("button");
+
+  btn.type = "button";
+
+  btn.id = "btn-modo-visual";
+
+  btn.className = "btn-modo-visual";
+
+  btn.setAttribute("aria-label", "Alternar entre modo claro y modo oscuro");
+
+
+
+  function aplicarTema(modo) {
+
+    if (modo === "dark") {
+
+      body.classList.add("modo-oscuro");
+
+      body.classList.remove("modo-claro");
+
+      btn.textContent = "Claro";
+
+      btn.title = "Cambiar a modo claro";
+
+    } else {
+
+      body.classList.remove("modo-oscuro");
+
+      body.classList.add("modo-claro");
+
+      btn.textContent = "Oscuro";
+
+      btn.title = "Cambiar a modo oscuro";
+
+    }
+
+    try {
+
+      localStorage.setItem(STORAGE_KEY, modo);
+
+    } catch (e) {}
+
+  }
+
+
+
+  btn.addEventListener("click", function (ev) {
+
+    ev.preventDefault();
+
+    var esOscuro = body.classList.contains("modo-oscuro");
+
+    aplicarTema(esOscuro ? "light" : "dark");
+
+  });
+
+
+
+  var navbar = document.querySelector(".navbar");
+
+  var searchBox = navbar ? navbar.querySelector("#quarto-search, .aa-Autocomplete, .search") : null;
+
+
+
+  if (navbar && searchBox && searchBox.parentElement) {
+
+    searchBox.parentElement.insertAdjacentElement("afterend", btn);
+
+  } else if (navbar) {
+
+    var rightContainer = navbar.querySelector(".navbar-nav.ms-auto") || navbar;
+
+    rightContainer.appendChild(btn);
+
+  }
+
+
+
+  var guardado = "light";
+
+  try {
+
+    guardado = localStorage.getItem(STORAGE_KEY) || "light";
+
+  } catch (e) {}
+
+  aplicarTema(guardado);
+
+});
+
+</script>
 
 
 <link rel="stylesheet" href="../assets/css/tesis.css">
@@ -258,117 +453,6 @@ ul.task-list li input[type="checkbox"] {
 
 
 </main> <!-- /main -->
-document.addEventListener("DOMContentLoaded", function () {
-
-  const STORAGE_KEY = "cadena-transduccion-theme";
-
-  const body = document.body;
-
-
-
-  // Buscar el botón placeholder del navbar o crear el botón junto a la búsqueda
-
-  const existingLink = document.querySelector('a[href="#toggle-dark"]');
-
-  if (existingLink &amp;&amp; existingLink.parentElement) {
-
-    existingLink.parentElement.remove();
-
-  }
-
-
-
-  const btn = document.createElement("button");
-
-  btn.type = "button";
-
-  btn.id = "btn-modo-visual";
-
-  btn.className = "btn-modo-visual";
-
-  btn.setAttribute("aria-label", "Alternar entre modo claro y modo oscuro");
-
-
-
-  function aplicarTema(modo) {
-
-    if (modo === "dark") {
-
-      body.classList.add("modo-oscuro");
-
-      body.classList.remove("modo-claro");
-
-      btn.textContent = "Claro";
-
-      btn.title = "Cambiar a modo claro";
-
-    } else {
-
-      body.classList.remove("modo-oscuro");
-
-      body.classList.add("modo-claro");
-
-      btn.textContent = "Oscuro";
-
-      btn.title = "Cambiar a modo oscuro";
-
-    }
-
-    try {
-
-      localStorage.setItem(STORAGE_KEY, modo);
-
-    } catch (e) {}
-
-  }
-
-
-
-  btn.addEventListener("click", function (ev) {
-
-    ev.preventDefault();
-
-    const esOscuro = body.classList.contains("modo-oscuro");
-
-    aplicarTema(esOscuro ? "light" : "dark");
-
-  });
-
-
-
-  // Insertar justo después del bloque de búsqueda en el navbar
-
-  const navbar = document.querySelector(".navbar");
-
-  const searchBox = navbar ? navbar.querySelector("#quarto-search, .aa-Autocomplete, .search") : null;
-
-
-
-  if (navbar &amp;&amp; searchBox &amp;&amp; searchBox.parentElement) {
-
-    searchBox.parentElement.insertAdjacentElement("afterend", btn);
-
-  } else if (navbar) {
-
-    const rightContainer = navbar.querySelector(".navbar-nav.ms-auto") || navbar;
-
-    rightContainer.appendChild(btn);
-
-  }
-
-
-
-  let guardado = "light";
-
-  try {
-
-    guardado = localStorage.getItem(STORAGE_KEY) || "light";
-
-  } catch (e) {}
-
-  aplicarTema(guardado);
-
-});
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";
