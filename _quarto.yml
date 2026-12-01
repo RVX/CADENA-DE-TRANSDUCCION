@@ -7,8 +7,8 @@ website:
   site-url: "https://rvx.github.io/CADENA-DE-TRANSDUCCION/"
   repo-url: "https://github.com/RVX/CADENA-DE-TRANSDUCCION"
   navbar:
-    background: "#fafaf8"
-    foreground: "#181a1d"
+    background: "#f7f6f2"
+    foreground: "#1c1f24"
     border: true
     left:
       - href: index.qmd
@@ -41,13 +41,16 @@ website:
             text: "C02-RES-01 · Resonancia"
           - href: c02/ind-01.qmd
             text: "C02-IND-01 · Inducción"
+    right:
+      - text: "Modo Oscuro"
+        url: "#toggle-dark"
+        id: "theme-toggle-btn"
 
 format:
   html:
-    theme:
-      light: litera
-      dark: darkly
+    theme: litera
     css: assets/css/tesis.css
+    include-after-body: assets/js/theme-toggle.js
     toc: true
     toc-location: right
     toc-title: "Contenido"
