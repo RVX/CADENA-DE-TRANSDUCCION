@@ -25,6 +25,7 @@ El HTML publicado (carpeta `docs/`) **se genera automáticamente** a partir de l
 
 ```text
 _quarto.yml              # Configuración del sitio y la navegación
+_quarto-print.yml        # Perfil independiente para la maqueta PDF
 index.qmd                # Portada bilingüe de la tesis
 indice.qmd               # Índice general
 introduccion.qmd         # Planteamiento y estructura de la investigación
@@ -114,6 +115,20 @@ Esto levanta un servidor local con recarga en vivo: cada cambio guardado en un `
 Para las citas, referencias, figuras y materiales de investigación sigo los [criterios editoriales](criterios-editoriales.qmd). El [glosario](glosario.qmd) recoge definiciones de trabajo; la bibliografía APA 7 todavía requiere fuentes verificadas y configuración de CSL.
 
 La impresión del sitio dispone de estilos específicos de consulta en A4. No constituye una edición doctoral unificada: los criterios editoriales recogen lo pendiente sobre notas al pie, paginación continua, índices y formato de entrega.
+
+### Maqueta PDF de trabajo
+
+La web sigue siendo la edición de consulta y se configura en `_quarto.yml`. El perfil [_quarto-print.yml](/C:/Users/ubema/OneDrive/Documents/000000_PHD/CADENA-DE-TRANSDUCCION/_quarto-print.yml) configura por separado una maqueta de libro en PDF, inspirada en la composición Tufte: tipografía serif, márgenes amplios y notas, citas y pies de figuras en el margen.
+
+Para generarla en Windows:
+
+```powershell
+quarto render --profile print --to pdf
+```
+
+El archivo de salida previsto es `build/edicion-pdf/auditory-bodies.pdf`; no se publica en GitHub Pages ni modifica `docs/`. La salida PDF requiere una distribución LaTeX. Si no está instalada, Quarto permite instalar TinyTeX con `quarto install tinytex`; comprueba después el entorno con `quarto check`.
+
+**Esta salida es solo una maqueta parcial, no una versión de tesis para entregar.** C01 tiene archivos fuente vacíos y todavía no existen fuentes para C03–C05, así que el perfil incluye únicamente la introducción, el material disponible de C02 y las secciones finales de trabajo. La tabla de contenido se genera desde los capítulos incluidos. Quarto genera una página de título con los metadatos del libro y el perfil incluye también la portada actual (`index.qmd`); el primer render debe comprobar si se duplica la portada y resolverlo antes de aprobar la edición. Las marcas `[cite: ...]` que quedan en C02 no son citas Quarto ni se convertirán en referencias APA: primero hay que recuperar y verificar las fuentes originales. La paginación, los márgenes de encuadernación, las notas y el cumplimiento de las normas de la universidad deben revisarse sobre un PDF renderizado antes de ampliar o aprobar esta edición.
 
 1. Abre el archivo `.qmd` del nodo que quieras modificar (por ejemplo, [c02/umb-01.qmd](/C:/Users/ubema/OneDrive/Documents/000000_PHD/CADENA-DE-TRANSDUCCION/c02/umb-01.qmd)).
 2. Edita el texto en Markdown respetando el encabezado YAML (`title`, `subtitle`) y el bloque `::: {.ficha-nodo}`.

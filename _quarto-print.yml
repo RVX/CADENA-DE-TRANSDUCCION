@@ -1,0 +1,60 @@
+project:
+  type: book
+  output-dir: build/edicion-pdf
+
+book:
+  title: "Auditory Bodies / Cuerpos Auditivos"
+  subtitle: >-
+    Practice-based strategies to sense the vibrational world.
+    Estrategias de investigación artística basadas en la práctica para sentir
+    el mundo vibracional.
+  author: "Víctor Mazón Gardoqui"
+  output-file: "auditory-bodies"
+  chapters:
+    - index.qmd
+    - introduccion.qmd
+    - part: "Material disponible · C02 No coclear"
+      chapters:
+        - c02/index.qmd
+        - c02/umb-01.qmd
+        - c02/pro-01.qmd
+        - c02/der-01.qmd
+        - c02/res-01.qmd
+        - c02/ind-01.qmd
+    - conclusiones.qmd
+    - referencias.qmd
+    - bibliografia.qmd
+    - registro-materiales.qmd
+    - glosario.qmd
+
+lang: es
+
+format:
+  pdf:
+    documentclass: scrbook
+    papersize: a4
+    pdf-engine: lualatex
+    mainfont: "TeX Gyre Pagella"
+    sansfont: "TeX Gyre Heros"
+    monofont: "TeX Gyre Cursor"
+    fontsize: 11pt
+    geometry:
+      - inner=30mm
+      - outer=25mm
+      - top=25mm
+      - bottom=25mm
+      - marginparwidth=35mm
+      - marginparsep=5mm
+    toc: true
+    toc-depth: 2
+    number-sections: false
+    colorlinks: true
+    linkcolor: black
+    urlcolor: black
+    citecolor: black
+    filecolor: black
+    fig-cap-location: margin
+    tbl-cap-location: margin
+
+reference-location: margin
+citation-location: margin
