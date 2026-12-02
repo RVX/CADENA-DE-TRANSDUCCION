@@ -1,0 +1,174 @@
+---
+title: "Criterios de citas y documentación"
+subtitle: "Plan editorial para una tesis doctoral en arte y ciencia"
+---
+
+## Alcance y estado
+
+Adopto APA 7 para las citas y referencias, sujeto a las normas específicas del programa doctoral. Distingo la argumentación conceptual, las afirmaciones científicas y la documentación de la práctica artística: ninguna de ellas sustituye a las otras.
+
+Esta página establece el procedimiento de trabajo. **El procesamiento APA 7 todavía no está activado**: faltan una base bibliográfica validada y el archivo de estilo CSL. Los marcadores existentes como `[cite: 10]` no son citas válidas de Quarto ni identifican por sí mismos una fuente verificable. No los convertiré por conjetura ni los eliminaré para aparentar una revisión concluida.
+
+## 1. Recuperar y verificar las fuentes
+
+Mantendré una biblioteca en Zotero como registro bibliográfico principal. Para cada obra registraré autoría, fecha, título, tipo de documento, publicación o institución, volumen, número, páginas, edición y DOI o URL, según corresponda. Comprobaré esos datos en el documento o en la página de la editorial o del archivo; una exportación automática no garantiza que sean correctos.
+
+Antes de migrar las citas:
+
+1. Recuperaré la lista original asociada a los identificadores numéricos de los borradores.
+2. Relacionaré cada marcador con una fuente y con el pasaje que sostiene la afirmación.
+3. Registraré páginas, párrafos, secciones o marcas temporales cuando sean necesarios.
+4. Si no puedo identificar una fuente, dejaré la afirmación pendiente de revisión; no asignaré una obra solo porque trate un tema similar.
+5. Añadiré fuentes a las afirmaciones sin marcador que también lo requieran.
+
+### Prioridades de revisión
+
+| Pasaje o material | Evidencia necesaria |
+|---|---|
+| Rango auditivo, conducción ósea, cóclea y percepción táctil | Bibliografía especializada que permita distinguir mecanismos y condiciones |
+| Niveles, frecuencias, espectrogramas, ganancias y respuesta de sensores | Método, calibración, unidades, incertidumbre pertinente y documentación técnica |
+| Relatos históricos y capacidades de ordenadores | Fuentes históricas identificables, preferentemente primarias |
+| *Deep listening*, fenomenología, organología e investigación artística | Obras concretas y explicación de cómo empleo cada concepto |
+| Fechas, lugares y participantes de *I N F R A* y Sonandes | Programas, bitácoras, registros de archivo o testimonios identificados |
+| Conclusiones de la práctica | Relación explícita entre observaciones, documentación, interpretación y límites |
+
+## 2. Integración bibliográfica en Quarto
+
+Exportaré desde Zotero las referencias comprobadas a `referencias.bib`, con claves únicas y estables. Una actualización de la biblioteca no debe cambiar las claves ya citadas. Guardaré una copia local del estilo **American Psychological Association, 7th edition**, obtenido del [repositorio de estilos de Zotero](https://www.zotero.org/styles/), como `apa.csl`, conservando su información de licencia.
+
+Solo después de crear y comprobar ambos archivos incorporaré estos campos al nivel superior de `_quarto.yml`:
+
+```yaml
+lang: es
+bibliography: referencias.bib
+csl: apa.csl
+```
+
+El estilo predeterminado de Quarto no es APA. El archivo CSL resuelve el formato bibliográfico, pero no verifica la fiabilidad de las fuentes ni aplica por sí solo todos los requisitos de una tesis.
+
+### Sintaxis de las citas
+
+Los siguientes ejemplos son plantillas, no fuentes reales. Sustituiré cada clave por una entrada comprobada antes de utilizarlos:
+
+```markdown
+Paráfrasis con cita parentética [@claveVerificada].
+
+@claveVerificada desarrolla esta idea.
+
+Cita de un pasaje concreto [@claveVerificada, p. 23].
+
+Relación entre varias fuentes [@claveA; @claveB].
+```
+
+- Las citas textuales de menos de 40 palabras se integran entre comillas; las de 40 palabras o más se presentan en bloque, sin comillas. Incluyo un localizador verificable.
+- En las paráfrasis cito la fuente y añado localizador cuando facilite encontrar el pasaje.
+- Si no hay páginas, utilizo un localizador adecuado —párrafo, sección o marca temporal—, sin inventar paginación.
+- No confundo una fuente sin fecha con metadatos aún no investigados.
+- Priorizo la fuente original; si solo he consultado una fuente secundaria, lo hago explícito y referencio la que realmente leí.
+- El CSL gestiona abreviaciones de autoría y sufijos como «a» y «b»; no los escribo manualmente dentro de las claves para forzar la salida.
+
+### Referencias por página y bibliografía general
+
+En el sitio actual, de tipo `website`, cada página se procesa por separado. Tras activar la bibliografía, cada nodo mostrará las obras citadas en él. Puedo fijar su ubicación al final del documento con:
+
+```markdown
+## Referencias
+
+::: {#refs}
+:::
+```
+
+Para una página general de referencias prepararé una lista explícita de claves citadas en la tesis mediante `nocite`, manteniéndola sincronizada con los capítulos. No utilizaré `nocite: '@*'` sobre toda la biblioteca personal: incluiría obras no citadas. Las lecturas complementarias, si las hay, quedarán en una sección diferente.
+
+La versión final unificada de la tesis necesitará una revisión propia de referencias y numeración; la configuración actual del sitio no equivale a un manuscrito doctoral integrado.
+
+## 3. Figuras, diagramas y fotografías
+
+Cada figura debe aportar evidencia o cumplir una función analítica, estar mencionada en el texto y contar con un identificador estable. Reservo el prefijo `fig-` y añado el nodo para evitar duplicados, por ejemplo `fig-c02-res-tarima`.
+
+En APA 7, el número va en negrita y el título en cursiva sobre la figura; las notas se sitúan debajo. La salida habitual de Quarto puede necesitar ajustes para reproducir esa presentación. No consideraré que activar referencias cruzadas equivale a cumplir toda la maquetación APA.
+
+Plantilla orientativa desde un nodo de C02; la imagen y la clave deben existir antes de copiarla al contenido:
+
+```markdown
+Como se muestra en @fig-c02-res-tarima, …
+
+![Disposición de la tarima y los transductores](../assets/img/c02/tarima.png){#fig-c02-res-tarima fig-alt="Descripción de la posición de los transductores y sus puntos de contacto."}
+
+*Nota.* Fotografía de [autoría], [fecha], [lugar].
+Indicar procedencia, licencia o permiso, y modificaciones si corresponde.
+```
+
+Antes de cerrar la maquetación revisaré en HTML y en el formato de entrega:
+
+- Numeración automática y coincidencia con todas las llamadas del texto; no numeraré manualmente las imágenes.
+- Posición del número, título y nota conforme a la norma institucional y APA 7.
+- Texto alternativo descriptivo, no una repetición mecánica del título.
+- Autoría de la obra, autoría de la fotografía y derechos de reproducción, que pueden ser diferentes.
+- Nota de reproducción o adaptación y referencia bibliográfica cuando proceda. Una cita no sustituye un permiso.
+- En gráficos: ejes, unidades, leyenda, escala y método. En espectrogramas: frecuencia de muestreo, ventana, solapamiento y referencia de la escala de color. En microfotografías: barra de escala y calibración.
+- Distinción entre registro original, montaje, reconstrucción, simulación y tratamiento de imagen.
+
+## 4. Tablas y referencias cruzadas
+
+Utilizaré identificadores `tbl-` para tablas y `sec-` para secciones. Los títulos de las tablas irán encima y las notas debajo. Las tablas no son imágenes de texto: deben seguir siendo seleccionables y accesibles.
+
+Plantilla de sintaxis, con datos ficticios que no deben presentarse como resultados:
+
+```markdown
+| Variable | Unidad |
+|:---------|:-------|
+| Presión  | Pa     |
+
+: Variables del registro {#tbl-c02-pro-variables}
+
+Véase @tbl-c02-pro-variables.
+```
+
+En este `website`, las referencias cruzadas automáticas se planifican dentro de cada documento. Para otra página usaré un enlace a su archivo y ancla; no asumiré numeración global entre nodos. Si preparo una edición `book`, revisaré entonces la numeración conjunta y los enlaces.
+
+## 5. Obras, registros sonoros, vídeo, software y datos
+
+| Material | Datos que debo conservar |
+|---|---|
+| Obra, instalación o performance | Autoría y colaboraciones, fecha o versión, título, tipo de obra, lugar o entidad y archivo recuperable |
+| Fotografía o vídeo de una obra | Autoría del registro, fecha, relación con la obra, duración si procede y derechos de reproducción |
+| Audio o grabación de campo | Autoría, fecha, lugar con el grado de precisión publicable, duración, equipo, formato, procesamiento y localizadores temporales |
+| Software y código | Autoría, año, título, versión o commit, repositorio, licencia y DOI si existe |
+| Dataset o medición | Autoría, fecha, versión, método, unidades, calibración, repositorio y condiciones de acceso |
+| Esquema o dispositivo | Versión, componentes relevantes, procedencia de diseños y licencia |
+
+Seleccionaré el tipo de referencia APA adecuado a cada objeto concreto y a su recuperabilidad; no reduciré todos estos materiales al formato de «página web». Evitaré duplicar DOI y URL cuando el DOI identifique suficientemente la publicación.
+
+Los materiales propios también necesitan trazabilidad: «elaboración propia» no sustituye fecha, versión, método y ubicación del registro. Un documento público de mi autoría puede requerir una autocita; una observación inédita se identifica como material de la investigación, sin inventarle una publicación.
+
+Las comunicaciones personales no recuperables se citan en el texto, no en la lista de referencias. Los testimonios obtenidos como datos de investigación se tratan según el protocolo ético y metodológico, no automáticamente como comunicaciones personales.
+
+## 6. Ética, accesibilidad y derechos
+
+No publicaré testimonios identificables, imágenes de participantes ni datos sensibles sin una base ética y los permisos pertinentes. Consentir la participación no equivale necesariamente a autorizar una difusión web abierta.
+
+Registraré cómo se acordaron traducciones, transcripciones, créditos y formas de participación. En el trabajo con comunidades sordas evitaré presentar experiencias particulares como representativas de toda la comunidad. Los vídeos necesitarán subtítulos o transcripción según su contenido; el audio tendrá descripción y contexto accesibles.
+
+La licencia general CC BY-SA del proyecto solo puede aplicarse a los derechos que puedo otorgar. Los materiales de terceros conservarán su licencia o sus condiciones particulares, indicadas junto al material.
+
+## 7. Control antes de entregar o publicar
+
+1. Cada marcador antiguo está resuelto o identificado explícitamente como pendiente.
+2. Todas las claves de cita existen y no aparecen avisos de referencias sin resolver al renderizar.
+3. Cada afirmación que exige evidencia tiene una fuente pertinente; cada cita textual coincide con el original.
+4. La lista de referencias y las citas del texto coinciden, con las excepciones previstas por APA.
+5. Las figuras y tablas tienen llamada, título, nota, procedencia y permisos cuando corresponda.
+6. La numeración y los enlaces funcionan en cada formato de entrega, no solo en el navegador.
+7. El glosario distingue definiciones contrastadas de conceptos operativos de la tesis.
+
+## Documentación de consulta
+
+- [APA Style: citas en el texto](https://apastyle.apa.org/style-grammar-guidelines/citations).
+- [APA Style: referencias](https://apastyle.apa.org/style-grammar-guidelines/references).
+- [APA Style: tablas y figuras](https://apastyle.apa.org/style-grammar-guidelines/tables-figures).
+- [Quarto: citas y bibliografía](https://quarto.org/docs/authoring/citations.html).
+- [Quarto: figuras](https://quarto.org/docs/authoring/figures.html).
+- [Quarto: referencias cruzadas](https://quarto.org/docs/authoring/cross-references.html).
+
+Estos enlaces son recursos de trabajo; no constituyen una bibliografía académica de la tesis.

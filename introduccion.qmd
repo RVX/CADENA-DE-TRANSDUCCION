@@ -1,0 +1,74 @@
+---
+title: "Introducción"
+subtitle: "Una organología crítica de la transducción en la investigación artística practice-led"
+---
+
+## Escucha expandida y percepción más allá de los umbrales auditivos
+
+En *Auditory Bodies / Cuerpos Auditivos* investigo cómo la práctica artística puede contribuir a sentir e interrogar el mundo vibracional. La escucha se plantea como una relación entre cuerpos, instrumentos y entornos, no exclusivamente como recepción de sonidos reconocibles. La construcción de dispositivos, el trabajo de campo, la creación de obras y la mediación constituyen vías para formular preguntas y contrastar decisiones.
+
+La pregunta que articula el trabajo es cómo las estrategias artísticas basadas en la práctica permiten hacer perceptibles fenómenos que exceden, o cuestionan, las condiciones habituales de la escucha. Me interesa examinar tanto lo que un dispositivo permite conocer como las transformaciones y pérdidas que introduce.
+
+El objetivo general es desarrollar y analizar esas estrategias a través de procesos documentados. De él se desprenden tres objetivos de trabajo: examinar las cadenas técnicas de captación y reproducción; estudiar su relación con la experiencia corporal y espacial; y valorar las formas de colaboración, mediación y transmisión de conocimiento que generan.
+
+## Enfoque y criterios de análisis
+
+La práctica no se presenta únicamente como ilustración de una teoría previa: interviene en la formulación de los problemas y en la producción de materiales para su análisis. Para sostener ese recorrido distinguiré entre mediciones instrumentales, observaciones de proceso, experiencias relatadas e interpretaciones críticas. Una experiencia perceptiva no demuestra por sí sola un mecanismo fisiológico, del mismo modo que una medida no agota el sentido de una obra.
+
+La comparación entre versiones de dispositivos, bitácoras, registros y decisiones permitirá explicar cómo evoluciona la investigación. Las afirmaciones históricas, científicas y conceptuales deberán contrastarse con fuentes identificables conforme a los [criterios de documentación](criterios-editoriales.qmd).
+
+## La Cadena de Transducción — Enfoque Ontológico-Material
+
+Esta investigación artística *practice-led* se articula a través del principio físico, electrónico y perceptual de la transducción: la transformación continua de la energía entre diferentes dominios materiales y perceptivos. El proceso opera como marco epistemológico que cuestiona la opacidad de las cajas negras técnicas e indaga en las fronteras de la sensibilidad corporal.
+
+| Fase | Dominio | Función en la Cadena |
+| :--- | :--- | :--- |
+| **1. Presión Mecánica** | Fenómeno físico / Campo | Oscilación, onda, campo o vibración inicial |
+| **2. Voltaje** | Captación / Modulación | Conversión eléctrica mediante sensor o transductor |
+| **3. Flujo de Datos** | Procesamiento / Algoritmo | Escalado, filtrado, análisis o mapeo en software |
+| **4. Vibración Somática** | Re-emisión material | Traducción a sonido, subgraves, luz o vibración física |
+| **5. Cognición** | Experiencia *embodied* | Percepción somática, arquitectónica y conceptual |
+
+Esta tabla es un esquema de trabajo, no una secuencia física universal. La captación de campos electromagnéticos, por ejemplo, no parte necesariamente de presión mecánica; tampoco toda cadena necesita procesamiento digital. En cada caso especificaré las conversiones que realmente intervienen.
+
+### Regímenes y Capítulos
+
+* **C01 · < 20 Hz:** Lo Telúrico y lo Abisal (Infrasonidos)
+* **C02 · Conducción Ósea y Táctil:** Lo Somático (Escucha No Coclear)
+* **C03 · 3 kHz – 30 kHz:** El Espectro Electromagnético Cercano (VLF)
+* **C04 · > 18 kHz:** Infraestructuras Silenciosas (Ultrasonidos y Dispositivos Móviles)
+* **C05 · Síntesis Espectral:** La Ecología de lo Imperceptible
+
+### Secuencia Interna de Cada Capítulo
+
+Cada capítulo se organiza en cinco nodos secuenciales:
+
+1. **UMB** — Umbral de Inaudibilidad (pregunta, límite perceptual e hipótesis).
+2. **PRO** — El Órgano Prostético (hardware/software propio como instrumento epistémico).
+3. **DER** — Acoplamiento y Deriva (trabajo de campo, fricción material y colaboración).
+4. **RES** — Resonancia Espacial (obra, instalación o pieza y su lectura fenomenológica).
+5. **IND** — Inducción (mediación, pedagogía crítica, código abierto y archivo).
+
+### Por qué esta estructura
+
+El recorrido va de los límites perceptivos y los fenómenos materiales hacia los instrumentos, las situaciones de encuentro, las obras y su dimensión compartida. Mantener los cinco nodos permite comparar capítulos sin reducir sus diferencias a un único protocolo.
+
+Los capítulos no representan bandas de una misma escala: combinan regímenes acústicos, vías corporales y fenómenos electromagnéticos. C01 aborda lo telúrico y abisal; C02 desplaza la atención hacia el contacto y la experiencia somática; C03 examina la captación electromagnética; C04 interroga emisiones de alta frecuencia e infraestructuras cotidianas; C05 reunirá las relaciones y tensiones entre esos recorridos. En C04 distinguiré las frecuencias superiores a 18 kHz del ultrasonido, cuyo límite convencional se sitúa por encima de 20 kHz.
+
+### Orden del documento
+
+La [portada](index.qmd) identifica el trabajo y su adscripción doctoral. El [índice](indice.qmd) ofrece el mapa de lectura; esta introducción presenta el planteamiento y la organización. A continuación se desarrollan los cinco capítulos y las [conclusiones](conclusiones.qmd).
+
+La parte final reúne las [referencias citadas](referencias.qmd), la [bibliografía complementaria](bibliografia.qmd) y el [registro de figuras y otros materiales](registro-materiales.qmd). El [glosario](glosario.qmd) cierra el documento como herramienta de consulta. La guía de criterios editoriales es un recurso de preparación, no un capítulo de resultados.
+
+---
+
+## Guía de Lectura y Escucha Expandida
+
+El trabajo combina el texto estructurado en nodos (`C0X-YYY-01`) con un archivo técnico y sonoro vinculado en el servidor (`/tesis/c0x/` y `http://infra.soy`).
+
+* **Lectura secuencial o nodal:** Puedes leer un capítulo completo de `UMB` a `IND` o saltar directamente a un código concreto (`C02-PRO-01`, `C02-DER-01`, etc.).
+* **Escucha y documentación:** Los registros de audio o vídeo se leen como documentación analítica, no como sustitutos de la experiencia física en sala. No es necesario reproducir las condiciones vibratorias de las obras para consultar la tesis.
+* **Respaldo local:** Mantén una copia actualizada del repositorio y sus archivos multimedia en local para trabajar sin depender de conexión a red.
+
+**Estado de redacción:** esta introducción establece el recorrido previsto. La delimitación definitiva del corpus, las hipótesis específicas y los criterios de evaluación deberán ajustarse a los capítulos completados; no se presentan aquí como resultados demostrados.

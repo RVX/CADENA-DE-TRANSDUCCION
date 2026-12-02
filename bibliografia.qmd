@@ -1,0 +1,8 @@
+---
+title: "Bibliografía complementaria"
+subtitle: "Lecturas de contexto no citadas en el texto"
+---
+
+Esta sección se reserva para las obras consultadas que aporten contexto a la investigación sin estar citadas en el cuerpo de la tesis. Se mantendrá separada de las [referencias citadas](referencias.qmd), para no confundir ambas funciones.
+
+**Pendiente de selección y verificación.** No se incorporarán registros sin comprobar su autoría, fecha, título y procedencia. La inclusión de esta sección en la entrega final se ajustará a las normas del programa doctoral.

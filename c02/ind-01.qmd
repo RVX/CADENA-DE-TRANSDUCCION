@@ -2,13 +2,11 @@
 title: "C02-IND-01 · 2.5 Inducción: Mediación con comunidades sordas, laboratorios abiertos y banco de herramientas"
 ---
 
-```text
-------------------------------------------------------------------------------------------
-NODO:     C02-IND-01 | 2.5 Inducción: Mediación con comunidades sordas, laboratorios y herramientas
-PROYECTO: I N F R A — Variaciones para Cuerpo, Espacio y Sistema de amplificación
-SERVER:   /tesis/c02/ind-01 | https://infra.soy/mediadores/
-------------------------------------------------------------------------------------------
-```
+::: {.ficha-nodo}
+**NODO:** C02-IND-01 | 2.5 Inducción: Mediación con comunidades sordas, laboratorios y herramientas  
+**PROYECTO:** I N F R A — Variaciones para Cuerpo, Espacio y Sistema de amplificación  
+**SERVER:** `/tesis/c02/ind-01` · `https://infra.soy/mediadores/`
+:::
 
 La fase de mediación prolonga la investigación hacia contextos formativos, comunitarios y editoriales, articulando seminarios, talleres, laboratorios y redes de colaboración en torno a los dispositivos generados (`[https://infra.soy/dispositivos/](https://infra.soy/dispositivos/)`) y a los mediadores del proyecto (`[https://infra.soy/mediadores/](https://infra.soy/mediadores/)`), así como la posterior sistematización en cuaderno de trabajo, banco de herramientas y documental[cite: 10]. Lejos de tratarse de una simple divulgación posterior a la obra, la mediación opera como un bucle de retroalimentación en el que se contrastan métodos y se revisan supuestos perceptuales[cite: 10].
 

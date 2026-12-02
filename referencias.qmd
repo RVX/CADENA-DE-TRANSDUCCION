@@ -1,0 +1,10 @@
+---
+title: "Referencias"
+subtitle: "Fuentes citadas en la tesis"
+---
+
+Esta sección reunirá exclusivamente las fuentes citadas en el texto, con formato APA 7 y orden alfabético por autoría.
+
+**Pendiente de integración:** todavía no se dispone de una base bibliográfica validada ni del estilo CSL configurado. Los marcadores numéricos de los borradores no permiten reconstruir referencias fiables sin su lista original. No se incluyen entradas ficticias.
+
+El procedimiento de verificación y generación se detalla en los [criterios editoriales](criterios-editoriales.qmd). Las lecturas no citadas se distinguirán en la [bibliografía complementaria](bibliografia.qmd).

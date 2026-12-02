@@ -1,44 +1,29 @@
 ---
-title: "Escucha Expandida y Percepción Más Allá de los Umbrales Auditivos"
-subtitle: "Una organología crítica de la transducción en la investigación artística practice-led"
+title: "Auditory Bodies"
+subtitle: "Practice-based strategies to sense the vibrational world"
+toc: false
 ---
 
-## La Cadena de Transducción — Enfoque Ontológico-Material
+::: {.portada-tesis}
 
-Esta investigación artística *practice-led* se articula a través del principio físico, electrónico y perceptual de la transducción: la transformación continua de la energía entre diferentes dominios materiales y perceptivos. El proceso opera como marco epistemológico que cuestiona la opacidad de las cajas negras técnicas e indaga en las fronteras de la sensibilidad corporal.
+## Cuerpos Auditivos
 
-| Fase | Dominio | Función en la Cadena |
-| :--- | :--- | :--- |
-| **1. Presión Mecánica** | Fenómeno físico / Campo | Oscilación, onda, campo o vibración inicial |
-| **2. Voltaje** | Captación / Modulación | Conversión eléctrica mediante sensor o transductor |
-| **3. Flujo de Datos** | Procesamiento / Algoritmo | Escalado, filtrado, análisis o mapeo en software |
-| **4. Vibración Somática** | Re-emisión material | Traducción a sonido, subgraves, luz o vibración física |
-| **5. Cognición** | Experiencia *embodied* | Percepción somática, arquitectónica y conceptual |
+Estrategias de investigación artística basadas en la práctica para sentir el mundo vibracional
 
-### Regímenes y Capítulos
+*Una organología crítica de la transducción en la investigación sobre las ecologías de la escucha*
 
-* **C01 · < 20 Hz:** Lo Telúrico y lo Abisal (Infrasonidos)
-* **C02 · Conducción Ósea y Táctil:** Lo Somático (Escucha No Coclear)
-* **C03 · 3 kHz – 30 kHz:** El Espectro Electromagnético Cercano (VLF)
-* **C04 · > 18 kHz:** Infraestructuras Silenciosas (Ultrasonidos y Dispositivos Móviles)
-* **C05 · Síntesis Espectral:** La Ecología de lo Imperceptible
+::: {.portada-datos}
 
-### Secuencia Interna de Cada Capítulo
+[Programa de Doctorado en Investigación en Arte Contemporáneo](http://www.ehu.eus/es/web/doctoradoinvestigacionartecontemporaneo/aurkezpena)
 
-Cada capítulo se organiza en cinco nodos secuenciales:
+**Director:** Natxo Rodríguez Arkaute
 
-1. **UMB** — Umbral de Inaudibilidad (pregunta, límite perceptual e hipótesis).
-2. **PRO** — El Órgano Prostético (hardware/software propio como instrumento epistémico).
-3. **DER** — Acoplamiento y Deriva (trabajo de campo, fricción material y colaboración).
-4. **RES** — Resonancia Espacial (obra, instalación o pieza y su lectura fenomenológica).
-5. **IND** — Inducción (mediación, pedagogía crítica, código abierto y archivo).
+**Tutor:** Natxo Rodríguez Arkaute
 
----
+**Víctor Mazón Gardoqui**
 
-## Guía de Lectura y Escucha Expandida
+:::
 
-El trabajo combina el texto estructurado en nodos (`C0X-YYY-01`) con un archivo técnico y sonoro vinculado en el servidor (`/tesis/c0x/` y `http://infra.soy`).
+[Índice de la tesis](indice.qmd)
 
-* **Lectura secuencial o nodal:** Puedes leer un capítulo completo de `UMB` a `IND` o saltar directamente a un código concreto (`C02-PRO-01`, `C02-DER-01`, etc.).
-* **Escucha y documentación:** Usa sistemas de reproducción con buena respuesta en graves o transductores táctiles cuando corresponda, y trata los registros de audio o vídeo como documentación analítica, nunca como sustituto de la experiencia física en sala.
-* **Respaldo local:** Mantén una copia actualizada del repositorio y sus archivos multimedia en local para trabajar sin depender de conexión a red.
+:::

@@ -3,18 +3,20 @@ project:
   output-dir: docs
 
 website:
-  title: "CADENA DE TRANSDUCCIÓN"
+  title: "Auditory Bodies · Cuerpos Auditivos"
   site-url: "https://rvx.github.io/CADENA-DE-TRANSDUCCION/"
   repo-url: "https://github.com/RVX/CADENA-DE-TRANSDUCCION"
   navbar:
-    background: "#f7f6f2"
-    foreground: "#1c1f24"
+    background: "#fcfcfc"
+    foreground: "#242424"
     border: true
     left:
       - href: index.qmd
-        text: "Inicio"
+        text: "Portada"
       - href: indice.qmd
         text: "Índice"
+      - href: introduccion.qmd
+        text: "Introducción"
       - text: "C01 · Infrasonidos"
         menu:
           - href: c01/umb-01.qmd
@@ -41,6 +43,18 @@ website:
             text: "C02-RES-01 · Resonancia"
           - href: c02/ind-01.qmd
             text: "C02-IND-01 · Inducción"
+      - text: "Documentación final"
+        menu:
+          - href: conclusiones.qmd
+            text: "Conclusiones"
+          - href: referencias.qmd
+            text: "Referencias"
+          - href: bibliografia.qmd
+            text: "Bibliografía complementaria"
+          - href: registro-materiales.qmd
+            text: "Figuras y otros materiales"
+      - href: glosario.qmd
+        text: "Glosario"
 
 format:
   html:

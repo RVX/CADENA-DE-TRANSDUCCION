@@ -1,10 +1,157 @@
 [
   {
-    "objectID": "indice.html",
-    "href": "indice.html",
-    "title": "Índice General",
+    "objectID": "registro-materiales.html",
+    "href": "registro-materiales.html",
+    "title": "Figuras y otros materiales",
     "section": "",
-    "text": "Introducción: Hacia una Organología de lo Inaudible\n\nMarco metodológico practice-led: epistemología de la transducción y crítica a la caja negra tecnológica\nMotivación, hipótesis y objetivos\nGuía de lectura y escucha expandida\n\nCapítulo 1 | &lt; 20 Hz: Lo Telúrico y lo Abisal (Infrasonidos)\n\nC01-UMB-01 · 1.1 Umbral: La escucha geológica temporal de la Tierra y el límite coclear\nC01-PRO-01 · 1.2 Prótesis: Geófonos, hidrófonos de ultra bajo ruido y algoritmos de compresión temporal en Python\nC01-DER-01 · 1.3 Acoplamiento: Sonificación sísmica y bioacústica submarina en diálogo con las ciencias de la Tierra\nC01-RES-01 · 1.4 Resonancia: Instalación multicanal y arquitectura vibracional\nC01-IND-01 · 1.5 Inducción: Seminarios y transferencia metodológica\n\nCapítulo 2 | Conducción Ósea y Táctil: Lo Somático (Escucha No Coclear)\n\nCabecera del Capítulo C02\nC02-UMB-01 · 2.1 Umbral: Límites de la percepción coclear, conducción ósea y fisicalidad vibratoria\nC02-PRO-01 · 2.2 Prótesis: Módulos generadores de onda/ruido, amplificación de bajas frecuencias y transducción de campos/señales\nC02-DER-01 · 2.3 Acoplamiento y Deriva: Metodología recursiva, deriva entre cuerpos, arquitectura y espectro\nC02-RES-01 · 2.4 Resonancia: I N F R A — Variaciones para Cuerpo, Espacio y Sistema de amplificación\nC02-IND-01 · 2.5 Inducción: Mediación con comunidades sordas, laboratorios abiertos y banco de herramientas\n\nCapítulo 3 | 3 kHz – 30 kHz: El Espectro Electromagnético Cercano (VLF)\n\nC03-UMB-01 · 3.1 Umbral: Campos electromagnéticos de muy baja frecuencia y umbrales de percepción mediada\nC03-PRO-01 · 3.2 Prótesis: Receptores, antenas y preamplificación para el rango VLF\nC03-DER-01 · 3.3 Acoplamiento: Registro de señales atmosféricas/electromagnéticas y derivas de escucha\nC03-RES-01 · 3.4 Resonancia: Traducción espacial y sonora del espectro VLF\nC03-IND-01 · 3.5 Inducción: Seminarios, talleres y transferencia abierta\n\nCapítulo 4 | &gt; 18 kHz: Infraestructuras Silenciosas (Ultrasonidos y Dispositivos Móviles)\n\nC04-UMB-01 · 4.1 Umbral: Frecuencias ultrasónicas, atenuación coclear y emisiones silenciosas de dispositivos\nC04-PRO-01 · 4.2 Prótesis: Sensores, captación de alta frecuencia y procesamiento en Python\nC04-DER-01 · 4.3 Acoplamiento: Ecosistemas tecnológicos cotidianos y procesos de escucha crítica\nC04-RES-01 · 4.4 Resonancia: Arquitectura acústica y espacialización de alta frecuencia\nC04-IND-01 · 4.5 Inducción: Mediación pedagógica, laboratorios y publicaciones\n\nCapítulo 5 | Síntesis Espectral: La Ecología de lo Imperceptible\n\nC05-UMB-01 · 5.1 Umbral: Continuidad entre bandas perceptuales y ecología de lo inaudible\nC05-PRO-01 · 5.2 Prótesis: Interoperabilidad instrumental y arquitectura de sistemas abiertos\nC05-DER-01 · 5.3 Acoplamiento: Cruces disciplinarios entre arte, ciencia y prácticas situadas\nC05-RES-01 · 5.4 Resonancia: Dispositivos integradores y espacialidad expandida\nC05-IND-01 · 5.5 Inducción: Pedagogías de la escucha expandida y archivo vivo\n\nConclusiones: El Cuerpo como Transductor\n\nAportaciones al campo del arte-ciencia, código abierto y nuevas pedagogías de la escucha\n\nGlosario"
+    "text": "Esta sección reunirá los materiales efectivamente incorporados a la tesis. Los listados están pendientes: no se asignan números ni se simula la existencia de documentos aún no integrados."
+  },
+  {
+    "objectID": "registro-materiales.html#índice-de-figuras",
+    "href": "registro-materiales.html#índice-de-figuras",
+    "title": "Figuras y otros materiales",
+    "section": "Índice de figuras",
+    "text": "Índice de figuras\nCada entrada recogerá número, título y enlace a su ubicación en el texto. Las notas de autoría, procedencia, licencia o permiso se conservarán junto a cada figura."
+  },
+  {
+    "objectID": "registro-materiales.html#índice-de-tablas",
+    "href": "registro-materiales.html#índice-de-tablas",
+    "title": "Figuras y otros materiales",
+    "section": "Índice de tablas",
+    "text": "Índice de tablas\nCada entrada recogerá número, título y ubicación. Se distinguirán los datos originales de los reproducidos o adaptados."
+  },
+  {
+    "objectID": "registro-materiales.html#registros-sonoros-y-audiovisuales",
+    "href": "registro-materiales.html#registros-sonoros-y-audiovisuales",
+    "title": "Figuras y otros materiales",
+    "section": "Registros sonoros y audiovisuales",
+    "text": "Registros sonoros y audiovisuales\nCada registro incluirá identificador, título, autoría, fecha, duración, formato y enlace, junto con una descripción accesible o transcripción cuando corresponda. Se documentarán las transformaciones aplicadas al material original."
+  },
+  {
+    "objectID": "registro-materiales.html#anexos-y-documentación-técnica",
+    "href": "registro-materiales.html#anexos-y-documentación-técnica",
+    "title": "Figuras y otros materiales",
+    "section": "Anexos y documentación técnica",
+    "text": "Anexos y documentación técnica\nSe relacionarán las bitácoras, esquemas, protocolos, versiones de dispositivos, código y conjuntos de datos utilizados como evidencia. Cada material tendrá una identificación estable y una relación explícita con el capítulo correspondiente.\nLa numeración y los enlaces deberán comprobarse en la edición web y en el formato de entrega. La configuración actual de tipo website no genera por sí sola un índice global de figuras ni una numeración conjunta entre páginas. Los criterios de incorporación se recogen en la guía editorial."
+  },
+  {
+    "objectID": "introduccion.html",
+    "href": "introduccion.html",
+    "title": "Introducción",
+    "section": "",
+    "text": "En Auditory Bodies / Cuerpos Auditivos investigo cómo la práctica artística puede contribuir a sentir e interrogar el mundo vibracional. La escucha se plantea como una relación entre cuerpos, instrumentos y entornos, no exclusivamente como recepción de sonidos reconocibles. La construcción de dispositivos, el trabajo de campo, la creación de obras y la mediación constituyen vías para formular preguntas y contrastar decisiones.\nLa pregunta que articula el trabajo es cómo las estrategias artísticas basadas en la práctica permiten hacer perceptibles fenómenos que exceden, o cuestionan, las condiciones habituales de la escucha. Me interesa examinar tanto lo que un dispositivo permite conocer como las transformaciones y pérdidas que introduce.\nEl objetivo general es desarrollar y analizar esas estrategias a través de procesos documentados. De él se desprenden tres objetivos de trabajo: examinar las cadenas técnicas de captación y reproducción; estudiar su relación con la experiencia corporal y espacial; y valorar las formas de colaboración, mediación y transmisión de conocimiento que generan."
+  },
+  {
+    "objectID": "introduccion.html#escucha-expandida-y-percepción-más-allá-de-los-umbrales-auditivos",
+    "href": "introduccion.html#escucha-expandida-y-percepción-más-allá-de-los-umbrales-auditivos",
+    "title": "Introducción",
+    "section": "",
+    "text": "En Auditory Bodies / Cuerpos Auditivos investigo cómo la práctica artística puede contribuir a sentir e interrogar el mundo vibracional. La escucha se plantea como una relación entre cuerpos, instrumentos y entornos, no exclusivamente como recepción de sonidos reconocibles. La construcción de dispositivos, el trabajo de campo, la creación de obras y la mediación constituyen vías para formular preguntas y contrastar decisiones.\nLa pregunta que articula el trabajo es cómo las estrategias artísticas basadas en la práctica permiten hacer perceptibles fenómenos que exceden, o cuestionan, las condiciones habituales de la escucha. Me interesa examinar tanto lo que un dispositivo permite conocer como las transformaciones y pérdidas que introduce.\nEl objetivo general es desarrollar y analizar esas estrategias a través de procesos documentados. De él se desprenden tres objetivos de trabajo: examinar las cadenas técnicas de captación y reproducción; estudiar su relación con la experiencia corporal y espacial; y valorar las formas de colaboración, mediación y transmisión de conocimiento que generan."
+  },
+  {
+    "objectID": "introduccion.html#enfoque-y-criterios-de-análisis",
+    "href": "introduccion.html#enfoque-y-criterios-de-análisis",
+    "title": "Introducción",
+    "section": "Enfoque y criterios de análisis",
+    "text": "Enfoque y criterios de análisis\nLa práctica no se presenta únicamente como ilustración de una teoría previa: interviene en la formulación de los problemas y en la producción de materiales para su análisis. Para sostener ese recorrido distinguiré entre mediciones instrumentales, observaciones de proceso, experiencias relatadas e interpretaciones críticas. Una experiencia perceptiva no demuestra por sí sola un mecanismo fisiológico, del mismo modo que una medida no agota el sentido de una obra.\nLa comparación entre versiones de dispositivos, bitácoras, registros y decisiones permitirá explicar cómo evoluciona la investigación. Las afirmaciones históricas, científicas y conceptuales deberán contrastarse con fuentes identificables conforme a los criterios de documentación."
+  },
+  {
+    "objectID": "introduccion.html#la-cadena-de-transducción-enfoque-ontológico-material",
+    "href": "introduccion.html#la-cadena-de-transducción-enfoque-ontológico-material",
+    "title": "Introducción",
+    "section": "La Cadena de Transducción — Enfoque Ontológico-Material",
+    "text": "La Cadena de Transducción — Enfoque Ontológico-Material\nEsta investigación artística practice-led se articula a través del principio físico, electrónico y perceptual de la transducción: la transformación continua de la energía entre diferentes dominios materiales y perceptivos. El proceso opera como marco epistemológico que cuestiona la opacidad de las cajas negras técnicas e indaga en las fronteras de la sensibilidad corporal.\n\n\n\n\n\n\n\n\nFase\nDominio\nFunción en la Cadena\n\n\n\n\n1. Presión Mecánica\nFenómeno físico / Campo\nOscilación, onda, campo o vibración inicial\n\n\n2. Voltaje\nCaptación / Modulación\nConversión eléctrica mediante sensor o transductor\n\n\n3. Flujo de Datos\nProcesamiento / Algoritmo\nEscalado, filtrado, análisis o mapeo en software\n\n\n4. Vibración Somática\nRe-emisión material\nTraducción a sonido, subgraves, luz o vibración física\n\n\n5. Cognición\nExperiencia embodied\nPercepción somática, arquitectónica y conceptual\n\n\n\nEsta tabla es un esquema de trabajo, no una secuencia física universal. La captación de campos electromagnéticos, por ejemplo, no parte necesariamente de presión mecánica; tampoco toda cadena necesita procesamiento digital. En cada caso especificaré las conversiones que realmente intervienen.\n\nRegímenes y Capítulos\n\nC01 · &lt; 20 Hz: Lo Telúrico y lo Abisal (Infrasonidos)\nC02 · Conducción Ósea y Táctil: Lo Somático (Escucha No Coclear)\nC03 · 3 kHz – 30 kHz: El Espectro Electromagnético Cercano (VLF)\nC04 · &gt; 18 kHz: Infraestructuras Silenciosas (Ultrasonidos y Dispositivos Móviles)\nC05 · Síntesis Espectral: La Ecología de lo Imperceptible\n\n\n\nSecuencia Interna de Cada Capítulo\nCada capítulo se organiza en cinco nodos secuenciales:\n\nUMB — Umbral de Inaudibilidad (pregunta, límite perceptual e hipótesis).\nPRO — El Órgano Prostético (hardware/software propio como instrumento epistémico).\nDER — Acoplamiento y Deriva (trabajo de campo, fricción material y colaboración).\nRES — Resonancia Espacial (obra, instalación o pieza y su lectura fenomenológica).\nIND — Inducción (mediación, pedagogía crítica, código abierto y archivo).\n\n\n\nPor qué esta estructura\nEl recorrido va de los límites perceptivos y los fenómenos materiales hacia los instrumentos, las situaciones de encuentro, las obras y su dimensión compartida. Mantener los cinco nodos permite comparar capítulos sin reducir sus diferencias a un único protocolo.\nLos capítulos no representan bandas de una misma escala: combinan regímenes acústicos, vías corporales y fenómenos electromagnéticos. C01 aborda lo telúrico y abisal; C02 desplaza la atención hacia el contacto y la experiencia somática; C03 examina la captación electromagnética; C04 interroga emisiones de alta frecuencia e infraestructuras cotidianas; C05 reunirá las relaciones y tensiones entre esos recorridos. En C04 distinguiré las frecuencias superiores a 18 kHz del ultrasonido, cuyo límite convencional se sitúa por encima de 20 kHz.\n\n\nOrden del documento\nLa portada identifica el trabajo y su adscripción doctoral. El índice ofrece el mapa de lectura; esta introducción presenta el planteamiento y la organización. A continuación se desarrollan los cinco capítulos y las conclusiones.\nLa parte final reúne las referencias citadas, la bibliografía complementaria y el registro de figuras y otros materiales. El glosario cierra el documento como herramienta de consulta. La guía de criterios editoriales es un recurso de preparación, no un capítulo de resultados."
+  },
+  {
+    "objectID": "introduccion.html#guía-de-lectura-y-escucha-expandida",
+    "href": "introduccion.html#guía-de-lectura-y-escucha-expandida",
+    "title": "Introducción",
+    "section": "Guía de Lectura y Escucha Expandida",
+    "text": "Guía de Lectura y Escucha Expandida\nEl trabajo combina el texto estructurado en nodos (C0X-YYY-01) con un archivo técnico y sonoro vinculado en el servidor (/tesis/c0x/ y http://infra.soy).\n\nLectura secuencial o nodal: Puedes leer un capítulo completo de UMB a IND o saltar directamente a un código concreto (C02-PRO-01, C02-DER-01, etc.).\nEscucha y documentación: Los registros de audio o vídeo se leen como documentación analítica, no como sustitutos de la experiencia física en sala. No es necesario reproducir las condiciones vibratorias de las obras para consultar la tesis.\nRespaldo local: Mantén una copia actualizada del repositorio y sus archivos multimedia en local para trabajar sin depender de conexión a red.\n\nEstado de redacción: esta introducción establece el recorrido previsto. La delimitación definitiva del corpus, las hipótesis específicas y los criterios de evaluación deberán ajustarse a los capítulos completados; no se presentan aquí como resultados demostrados."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Auditory Bodies",
+    "section": "",
+    "text": "Estrategias de investigación artística basadas en la práctica para sentir el mundo vibracional\nUna organología crítica de la transducción en la investigación sobre las ecologías de la escucha\n\nPrograma de Doctorado en Investigación en Arte Contemporáneo\nDirector: Natxo Rodríguez Arkaute\nTutor: Natxo Rodríguez Arkaute\nVíctor Mazón Gardoqui\n\nÍndice de la tesis"
+  },
+  {
+    "objectID": "index.html#cuerpos-auditivos",
+    "href": "index.html#cuerpos-auditivos",
+    "title": "Auditory Bodies",
+    "section": "",
+    "text": "Estrategias de investigación artística basadas en la práctica para sentir el mundo vibracional\nUna organología crítica de la transducción en la investigación sobre las ecologías de la escucha\n\nPrograma de Doctorado en Investigación en Arte Contemporáneo\nDirector: Natxo Rodríguez Arkaute\nTutor: Natxo Rodríguez Arkaute\nVíctor Mazón Gardoqui\n\nÍndice de la tesis"
+  },
+  {
+    "objectID": "criterios-editoriales.html",
+    "href": "criterios-editoriales.html",
+    "title": "Criterios de citas y documentación",
+    "section": "",
+    "text": "Adopto APA 7 para las citas y referencias, sujeto a las normas específicas del programa doctoral. Distingo la argumentación conceptual, las afirmaciones científicas y la documentación de la práctica artística: ninguna de ellas sustituye a las otras.\nEsta página establece el procedimiento de trabajo. El procesamiento APA 7 todavía no está activado: faltan una base bibliográfica validada y el archivo de estilo CSL. Los marcadores existentes como [cite: 10] no son citas válidas de Quarto ni identifican por sí mismos una fuente verificable. No los convertiré por conjetura ni los eliminaré para aparentar una revisión concluida."
+  },
+  {
+    "objectID": "criterios-editoriales.html#alcance-y-estado",
+    "href": "criterios-editoriales.html#alcance-y-estado",
+    "title": "Criterios de citas y documentación",
+    "section": "",
+    "text": "Adopto APA 7 para las citas y referencias, sujeto a las normas específicas del programa doctoral. Distingo la argumentación conceptual, las afirmaciones científicas y la documentación de la práctica artística: ninguna de ellas sustituye a las otras.\nEsta página establece el procedimiento de trabajo. El procesamiento APA 7 todavía no está activado: faltan una base bibliográfica validada y el archivo de estilo CSL. Los marcadores existentes como [cite: 10] no son citas válidas de Quarto ni identifican por sí mismos una fuente verificable. No los convertiré por conjetura ni los eliminaré para aparentar una revisión concluida."
+  },
+  {
+    "objectID": "criterios-editoriales.html#recuperar-y-verificar-las-fuentes",
+    "href": "criterios-editoriales.html#recuperar-y-verificar-las-fuentes",
+    "title": "Criterios de citas y documentación",
+    "section": "1. Recuperar y verificar las fuentes",
+    "text": "1. Recuperar y verificar las fuentes\nMantendré una biblioteca en Zotero como registro bibliográfico principal. Para cada obra registraré autoría, fecha, título, tipo de documento, publicación o institución, volumen, número, páginas, edición y DOI o URL, según corresponda. Comprobaré esos datos en el documento o en la página de la editorial o del archivo; una exportación automática no garantiza que sean correctos.\nAntes de migrar las citas:\n\nRecuperaré la lista original asociada a los identificadores numéricos de los borradores.\nRelacionaré cada marcador con una fuente y con el pasaje que sostiene la afirmación.\nRegistraré páginas, párrafos, secciones o marcas temporales cuando sean necesarios.\nSi no puedo identificar una fuente, dejaré la afirmación pendiente de revisión; no asignaré una obra solo porque trate un tema similar.\nAñadiré fuentes a las afirmaciones sin marcador que también lo requieran.\n\n\nPrioridades de revisión\n\n\n\n\n\n\n\nPasaje o material\nEvidencia necesaria\n\n\n\n\nRango auditivo, conducción ósea, cóclea y percepción táctil\nBibliografía especializada que permita distinguir mecanismos y condiciones\n\n\nNiveles, frecuencias, espectrogramas, ganancias y respuesta de sensores\nMétodo, calibración, unidades, incertidumbre pertinente y documentación técnica\n\n\nRelatos históricos y capacidades de ordenadores\nFuentes históricas identificables, preferentemente primarias\n\n\nDeep listening, fenomenología, organología e investigación artística\nObras concretas y explicación de cómo empleo cada concepto\n\n\nFechas, lugares y participantes de I N F R A y Sonandes\nProgramas, bitácoras, registros de archivo o testimonios identificados\n\n\nConclusiones de la práctica\nRelación explícita entre observaciones, documentación, interpretación y límites"
+  },
+  {
+    "objectID": "criterios-editoriales.html#integración-bibliográfica-en-quarto",
+    "href": "criterios-editoriales.html#integración-bibliográfica-en-quarto",
+    "title": "Criterios de citas y documentación",
+    "section": "2. Integración bibliográfica en Quarto",
+    "text": "2. Integración bibliográfica en Quarto\nExportaré desde Zotero las referencias comprobadas a referencias.bib, con claves únicas y estables. Una actualización de la biblioteca no debe cambiar las claves ya citadas. Guardaré una copia local del estilo American Psychological Association, 7th edition, obtenido del repositorio de estilos de Zotero, como apa.csl, conservando su información de licencia.\nSolo después de crear y comprobar ambos archivos incorporaré estos campos al nivel superior de _quarto.yml:\nlang: es\nbibliography: referencias.bib\ncsl: apa.csl\nEl estilo predeterminado de Quarto no es APA. El archivo CSL resuelve el formato bibliográfico, pero no verifica la fiabilidad de las fuentes ni aplica por sí solo todos los requisitos de una tesis.\n\nSintaxis de las citas\nLos siguientes ejemplos son plantillas, no fuentes reales. Sustituiré cada clave por una entrada comprobada antes de utilizarlos:\nParáfrasis con cita parentética [@claveVerificada].\n\n@claveVerificada desarrolla esta idea.\n\nCita de un pasaje concreto [@claveVerificada, p. 23].\n\nRelación entre varias fuentes [@claveA; @claveB].\n\nLas citas textuales de menos de 40 palabras se integran entre comillas; las de 40 palabras o más se presentan en bloque, sin comillas. Incluyo un localizador verificable.\nEn las paráfrasis cito la fuente y añado localizador cuando facilite encontrar el pasaje.\nSi no hay páginas, utilizo un localizador adecuado —párrafo, sección o marca temporal—, sin inventar paginación.\nNo confundo una fuente sin fecha con metadatos aún no investigados.\nPriorizo la fuente original; si solo he consultado una fuente secundaria, lo hago explícito y referencio la que realmente leí.\nEl CSL gestiona abreviaciones de autoría y sufijos como «a» y «b»; no los escribo manualmente dentro de las claves para forzar la salida.\n\n\n\nReferencias por página y bibliografía general\nEn el sitio actual, de tipo website, cada página se procesa por separado. Tras activar la bibliografía, cada nodo mostrará las obras citadas en él. Puedo fijar su ubicación al final del documento con:\n## Referencias\n\n::: {#refs}\n:::\nPara una página general de referencias prepararé una lista explícita de claves citadas en la tesis mediante nocite, manteniéndola sincronizada con los capítulos. No utilizaré nocite: '@*' sobre toda la biblioteca personal: incluiría obras no citadas. Las lecturas complementarias, si las hay, quedarán en una sección diferente.\nLa versión final unificada de la tesis necesitará una revisión propia de referencias y numeración; la configuración actual del sitio no equivale a un manuscrito doctoral integrado."
+  },
+  {
+    "objectID": "criterios-editoriales.html#figuras-diagramas-y-fotografías",
+    "href": "criterios-editoriales.html#figuras-diagramas-y-fotografías",
+    "title": "Criterios de citas y documentación",
+    "section": "3. Figuras, diagramas y fotografías",
+    "text": "3. Figuras, diagramas y fotografías\nCada figura debe aportar evidencia o cumplir una función analítica, estar mencionada en el texto y contar con un identificador estable. Reservo el prefijo fig- y añado el nodo para evitar duplicados, por ejemplo fig-c02-res-tarima.\nEn APA 7, el número va en negrita y el título en cursiva sobre la figura; las notas se sitúan debajo. La salida habitual de Quarto puede necesitar ajustes para reproducir esa presentación. No consideraré que activar referencias cruzadas equivale a cumplir toda la maquetación APA.\nPlantilla orientativa desde un nodo de C02; la imagen y la clave deben existir antes de copiarla al contenido:\nComo se muestra en @fig-c02-res-tarima, …\n\n![Disposición de la tarima y los transductores](../assets/img/c02/tarima.png){#fig-c02-res-tarima fig-alt=\"Descripción de la posición de los transductores y sus puntos de contacto.\"}\n\n*Nota.* Fotografía de [autoría], [fecha], [lugar].\nIndicar procedencia, licencia o permiso, y modificaciones si corresponde.\nAntes de cerrar la maquetación revisaré en HTML y en el formato de entrega:\n\nNumeración automática y coincidencia con todas las llamadas del texto; no numeraré manualmente las imágenes.\nPosición del número, título y nota conforme a la norma institucional y APA 7.\nTexto alternativo descriptivo, no una repetición mecánica del título.\nAutoría de la obra, autoría de la fotografía y derechos de reproducción, que pueden ser diferentes.\nNota de reproducción o adaptación y referencia bibliográfica cuando proceda. Una cita no sustituye un permiso.\nEn gráficos: ejes, unidades, leyenda, escala y método. En espectrogramas: frecuencia de muestreo, ventana, solapamiento y referencia de la escala de color. En microfotografías: barra de escala y calibración.\nDistinción entre registro original, montaje, reconstrucción, simulación y tratamiento de imagen."
+  },
+  {
+    "objectID": "criterios-editoriales.html#tablas-y-referencias-cruzadas",
+    "href": "criterios-editoriales.html#tablas-y-referencias-cruzadas",
+    "title": "Criterios de citas y documentación",
+    "section": "4. Tablas y referencias cruzadas",
+    "text": "4. Tablas y referencias cruzadas\nUtilizaré identificadores tbl- para tablas y sec- para secciones. Los títulos de las tablas irán encima y las notas debajo. Las tablas no son imágenes de texto: deben seguir siendo seleccionables y accesibles.\nPlantilla de sintaxis, con datos ficticios que no deben presentarse como resultados:\n| Variable | Unidad |\n|:---------|:-------|\n| Presión  | Pa     |\n\n: Variables del registro {#tbl-c02-pro-variables}\n\nVéase @tbl-c02-pro-variables.\nEn este website, las referencias cruzadas automáticas se planifican dentro de cada documento. Para otra página usaré un enlace a su archivo y ancla; no asumiré numeración global entre nodos. Si preparo una edición book, revisaré entonces la numeración conjunta y los enlaces."
+  },
+  {
+    "objectID": "criterios-editoriales.html#obras-registros-sonoros-vídeo-software-y-datos",
+    "href": "criterios-editoriales.html#obras-registros-sonoros-vídeo-software-y-datos",
+    "title": "Criterios de citas y documentación",
+    "section": "5. Obras, registros sonoros, vídeo, software y datos",
+    "text": "5. Obras, registros sonoros, vídeo, software y datos\n\n\n\n\n\n\n\nMaterial\nDatos que debo conservar\n\n\n\n\nObra, instalación o performance\nAutoría y colaboraciones, fecha o versión, título, tipo de obra, lugar o entidad y archivo recuperable\n\n\nFotografía o vídeo de una obra\nAutoría del registro, fecha, relación con la obra, duración si procede y derechos de reproducción\n\n\nAudio o grabación de campo\nAutoría, fecha, lugar con el grado de precisión publicable, duración, equipo, formato, procesamiento y localizadores temporales\n\n\nSoftware y código\nAutoría, año, título, versión o commit, repositorio, licencia y DOI si existe\n\n\nDataset o medición\nAutoría, fecha, versión, método, unidades, calibración, repositorio y condiciones de acceso\n\n\nEsquema o dispositivo\nVersión, componentes relevantes, procedencia de diseños y licencia\n\n\n\nSeleccionaré el tipo de referencia APA adecuado a cada objeto concreto y a su recuperabilidad; no reduciré todos estos materiales al formato de «página web». Evitaré duplicar DOI y URL cuando el DOI identifique suficientemente la publicación.\nLos materiales propios también necesitan trazabilidad: «elaboración propia» no sustituye fecha, versión, método y ubicación del registro. Un documento público de mi autoría puede requerir una autocita; una observación inédita se identifica como material de la investigación, sin inventarle una publicación.\nLas comunicaciones personales no recuperables se citan en el texto, no en la lista de referencias. Los testimonios obtenidos como datos de investigación se tratan según el protocolo ético y metodológico, no automáticamente como comunicaciones personales."
+  },
+  {
+    "objectID": "criterios-editoriales.html#ética-accesibilidad-y-derechos",
+    "href": "criterios-editoriales.html#ética-accesibilidad-y-derechos",
+    "title": "Criterios de citas y documentación",
+    "section": "6. Ética, accesibilidad y derechos",
+    "text": "6. Ética, accesibilidad y derechos\nNo publicaré testimonios identificables, imágenes de participantes ni datos sensibles sin una base ética y los permisos pertinentes. Consentir la participación no equivale necesariamente a autorizar una difusión web abierta.\nRegistraré cómo se acordaron traducciones, transcripciones, créditos y formas de participación. En el trabajo con comunidades sordas evitaré presentar experiencias particulares como representativas de toda la comunidad. Los vídeos necesitarán subtítulos o transcripción según su contenido; el audio tendrá descripción y contexto accesibles.\nLa licencia general CC BY-SA del proyecto solo puede aplicarse a los derechos que puedo otorgar. Los materiales de terceros conservarán su licencia o sus condiciones particulares, indicadas junto al material."
+  },
+  {
+    "objectID": "criterios-editoriales.html#control-antes-de-entregar-o-publicar",
+    "href": "criterios-editoriales.html#control-antes-de-entregar-o-publicar",
+    "title": "Criterios de citas y documentación",
+    "section": "7. Control antes de entregar o publicar",
+    "text": "7. Control antes de entregar o publicar\n\nCada marcador antiguo está resuelto o identificado explícitamente como pendiente.\nTodas las claves de cita existen y no aparecen avisos de referencias sin resolver al renderizar.\nCada afirmación que exige evidencia tiene una fuente pertinente; cada cita textual coincide con el original.\nLa lista de referencias y las citas del texto coinciden, con las excepciones previstas por APA.\nLas figuras y tablas tienen llamada, título, nota, procedencia y permisos cuando corresponda.\nLa numeración y los enlaces funcionan en cada formato de entrega, no solo en el navegador.\nEl glosario distingue definiciones contrastadas de conceptos operativos de la tesis."
+  },
+  {
+    "objectID": "criterios-editoriales.html#documentación-de-consulta",
+    "href": "criterios-editoriales.html#documentación-de-consulta",
+    "title": "Criterios de citas y documentación",
+    "section": "Documentación de consulta",
+    "text": "Documentación de consulta\n\nAPA Style: citas en el texto.\nAPA Style: referencias.\nAPA Style: tablas y figuras.\nQuarto: citas y bibliografía.\nQuarto: figuras.\nQuarto: referencias cruzadas.\n\nEstos enlaces son recursos de trabajo; no constituyen una bibliografía académica de la tesis."
   },
   {
     "objectID": "c02/umb-01.html",
@@ -25,7 +172,7 @@
     "href": "c02/ind-01.html",
     "title": "C02-IND-01 · 2.5 Inducción: Mediación con comunidades sordas, laboratorios abiertos y banco de herramientas",
     "section": "",
-    "text": "------------------------------------------------------------------------------------------\nNODO:     C02-IND-01 | 2.5 Inducción: Mediación con comunidades sordas, laboratorios y herramientas\nPROYECTO: I N F R A — Variaciones para Cuerpo, Espacio y Sistema de amplificación\nSERVER:   /tesis/c02/ind-01 | https://infra.soy/mediadores/\n------------------------------------------------------------------------------------------\nLa fase de mediación prolonga la investigación hacia contextos formativos, comunitarios y editoriales, articulando seminarios, talleres, laboratorios y redes de colaboración en torno a los dispositivos generados ([https://infra.soy/dispositivos/](https://infra.soy/dispositivos/)) y a los mediadores del proyecto ([https://infra.soy/mediadores/](https://infra.soy/mediadores/)), así como la posterior sistematización en cuaderno de trabajo, banco de herramientas y documental[cite: 10]. Lejos de tratarse de una simple divulgación posterior a la obra, la mediación opera como un bucle de retroalimentación en el que se contrastan métodos y se revisan supuestos perceptuales[cite: 10].\nEl trabajo conjunto con A.S.O.R.C.O, creadores escénicos, desarrolladores y mediadores consolidó una premisa central del capítulo: tratar en igualdad de condición al cuerpo de los intérpretes, al cuerpo de la audiencia, al cuerpo arquitectónico y al desarrollo tecnológico, entendiendo que todos cohabitan el espacio durante el tiempo de la obra y que el diálogo entre sus distintas formas de escucha permite que el conjunto respire bajo las mismas frecuencias y resonancias[cite: 10]. En el servidor (/tesis/c02/ind-01) y en [https://infra.soy/mediadores/](https://infra.soy/mediadores/), este apartado concentra los materiales de mediación, el banco de herramientas y cuaderno de trabajo, y el archivo de procesos compartidos[cite: 10]."
+    "text": "NODO: C02-IND-01 | 2.5 Inducción: Mediación con comunidades sordas, laboratorios y herramientas\nPROYECTO: I N F R A — Variaciones para Cuerpo, Espacio y Sistema de amplificación\nSERVER: /tesis/c02/ind-01 · https://infra.soy/mediadores/\nLa fase de mediación prolonga la investigación hacia contextos formativos, comunitarios y editoriales, articulando seminarios, talleres, laboratorios y redes de colaboración en torno a los dispositivos generados ([https://infra.soy/dispositivos/](https://infra.soy/dispositivos/)) y a los mediadores del proyecto ([https://infra.soy/mediadores/](https://infra.soy/mediadores/)), así como la posterior sistematización en cuaderno de trabajo, banco de herramientas y documental[cite: 10]. Lejos de tratarse de una simple divulgación posterior a la obra, la mediación opera como un bucle de retroalimentación en el que se contrastan métodos y se revisan supuestos perceptuales[cite: 10].\nEl trabajo conjunto con A.S.O.R.C.O, creadores escénicos, desarrolladores y mediadores consolidó una premisa central del capítulo: tratar en igualdad de condición al cuerpo de los intérpretes, al cuerpo de la audiencia, al cuerpo arquitectónico y al desarrollo tecnológico, entendiendo que todos cohabitan el espacio durante el tiempo de la obra y que el diálogo entre sus distintas formas de escucha permite que el conjunto respire bajo las mismas frecuencias y resonancias[cite: 10]. En el servidor (/tesis/c02/ind-01) y en [https://infra.soy/mediadores/](https://infra.soy/mediadores/), este apartado concentra los materiales de mediación, el banco de herramientas y cuaderno de trabajo, y el archivo de procesos compartidos[cite: 10]."
   },
   {
     "objectID": "c02/ind-01.html#síntesis-conclusiva-del-capítulo-2",
@@ -33,6 +180,13 @@
     "title": "C02-IND-01 · 2.5 Inducción: Mediación con comunidades sordas, laboratorios abiertos y banco de herramientas",
     "section": "Síntesis Conclusiva del Capítulo 2",
     "text": "Síntesis Conclusiva del Capítulo 2\n\nConclusiones conceptuales: El capítulo formula una escucha expandida y no coclear en la que el cuerpo humano, la arquitectura y los dispositivos técnicos actúan como cuerpos acoplados dentro de un mismo campo vibratorio[cite: 11]. El diseño de hardware y software propio sitúa al instrumento como mediador crítico —opuesto a la caja negra opaca— y concibe la transducción como un proceso situado de traducción energética sujeto a umbrales, pérdidas y acoplamientos físicos[cite: 9, 11].\nConclusiones estéticas: La práctica desplaza el eje desde una recepción exclusivamente visual o coclear hacia una estética háptico-arquitectónica basada en la presión acústica, la vibración somática y la resonancia de los materiales[cite: 11]. Al movilizar el sistema de amplificación sobre superficies resonantes y vincular micro-escalas táctiles o de señal con entornos de alta densidad acústica o electromagnética, la infraestructura sonora pasa de ser un medio neutro a convertirse en materia expresiva activa[cite: 9, 11].\nConclusiones sociales: Al situar la vibración y la fisicalidad acústica como eje común, el proyecto diluye la separación rígida entre oyentes y no oyentes y promueve procesos de co-creación desde, para y por la comunidad sorda en diálogo con otras disciplinas[cite: 10, 11]. Asimismo, la apertura de dispositivos, metodologías y bancos de herramientas impulsa una cultura de laboratorio compartida y una apropiación crítica de la tecnología en espacios diversos[cite: 11]."
+  },
+  {
+    "objectID": "bibliografia.html",
+    "href": "bibliografia.html",
+    "title": "Bibliografía complementaria",
+    "section": "",
+    "text": "Esta sección se reserva para las obras consultadas que aporten contexto a la investigación sin estar citadas en el cuerpo de la tesis. Se mantendrá separada de las referencias citadas, para no confundir ambas funciones.\nPendiente de selección y verificación. No se incorporarán registros sin comprobar su autoría, fecha, título y procedencia. La inclusión de esta sección en la entrega final se ajustará a las normas del programa doctoral."
   },
   {
     "objectID": "c02/der-01.html",
@@ -53,27 +207,167 @@
     "href": "c02/res-01.html",
     "title": "C02-RES-01 · 2.4 Resonancia: I N F R A — Variaciones para Cuerpo, Espacio y Sistema de amplificación",
     "section": "",
-    "text": "------------------------------------------------------------------------------------------\nNODO:     C02-RES-01 | 2.4 Resonancia: I N F R A — Variaciones para Cuerpo, Espacio y Amplificación\nPROYECTO: I N F R A — Variaciones para Cuerpo, Espacio y Sistema de amplificación\nSERVER:   /tesis/c02/res-01 | http://infra.soy/\n------------------------------------------------------------------------------------------\nComo obra, I N F R A: Variaciones para Cuerpo, Espacio y Sistema de amplificación constituye un dispositivo escénico-espacial donde la vibración de baja frecuencia, la presión acústica y la arquitectura resonante articulan una experiencia de escucha profunda (deep listening) centrada en la fisicalidad del sonido[cite: 10]. Sobre la tarima flotante de madera, la interacción entre las ondas y ruidos generados en directo, la amplificación de subgraves, el desplazamiento de las fuentes y la presencia de intérpretes y asistentes configura un campo vibratorio continuo[cite: 10].\nDesde una lectura fenomenológica, la obra subvierte la convención de un sistema de sonido relegado a la periferia invisible de la sala: al situarse sobre las cajas, asirlas o trasladarlas a puntos determinados del escenario, la vibración se transmite al cuerpo, al esqueleto y a la estructura arquitectónica, haciendo perceptible una dimensión energética que escapa al oído convencional[cite: 10]. A su vez, la presencia física de los cuerpos en escena y en el público modifica la absorción acústica y el comportamiento resonante del espacio durante toda la duración de la pieza[cite: 10].\nEn términos metodológicos, es necesario señalar los límites de la documentación: ni un registro audiovisual ni una mezcla estéreo o binaural pueden reproducir íntegramente la presión física en el pecho, la vibración transmitida por el suelo o la copresencia espacial de la sala[cite: 10]. Por ello, los archivos alojados en [http://infra.soy](http://infra.soy) y en el repositorio de la tesis (/tesis/c02/res-01) se presentan como registros analíticos y guías de escucha que requieren ser leídos junto con el análisis arquitectónico y somático[cite: 10]."
+    "text": "NODO: C02-RES-01 | 2.4 Resonancia: I N F R A — Variaciones para Cuerpo, Espacio y Amplificación\nPROYECTO: I N F R A — Variaciones para Cuerpo, Espacio y Sistema de amplificación\nSERVER: /tesis/c02/res-01 · http://infra.soy/\n\nComo obra, I N F R A: Variaciones para Cuerpo, Espacio y Sistema de amplificación constituye un dispositivo escénico-espacial donde la vibración de baja frecuencia, la presión acústica y la arquitectura resonante articulan una experiencia de escucha profunda (deep listening) centrada en la fisicalidad del sonido[cite: 10]. Sobre la tarima flotante de madera, la interacción entre las ondas y ruidos generados en directo, la amplificación de subgraves, el desplazamiento de las fuentes y la presencia de intérpretes y asistentes configura un campo vibratorio continuo[cite: 10].\nDesde una lectura fenomenológica, la obra subvierte la convención de un sistema de sonido relegado a la periferia invisible de la sala: al situarse sobre las cajas, asirlas o trasladarlas a puntos determinados del escenario, la vibración se transmite al cuerpo, al esqueleto y a la estructura arquitectónica, haciendo perceptible una dimensión energética que escapa al oído convencional[cite: 10]. A su vez, la presencia física de los cuerpos en escena y en el público modifica la absorción acústica y el comportamiento resonante del espacio durante toda la duración de la pieza[cite: 10].\nEn términos metodológicos, es necesario señalar los límites de la documentación: ni un registro audiovisual ni una mezcla estéreo o binaural pueden reproducir íntegramente la presión física en el pecho, la vibración transmitida por el suelo o la copresencia espacial de la sala[cite: 10]. Por ello, los archivos alojados en [http://infra.soy](http://infra.soy) y en el repositorio de la tesis (/tesis/c02/res-01) se presentan como registros analíticos y guías de escucha que requieren ser leídos junto con el análisis arquitectónico y somático[cite: 10]."
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Escucha Expandida y Percepción Más Allá de los Umbrales Auditivos",
+    "objectID": "conclusiones.html",
+    "href": "conclusiones.html",
+    "title": "Conclusiones",
     "section": "",
-    "text": "Esta investigación artística practice-led se articula a través del principio físico, electrónico y perceptual de la transducción: la transformación continua de la energía entre diferentes dominios materiales y perceptivos. El proceso opera como marco epistemológico que cuestiona la opacidad de las cajas negras técnicas e indaga en las fronteras de la sensibilidad corporal.\n\n\n\n\n\n\n\n\nFase\nDominio\nFunción en la Cadena\n\n\n\n\n1. Presión Mecánica\nFenómeno físico / Campo\nOscilación, onda, campo o vibración inicial\n\n\n2. Voltaje\nCaptación / Modulación\nConversión eléctrica mediante sensor o transductor\n\n\n3. Flujo de Datos\nProcesamiento / Algoritmo\nEscalado, filtrado, análisis o mapeo en software\n\n\n4. Vibración Somática\nRe-emisión material\nTraducción a sonido, subgraves, luz o vibración física\n\n\n5. Cognición\nExperiencia embodied\nPercepción somática, arquitectónica y conceptual\n\n\n\n\n\n\nC01 · &lt; 20 Hz: Lo Telúrico y lo Abisal (Infrasonidos)\nC02 · Conducción Ósea y Táctil: Lo Somático (Escucha No Coclear)\nC03 · 3 kHz – 30 kHz: El Espectro Electromagnético Cercano (VLF)\nC04 · &gt; 18 kHz: Infraestructuras Silenciosas (Ultrasonidos y Dispositivos Móviles)\nC05 · Síntesis Espectral: La Ecología de lo Imperceptible\n\n\n\n\nCada capítulo se organiza en cinco nodos secuenciales:\n\nUMB — Umbral de Inaudibilidad (pregunta, límite perceptual e hipótesis).\nPRO — El Órgano Prostético (hardware/software propio como instrumento epistémico).\nDER — Acoplamiento y Deriva (trabajo de campo, fricción material y colaboración).\nRES — Resonancia Espacial (obra, instalación o pieza y su lectura fenomenológica).\nIND — Inducción (mediación, pedagogía crítica, código abierto y archivo)."
+    "text": "Esta sección se completará a partir del análisis conjunto de los capítulos. No presenta todavía conclusiones generales ni resultados verificados."
   },
   {
-    "objectID": "index.html#la-cadena-de-transducción-enfoque-ontológico-material",
-    "href": "index.html#la-cadena-de-transducción-enfoque-ontológico-material",
-    "title": "Escucha Expandida y Percepción Más Allá de los Umbrales Auditivos",
+    "objectID": "conclusiones.html#respuesta-a-la-pregunta-de-investigación",
+    "href": "conclusiones.html#respuesta-a-la-pregunta-de-investigación",
+    "title": "Conclusiones",
+    "section": "Respuesta a la pregunta de investigación",
+    "text": "Respuesta a la pregunta de investigación\nSe pondrán en relación los objetivos de la introducción con las evidencias y los límites documentados en cada capítulo."
+  },
+  {
+    "objectID": "conclusiones.html#aportaciones",
+    "href": "conclusiones.html#aportaciones",
+    "title": "Conclusiones",
+    "section": "Aportaciones",
+    "text": "Aportaciones\nSe distinguirán las aportaciones artísticas, instrumentales, metodológicas y de mediación, indicando qué materiales permiten sostenerlas."
+  },
+  {
+    "objectID": "conclusiones.html#limitaciones-y-líneas-de-continuidad",
+    "href": "conclusiones.html#limitaciones-y-líneas-de-continuidad",
+    "title": "Conclusiones",
+    "section": "Limitaciones y líneas de continuidad",
+    "text": "Limitaciones y líneas de continuidad\nSe explicitarán los límites del corpus, de la documentación y de la interpretación, junto con las preguntas que permanezcan abiertas."
+  },
+  {
+    "objectID": "glosario.html",
+    "href": "glosario.html",
+    "title": "Glosario",
     "section": "",
-    "text": "Esta investigación artística practice-led se articula a través del principio físico, electrónico y perceptual de la transducción: la transformación continua de la energía entre diferentes dominios materiales y perceptivos. El proceso opera como marco epistemológico que cuestiona la opacidad de las cajas negras técnicas e indaga en las fronteras de la sensibilidad corporal.\n\n\n\n\n\n\n\n\nFase\nDominio\nFunción en la Cadena\n\n\n\n\n1. Presión Mecánica\nFenómeno físico / Campo\nOscilación, onda, campo o vibración inicial\n\n\n2. Voltaje\nCaptación / Modulación\nConversión eléctrica mediante sensor o transductor\n\n\n3. Flujo de Datos\nProcesamiento / Algoritmo\nEscalado, filtrado, análisis o mapeo en software\n\n\n4. Vibración Somática\nRe-emisión material\nTraducción a sonido, subgraves, luz o vibración física\n\n\n5. Cognición\nExperiencia embodied\nPercepción somática, arquitectónica y conceptual\n\n\n\n\n\n\nC01 · &lt; 20 Hz: Lo Telúrico y lo Abisal (Infrasonidos)\nC02 · Conducción Ósea y Táctil: Lo Somático (Escucha No Coclear)\nC03 · 3 kHz – 30 kHz: El Espectro Electromagnético Cercano (VLF)\nC04 · &gt; 18 kHz: Infraestructuras Silenciosas (Ultrasonidos y Dispositivos Móviles)\nC05 · Síntesis Espectral: La Ecología de lo Imperceptible\n\n\n\n\nCada capítulo se organiza en cinco nodos secuenciales:\n\nUMB — Umbral de Inaudibilidad (pregunta, límite perceptual e hipótesis).\nPRO — El Órgano Prostético (hardware/software propio como instrumento epistémico).\nDER — Acoplamiento y Deriva (trabajo de campo, fricción material y colaboración).\nRES — Resonancia Espacial (obra, instalación o pieza y su lectura fenomenológica).\nIND — Inducción (mediación, pedagogía crítica, código abierto y archivo)."
+    "text": "Este glosario reúne los términos especializados que aparecen en los capítulos escritos y en el índice de la tesis. Distingo las definiciones físicas y técnicas de los usos metodológicos que propongo en la investigación artística. No sustituye la argumentación ni las fuentes de cada capítulo.\nEstado editorial: definiciones de trabajo pendientes de contrastar con bibliografía especializada e incorporar a la estrategia de citas y documentación. Los términos de los capítulos todavía no desarrollados tienen carácter provisional."
   },
   {
-    "objectID": "index.html#guía-de-lectura-y-escucha-expandida",
-    "href": "index.html#guía-de-lectura-y-escucha-expandida",
-    "title": "Escucha Expandida y Percepción Más Allá de los Umbrales Auditivos",
-    "section": "Guía de Lectura y Escucha Expandida",
-    "text": "Guía de Lectura y Escucha Expandida\nEl trabajo combina el texto estructurado en nodos (C0X-YYY-01) con un archivo técnico y sonoro vinculado en el servidor (/tesis/c0x/ y http://infra.soy).\n\nLectura secuencial o nodal: Puedes leer un capítulo completo de UMB a IND o saltar directamente a un código concreto (C02-PRO-01, C02-DER-01, etc.).\nEscucha y documentación: Usa sistemas de reproducción con buena respuesta en graves o transductores táctiles cuando corresponda, y trata los registros de audio o vídeo como documentación analítica, nunca como sustituto de la experiencia física en sala.\nRespaldo local: Mantén una copia actualizada del repositorio y sus archivos multimedia en local para trabajar sin depender de conexión a red."
+    "objectID": "glosario.html#acústica-y-vibración",
+    "href": "glosario.html#acústica-y-vibración",
+    "title": "Glosario",
+    "section": "Acústica y vibración",
+    "text": "Acústica y vibración\n\nAbsorción acústica\nConversión de parte de la energía sonora incidente en otras formas de energía, principalmente calor. Depende de la frecuencia, del material y de las condiciones de montaje. No equivale al aislamiento acústico.\n\n\nAcoplamiento\nInteracción que permite transferir energía entre sistemas, por ejemplo, entre un altavoz, una tarima y un cuerpo. En el plano metodológico empleo también el término para estudiar sus relaciones, sin asumir que una relación social sea equivalente a un mecanismo físico.\n\n\nAmplitud\nMagnitud de la variación de una señal respecto a un valor de referencia. Debo especificar si describo presión, desplazamiento, velocidad, aceleración o tensión eléctrica, así como su unidad y medida —pico o valor eficaz, por ejemplo—.\n\n\nConducción ósea\nTransmisión de vibraciones mecánicas a través de estructuras del cráneo que puede estimular el sistema auditivo. No es sinónimo de percepción táctil ni prueba, por sí sola, de una escucha independiente de la cóclea.\n\n\nDecibelio (dB)\nUnidad logarítmica que expresa una relación entre magnitudes. Un valor en dB necesita su referencia: dB SPL, por ejemplo, expresa un nivel de presión sonora relativo a una presión de referencia. No debo comparar valores con referencias o ponderaciones distintas como si fueran equivalentes.\n\n\nFrecuencia y hercio (Hz)\nLa frecuencia indica cuántos ciclos de un fenómeno periódico ocurren por unidad de tiempo; un hercio equivale a un ciclo por segundo. El kilohercio (kHz) equivale a mil hercios.\n\n\nFrecuencia fundamental\nFrecuencia base de una señal periódica cuya serie armónica está formada por múltiplos enteros de ella. No necesariamente coincide con el componente de mayor amplitud.\n\n\nInfrasonido\nSonido situado convencionalmente por debajo de 20 Hz. Ese límite no establece una separación absoluta entre lo perceptible y lo imperceptible: la detección depende también del nivel, la duración y las condiciones de exposición.\n\n\nModos propios y resonancia\nLos modos propios son patrones de vibración característicos de un sistema. La resonancia es el aumento de respuesta que puede producirse al excitarlo cerca de sus frecuencias naturales; depende también del amortiguamiento y del acoplamiento.\n\n\nOnda mecánica longitudinal\nPerturbación que se propaga en un medio material con oscilaciones paralelas a la dirección de propagación. El sonido en el aire se describe habitualmente mediante este modelo.\n\n\nPresión acústica\nVariación de presión respecto a la presión estática del medio causada por una perturbación sonora. Se mide en pascales (Pa); no equivale a la presión atmosférica total ni describe por sí sola la experiencia corporal.\n\n\nSubgraves\nDenominación de uso técnico para la región más baja del espectro reproducido por un sistema de sonido. Su extensión depende del contexto y del equipo; no es equivalente a infrasonido.\n\n\nTarima flotante\nPlataforma apoyada mediante elementos que modifican su conexión mecánica con el suelo. Su comportamiento vibratorio depende de masa, rigidez, amortiguamiento y apoyos; el nombre no garantiza aislamiento.\n\n\nUltrasonido\nSonido situado convencionalmente por encima de 20 kHz. Una señal superior a 18 kHz puede ser de muy alta frecuencia audible para algunas personas, pero no se clasifica automáticamente como ultrasónica.\n\n\nVibración\nVariación mecánica de posición o deformación alrededor de un estado de referencia. Puede describirse mediante desplazamiento, velocidad o aceleración; su percepción y transmisión dependen de la frecuencia, la amplitud y el contacto."
+  },
+  {
+    "objectID": "glosario.html#instrumentación-y-tratamiento-de-señales",
+    "href": "glosario.html#instrumentación-y-tratamiento-de-señales",
+    "title": "Glosario",
+    "section": "Instrumentación y tratamiento de señales",
+    "text": "Instrumentación y tratamiento de señales\n\nAmplificación y ganancia\nLa amplificación modifica la magnitud de una señal mediante un sistema alimentado energéticamente. La ganancia expresa la relación entre salida y entrada; debe indicarse qué magnitud se compara y bajo qué condiciones.\n\n\nCadena de señal\nSecuencia de captación, conversión, procesamiento y reproducción por la que pasa una señal. Cada etapa introduce límites, ruido, filtrado o transformaciones que deben documentarse.\n\n\nCompresión temporal\nReducción de la duración de un registro. Si se acelera su reproducción sin compensación, también aumentan sus frecuencias; otros procedimientos pueden modificar el tiempo conservando aproximadamente la altura tonal. Debo declarar el método y el factor aplicado.\n\n\nEnvolvente\nRepresentación de la evolución temporal de una característica de la señal, habitualmente su amplitud. Su cálculo depende del método de extracción y de la escala temporal elegida.\n\n\nEspectro\nDescripción de cómo se distribuye una magnitud de una señal en frecuencia. Es necesario especificar si se representa amplitud, potencia u otra magnitud y con qué normalización.\n\n\nEspectrograma\nRepresentación tiempo-frecuencia obtenida habitualmente mediante análisis sucesivos de ventanas de una señal. El color representa una magnitud definida —por ejemplo, potencia en escala logarítmica—. Tamaño de ventana, solapamiento y escala condicionan su interpretación.\n\n\nFFT (transformada rápida de Fourier)\nFamilia de algoritmos para calcular eficientemente la transformada discreta de Fourier. No es un tipo de sensor ni un espectrograma por sí misma. Su resolución e interpretación dependen del muestreo y del procedimiento de análisis.\n\n\nFiltrado\nModificación selectiva de componentes de una señal, habitualmente según su frecuencia. Debo registrar tipo de filtro, frecuencias de corte, orden y fase cuando sean relevantes.\n\n\nGenerador de onda o ruido\nDispositivo o programa que produce señales periódicas o estocásticas. La forma de onda y la distribución espectral del ruido afectan a la excitación del sistema; «ruido» no significa necesariamente un error de captación.\n\n\nGeófono\nTransductor empleado para registrar movimiento del terreno. Muchos modelos ofrecen una salida relacionada con la velocidad dentro de una banda de funcionamiento; debo consultar la respuesta y calibración del modelo concreto.\n\n\nHidrófono\nTransductor destinado a captar sonido en un medio acuático. Su sensibilidad, directividad, ruido propio y banda útil condicionan el registro.\n\n\nMuestreo\nObtención de valores discretos de una señal. La frecuencia de muestreo, el filtrado antialias y la resolución de cuantificación limitan qué información puede registrarse y analizarse.\n\n\nPreamplificación\nEtapa que adapta una señal de bajo nivel antes de su procesamiento o conversión. Importan la impedancia de entrada, la ganancia, el ruido y el margen antes de la saturación.\n\n\nRuido propio\nFluctuación no deseada generada por el propio sistema de medida. La expresión «ultra bajo ruido» requiere una especificación cuantitativa con banda, condiciones y unidad de medida.\n\n\nSonificación\nRepresentación de datos mediante sonido siguiendo reglas explícitas. No equivale siempre a reproducir una grabación; debo explicar qué variables se traducen a frecuencia, amplitud, posición u otros parámetros.\n\n\nTransducción\nConversión entre formas de energía o entre una magnitud física y una señal que permite medirla o actuar sobre ella. En la tesis también funciona como concepto crítico de mediación: ese uso debe distinguirse de su definición instrumental."
+  },
+  {
+    "objectID": "glosario.html#electromagnetismo-y-percepción",
+    "href": "glosario.html#electromagnetismo-y-percepción",
+    "title": "Glosario",
+    "section": "Electromagnetismo y percepción",
+    "text": "Electromagnetismo y percepción\n\nCampo electromagnético\nDescripción de los campos eléctricos y magnéticos y sus interacciones. No es una onda acústica: para escucharlo mediante un dispositivo es necesaria una cadena de captación y conversión.\n\n\nCóclea y membrana basilar\nLa cóclea es una estructura del oído interno implicada en la audición. La vibración de su membrana basilar participa en la respuesta mecánica que permite la transducción sensorial auditiva.\n\n\nEscucha no coclear\nExpresión de trabajo para interrogar experiencias de escucha que no se reducen a la audición convencional. No designa aquí un diagnóstico ni permite deducir mecanismos fisiológicos: la conducción ósea puede implicar la cóclea.\n\n\nEspectro electromagnético antropogénico y radio natural\nDistingo las señales asociadas a actividad técnica humana de las emisiones electromagnéticas originadas por procesos naturales. Esa distinción necesita datos sobre captación y procedencia; no se establece solo por la apariencia sonora del registro.\n\n\nHáptico, táctil y somático\n«Táctil» se refiere al tacto; «háptico» puede incluir exploración activa y componentes propioceptivos; «somático» alude más ampliamente al cuerpo. No los empleo como términos intercambiables.\n\n\nMezcla binaural\nRepresentación sonora destinada a proporcionar señales espaciales diferenciadas a ambos oídos, habitualmente mediante auriculares. No reproduce por sí misma las vibraciones del suelo ni las condiciones corporales de una instalación.\n\n\nUmbral perceptual\nCriterio de detección o discriminación bajo condiciones definidas. No es una frontera universal: depende del estímulo, el procedimiento, el entorno y la persona.\n\n\nVLF (very low frequency)\nBanda radioeléctrica de 3 a 30 kHz. Aunque comparte unidades de frecuencia con el sonido, describe fenómenos electromagnéticos, no una banda acústica."
+  },
+  {
+    "objectID": "glosario.html#imagen-y-sistemas-digitales",
+    "href": "glosario.html#imagen-y-sistemas-digitales",
+    "title": "Glosario",
+    "section": "Imagen y sistemas digitales",
+    "text": "Imagen y sistemas digitales\n\nApilamiento de enfoque (focus stacking)\nCombinación de imágenes con distintos planos de enfoque para ampliar la profundidad de campo aparente. Debo conservar los originales y declarar el procedimiento; la imagen compuesta no equivale a una única toma.\n\n\nAumento y resolución\nEl aumento expresa una relación de tamaños y la resolución la capacidad para distinguir detalles. Una indicación como «400 aumentos» necesita condiciones de visualización y calibración; una barra de escala permite interpretar mejor las dimensiones.\n\n\nMemoria de núcleos de ferrita y RAM\nLa memoria de núcleos de ferrita almacena información mediante estados magnéticos. RAM designa memoria de acceso aleatorio, no una tecnología material única. Las capacidades y cronologías de equipos históricos deben verificarse con documentación específica.\n\n\nHardware y software libres\nDispositivos y programas cuyos términos de licencia permiten determinadas formas de estudio, modificación y redistribución. El acceso a un archivo no basta para considerarlo libre: debo comprobar licencia y documentación disponible.\n\n\nInteroperabilidad\nCapacidad de sistemas para intercambiar y utilizar información mediante interfaces y formatos compatibles. Debe demostrarse con condiciones y versiones concretas."
+  },
+  {
+    "objectID": "glosario.html#investigación-artística-y-mediación",
+    "href": "glosario.html#investigación-artística-y-mediación",
+    "title": "Glosario",
+    "section": "Investigación artística y mediación",
+    "text": "Investigación artística y mediación\n\nBioacústica\nEstudio de los sonidos producidos o utilizados por organismos y de sus relaciones con el medio. Una interpretación biológica requiere contexto y métodos de identificación, no solo una representación espectral.\n\n\nCaja negra tecnológica\nConcepto crítico para describir sistemas utilizados sin acceso suficiente a sus operaciones internas. No implica necesariamente secreto deliberado ni equivale a una categoría de licencia.\n\n\nDeriva y escucha situada\nDenomino deriva al recorrido exploratorio que atiende a encuentros y cambios del entorno; escucha situada, a la atención a sus condiciones materiales, espaciales y sociales. En cada caso debo explicitar el protocolo y la posición de quien investiga.\n\n\nEcologías de la escucha\nMarco de trabajo para estudiar relaciones entre cuerpos, tecnologías, espacios y prácticas de escucha. No presupone un equilibrio natural ni sustituye el análisis de esas relaciones.\n\n\nEscucha profunda (deep listening)\nPráctica de atención ampliada a la experiencia sonora y corporal. Su uso como tradición o metodología concreta requiere atribución y contextualización bibliográfica, no solo una traducción del término.\n\n\nFenomenología\nEnfoque filosófico que atiende a cómo se presenta la experiencia. En la tesis debo precisar la tradición y el procedimiento adoptados; una descripción vivencial no demuestra por sí sola un mecanismo físico.\n\n\nInstrumento epistémico\nInstrumento que participa en la producción de conocimiento al hacer observables o manipulables determinados fenómenos. Su diseño y sus límites forman parte del argumento, no son un soporte neutral.\n\n\nInvestigación guiada por la práctica (practice-led)\nOrientación en la que la práctica contribuye a formular preguntas y generar conocimiento sobre ella. Debo justificar su relación concreta con la documentación, el análisis y los criterios de validación.\n\n\nMediación y cocreación\nLa mediación articula relaciones de interpretación y participación; la cocreación implica intervención compartida en decisiones creativas. La participación no equivale automáticamente a coautoría: ambas deben acordarse y reconocerse.\n\n\nMetodología recursiva y retroalimentación\nProceso en el que los resultados de una fase modifican preguntas o decisiones posteriores. Debo registrar qué cambió y por qué para distinguir una iteración documentada de una reconstrucción retrospectiva.\n\n\nOrganología crítica\nUso metodológico que amplía el estudio de los instrumentos hacia sus condiciones técnicas, perceptivas, sociales y políticas. Su genealogía y alcance deben justificarse mediante fuentes y análisis de casos.\n\n\nPrototipado\nConstrucción de versiones de prueba para contrastar decisiones técnicas o artísticas. Registro versiones, materiales, fallos y criterios de evaluación para que el prototipo pueda analizarse como parte de la investigación."
+  },
+  {
+    "objectID": "indice.html",
+    "href": "indice.html",
+    "title": "Índice General",
+    "section": "",
+    "text": "Portada"
+  },
+  {
+    "objectID": "indice.html#introducción",
+    "href": "indice.html#introducción",
+    "title": "Índice General",
+    "section": "Introducción",
+    "text": "Introducción\nPlanteamiento, estructura y recorrido de la investigación.\n\nPregunta de investigación y objetivos\nEnfoque metodológico y cadena de transducción\nOrganización de los capítulos y justificación de los cinco nodos\nGuía de lectura y documentación"
+  },
+  {
+    "objectID": "indice.html#capítulo-1-20-hz-lo-telúrico-y-lo-abisal-infrasonidos",
+    "href": "indice.html#capítulo-1-20-hz-lo-telúrico-y-lo-abisal-infrasonidos",
+    "title": "Índice General",
+    "section": "Capítulo 1 | < 20 Hz: Lo telúrico y lo abisal (Infrasonidos)",
+    "text": "Capítulo 1 | &lt; 20 Hz: Lo telúrico y lo abisal (Infrasonidos)\n\nC01-UMB-01 · 1.1 Umbral: La escucha geológica temporal de la Tierra y el límite coclear\nC01-PRO-01 · 1.2 Prótesis: Geófonos, hidrófonos de ultra bajo ruido y algoritmos de compresión temporal en Python\nC01-DER-01 · 1.3 Acoplamiento: Sonificación sísmica y bioacústica submarina en diálogo con las ciencias de la Tierra\nC01-RES-01 · 1.4 Resonancia: Instalación multicanal y arquitectura vibracional\nC01-IND-01 · 1.5 Inducción: Seminarios y transferencia metodológica"
+  },
+  {
+    "objectID": "indice.html#capítulo-2-conducción-ósea-y-táctil-lo-somático-escucha-no-coclear",
+    "href": "indice.html#capítulo-2-conducción-ósea-y-táctil-lo-somático-escucha-no-coclear",
+    "title": "Índice General",
+    "section": "Capítulo 2 | Conducción ósea y táctil: Lo somático (Escucha no coclear)",
+    "text": "Capítulo 2 | Conducción ósea y táctil: Lo somático (Escucha no coclear)\n\nC02-UMB-01 · 2.1 Umbral: Límites de la percepción coclear, conducción ósea y fisicalidad vibratoria\nC02-PRO-01 · 2.2 Prótesis: Módulos generadores de onda/ruido, amplificación de bajas frecuencias y transducción de campos/señales\nC02-DER-01 · 2.3 Acoplamiento y Deriva: Metodología recursiva, deriva entre cuerpos, arquitectura y espectro\nC02-RES-01 · 2.4 Resonancia: I N F R A — Variaciones para Cuerpo, Espacio y Sistema de amplificación\nC02-IND-01 · 2.5 Inducción: Mediación con comunidades sordas, laboratorios abiertos y banco de herramientas"
+  },
+  {
+    "objectID": "indice.html#capítulo-3-3-khz30-khz-el-espectro-electromagnético-cercano-vlf",
+    "href": "indice.html#capítulo-3-3-khz30-khz-el-espectro-electromagnético-cercano-vlf",
+    "title": "Índice General",
+    "section": "Capítulo 3 | 3 kHz–30 kHz: El espectro electromagnético cercano (VLF)",
+    "text": "Capítulo 3 | 3 kHz–30 kHz: El espectro electromagnético cercano (VLF)\n\nC03-UMB-01 · 3.1 Umbral: Campos electromagnéticos de muy baja frecuencia y umbrales de percepción mediada\nC03-PRO-01 · 3.2 Prótesis: Receptores, antenas y preamplificación para el rango VLF\nC03-DER-01 · 3.3 Acoplamiento: Registro de señales atmosféricas/electromagnéticas y derivas de escucha\nC03-RES-01 · 3.4 Resonancia: Traducción espacial y sonora del espectro VLF\nC03-IND-01 · 3.5 Inducción: Seminarios, talleres y transferencia abierta"
+  },
+  {
+    "objectID": "indice.html#capítulo-4-18-khz-infraestructuras-silenciosas-ultrasonidos-y-dispositivos-móviles",
+    "href": "indice.html#capítulo-4-18-khz-infraestructuras-silenciosas-ultrasonidos-y-dispositivos-móviles",
+    "title": "Índice General",
+    "section": "Capítulo 4 | > 18 kHz: Infraestructuras silenciosas (Ultrasonidos y dispositivos móviles)",
+    "text": "Capítulo 4 | &gt; 18 kHz: Infraestructuras silenciosas (Ultrasonidos y dispositivos móviles)\n\nC04-UMB-01 · 4.1 Umbral: Frecuencias ultrasónicas, atenuación coclear y emisiones silenciosas de dispositivos\nC04-PRO-01 · 4.2 Prótesis: Sensores, captación de alta frecuencia y procesamiento en Python\nC04-DER-01 · 4.3 Acoplamiento: Ecosistemas tecnológicos cotidianos y procesos de escucha crítica\nC04-RES-01 · 4.4 Resonancia: Arquitectura acústica y espacialización de alta frecuencia\nC04-IND-01 · 4.5 Inducción: Mediación pedagógica, laboratorios y publicaciones"
+  },
+  {
+    "objectID": "indice.html#capítulo-5-síntesis-espectral-la-ecología-de-lo-imperceptible",
+    "href": "indice.html#capítulo-5-síntesis-espectral-la-ecología-de-lo-imperceptible",
+    "title": "Índice General",
+    "section": "Capítulo 5 | Síntesis espectral: La ecología de lo imperceptible",
+    "text": "Capítulo 5 | Síntesis espectral: La ecología de lo imperceptible\n\nC05-UMB-01 · 5.1 Umbral: Continuidad entre bandas perceptuales y ecología de lo inaudible\nC05-PRO-01 · 5.2 Prótesis: Interoperabilidad instrumental y arquitectura de sistemas abiertos\nC05-DER-01 · 5.3 Acoplamiento: Cruces disciplinarios entre arte, ciencia y prácticas situadas\nC05-RES-01 · 5.4 Resonancia: Dispositivos integradores y espacialidad expandida\nC05-IND-01 · 5.5 Inducción: Pedagogías de la escucha expandida y archivo vivo"
+  },
+  {
+    "objectID": "indice.html#conclusiones-el-cuerpo-como-transductor",
+    "href": "indice.html#conclusiones-el-cuerpo-como-transductor",
+    "title": "Índice General",
+    "section": "Conclusiones: El cuerpo como transductor",
+    "text": "Conclusiones: El cuerpo como transductor\nConclusiones generales: aportaciones, limitaciones y líneas de continuidad."
+  },
+  {
+    "objectID": "indice.html#referencias",
+    "href": "indice.html#referencias",
+    "title": "Índice General",
+    "section": "Referencias",
+    "text": "Referencias\nFuentes citadas en la tesis."
+  },
+  {
+    "objectID": "indice.html#bibliografía-complementaria",
+    "href": "indice.html#bibliografía-complementaria",
+    "title": "Índice General",
+    "section": "Bibliografía complementaria",
+    "text": "Bibliografía complementaria\nLecturas de contexto no citadas."
+  },
+  {
+    "objectID": "indice.html#figuras-y-otros-materiales",
+    "href": "indice.html#figuras-y-otros-materiales",
+    "title": "Índice General",
+    "section": "Figuras y otros materiales",
+    "text": "Figuras y otros materiales\nÍndices de figuras y tablas, registros audiovisuales y anexos."
+  },
+  {
+    "objectID": "indice.html#glosario",
+    "href": "indice.html#glosario",
+    "title": "Índice General",
+    "section": "Glosario",
+    "text": "Glosario\nGlosario de conceptos técnicos y metodológicos."
+  },
+  {
+    "objectID": "referencias.html",
+    "href": "referencias.html",
+    "title": "Referencias",
+    "section": "",
+    "text": "Esta sección reunirá exclusivamente las fuentes citadas en el texto, con formato APA 7 y orden alfabético por autoría.\nPendiente de integración: todavía no se dispone de una base bibliográfica validada ni del estilo CSL configurado. Los marcadores numéricos de los borradores no permiten reconstruir referencias fiables sin su lista original. No se incluyen entradas ficticias.\nEl procedimiento de verificación y generación se detalla en los criterios editoriales. Las lecturas no citadas se distinguirán en la bibliografía complementaria."
   }
 ]

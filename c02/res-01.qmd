@@ -2,13 +2,11 @@
 title: "C02-RES-01 · 2.4 Resonancia: I N F R A — Variaciones para Cuerpo, Espacio y Sistema de amplificación"
 ---
 
-```text
-------------------------------------------------------------------------------------------
-NODO:     C02-RES-01 | 2.4 Resonancia: I N F R A — Variaciones para Cuerpo, Espacio y Amplificación
-PROYECTO: I N F R A — Variaciones para Cuerpo, Espacio y Sistema de amplificación
-SERVER:   /tesis/c02/res-01 | http://infra.soy/
-------------------------------------------------------------------------------------------
-```
+::: {.ficha-nodo}
+**NODO:** C02-RES-01 | 2.4 Resonancia: I N F R A — Variaciones para Cuerpo, Espacio y Amplificación  
+**PROYECTO:** I N F R A — Variaciones para Cuerpo, Espacio y Sistema de amplificación  
+**SERVER:** `/tesis/c02/res-01` · `http://infra.soy/`
+:::
 
 Como obra, *I N F R A: Variaciones para Cuerpo, Espacio y Sistema de amplificación* constituye un dispositivo escénico-espacial donde la vibración de baja frecuencia, la presión acústica y la arquitectura resonante articulan una experiencia de escucha profunda (*deep listening*) centrada en la fisicalidad del sonido[cite: 10]. Sobre la tarima flotante de madera, la interacción entre las ondas y ruidos generados en directo, la amplificación de subgraves, el desplazamiento de las fuentes y la presencia de intérpretes y asistentes configura un campo vibratorio continuo[cite: 10].
 

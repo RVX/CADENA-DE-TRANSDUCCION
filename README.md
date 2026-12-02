@@ -25,8 +25,15 @@ El HTML publicado (carpeta `docs/`) **se genera automáticamente** a partir de l
 
 ```text
 _quarto.yml              # Configuración del sitio y la navegación
-index.qmd                # Página de inicio
+index.qmd                # Portada bilingüe de la tesis
 indice.qmd               # Índice general
+introduccion.qmd         # Planteamiento y estructura de la investigación
+conclusiones.qmd         # Síntesis final pendiente de desarrollo
+referencias.qmd          # Fuentes citadas, pendientes de integración
+bibliografia.qmd         # Bibliografía complementaria
+registro-materiales.qmd  # Índices de figuras, tablas, registros y anexos
+glosario.qmd             # Definiciones técnicas y metodológicas de trabajo
+criterios-editoriales.qmd # Plan de citas APA 7 y documentación de la tesis
 README.md                # Información y mantenimiento del repositorio
 LICENSE                  # Licencia del contenido
 .gitignore               # Archivos locales excluidos de Git
@@ -47,6 +54,8 @@ docs/                    # Sitio generado por Quarto
 ```
 
 > `docs/` es un artefacto de compilación: cada vez que se vuelve a renderizar el sitio, su contenido se sobrescribe por completo.
+
+El orden de lectura de *Auditory Bodies / Cuerpos Auditivos* es: portada, índice, introducción, capítulos C01–C05, conclusiones, referencias, bibliografía complementaria, figuras y otros materiales, y glosario. La edición actual sigue siendo un sitio Quarto de tipo `website`, no una edición `book` con numeración global.
 
 ---
 
@@ -101,6 +110,8 @@ Esto levanta un servidor local con recarga en vivo: cada cambio guardado en un `
 ---
 
 ## ✍️ Cómo editar contenido
+
+Para las citas, referencias, figuras y materiales de investigación sigo los [criterios editoriales](criterios-editoriales.qmd). El [glosario](glosario.qmd) recoge definiciones de trabajo; la bibliografía APA 7 todavía requiere fuentes verificadas y configuración de CSL.
 
 1. Abre el archivo `.qmd` del nodo que quieras modificar (por ejemplo, [c02/umb-01.qmd](/C:/Users/ubema/OneDrive/Documents/000000_PHD/CADENA-DE-TRANSDUCCION/c02/umb-01.qmd)).
 2. Edita el texto en Markdown respetando el encabezado YAML (`title`, `subtitle`) y el bloque `::: {.ficha-nodo}`.
