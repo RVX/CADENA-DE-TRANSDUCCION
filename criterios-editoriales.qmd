@@ -9,6 +9,12 @@ Adopto APA 7 para las citas y referencias, sujeto a las normas específicas del 
 
 Esta página establece el procedimiento de trabajo. **El procesamiento APA 7 todavía no está activado**: faltan una base bibliográfica validada y el archivo de estilo CSL. Los marcadores existentes como `[cite: 10]` no son citas válidas de Quarto ni identifican por sí mismos una fuente verificable. No los convertiré por conjetura ni los eliminaré para aparentar una revisión concluida.
 
+### Revisión lingüística y terminológica
+
+Antes de publicar revisaré ortografía, tildes, concordancia, puntuación y coherencia terminológica con el rigor exigible a una tesis doctoral. Emplearé mayúscula inicial en títulos y epígrafes, sin trasladar al español la capitalización de títulos inglesa; respetaré los nombres propios y las denominaciones originales de obras e instituciones. Escribiré los prefijos unidos a la base cuando corresponda —«cocreación», «microrrelieve», «reemisión»— y mantendré coherentes los símbolos, las unidades y la notación numérica.
+
+La corrección lingüística no acredita la validez científica de una afirmación. Las dudas conceptuales, los datos históricos y las atribuciones se contrastarán con fuentes, sin convertir una corrección de estilo en una modificación no justificada del contenido.
+
 ## 1. Recuperar y verificar las fuentes
 
 Mantendré una biblioteca en Zotero como registro bibliográfico principal. Para cada obra registraré autoría, fecha, título, tipo de documento, publicación o institución, volumen, número, páginas, edición y DOI o URL, según corresponda. Comprobaré esos datos en el documento o en la página de la editorial o del archivo; una exportación automática no garantiza que sean correctos.
@@ -152,7 +158,44 @@ Registraré cómo se acordaron traducciones, transcripciones, créditos y formas
 
 La licencia general CC BY-SA del proyecto solo puede aplicarse a los derechos que puedo otorgar. Los materiales de terceros conservarán su licencia o sus condiciones particulares, indicadas junto al material.
 
-## 7. Control antes de entregar o publicar
+## 7. Notas al pie y localización de los pasajes
+
+Distingo tres elementos: las **notas al pie** amplían o matizan un pasaje; las **citas** identifican las fuentes; el **pie de página** es la zona de la página impresa que puede contener la numeración u otra información editorial. No sustituyo las citas APA por una sucesión de referencias bibliográficas en notas.
+
+Escribiré las notas con la sintaxis de Quarto, con identificadores descriptivos y únicos dentro del documento. El número visible lo genera el procesador, no lo escribo manualmente:
+
+```markdown
+El registro documenta una fase del proceso.[^condiciones-registro]
+
+[^condiciones-registro]: Aquí se precisan las condiciones y los límites del registro.
+```
+
+En HTML, Quarto presenta las notas al final de la página web con enlaces de ida y vuelta; no son notas físicamente situadas al pie de cada hoja impresa. Una edición PDF podrá colocarlas al pie según su motor y configuración. Las notas no deben contener argumentos imprescindibles para comprender el cuerpo del texto ni ocultar limitaciones metodológicas.
+
+Para localizar una fuente utilizaré su propia paginación, no el número de página de mi tesis. Si carece de páginas, elegiré un localizador verificable. En la web enlazaré secciones o identificadores estables; evitaré escribir «véase la página 42» cuando esa página dependa de la maquetación.
+
+## 8. Impresión y futura edición unificada
+
+Por ahora mantengo el sitio `website`: no se ha configurado una edición PDF unificada. La hoja de estilos incluye una presentación de impresión para cada página, con papel A4, márgenes de 25 mm y cuerpo de 11 puntos como **valores provisionales de consulta**, no como una declaración de cumplimiento de las normas del programa.
+
+Al imprimir, se ocultan navegación y controles, se fuerza un fondo blanco incluso desde el modo oscuro y se procura evitar títulos separados del texto siguiente, cortes en fichas y filas de tablas. Estos controles dependen del navegador y deben revisarse en la vista previa; no garantizan una composición editorial final. Las notas de HTML siguen al final del documento impreso.
+
+La impresión desde el navegador no reúne los capítulos ni proporciona una numeración continua de toda la tesis. Sus cabeceras y pies automáticos pueden añadir URL, fecha y números de página de ese trabajo de impresión: no los consideraré la paginación oficial. Tampoco simularé números de página mediante un pie fijo que pueda solaparse con el contenido.
+
+### Decisiones que deberán resolverse antes de la edición final
+
+- Confirmar las normas vigentes del programa: tamaño de papel, tipografía, interlineado, márgenes y, si corresponde, margen de encuadernación.
+- Determinar el orden de preliminares y si se requieren resúmenes, palabras clave, declaraciones o agradecimientos. No añadirlos como requisitos supuestos.
+- Determinar desde qué hoja se cuenta la paginación y dónde se muestra; no confundir ocultar el número de portada con excluirla del cómputo. Confirmar si los preliminares usan números romanos o una única serie arábiga.
+- Elegir posición y contenido de cabeceras y pies, así como impresión a una o dos caras y comienzo de capítulos.
+- Generar índice con páginas, listas de figuras y tablas, referencias cruzadas y numeración continua o por capítulos desde una única compilación.
+- Resolver la posición y continuidad de las notas, y comprobar que no invadan los márgenes ni se confundan con el pie de página.
+- Verificar legibilidad de imágenes, escalas, tablas y código; incorporar alternativas accesibles para los materiales audiovisuales que no pueden reproducirse en papel.
+- Revisar incrustación de fuentes, selección de texto, metadatos, marcadores y enlaces del PDF, y los requisitos de accesibilidad y archivo exigidos por la universidad.
+
+La comprobación final deberá hacerse sobre el PDF de entrega, hoja por hoja, y mediante una prueba de impresión. Una apariencia correcta en la web no permite dar por resueltas estas formalidades.
+
+## 9. Control antes de entregar o publicar
 
 1. Cada marcador antiguo está resuelto o identificado explícitamente como pendiente.
 2. Todas las claves de cita existen y no aparecen avisos de referencias sin resolver al renderizar.
@@ -161,6 +204,8 @@ La licencia general CC BY-SA del proyecto solo puede aplicarse a los derechos qu
 5. Las figuras y tablas tienen llamada, título, nota, procedencia y permisos cuando corresponda.
 6. La numeración y los enlaces funcionan en cada formato de entrega, no solo en el navegador.
 7. El glosario distingue definiciones contrastadas de conceptos operativos de la tesis.
+8. Las notas y los localizadores son verificables; no se confunden con citas pendientes.
+9. En la edición de entrega se han comprobado paginación, índices, saltos, márgenes y requisitos institucionales. La impresión provisional del sitio no sustituye esa revisión.
 
 ## Documentación de consulta
 

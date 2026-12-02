@@ -542,3 +542,119 @@ body.modo-oscuro #quarto-document-content .indice-tesis ul li a:focus-visible {
     transition-duration: 0.01ms !important;
   }
 }
+
+.footnotes {
+  border-top: 1px solid var(--border-subtle);
+  color: var(--ink-soft);
+  font-size: 0.88em;
+  margin-top: 2.5rem;
+  padding-top: 1rem;
+}
+
+.footnote-ref {
+  font-family: var(--font-sans);
+}
+
+@page {
+  size: A4;
+  margin: 25mm;
+}
+
+@media print {
+  html,
+  body,
+  body.modo-oscuro {
+    color-scheme: light;
+    --bg-page: #fff;
+    --bg-surface: #fff;
+    --bg-card: #fff;
+    --bg-hover: #fff;
+    --ink-main: #000;
+    --ink-soft: #222;
+    --ink-muted: #444;
+    --border-subtle: #aaa;
+    --accent: #222;
+    --accent-strong: #000;
+    background: #fff !important;
+    color: #000 !important;
+    font-size: 11pt;
+    line-height: 1.5;
+    min-width: 0;
+  }
+
+  body {
+    padding-top: 0 !important;
+  }
+
+  #quarto-header,
+  #quarto-sidebar,
+  #quarto-margin-sidebar,
+  #quarto-search-results,
+  #quarto-back-to-top,
+  .nav-footer,
+  .quarto-navigation-tool,
+  .anchorjs-link,
+  .code-copy-button,
+  .footnote-back {
+    display: none !important;
+  }
+
+  #quarto-content,
+  .page-columns {
+    display: block !important;
+    padding: 0 !important;
+  }
+
+  main.content {
+    margin: 0;
+    max-width: none;
+    padding: 0;
+    width: auto;
+  }
+
+  p,
+  li {
+    max-width: none;
+    orphans: 3;
+    widows: 3;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  figcaption {
+    break-after: avoid;
+  }
+
+  figure,
+  .ficha-nodo,
+  tr {
+    break-inside: avoid;
+  }
+
+  img,
+  svg,
+  video {
+    height: auto;
+    max-width: 100%;
+  }
+
+  pre,
+  pre code {
+    overflow: visible !important;
+    overflow-wrap: anywhere;
+    white-space: pre-wrap !important;
+  }
+
+  table {
+    display: table;
+    font-size: 9pt;
+    overflow: visible;
+    width: 100%;
+  }
+
+  thead {
+    display: table-header-group;
+  }
+}

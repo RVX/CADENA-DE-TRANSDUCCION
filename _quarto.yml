@@ -17,7 +17,7 @@ website:
         text: "Índice"
       - href: introduccion.qmd
         text: "Introducción"
-      - text: "C01 · Infrasonidos"
+      - text: "C01 · Telúrico"
         menu:
           - href: c01/umb-01.qmd
             text: "C01-UMB-01 · Umbral"
@@ -29,7 +29,7 @@ website:
             text: "C01-RES-01 · Resonancia"
           - href: c01/ind-01.qmd
             text: "C01-IND-01 · Inducción"
-      - text: "C02 · INFRA"
+      - text: "C02 · No coclear"
         menu:
           - href: c02/index.qmd
             text: "Capítulo C02"

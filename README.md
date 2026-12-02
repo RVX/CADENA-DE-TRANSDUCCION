@@ -1,6 +1,6 @@
 # CADENA DE TRANSDUCCIÓN
 
-Sitio web de tesis doctoral que documenta el proyecto de investigacion y tesos de Víctor Mazón Gardoqui a través de capítulos temáticos sobre percepción sonora, infrasonido, conducción ósea y mediación comunitaria.
+Sitio web que documenta el proyecto de investigación y la tesis doctoral de Víctor Mazón Gardoqui a través de capítulos temáticos sobre percepción sonora, infrasonido, conducción ósea y mediación comunitaria.
 
 
 **Sitio publicado:** https://rvx.github.io/CADENA-DE-TRANSDUCCION/
@@ -9,7 +9,7 @@ Sitio web de tesis doctoral que documenta el proyecto de investigacion y tesos d
 **Repositorio:** https://github.com/RVX/CADENA-DE-TRANSDUCCION
 
 
-Construido con **[Quarto](https://quarto.org/)** 
+Construido con **[Quarto](https://quarto.org/)**.
 
 ---
 
@@ -113,6 +113,8 @@ Esto levanta un servidor local con recarga en vivo: cada cambio guardado en un `
 
 Para las citas, referencias, figuras y materiales de investigación sigo los [criterios editoriales](criterios-editoriales.qmd). El [glosario](glosario.qmd) recoge definiciones de trabajo; la bibliografía APA 7 todavía requiere fuentes verificadas y configuración de CSL.
 
+La impresión del sitio dispone de estilos específicos de consulta en A4. No constituye una edición doctoral unificada: los criterios editoriales recogen lo pendiente sobre notas al pie, paginación continua, índices y formato de entrega.
+
 1. Abre el archivo `.qmd` del nodo que quieras modificar (por ejemplo, [c02/umb-01.qmd](/C:/Users/ubema/OneDrive/Documents/000000_PHD/CADENA-DE-TRANSDUCCION/c02/umb-01.qmd)).
 2. Edita el texto en Markdown respetando el encabezado YAML (`title`, `subtitle`) y el bloque `::: {.ficha-nodo}`.
 3. Para **añadir un nodo o capítulo nuevo**:
@@ -192,7 +194,7 @@ Todo el contenido de este repositorio (textos, imágenes, audio y demás materia
 
 Eres libre de compartir y adaptar el material, incluso con fines comerciales, siempre que:
 
-- **Atribución** la autoría a Víctor Mazón Gardoqui, enlazando a la licencia e indicando si se hicieron cambios.
+- **Atribución**: reconocer la autoría de Víctor Mazón Gardoqui, enlazar a la licencia e indicar si se hicieron cambios.
 - **Compartir igual**: cualquier obra derivada debe distribuirse bajo esta misma licencia.
 
 Consulta el texto completo en [LICENSE](/C:/Users/ubema/OneDrive/Documents/000000_PHD/CADENA-DE-TRANSDUCCION/LICENSE) o el resumen legible en https://creativecommons.org/licenses/by-sa/4.0/deed.es

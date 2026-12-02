@@ -125,7 +125,7 @@ Etapa que adapta una señal de bajo nivel antes de su procesamiento o conversió
 
 ### Ruido propio
 
-Fluctuación no deseada generada por el propio sistema de medida. La expresión «ultra bajo ruido» requiere una especificación cuantitativa con banda, condiciones y unidad de medida.
+Fluctuación no deseada generada por el propio sistema de medida. La expresión «ruido ultrabajo» requiere una especificación cuantitativa con banda, condiciones y unidad de medida.
 
 ### Sonificación
 
