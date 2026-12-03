@@ -1,4 +1,4 @@
-import { dirname, join, relative } from "stdlib/path";
+import { join } from "stdlib/path";
 
 const outputs = Deno.env.get("QUARTO_PROJECT_OUTPUT_FILES");
 if (outputs === undefined) {
@@ -30,15 +30,5 @@ if (htmlFiles.length > 0) {
   Deno.mkdirSync(destination, { recursive: true });
   const published = join(destination, "auditory-bodies.pdf");
   Deno.writeFileSync(published, bytes);
-  for (const file of htmlFiles) {
-    const text = Deno.readTextFileSync(file);
-    const placeholder = 'href="/downloads/auditory-bodies.pdf"';
-    if (!text.includes(placeholder)) {
-      throw new Error(`Falta el enlace de descarga esperado en ${file}.`);
-    }
-    // Quarto does not rebase custom other-links for nested pages or project Pages.
-    const href = relative(dirname(file), published).replaceAll("\\", "/");
-    Deno.writeTextFileSync(file, text.replaceAll(placeholder, `href="${href}"`));
-  }
   console.log("PDF de trabajo publicado en la salida web: downloads/auditory-bodies.pdf");
 }

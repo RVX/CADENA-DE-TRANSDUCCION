@@ -5,8 +5,6 @@ project:
     - scripts/publish-pdf.ts
 
 lang: es
-language:
-  other-links-title: "Otros formatos"
 
 website:
   title: "Auditory Bodies · Cuerpos Auditivos"
@@ -65,6 +63,8 @@ website:
       - href: /downloads/auditory-bodies.pdf
         text: "PDF"
         icon: file-pdf
+        target: _blank
+        rel: "noopener noreferrer"
 
 format:
   html:
@@ -75,10 +75,6 @@ format:
     toc-location: left
     toc-title: "Contenido"
     page-layout: article
-    other-links:
-      - text: "PDF · maqueta parcial"
-        href: /downloads/auditory-bodies.pdf
-        icon: file-pdf
     grid:
       body-width: 800px
       margin-width: 350px

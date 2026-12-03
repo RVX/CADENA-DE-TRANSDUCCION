@@ -116,22 +116,6 @@ a[href="#toggle-dark"] {
   white-space: nowrap;
 }
 
-.quarto-other-links {
-  color: var(--ink-muted);
-  font-family: var(--font-sans);
-  font-size: 0.82rem;
-}
-
-#TOC {
-  display: flex;
-  flex-direction: column;
-}
-
-#TOC .quarto-other-links {
-  order: -1;
-  margin-bottom: 1.5rem;
-}
-
 .navbar .btn-modo-visual:hover {
   background-color: var(--accent);
   border-color: var(--accent);

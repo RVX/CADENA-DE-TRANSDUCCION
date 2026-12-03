@@ -86,7 +86,7 @@ docs/                    # Sitio generado por Quarto
   sitemap.xml            # Mapa del sitio
   robots.txt             # Indicaciones para rastreadores
   downloads/             # PDF publicado junto al sitio
-scripts/publish-pdf.ts   # Copia el PDF y resuelve sus enlaces relativos
+scripts/publish-pdf.ts   # Copia el PDF a la web generada
 ```
 
 > `docs/` es un artefacto de compilación: cada vez que se vuelve a renderizar el sitio, su contenido se sobrescribe por completo.
@@ -175,9 +175,9 @@ quarto render --profile print --to pdf
 
 También puedo ejecutar la tarea **Generar PDF de tesis** desde el menú de tareas de VS Code.
 
-El libro se genera en `build/edicion-pdf/auditory-bodies.pdf`. Después, el renderizado HTML copia ese mismo archivo a `docs/downloads/auditory-bodies.pdf`, que sí se publica en GitHub Pages. El enlace **Otros formatos → PDF · maqueta parcial** abre este libro completo disponible, no una exportación aislada de la página consultada. El menú superior también incluye **PDF**, accesible en la navegación móvil.
+El libro se genera en `build/edicion-pdf/auditory-bodies.pdf`. Después, el renderizado HTML copia ese mismo archivo a `docs/downloads/auditory-bodies.pdf`, que sí se publica en GitHub Pages. El enlace **PDF** del menú superior, también accesible en la navegación móvil, abre el libro completo disponible en una nueva pestaña, no una exportación aislada de la página consultada.
 
-Se utilizan los enlaces nativos `other-links` de Quarto: el PDF procede de un perfil independiente y no de un segundo formato de cada página. El script de posrenderizado copia el archivo y convierte los enlaces en rutas relativas válidas tanto desde la portada como desde páginas anidadas y GitHub Pages. El proceso falla con un mensaje explícito si falta el PDF o su cabecera no es válida; no lo descarga ni genera un sustituto.
+Quarto genera la ruta del enlace del menú para cada página. El script de posrenderizado copia el PDF; el proceso falla con un mensaje explícito si falta el archivo o su cabecera no es válida, sin descargar ni generar un sustituto.
 
 La salida PDF requiere una distribución LaTeX y las fuentes Segoe UI, Segoe UI Semibold, Segoe UI Light y Georgia instaladas en el sistema (disponibles en esta máquina Windows 11). No se incluyen ni se redistribuyen esos archivos tipográficos. En otro sistema habrá que disponer de las fuentes con su licencia correspondiente o elegir sustitutas en el perfil y la cabecera, y volver a revisar la composición. Si falta LaTeX, Quarto permite instalar TinyTeX con `quarto install tinytex`; comprueba después el entorno con `quarto check`.
 
@@ -255,6 +255,14 @@ Flujo recomendado para cada actualización:
 - Antes de hacer `git push`, revisa que `docs/search.json` y `docs/sitemap.xml` (generados automáticamente) no expongan contenido que no deba ser público todavía.
 
 ---
+
+## Referencias de diseño
+
+[Tufte](https://quarto-dev.github.io/quarto-gallery/page-layout/tufte.html)
+
+
+---
+
 
 ## 📄 Licencia y uso
 
