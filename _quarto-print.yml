@@ -9,9 +9,12 @@ book:
     Estrategias de investigación artística basadas en la práctica para sentir
     el mundo vibracional.
   author: "Víctor Mazón Gardoqui"
+  date: "2026-12-01"
+  date-format: "MMMM [de] YYYY"
   output-file: "auditory-bodies"
   chapters:
     - index.qmd
+    - indice.qmd
     - introduccion.qmd
     - part: "Material disponible · C02 No coclear"
       chapters:
@@ -32,19 +35,26 @@ lang: es
 format:
   pdf:
     documentclass: scrbook
+    classoption:
+      - open=any
+      - oneside
     papersize: a4
     pdf-engine: lualatex
-    mainfont: "TeX Gyre Pagella"
-    sansfont: "TeX Gyre Heros"
+    mainfont: "Segoe UI"
+    sansfont: "Segoe UI"
     monofont: "TeX Gyre Cursor"
     fontsize: 11pt
+    linestretch: 1.2
+    include-in-header: assets/tex/tufte-header.tex
+    template-partials:
+      - assets/tex/before-body.tex
     geometry:
-      - inner=30mm
-      - outer=25mm
-      - top=25mm
-      - bottom=25mm
-      - marginparwidth=35mm
-      - marginparsep=5mm
+      - inner=22mm
+      - outer=76mm
+      - top=22mm
+      - bottom=24mm
+      - marginparwidth=49mm
+      - marginparsep=6.5mm
     toc: true
     toc-depth: 2
     number-sections: false
@@ -58,3 +68,6 @@ format:
 
 reference-location: margin
 citation-location: margin
+
+filters:
+  - assets/tex/print-layout.lua

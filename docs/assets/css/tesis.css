@@ -1,17 +1,17 @@
 :root {
   color-scheme: light;
-  --bg-page: #f5f5f5;
+  --bg-page: #ffffff;
   --bg-surface: #fcfcfc;
   --bg-card: #ededed;
   --bg-hover: #e6e6e6;
-  --ink-main: #242424;
+  --ink-main: #212529;
   --ink-soft: #525252;
-  --ink-muted: #6b6b6b;
+  --ink-muted: #5a6570;
   --border-subtle: #d9d9d9;
   --accent: #484848;
   --accent-strong: #292929;
-  --font-sans: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
-  --font-serif: "Newsreader", "Georgia", "Times New Roman", serif;
+  --font-sans: "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-serif: "Georgia", "Times New Roman", serif;
   --font-mono: "JetBrains Mono", Consolas, monospace;
 }
 
@@ -19,9 +19,9 @@ html,
 body {
   background-color: var(--bg-page);
   color: var(--ink-main);
-  font-family: var(--font-serif);
-  font-size: 1.05rem;
-  line-height: 1.78;
+  font-family: var(--font-sans);
+  font-size: 17px;
+  line-height: 1.5;
 }
 
 body {
@@ -108,6 +108,30 @@ a[href="#toggle-dark"] {
   white-space: nowrap;
 }
 
+#quarto-document-content .indice-tesis ul li code {
+  display: inline-block;
+  font-size: 0.74em;
+  line-height: 1.45;
+  padding: 0.1rem 0.4rem;
+  white-space: nowrap;
+}
+
+.quarto-other-links {
+  color: var(--ink-muted);
+  font-family: var(--font-sans);
+  font-size: 0.82rem;
+}
+
+#TOC {
+  display: flex;
+  flex-direction: column;
+}
+
+#TOC .quarto-other-links {
+  order: -1;
+  margin-bottom: 1.5rem;
+}
+
 .navbar .btn-modo-visual:hover {
   background-color: var(--accent);
   border-color: var(--accent);
@@ -115,9 +139,8 @@ a[href="#toggle-dark"] {
 }
 
 main.content {
-  max-width: 74ch;
-  margin: 0 auto;
-  padding-top: clamp(1.5rem, 4vw, 3rem);
+  min-width: 0;
+  padding-top: 1.5rem;
   padding-bottom: 4rem;
 }
 
@@ -128,10 +151,10 @@ main.content {
 #title-block-header .title {
   color: var(--ink-main);
   font-family: var(--font-sans);
-  font-size: clamp(1.35rem, 2.2vw, 1.8rem);
+  font-size: clamp(1.6rem, 2.5vw, 2rem);
   font-weight: 600;
   letter-spacing: -0.02em;
-  line-height: 1.35;
+  line-height: 1.2;
   overflow-wrap: anywhere;
   margin-bottom: 0.65rem;
 }
@@ -139,9 +162,9 @@ main.content {
 #title-block-header .subtitle {
   color: var(--ink-soft);
   font-family: var(--font-sans);
-  font-size: 1rem;
-  font-weight: 400;
-  line-height: 1.6;
+  font-size: 1.273rem;
+  font-weight: 300;
+  line-height: 1.45;
   margin-top: 0;
   max-width: 65ch;
 }
@@ -165,30 +188,45 @@ main.content {
 }
 
 h2 {
-  border-bottom: 1px solid var(--border-subtle);
+  border-bottom: 0;
   color: var(--ink-main);
   font-family: var(--font-sans);
-  font-size: 1.2rem;
-  font-weight: 620;
-  letter-spacing: -0.025em;
+  font-size: 1.5rem;
+  font-weight: 600;
+  letter-spacing: -0.015em;
   line-height: 1.35;
-  margin: 2.4rem 0 0.9rem;
-  padding-bottom: 0.55rem;
+  margin: 3rem 0 1rem;
+  padding-bottom: 0;
 }
 
 h3 {
   color: var(--accent);
   font-family: var(--font-sans);
-  font-size: 1.08rem;
-  font-weight: 620;
+  font-size: 1.182rem;
+  font-weight: 600;
   line-height: 1.4;
   margin: 1.8rem 0 0.6rem;
 }
 
 p,
 li {
-  max-width: 70ch;
   overflow-wrap: break-word;
+}
+
+.margin-caption,
+.column-margin,
+.margin-aside,
+.sidenote {
+  color: var(--ink-muted);
+  font-family: var(--font-sans);
+  font-size: 0.82rem;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.column-margin p,
+.column-margin li {
+  line-height: inherit;
 }
 
 ul,
@@ -326,6 +364,7 @@ pre {
 
 #quarto-document-content .indice-tesis li {
   border-bottom: 1px solid var(--border-subtle);
+  font-family: var(--font-serif);
   line-height: 1.65;
   margin: 0;
   max-width: none;
@@ -334,6 +373,10 @@ pre {
 
 #quarto-document-content .indice-tesis li:last-child {
   border-bottom: 0;
+}
+
+#quarto-document-content .indice-tesis li p {
+  font-family: inherit;
 }
 
 #quarto-document-content .indice-tesis h2 {
@@ -358,7 +401,7 @@ pre {
 #quarto-document-content .indice-tesis ul li a:focus-visible {
   background-color: var(--accent);
   border-color: var(--accent);
-  color: #fff;
+  color: var(--bg-page);
 }
 
 body.modo-oscuro {

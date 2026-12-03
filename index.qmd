@@ -1,12 +1,17 @@
 ---
-title: "Auditory Bodies"
-subtitle: "Practice-based strategies to sense the vibrational world"
-toc: false
+title: ""
+format:
+  html:
+    title: "Auditory Bodies"
+    subtitle: "Practice-based strategies to sense the vibrational world"
+    toc: false
 ---
+
+::: {.content-visible when-format="html"}
 
 ::: {.portada-tesis}
 
-## Cuerpos Auditivos
+<h2>Cuerpos Auditivos</h2>
 
 Estrategias de investigación artística basadas en la práctica para sentir el mundo vibracional
 
@@ -25,5 +30,7 @@ Estrategias de investigación artística basadas en la práctica para sentir el 
 :::
 
 [Índice de la tesis](indice.qmd)
+
+:::
 
 :::

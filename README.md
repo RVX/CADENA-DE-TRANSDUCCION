@@ -13,6 +13,18 @@ Construido con **[Quarto](https://quarto.org/)**.
 
 ---
 
+# GENERAR WEB DE TÉSIS
+
+Ejecutar «Generar web de tesis» -->  Abre el proyecto en VS Code --> Pulsa Ctrl + Shift + P
+
+Busca Tasks: Run Task o Tareas: Ejecutar tarea --> Selecciona Generar web de tesis
+
+Espera a que termine: primero genera el PDF y después la web.La dependencia ya está configurada en tasks.json.
+
+Después abre la portada local actualizada en tu navegador. Si ya estaba abierta, pulsa Ctrl + F5 para recargarla sin caché. Si ambas ventanas muestran exactamente la misma dirección, comprueba también que tengan el mismo zoom (Ctrl + 0), anchura y modo claro/oscuro: el diseño se adapta al espacio disponible.
+
+quarto render --clean ; git add . ; git commit -m "Nuevo indice y diseño unificado" ; git push 
+
 ## 📖 Sobre el proyecto
 
 Este repositorio contiene el código fuente (archivos `.qmd`) y la configuración de Quarto necesarios para generar un sitio web estático de tipo *website* con navegación por capítulos. Cada capítulo se organiza en "nodos" (Umbral, Prótesis, Deriva, Resonancia, Inducción) que corresponden a apartados de la tesis.
@@ -44,6 +56,7 @@ assets/
   css/tesis.css          # Estilos del sitio
   head-theme.html        # Cabecera para el tema
   js/theme-toggle.js     # Cambio de tema
+  tex/                   # Composición del PDF e índice con cajas
   img/c02/               # Imágenes del capítulo 2
   audio/c02/             # Audio del capítulo 2
 docs/                    # Sitio generado por Quarto
@@ -52,6 +65,8 @@ docs/                    # Sitio generado por Quarto
   search.json            # Índice de búsqueda
   sitemap.xml            # Mapa del sitio
   robots.txt             # Indicaciones para rastreadores
+  downloads/             # PDF publicado junto al sitio
+scripts/publish-pdf.ts   # Copia el PDF y resuelve sus enlaces relativos
 ```
 
 > `docs/` es un artefacto de compilación: cada vez que se vuelve a renderizar el sitio, su contenido se sobrescribe por completo.
@@ -103,10 +118,14 @@ where.exe quarto
 Desde la raíz del repositorio:
 
 ```powershell
+quarto render --profile print --to pdf
+if ($LASTEXITCODE -ne 0) { throw "No se pudo generar el PDF." }
 quarto preview
 ```
 
 Esto levanta un servidor local con recarga en vivo: cada cambio guardado en un `.qmd` se refleja automáticamente en el navegador. Ciérralo con `Ctrl+C`.
+
+El PDF debe existir antes de generar la web. La previsualización actualiza el HTML, no recompila el libro: vuelve a generar el PDF antes de publicar cambios de contenido.
 
 ---
 
@@ -118,7 +137,15 @@ La impresión del sitio dispone de estilos específicos de consulta en A4. No co
 
 ### Maqueta PDF de trabajo
 
-La web sigue siendo la edición de consulta y se configura en `_quarto.yml`. El perfil [_quarto-print.yml](/C:/Users/ubema/OneDrive/Documents/000000_PHD/CADENA-DE-TRANSDUCCION/_quarto-print.yml) configura por separado una maqueta de libro en PDF, inspirada en la composición Tufte: tipografía serif, márgenes amplios y notas, citas y pies de figuras en el margen.
+La web sigue siendo la edición de consulta y se configura en `_quarto.yml`. El perfil [_quarto-print.yml](./_quarto-print.yml) configura por separado una maqueta de libro en PDF. La referencia visual es el [ejemplo de composición Tufte de Quarto](https://quarto-dev.github.io/quarto-gallery/page-layout/tufte.html): texto sin remates alineado a la izquierda, subtítulos ligeros y notas marginales subordinadas al texto.
+
+La maqueta utiliza Segoe UI de Windows: cuerpo de 11 puntos, títulos en Semibold y subtítulos en Light. La columna principal mide 112 mm; la de notas, 49 mm, con una separación de 6,5 mm. Las notas son de 9 puntos (aproximadamente el 82 % del cuerpo), en gris `#5A6570`. Esta prueba se compone a una cara, con notas a la derecha y sin páginas en blanco forzadas al comenzar capítulos. La impresión definitiva a doble cara requerirá revisar de nuevo los márgenes de encuadernación.
+
+La introducción contiene dos notas explicativas de prueba, escritas con la sintaxis `[^id]`. No son referencias bibliográficas. En HTML también se presentan en el margen cuando hay anchura suficiente; la adaptación a pantallas estrechas depende de Quarto.
+
+Ambas ediciones comparten la identidad tipográfica y cromática: Segoe UI, títulos de peso intermedio, subtítulos ligeros y notas grises de aproximadamente el 82 % del cuerpo. El índice conserva sus cajas monoespaciadas, descripciones en Georgia y separadores finos. En el PDF, los códigos disponibles saltan a sus apartados; los apartados no incluidos en esta maqueta aparecen sin enlace. La web sigue adaptándose a cada pantalla, mientras que el libro utiliza páginas A4: los saltos y las longitudes de línea no serán idénticos. En equipos sin Segoe UI, la web utiliza la fuente de sistema de reserva.
+
+La tipografía y los preliminares del PDF se definen en [assets/tex](./assets/tex/). El filtro `print-layout.lua` compone los subtítulos de capítulo sin el espaciado adicional del bloque estándar de Quarto. Las tablas envueltas en `.column-page-right` aprovechan también la columna marginal, con cuerpo de 9,5 puntos; en PDF se mantienen en el flujo del texto para evitar una página flotante casi vacía. La portada web se excluye del libro: el PDF tiene su propia portada y una tabla de contenidos con páginas.
 
 Para generarla en Windows:
 
@@ -126,9 +153,15 @@ Para generarla en Windows:
 quarto render --profile print --to pdf
 ```
 
-El archivo de salida previsto es `build/edicion-pdf/auditory-bodies.pdf`; no se publica en GitHub Pages ni modifica `docs/`. La salida PDF requiere una distribución LaTeX. Si no está instalada, Quarto permite instalar TinyTeX con `quarto install tinytex`; comprueba después el entorno con `quarto check`.
+También puedo ejecutar la tarea **Generar PDF de tesis** desde el menú de tareas de VS Code.
 
-**Esta salida es solo una maqueta parcial, no una versión de tesis para entregar.** C01 tiene archivos fuente vacíos y todavía no existen fuentes para C03–C05, así que el perfil incluye únicamente la introducción, el material disponible de C02 y las secciones finales de trabajo. La tabla de contenido se genera desde los capítulos incluidos. Quarto genera una página de título con los metadatos del libro y el perfil incluye también la portada actual (`index.qmd`); el primer render debe comprobar si se duplica la portada y resolverlo antes de aprobar la edición. Las marcas `[cite: ...]` que quedan en C02 no son citas Quarto ni se convertirán en referencias APA: primero hay que recuperar y verificar las fuentes originales. La paginación, los márgenes de encuadernación, las notas y el cumplimiento de las normas de la universidad deben revisarse sobre un PDF renderizado antes de ampliar o aprobar esta edición.
+El libro se genera en `build/edicion-pdf/auditory-bodies.pdf`. Después, el renderizado HTML copia ese mismo archivo a `docs/downloads/auditory-bodies.pdf`, que sí se publica en GitHub Pages. El enlace **Otros formatos → PDF · maqueta parcial** abre este libro completo disponible, no una exportación aislada de la página consultada. El menú superior también incluye **PDF**, accesible en la navegación móvil.
+
+Se utilizan los enlaces nativos `other-links` de Quarto: el PDF procede de un perfil independiente y no de un segundo formato de cada página. El script de posrenderizado copia el archivo y convierte los enlaces en rutas relativas válidas tanto desde la portada como desde páginas anidadas y GitHub Pages. El proceso falla con un mensaje explícito si falta el PDF o su cabecera no es válida; no lo descarga ni genera un sustituto.
+
+La salida PDF requiere una distribución LaTeX y las fuentes Segoe UI, Segoe UI Semibold, Segoe UI Light y Georgia instaladas en el sistema (disponibles en esta máquina Windows 11). No se incluyen ni se redistribuyen esos archivos tipográficos. En otro sistema habrá que disponer de las fuentes con su licencia correspondiente o elegir sustitutas en el perfil y la cabecera, y volver a revisar la composición. Si falta LaTeX, Quarto permite instalar TinyTeX con `quarto install tinytex`; comprueba después el entorno con `quarto check`.
+
+**Esta salida es solo una maqueta parcial, no una versión de tesis para entregar.** El índice describe el recorrido previsto; el cuerpo del libro incluye la introducción, el material disponible de C02 y las secciones finales de trabajo. C01 tiene archivos fuente vacíos y todavía no existen fuentes para C03–C05. Las marcas `[cite: ...]` que quedan en C02 no son citas Quarto ni se convertirán en referencias APA: primero hay que recuperar y verificar las fuentes originales. La paginación, los márgenes de encuadernación, las notas y el cumplimiento de las normas de la universidad deben revisarse sobre un PDF renderizado antes de ampliar o aprobar esta edición.
 
 1. Abre el archivo `.qmd` del nodo que quieras modificar (por ejemplo, [c02/umb-01.qmd](/C:/Users/ubema/OneDrive/Documents/000000_PHD/CADENA-DE-TRANSDUCCION/c02/umb-01.qmd)).
 2. Edita el texto en Markdown respetando el encabezado YAML (`title`, `subtitle`) y el bloque `::: {.ficha-nodo}`.
@@ -150,9 +183,13 @@ Flujo recomendado para cada actualización:
    git pull
    ```
 2. **Edita** el o los archivos `.qmd` necesarios y revísalos con `quarto preview`.
-3. **Renderiza el sitio completo** para regenerar `docs/` a partir de los fuentes:
+3. **Genera primero el libro y después el sitio completo**, para que la descarga corresponda al contenido actualizado:
    ```powershell
-   quarto render
+   quarto render --profile print --to pdf
+   if ($LASTEXITCODE -ne 0) {
+       throw "El PDF falló; no se publicará la web."
+   }
+   quarto render --to html
    if ($LASTEXITCODE -ne 0) {
        throw "El renderizado falló; no se actualizó la fecha."
    }
@@ -166,7 +203,7 @@ Flujo recomendado para cada actualización:
    $contenido = [regex]::Replace($contenido, $patron, "Fecha de preparación: $fecha")
    [System.IO.File]::WriteAllText($readme, $contenido, [System.Text.UTF8Encoding]::new($false))
    ```
-   Esto actualiza todo el contenido de `docs/` según lo definido en `project: output-dir: docs` de [_quarto.yml](/C:/Users/ubema/OneDrive/Documents/000000_PHD/CADENA-DE-TRANSDUCCION/_quarto.yml).
+   Esto actualiza el HTML y la descarga de `docs/` según lo definido en `project: output-dir: docs` de [_quarto.yml](./_quarto.yml). La tarea **Generar web de tesis** de VS Code ejecuta ambos renderizados en ese orden.
    La fecha del README corresponde al día en que se prepara la publicación en este equipo; no se actualiza al consultar el documento ni confirma que el envío a GitHub haya terminado.
 4. **Revisa los cambios generados** antes de subirlos:
    ```powershell
@@ -185,7 +222,7 @@ Flujo recomendado para cada actualización:
 7. Espera uno o dos minutos y verifica el resultado en el sitio en vivo:
    https://rvx.github.io/CADENA-DE-TRANSDUCCION/
 
-> ⚠️ Si solo editas los `.qmd` y haces `git push` sin ejecutar antes `quarto render`, el sitio publicado **no cambiará**, porque GitHub Pages sirve el HTML ya compilado en `docs/`, no los fuentes `.qmd`.
+> ⚠️ GitHub Pages sirve los archivos ya generados de `docs/`, no los fuentes `.qmd`. Antes de subir cambios, regenera **PDF y HTML** y comprueba el enlace de descarga; generar solo el PDF no actualiza la copia publicada.
 
 ---
 

@@ -5,7 +5,13 @@ subtitle: "Auditory Bodies · Cuerpos Auditivos"
 
 [Portada](index.qmd)
 
-::: {.indice-tesis}
+::: {.content-visible when-format="pdf"}
+
+Este mapa recoge la estructura prevista de la investigación. En esta maqueta parcial, solo los códigos de los apartados incluidos en el libro tienen enlace; las demás cajas identifican material pendiente.
+
+:::
+
+::: {.indice-tesis .column-page-right}
 
 ## Introducción
 

@@ -13,6 +13,8 @@ subtitle: "I N F R A — Variaciones para Cuerpo, Espacio y Sistema de amplifica
 
 El capítulo 2 examina los regímenes de vibración mecánica, presión acústica y conducción ósea que operan más allá del umbral coclear convencional o en estrecha continuidad con él, tomando como eje el proyecto *I N F R A: Variaciones para Cuerpo, Espacio y Sistema de amplificación*. El dispositivo técnico, el cuerpo perceptivo y el entorno arquitectónico configuran un circuito en el que el instrumento opera como agente epistémico y la vibración se vuelve materia de escucha compartida.
 
+::: {.column-page-right}
+
 | Código | Apartado del capítulo | Eje principal | Ruta en el servidor |
 | :--- | :--- | :--- | :--- |
 | **C02-UMB-01** | 2.1 Umbral | Límites de la percepción coclear, conducción ósea y fisicalidad vibratoria | `/tesis/c02/umb-01` |
@@ -20,3 +22,5 @@ El capítulo 2 examina los regímenes de vibración mecánica, presión acústic
 | **C02-DER-01** | 2.3 Acoplamiento y deriva | Metodología recursiva, tarima resonante, Sonandes / A.S.O.R.C.O y El Alto | `/tesis/c02/der-01` |
 | **C02-RES-01** | 2.4 Resonancia | *I N F R A — Variaciones para Cuerpo, Espacio y Sistema de amplificación* | `/tesis/c02/res-01` |
 | **C02-IND-01** | 2.5 Inducción | Mediación con comunidades sordas, laboratorios abiertos y banco de herramientas | `/tesis/c02/ind-01` |
+
+:::

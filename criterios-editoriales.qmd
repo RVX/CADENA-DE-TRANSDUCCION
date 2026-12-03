@@ -170,7 +170,7 @@ El registro documenta una fase del proceso.[^condiciones-registro]
 [^condiciones-registro]: Aquí se precisan las condiciones y los límites del registro.
 ```
 
-En HTML, Quarto presenta las notas al final de la página web con enlaces de ida y vuelta; no son notas físicamente situadas al pie de cada hoja impresa. Una edición PDF podrá colocarlas al pie según su motor y configuración. Las notas no deben contener argumentos imprescindibles para comprender el cuerpo del texto ni ocultar limitaciones metodológicas.
+En HTML, el sitio configura las notas en el margen cuando hay anchura suficiente; no son notas físicamente situadas al pie de cada hoja impresa. Su adaptación a pantallas estrechas depende de Quarto. La maqueta PDF también utiliza notas marginales. Las notas no deben contener argumentos imprescindibles para comprender el cuerpo del texto ni ocultar limitaciones metodológicas.
 
 Para localizar una fuente utilizaré su propia paginación, no el número de página de mi tesis. Si carece de páginas, elegiré un localizador verificable. En la web enlazaré secciones o identificadores estables; evitaré escribir «véase la página 42» cuando esa página dependa de la maquetación.
 
@@ -178,9 +178,11 @@ Para localizar una fuente utilizaré su propia paginación, no el número de pá
 
 El sitio `website` sigue siendo la edición de consulta. El perfil independiente `_quarto-print.yml` configura una maqueta PDF de libro con márgenes amplios y opciones de composición inspiradas en Tufte. Se genera con `quarto render --profile print --to pdf` y escribe en `build/edicion-pdf/`, sin reutilizar `docs/`.
 
-La maqueta utiliza A4, tipografía TeX Gyre Pagella y un margen exterior ampliado. Son **decisiones provisionales de diseño**, no una declaración de cumplimiento de las normas del programa. La portada y la secuencia de preliminares también deben verificarse en el PDF renderizado.
+La maqueta utiliza A4 y Segoe UI: texto de 11 puntos alineado a la izquierda, títulos en Semibold y subtítulos en Light. La columna principal mide 112 mm y la de notas 49 mm, separadas por 6,5 mm. Las notas son de 9 puntos y color gris `#5A6570`. Esta prueba se compone a una cara, con notas a la derecha, una portada propia y tabla de contenidos; los capítulos no fuerzan hojas en blanco. Las tablas anchas pueden ocupar también la columna marginal mediante `.column-page-right`. Son **decisiones provisionales de diseño**, no una declaración de cumplimiento de las normas del programa. La encuadernación y una futura edición a doble cara exigirán revisar estos valores. Las fuentes Segoe UI deben estar instaladas; no se redistribuyen con el proyecto.
 
-El perfil incluye la introducción, el material actualmente disponible de C02 y las secciones finales de trabajo. No incluye C01, cuyos archivos fuente están vacíos, ni C03–C05, para los que todavía no hay fuentes. Las marcas `[cite: ...]` presentes en C02 tampoco son citas Quarto: no se formatean como APA ni se convierten en referencias por activar la salida PDF. No presentaré esta maqueta parcial como una tesis completa ni como una bibliografía validada.
+El perfil incluye un índice del recorrido previsto, la introducción, el material actualmente disponible de C02 y las secciones finales de trabajo. El índice conserva cajas para los códigos, descripciones en Georgia y separadores finos, como en la web. Solo tienen enlace interno los códigos con un apartado incluido en el PDF. No se incorpora el cuerpo de C01, cuyos archivos fuente están vacíos, ni C03–C05, para los que todavía no hay fuentes. Las marcas `[cite: ...]` presentes en C02 tampoco son citas Quarto: no se formatean como APA ni se convierten en referencias por activar la salida PDF. No presentaré esta maqueta parcial como una tesis completa ni como una bibliografía validada.
+
+La web comparte la identidad visual de la maqueta y ofrece el libro mediante «Otros formatos → PDF · maqueta parcial» y el menú superior. La descarga corresponde al conjunto de material disponible, no únicamente a la página web abierta. Antes de publicar, generaré primero el PDF y después el HTML, que copia el libro a su carpeta pública de descargas. La adaptación web y la paginación impresa impiden garantizar saltos de línea o de página idénticos.
 
 Para añadir una nota explicativa al margen en un pasaje concreto, Quarto admite esta sintaxis:
 
@@ -190,7 +192,7 @@ Nota lateral breve, vinculada al pasaje que la necesita.
 :::
 ```
 
-Las notas al pie ya escritas con la sintaxis `[^id]` y las citas Quarto verificadas pueden situarse en el margen mediante el perfil. Reservaré los márgenes para aclaraciones, referencias o figuras que ayuden a la lectura; si la nota es extensa o imprescindible para seguir el argumento, la integraré en el cuerpo. Comprobaré cada caso en PDF: no todos los elementos de maquetación se comportan igual en HTML y LaTeX.
+Las notas al pie escritas con la sintaxis `[^id]` y las citas Quarto verificadas pueden situarse en el margen mediante el perfil. La introducción incluye dos notas explicativas para probar la composición; no sustituyen fuentes bibliográficas. Reservaré los márgenes para aclaraciones, referencias o figuras que ayuden a la lectura; si la nota es extensa o imprescindible para seguir el argumento, la integraré en el cuerpo. Comprobaré cada caso en PDF: no todos los elementos de maquetación se comportan igual en HTML y LaTeX.
 
 La hoja de estilos web conserva una presentación de impresión por página, con papel A4, márgenes de 25 mm y cuerpo de 11 puntos como **valores provisionales de consulta**, no como una declaración de cumplimiento de las normas del programa.
 

@@ -1,0 +1,44 @@
+\usepackage{scrlayer-scrpage}
+\usepackage{tcolorbox}
+\definecolor{textoprincipal}{HTML}{212529}
+\definecolor{notamargen}{HTML}{5A6570}
+\newfontfamily\headingfont{Segoe UI Semibold}
+\newfontfamily\lightfont{Segoe UI Light}
+\newfontfamily\indexfont{Georgia}
+\definecolor{fondocodigo}{HTML}{EDEDED}
+\definecolor{bordeindice}{HTML}{D9D9D9}
+\newtcbox{\nodecode}{on line,arc=2pt,colback=fondocodigo,colframe=bordeindice,
+  boxrule=0.35pt,boxsep=0pt,left=4pt,right=4pt,top=2pt,bottom=2pt,
+  fontupper=\ttfamily\fontsize{8.5}{11}\selectfont}
+
+\setkomafont{disposition}{\normalfont\headingfont\color{textoprincipal}}
+\setkomafont{chapter}{\fontsize{22}{26.4}\selectfont}
+\setkomafont{section}{\fontsize{16.5}{21}\selectfont}
+\setkomafont{subsection}{\fontsize{13}{17}\selectfont}
+\setkomafont{subsubsection}{\fontsize{11}{15}\selectfont}
+\RedeclareSectionCommand[beforeskip=0pt,afterskip=12pt]{chapter}
+\RedeclareSectionCommand[beforeskip=22pt,afterskip=9pt]{section}
+\RedeclareSectionCommand[beforeskip=16pt,afterskip=6pt]{subsection}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{7pt plus 1pt minus 1pt}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+
+\clearpairofpagestyles
+\ofoot*{\pagemark}
+\setkomafont{pagefoot}{\normalfont\fontsize{8.5}{11}\selectfont\color{notamargen}}
+\setkomafont{pagenumber}{\normalfont}
+\pagestyle{scrheadings}
+
+\makeatletter
+\AtBeginDocument{%
+  \color{textoprincipal}%
+  \raggedright
+  \g@addto@macro\@marginparreset{%
+    \raggedright\setstretch{1}%
+    \fontsize{9}{13.5}\selectfont\color{notamargen}}%
+  \renewcommand*{\marginfont}{%
+    \raggedright\setstretch{1}%
+    \fontsize{9}{13.5}\selectfont\color{notamargen}}%
+}
+\makeatother

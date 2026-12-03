@@ -5,7 +5,9 @@ subtitle: "Una organología crítica de la transducción en la investigación ar
 
 ## Escucha expandida y percepción más allá de los umbrales auditivos
 
-En *Auditory Bodies / Cuerpos Auditivos* investigo cómo la práctica artística puede contribuir a sentir e interrogar el mundo vibracional. La escucha se plantea como una relación entre cuerpos, instrumentos y entornos, no exclusivamente como recepción de sonidos reconocibles. La construcción de dispositivos, el trabajo de campo, la creación de obras y la mediación constituyen vías para formular preguntas y contrastar decisiones.
+En *Auditory Bodies / Cuerpos Auditivos* investigo cómo la práctica artística puede contribuir a sentir e interrogar el mundo vibracional. La escucha se plantea como una relación entre cuerpos, instrumentos y entornos, no exclusivamente como recepción de sonidos reconocibles. La construcción de dispositivos, el trabajo de campo, la creación de obras y la mediación constituyen vías para formular preguntas y contrastar decisiones.[^mediacion]
+
+[^mediacion]: Aquí, la mediación comprende las situaciones de encuentro y trabajo compartido en torno a los dispositivos y las obras.
 
 La pregunta que articula el trabajo es cómo las estrategias artísticas basadas en la práctica permiten hacer perceptibles fenómenos que exceden, o cuestionan, las condiciones habituales de la escucha. Me interesa examinar tanto lo que un dispositivo permite conocer como las transformaciones y pérdidas que introduce.
 
@@ -15,11 +17,15 @@ El objetivo general es desarrollar y analizar esas estrategias a través de proc
 
 La práctica no se presenta únicamente como ilustración de una teoría previa: interviene en la formulación de los problemas y en la producción de materiales para su análisis. Para sostener ese recorrido distinguiré entre mediciones instrumentales, observaciones de proceso, experiencias relatadas e interpretaciones críticas. Una experiencia perceptiva no demuestra por sí sola un mecanismo fisiológico, del mismo modo que una medida no agota el sentido de una obra.
 
-La comparación entre versiones de dispositivos, bitácoras, registros y decisiones permitirá explicar cómo evoluciona la investigación. Las afirmaciones históricas, científicas y conceptuales deberán contrastarse con fuentes identificables conforme a los [criterios de documentación](criterios-editoriales.qmd).
+La comparación entre versiones de dispositivos, bitácoras, registros y decisiones permitirá explicar cómo evoluciona la investigación.[^registro-proceso] Las afirmaciones históricas, científicas y conceptuales deberán contrastarse con fuentes identificables conforme a los [criterios de documentación](criterios-editoriales.qmd).
+
+[^registro-proceso]: Una bitácora puede recoger cambios de montaje, observaciones y decisiones, junto con su fecha y contexto.
 
 ## La cadena de transducción: enfoque ontológico-material
 
 Esta investigación artística *practice-led* se articula a través del principio físico, electrónico y perceptual de la transducción: la transformación continua de la energía entre diferentes dominios materiales y perceptivos. El proceso opera como marco epistemológico que cuestiona la opacidad de las cajas negras técnicas e indaga en las fronteras de la sensibilidad corporal.
+
+::: {.column-page-right}
 
 | Fase | Dominio | Función en la cadena |
 | :--- | :--- | :--- |
@@ -28,6 +34,8 @@ Esta investigación artística *practice-led* se articula a través del principi
 | **3. Flujo de datos** | Procesamiento / algoritmo | Escalado, filtrado, análisis o mapeo en software |
 | **4. Vibración somática** | Reemisión material | Traducción a sonido, subgraves, luz o vibración física |
 | **5. Cognición** | Experiencia *embodied* | Percepción somática, arquitectónica y conceptual |
+
+:::
 
 Esta tabla es un esquema de trabajo, no una secuencia física universal. La captación de campos electromagnéticos, por ejemplo, no parte necesariamente de presión mecánica; tampoco toda cadena necesita procesamiento digital. En cada caso especificaré las conversiones que realmente intervienen.
 

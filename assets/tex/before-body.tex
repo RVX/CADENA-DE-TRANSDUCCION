@@ -1,0 +1,30 @@
+$if(has-frontmatter)$
+\frontmatter
+$endif$
+$if(title)$
+\begin{titlepage}
+\hypertarget{portada-pdf}{}
+\raggedright
+\vspace*{12mm}
+{\headingfont\fontsize{28}{34}\selectfont $title$\par}
+$if(subtitle)$
+\vspace{8mm}
+{\lightfont\fontsize{14}{20}\selectfont $subtitle$\par}
+$endif$
+\vspace{12mm}
+{\fontsize{12}{17}\selectfont $for(authors)$$it.name.literal$$sep$\par$endfor$\par}
+\vfill
+{\color{notamargen}\fontsize{9}{13.5}\selectfont
+Programa de Doctorado en Investigación en Arte Contemporáneo\par
+\vspace{4mm}
+Director: Natxo Rodríguez Arkaute\par
+Tutor: Natxo Rodríguez Arkaute\par
+\vspace{6mm}
+$date$\par}
+\end{titlepage}
+$if(abstract)$
+\begin{abstract}
+$abstract$
+\end{abstract}
+$endif$
+$endif$
