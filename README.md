@@ -19,11 +19,31 @@ Ejecutar «Generar web de tesis» -->  Abre el proyecto en VS Code --> Pulsa Ctr
 
 Busca Tasks: Run Task o Tareas: Ejecutar tarea --> Selecciona Generar web de tesis
 
+1. Genera el PDF desde la carpeta con powersell: 
+
+quarto render --profile print --to pdf
+
+2. Solo si termina sin errores, genera la web:
+
+quarto render --to html
+
 Espera a que termine: primero genera el PDF y después la web.La dependencia ya está configurada en tasks.json.
 
 Después abre la portada local actualizada en tu navegador. Si ya estaba abierta, pulsa Ctrl + F5 para recargarla sin caché. Si ambas ventanas muestran exactamente la misma dirección, comprueba también que tengan el mismo zoom (Ctrl + 0), anchura y modo claro/oscuro: el diseño se adapta al espacio disponible.
 
-quarto render --clean ; git add . ; git commit -m "Nuevo indice y diseño unificado" ; git push 
+## 📖 Subir y publicar online
+Primero ejecuta Generar web de tesis y comprueba el resultado. Después, en la terminal:
+git status
+
+git diff --stat
+
+Revisa que solo aparezcan cambios que quieras publicar. Entonces ejecuta cada comando por separado, continuando únicamente si el anterior termina correctamente:
+
+git add .
+
+git commit -m "Nuevo índice y diseño unificado"
+
+git push
 
 ## 📖 Sobre el proyecto
 
