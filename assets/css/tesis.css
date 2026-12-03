@@ -409,6 +409,10 @@ body.modo-oscuro .navbar {
   border-bottom-color: var(--border-subtle);
 }
 
+body.modo-oscuro #quarto-sidebar {
+  background-color: var(--bg-page);
+}
+
 body.modo-oscuro .navbar .navbar-brand,
 body.modo-oscuro .navbar .nav-link,
 body.modo-oscuro .navbar .dropdown-toggle,
@@ -498,6 +502,12 @@ body.modo-oscuro #TOC .toc-title {
   color: var(--ink-soft);
 }
 
+body.modo-oscuro #TOC a.active,
+body.modo-oscuro #TOC a:hover,
+body.modo-oscuro #TOC a:focus-visible {
+  color: var(--ink-main) !important;
+}
+
 body.modo-oscuro .ficha-nodo,
 body.modo-oscuro table,
 body.modo-oscuro thead th,
@@ -543,6 +553,27 @@ body.modo-oscuro #quarto-document-content .indice-tesis ul li a:focus-visible {
   background-color: var(--accent);
   border-color: var(--accent);
   color: var(--bg-page);
+}
+
+@media screen {
+  body a[href],
+  body #TOC a[href],
+  body.modo-oscuro #TOC a[href] {
+    color: #b44d31 !important;
+    text-decoration-color: currentColor;
+  }
+
+  body a[href] code {
+    color: inherit !important;
+  }
+
+  body #quarto-document-content .indice-tesis ul li a:hover,
+  body #quarto-document-content .indice-tesis ul li a:focus-visible,
+  body.modo-oscuro #quarto-document-content .indice-tesis ul li a:hover,
+  body.modo-oscuro #quarto-document-content .indice-tesis ul li a:focus-visible {
+    background-color: var(--bg-card);
+    border-color: #b44d31;
+  }
 }
 
 @media (max-width: 767.98px) {

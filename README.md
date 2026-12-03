@@ -45,6 +45,17 @@ git commit -m "Nuevo índice y diseño unificado"
 
 git push
 
+---
+
+## WEB PREVIEW
+En la terminal de VS Code, dentro del proyecto, ejecuta:
+
+quarto preview
+
+Cuando aparezca una dirección como http://localhost:XXXX/: http://localhost:5500/docs/
+
+Pulsa Ctrl + Shift + P --> Busca Simple Browser: Show. -->  Pega la dirección que aparece en la terminal y pulsa Enter --> Para detener la previsualización, pulsa Ctrl + C en la terminal.
+
 ## 📖 Sobre el proyecto
 
 Este repositorio contiene el código fuente (archivos `.qmd`) y la configuración de Quarto necesarios para generar un sitio web estático de tipo *website* con navegación por capítulos. Cada capítulo se organiza en "nodos" (Umbral, Prótesis, Deriva, Resonancia, Inducción) que corresponden a apartados de la tesis.
