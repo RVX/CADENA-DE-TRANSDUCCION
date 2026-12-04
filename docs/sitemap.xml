@@ -2,79 +2,83 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://rvx.github.io/CADENA-DE-TRANSDUCCION/registro-materiales.html</loc>
-    <lastmod>2026-12-02T06:13:22.544Z</lastmod>
+    <lastmod>2026-12-04T14:40:55.503Z</lastmod>
   </url>
   <url>
-    <loc>https://rvx.github.io/CADENA-DE-TRANSDUCCION/introduccion.html</loc>
-    <lastmod>2026-12-03T01:42:26.578Z</lastmod>
+    <loc>https://rvx.github.io/CADENA-DE-TRANSDUCCION/laboratorio-plataforma.html</loc>
+    <lastmod>2026-12-04T04:34:29.681Z</lastmod>
   </url>
   <url>
-    <loc>https://rvx.github.io/CADENA-DE-TRANSDUCCION/index.html</loc>
-    <lastmod>2026-12-03T01:38:26.647Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rvx.github.io/CADENA-DE-TRANSDUCCION/criterios-editoriales.html</loc>
-    <lastmod>2026-12-03T13:34:07.292Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rvx.github.io/CADENA-DE-TRANSDUCCION/c02/umb-01.html</loc>
-    <lastmod>2026-12-02T06:28:48.053Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rvx.github.io/CADENA-DE-TRANSDUCCION/c02/pro-01.html</loc>
-    <lastmod>2026-12-02T06:28:48.101Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rvx.github.io/CADENA-DE-TRANSDUCCION/c02/ind-01.html</loc>
-    <lastmod>2026-12-02T06:29:30.338Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rvx.github.io/CADENA-DE-TRANSDUCCION/c01/umb-01.html</loc>
-    <lastmod>2026-12-01T05:26:07.726Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rvx.github.io/CADENA-DE-TRANSDUCCION/c01/pro-01.html</loc>
-    <lastmod>2026-12-01T05:26:07.727Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rvx.github.io/CADENA-DE-TRANSDUCCION/c01/der-01.html</loc>
-    <lastmod>2026-12-01T05:26:07.728Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rvx.github.io/CADENA-DE-TRANSDUCCION/bibliografia.html</loc>
-    <lastmod>2026-12-02T06:13:22.353Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rvx.github.io/CADENA-DE-TRANSDUCCION/c01/ind-01.html</loc>
-    <lastmod>2026-12-01T05:26:07.730Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rvx.github.io/CADENA-DE-TRANSDUCCION/c01/res-01.html</loc>
-    <lastmod>2026-12-01T05:26:07.729Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rvx.github.io/CADENA-DE-TRANSDUCCION/c02/der-01.html</loc>
-    <lastmod>2026-12-02T06:28:48.147Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rvx.github.io/CADENA-DE-TRANSDUCCION/c02/index.html</loc>
-    <lastmod>2026-12-03T01:42:26.821Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rvx.github.io/CADENA-DE-TRANSDUCCION/c02/res-01.html</loc>
-    <lastmod>2026-12-02T06:29:30.412Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rvx.github.io/CADENA-DE-TRANSDUCCION/conclusiones.html</loc>
-    <lastmod>2026-12-02T06:13:21.943Z</lastmod>
+    <loc>https://rvx.github.io/CADENA-DE-TRANSDUCCION/indice.html</loc>
+    <lastmod>2026-12-03T14:36:04.114Z</lastmod>
   </url>
   <url>
     <loc>https://rvx.github.io/CADENA-DE-TRANSDUCCION/glosario.html</loc>
     <lastmod>2026-12-02T06:28:48.226Z</lastmod>
   </url>
   <url>
-    <loc>https://rvx.github.io/CADENA-DE-TRANSDUCCION/indice.html</loc>
-    <lastmod>2026-12-03T02:06:18.116Z</lastmod>
+    <loc>https://rvx.github.io/CADENA-DE-TRANSDUCCION/conclusiones.html</loc>
+    <lastmod>2026-12-02T06:13:21.943Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rvx.github.io/CADENA-DE-TRANSDUCCION/c02/res-01.html</loc>
+    <lastmod>2026-12-03T14:38:50.464Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rvx.github.io/CADENA-DE-TRANSDUCCION/c02/index.html</loc>
+    <lastmod>2026-12-03T01:42:26.821Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rvx.github.io/CADENA-DE-TRANSDUCCION/c02/der-01.html</loc>
+    <lastmod>2026-12-03T14:38:50.376Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rvx.github.io/CADENA-DE-TRANSDUCCION/c01/res-01.html</loc>
+    <lastmod>2026-12-01T05:26:07.729Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rvx.github.io/CADENA-DE-TRANSDUCCION/c01/ind-01.html</loc>
+    <lastmod>2026-12-01T05:26:07.730Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rvx.github.io/CADENA-DE-TRANSDUCCION/bibliografia.html</loc>
+    <lastmod>2026-12-02T06:13:22.353Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rvx.github.io/CADENA-DE-TRANSDUCCION/c01/der-01.html</loc>
+    <lastmod>2026-12-01T05:26:07.728Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rvx.github.io/CADENA-DE-TRANSDUCCION/c01/pro-01.html</loc>
+    <lastmod>2026-12-01T05:26:07.727Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rvx.github.io/CADENA-DE-TRANSDUCCION/c01/umb-01.html</loc>
+    <lastmod>2026-12-01T05:26:07.726Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rvx.github.io/CADENA-DE-TRANSDUCCION/c02/ind-01.html</loc>
+    <lastmod>2026-12-03T14:38:50.544Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rvx.github.io/CADENA-DE-TRANSDUCCION/c02/pro-01.html</loc>
+    <lastmod>2026-12-03T14:38:50.288Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rvx.github.io/CADENA-DE-TRANSDUCCION/c02/umb-01.html</loc>
+    <lastmod>2026-12-03T14:38:50.188Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rvx.github.io/CADENA-DE-TRANSDUCCION/criterios-editoriales.html</loc>
+    <lastmod>2026-12-04T04:22:08.727Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rvx.github.io/CADENA-DE-TRANSDUCCION/index.html</loc>
+    <lastmod>2026-12-04T03:09:15.229Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rvx.github.io/CADENA-DE-TRANSDUCCION/introduccion.html</loc>
+    <lastmod>2026-12-03T01:42:26.578Z</lastmod>
   </url>
   <url>
     <loc>https://rvx.github.io/CADENA-DE-TRANSDUCCION/referencias.html</loc>

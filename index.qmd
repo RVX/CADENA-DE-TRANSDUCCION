@@ -31,6 +31,28 @@ Estrategias de investigación artística basadas en la práctica para sentir el 
 
 [Índice de la tesis](indice.qmd)
 
+::: {.recorridos-lectura}
+
+::: {.recorrido-lectura}
+<h3>Leer</h3>
+
+Un recorrido por el texto, sus preguntas y sus nodos.
+
+[Comenzar por la introducción](introduccion.qmd)
+:::
+
+::: {.recorrido-lectura}
+<h3>Explorar</h3>
+
+Figuras, registros y documentación vinculada al argumento.
+
+[Registro de materiales](registro-materiales.qmd)
+:::
+
+:::
+
+[Laboratorio de la plataforma · muestras de diseño](laboratorio-plataforma.qmd)
+
 :::
 
 :::

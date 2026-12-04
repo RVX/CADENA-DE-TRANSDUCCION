@@ -2,6 +2,20 @@
 	"version": "2.0.0",
 	"tasks": [
 		{
+			"label": "Instalar dependencias Python",
+			"type": "shell",
+			"command": "${workspaceFolder}\\.venv\\Scripts\\python.exe",
+			"args": [
+				"-m",
+				"pip",
+				"install",
+				"-r",
+				"requirements.txt"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
 			"label": "Generar PDF de tesis",
 			"type": "shell",
 			"command": "quarto",
@@ -17,8 +31,53 @@
 			"group": "build"
 		},
 		{
+			"label": "Generar PDF del laboratorio",
+			"type": "shell",
+			"command": "quarto",
+			"args": [
+				"render",
+				"laboratorio-plataforma.qmd",
+				"--profile",
+				"laboratorio",
+				"--to",
+				"pdf"
+			],
+			"options": {
+				"env": {
+					"QUARTO_PYTHON": "${workspaceFolder}\\.venv\\Scripts\\python.exe"
+				}
+			},
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Generar laboratorio",
+			"dependsOn": "Generar PDF del laboratorio",
+			"type": "shell",
+			"command": "quarto",
+			"args": [
+				"render",
+				"laboratorio-plataforma.qmd",
+				"--to",
+				"html"
+			],
+			"options": {
+				"env": {
+					"QUARTO_PYTHON": "${workspaceFolder}\\.venv\\Scripts\\python.exe"
+				}
+			},
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
 			"label": "Generar web de tesis",
-			"dependsOn": "Generar PDF de tesis",
+			"dependsOn": [
+				"Generar PDF de tesis",
+				"Generar PDF del laboratorio"
+			],
+			"dependsOrder": "sequence",
 			"type": "shell",
 			"command": "quarto",
 			"args": [
@@ -26,6 +85,11 @@
 				"--to",
 				"html"
 			],
+			"options": {
+				"env": {
+					"QUARTO_PYTHON": "${workspaceFolder}\\.venv\\Scripts\\python.exe"
+				}
+			},
 			"isBackground": false,
 			"problemMatcher": [],
 			"group": "build"

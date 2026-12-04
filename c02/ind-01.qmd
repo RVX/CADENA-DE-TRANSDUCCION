@@ -19,3 +19,13 @@ El trabajo conjunto con A.S.O.R.C.O, creadores escénicos, desarrolladores y med
 * **Conclusiones conceptuales:** El capítulo formula una escucha expandida y no coclear en la que el cuerpo humano, la arquitectura y los dispositivos técnicos actúan como cuerpos acoplados dentro de un mismo campo vibratorio [cite: 11]. El diseño de hardware y software propio sitúa al instrumento como mediador crítico —opuesto a la caja negra opaca— y concibe la transducción como un proceso situado de traducción energética sujeto a umbrales, pérdidas y acoplamientos físicos [cite: 9, 11].
 * **Conclusiones estéticas:** La práctica desplaza el eje desde una recepción exclusivamente visual o coclear hacia una estética háptico-arquitectónica basada en la presión acústica, la vibración somática y la resonancia de los materiales [cite: 11]. Al movilizar el sistema de amplificación sobre superficies resonantes y vincular microescalas táctiles o de señal con entornos de alta densidad acústica o electromagnética, la infraestructura sonora pasa de ser un medio neutro a convertirse en materia expresiva activa [cite: 9, 11].
 * **Conclusiones sociales:** Al situar la vibración y la fisicalidad acústica como eje común, el proyecto diluye la separación rígida entre oyentes y no oyentes y promueve procesos de cocreación desde, para y por la comunidad sorda en diálogo con otras disciplinas [cite: 10, 11]. Asimismo, la apertura de dispositivos, metodologías y bancos de herramientas impulsa una cultura de laboratorio compartida y una apropiación crítica de la tecnología en espacios diversos [cite: 11].
+
+:::: {.content-visible when-format="html"}
+::: {.navegacion-nodos role="navigation" aria-label="Navegación entre nodos"}
+
+[← Anterior: Resonancia](res-01.qmd)
+
+[Índice general →](../indice.qmd)
+
+:::
+::::

@@ -10,6 +10,8 @@
   --border-subtle: #d9d9d9;
   --accent: #484848;
   --accent-strong: #292929;
+  --link-color: #b44d31;
+  --index-link-bg: #f6f6f6;
   --font-sans: "Segoe UI", system-ui, -apple-system, sans-serif;
   --font-serif: "Georgia", "Times New Roman", serif;
   --font-mono: "JetBrains Mono", Consolas, monospace;
@@ -126,6 +128,10 @@ main.content {
   min-width: 0;
   padding-top: 1.5rem;
   padding-bottom: 4rem;
+}
+
+main.content section > p {
+  line-height: 1.6;
 }
 
 #title-block-header {
@@ -368,7 +374,7 @@ pre {
 }
 
 #quarto-document-content .indice-tesis ul li a {
-  background-color: var(--bg-card);
+  background-color: var(--index-link-bg);
   border: 1px solid var(--border-subtle);
   border-radius: 0.3rem;
   color: var(--accent-strong);
@@ -400,6 +406,8 @@ body.modo-oscuro {
   --border-subtle: #404040;
   --accent: #c4c4c4;
   --accent-strong: #e0e0e0;
+  --link-color: #e8a590;
+  --index-link-bg: #272727;
   background-color: var(--bg-page);
   color: var(--ink-main);
 }
@@ -533,6 +541,28 @@ body.modo-oscuro :not(pre) > code {
   color: var(--accent-strong);
 }
 
+body.modo-oscuro pre.sourceCode code span,
+body.modo-oscuro .cell-output-stdout pre,
+body.modo-oscuro .cell-output-stdout pre code {
+  color: var(--ink-main);
+}
+
+body.modo-oscuro pre.sourceCode code span.im,
+body.modo-oscuro pre.sourceCode code span.kw,
+body.modo-oscuro pre.sourceCode code span.cf,
+body.modo-oscuro pre.sourceCode code span.bu {
+  color: #8fc9e8;
+}
+
+body.modo-oscuro pre.sourceCode code span.st {
+  color: #a7d6b5;
+}
+
+body.modo-oscuro pre.sourceCode code span.dv,
+body.modo-oscuro pre.sourceCode code span.fl {
+  color: var(--link-color);
+}
+
 body.modo-oscuro a {
   color: var(--accent);
   text-decoration-color: rgb(196 196 196 / 45%);
@@ -559,7 +589,7 @@ body.modo-oscuro #quarto-document-content .indice-tesis ul li a:focus-visible {
   body a[href],
   body #TOC a[href],
   body.modo-oscuro #TOC a[href] {
-    color: #b44d31 !important;
+    color: var(--link-color) !important;
     text-decoration-color: currentColor;
   }
 
@@ -571,12 +601,88 @@ body.modo-oscuro #quarto-document-content .indice-tesis ul li a:focus-visible {
   body #quarto-document-content .indice-tesis ul li a:focus-visible,
   body.modo-oscuro #quarto-document-content .indice-tesis ul li a:hover,
   body.modo-oscuro #quarto-document-content .indice-tesis ul li a:focus-visible {
-    background-color: var(--bg-card);
-    border-color: #b44d31;
+    background-color: var(--index-link-bg);
+    border-color: var(--link-color);
   }
 }
 
+.navegacion-nodos {
+  border-top: 1px solid var(--border-subtle);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem 2rem;
+  justify-content: space-between;
+  margin-top: 3rem;
+  padding-top: 1rem;
+}
+
+.navegacion-nodos p {
+  font-size: 0.88rem;
+  margin: 0;
+}
+
+.recorridos-lectura {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin: 2rem 0;
+}
+
+.recorrido-lectura {
+  border-top: 1px solid var(--border-subtle);
+  padding-top: 1rem;
+}
+
+.recorrido-lectura h3 {
+  color: var(--ink-main);
+  margin-top: 0;
+}
+
+.aviso-muestra {
+  border-left: 2px solid var(--link-color);
+  color: var(--ink-soft);
+  font-size: 0.9rem;
+  padding-left: 1rem;
+  margin-bottom: 2rem;
+}
+
+.material-tesis {
+  border: 1px solid var(--border-subtle);
+  border-radius: 0.3rem;
+  background-color: var(--bg-surface);
+  padding: 1.25rem;
+  margin: 1.5rem 0;
+}
+
+.material-tesis audio,
+.material-tesis video {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  margin: 1rem 0;
+}
+
+.material-tesis details {
+  border-top: 1px solid var(--border-subtle);
+  padding-top: 0.8rem;
+  color: var(--ink-soft);
+  font-size: 0.9rem;
+}
+
+.material-tesis summary {
+  cursor: pointer;
+  color: var(--ink-main);
+}
+
+.material-tesis summary:focus-visible {
+  outline: 2px solid var(--link-color);
+  outline-offset: 3px;
+}
+
 @media (max-width: 767.98px) {
+  .recorridos-lectura {
+    grid-template-columns: 1fr;
+  }
   main.content {
     padding-left: 1.1rem;
     padding-right: 1.1rem;
@@ -589,6 +695,10 @@ body.modo-oscuro #quarto-document-content .indice-tesis ul li a:focus-visible {
   table {
     display: block;
     overflow-x: auto;
+  }
+
+  .column-margin {
+    font-size: 0.9rem;
   }
 }
 

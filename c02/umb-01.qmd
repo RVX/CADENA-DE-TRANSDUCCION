@@ -21,3 +21,13 @@ De modo análogo, el análisis microscópico mediante *focus stacking* (a 400 au
 La pregunta perceptual que articula este capítulo interroga cómo se reconfigura la escucha cuando el sonido se aborda como presión acústica, vibración somática y transducción de señales no audibles directamente por el oído, y cómo la evolución tecnológica —desde los ordenadores de navegación con núcleos de ferrita y 4 KB de memoria RAM hasta los dispositivos móviles actuales y las comunidades de hardware y software libre— habilita hoy una construcción autónoma de instrumentos frente a la opacidad de las cajas negras comerciales. En un registro de escucha situada, el instante en que cesa una vibración de fondo o en que la yema recorre el relieve del tóner hace visible aquello que el cuerpo ya estaba registrando de forma latente.
 
 En el repositorio vinculado a `http://infra.soy` y `/tesis/c02/umb-01` se reúne la documentación visual del análisis de *focus stacking* y espectrograma FFT junto con el mapa comparativo de umbrales perceptuales.
+
+:::: {.content-visible when-format="html"}
+::: {.navegacion-nodos role="navigation" aria-label="Navegación entre nodos"}
+
+[← Capítulo C02](index.qmd)
+
+[Siguiente: Prótesis →](pro-01.qmd)
+
+:::
+::::

@@ -11,3 +11,13 @@ subtitle: "Módulos generadores de onda/ruido, amplificación de bajas frecuenci
 :::
 
 Desde una perspectiva de organología crítica en la investigación artística, diseñar y ensamblar dispositivos propios —apoyándose en prototipado rápido y recursos abiertos— evita depender de soluciones cerradas que ocultan sus criterios de filtrado, escalado y ganancia. En *I N F R A*, el dispositivo funciona como **instrumento epistémico**: cada etapa de la cadena de señal condiciona qué oscilaciones o intensidades se vuelven accesibles y qué transformaciones sufren al pasar de un dominio físico a otro.
+
+:::: {.content-visible when-format="html"}
+::: {.navegacion-nodos role="navigation" aria-label="Navegación entre nodos"}
+
+[← Anterior: Umbral](umb-01.qmd)
+
+[Siguiente: Acoplamiento y deriva →](der-01.qmd)
+
+:::
+::::

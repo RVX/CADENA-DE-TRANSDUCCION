@@ -92,6 +92,10 @@ La versión final unificada de la tesis necesitará una revisión propia de refe
 
 Cada figura debe aportar evidencia o cumplir una función analítica, estar mencionada en el texto y contar con un identificador estable. Reservo el prefijo `fig-` y añado el nodo para evitar duplicados, por ejemplo `fig-c02-res-tarima`.
 
+En esta tesis se emplearán dos series editoriales independientes: **figuras** para gráficos y esquemas analíticos; **imágenes** para fotografías, dibujos y otros registros visuales. Ambas llevan número, pie, identificador estable, referencia en el texto y datos de autoría y procedencia. Una misma pieza se incluirá en una sola serie según su función; esta decisión es propia del proyecto y queda sujeta a las normas institucionales que se confirmen. El [laboratorio de la plataforma](laboratorio-plataforma.qmd#imagen-y-comentario) muestra las dos series con materiales de prueba.
+
+Reservo `img-` para las imágenes y `fig-` para las figuras. El índice de imágenes reúne también fotografías y dibujos, sin crear series adicionales. La referencia cruzada es un identificador de localización, no sustituye la cita bibliográfica o la nota de derechos que corresponda.
+
 En APA 7, el número va en negrita y el título en cursiva sobre la figura; las notas se sitúan debajo. La salida habitual de Quarto puede necesitar ajustes para reproducir esa presentación. No consideraré que activar referencias cruzadas equivale a cumplir toda la maquetación APA.
 
 Plantilla orientativa desde un nodo de C02; la imagen y la clave deben existir antes de copiarla al contenido:
@@ -147,6 +151,10 @@ En este `website`, las referencias cruzadas automáticas se planifican dentro de
 Seleccionaré el tipo de referencia APA adecuado a cada objeto concreto y a su recuperabilidad; no reduciré todos estos materiales al formato de «página web». Evitaré duplicar DOI y URL cuando el DOI identifique suficientemente la publicación.
 
 Los materiales propios también necesitan trazabilidad: «elaboración propia» no sustituye fecha, versión, método y ubicación del registro. Un documento público de mi autoría puede requerir una autocita; una observación inédita se identifica como material de la investigación, sin inventarle una publicación.
+
+Los materiales audiovisuales citados dentro del ensayo tendrán identificadores estables y fichas recuperables en el laboratorio. En el PDF, el enlace a la ficha se acompañará de un QR con el mismo destino público, descripción e identificador; el QR facilita el acceso, pero no sustituye la referencia ni acredita la permanencia del enlace. Conservaré las anclas ya citadas y revisaré los destinos tras cada publicación.
+
+Los ejemplos Python del laboratorio se ejecutan durante el renderizado y muestran código y resultados. En los análisis reales documentaré también versiones, entradas, unidades y transformaciones. Un resultado reproducible no acredita por sí solo la validez del método ni la calibración de los registros.
 
 Las comunicaciones personales no recuperables se citan en el texto, no en la lista de referencias. Los testimonios obtenidos como datos de investigación se tratan según el protocolo ético y metodológico, no automáticamente como comunicaciones personales.
 

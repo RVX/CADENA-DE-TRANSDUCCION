@@ -9,6 +9,10 @@ Esta sección reunirá los materiales efectivamente incorporados a la tesis. Los
 
 Cada entrada recogerá número, título y enlace a su ubicación en el texto. Las notas de autoría, procedencia, licencia o permiso se conservarán junto a cada figura.
 
+## Índice de imágenes
+
+Reunirá imágenes, fotografías y dibujos en una serie numerada independiente de las figuras. Cada entrada recogerá número, título y ubicación; las referencias y los permisos se documentarán junto al material.
+
 ## Índice de tablas
 
 Cada entrada recogerá número, título y ubicación. Se distinguirán los datos originales de los reproducidos o adaptados.
@@ -22,3 +26,13 @@ Cada registro incluirá identificador, título, autoría, fecha, duración, form
 Se relacionarán las bitácoras, esquemas, protocolos, versiones de dispositivos, código y conjuntos de datos utilizados como evidencia. Cada material tendrá una identificación estable y una relación explícita con el capítulo correspondiente.
 
 La numeración y los enlaces deberán comprobarse en la edición web y en el formato de entrega. La configuración actual de tipo `website` no genera por sí sola un índice global de figuras ni una numeración conjunta entre páginas. Los criterios de incorporación se recogen en la [guía editorial](criterios-editoriales.qmd).
+
+:::: {.content-visible when-format="pdf"}
+```{=latex}
+\renewcommand{\listfigurename}{Índice de figuras}
+\listoffigures
+\noindent\small Índice generado a partir de las figuras incluidas en esta edición.\normalsize
+\listofimagens
+\noindent\small Índice generado a partir de las imágenes, fotografías y dibujos incluidos en esta edición.\normalsize
+```
+::::

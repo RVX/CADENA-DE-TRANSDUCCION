@@ -5,6 +5,12 @@ subtitle: "Auditory Bodies · Cuerpos Auditivos"
 
 [Portada](index.qmd)
 
+::: {.content-visible when-format="html"}
+
+Los códigos enlazados llevan a los apartados disponibles; las cajas sin enlace indican material pendiente.
+
+:::
+
 ::: {.content-visible when-format="pdf"}
 
 Este mapa recoge la estructura prevista de la investigación. En esta maqueta parcial, solo los códigos de los apartados incluidos en el libro tienen enlace; las demás cajas identifican material pendiente.
@@ -24,11 +30,11 @@ Este mapa recoge la estructura prevista de la investigación. En esta maqueta pa
 
 ## Capítulo 1 | < 20 Hz: Lo telúrico y lo abisal (infrasonidos)
 
-- [C01-UMB-01](c01/umb-01.qmd) · 1.1 Umbral: La escucha geológica temporal de la Tierra y el límite coclear
-- [C01-PRO-01](c01/pro-01.qmd) · 1.2 Prótesis: Geófonos, hidrófonos de ruido ultrabajo y algoritmos de compresión temporal en Python
-- [C01-DER-01](c01/der-01.qmd) · 1.3 Acoplamiento: Sonificación sísmica y bioacústica submarina en diálogo con las ciencias de la Tierra
-- [C01-RES-01](c01/res-01.qmd) · 1.4 Resonancia: Instalación multicanal y arquitectura vibracional
-- [C01-IND-01](c01/ind-01.qmd) · 1.5 Inducción: Seminarios y transferencia metodológica
+- `C01-UMB-01` · 1.1 Umbral: La escucha geológica temporal de la Tierra y el límite coclear
+- `C01-PRO-01` · 1.2 Prótesis: Geófonos, hidrófonos de ruido ultrabajo y algoritmos de compresión temporal en Python
+- `C01-DER-01` · 1.3 Acoplamiento: Sonificación sísmica y bioacústica submarina en diálogo con las ciencias de la Tierra
+- `C01-RES-01` · 1.4 Resonancia: Instalación multicanal y arquitectura vibracional
+- `C01-IND-01` · 1.5 Inducción: Seminarios y transferencia metodológica
 
 ## Capítulo 2 | Conducción ósea y táctil: Lo somático (escucha no coclear)
 

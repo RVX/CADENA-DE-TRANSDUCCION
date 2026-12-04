@@ -81,7 +81,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-8b99c6acf7efdee1b0a374474b9023fe.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-63b27ef493cef3f6c692de3fa3d19941.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -317,6 +317,10 @@ document.addEventListener("DOMContentLoaded", function () {
     </a>
     <ul class="dropdown-menu" aria-labelledby="nav-menu-documentación-final">    
         <li>
+    <a class="dropdown-item" href="./laboratorio-plataforma.html">
+ <span class="dropdown-text">Laboratorio · muestras de diseño</span></a>
+  </li>  
+        <li>
     <a class="dropdown-item" href="./conclusiones.html">
  <span class="dropdown-text">Conclusiones</span></a>
   </li>  
@@ -343,7 +347,7 @@ document.addEventListener("DOMContentLoaded", function () {
   <li class="nav-item">
     <a class="nav-link" href="./downloads/auditory-bodies.pdf" rel="noopener noreferrer" target="_blank"> <i class="bi bi-file-pdf" role="img">
 </i> 
-<span class="menu-text">PDF</span></a>
+<span class="menu-text">PDF · maqueta parcial</span></a>
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
@@ -519,6 +523,8 @@ document.addEventListener("DOMContentLoaded", function () {
 <section id="figuras-diagramas-y-fotografías" class="level2">
 <h2 class="anchored" data-anchor-id="figuras-diagramas-y-fotografías">3. Figuras, diagramas y fotografías</h2>
 <p>Cada figura debe aportar evidencia o cumplir una función analítica, estar mencionada en el texto y contar con un identificador estable. Reservo el prefijo <code>fig-</code> y añado el nodo para evitar duplicados, por ejemplo <code>fig-c02-res-tarima</code>.</p>
+<p>En esta tesis se emplearán dos series editoriales independientes: <strong>figuras</strong> para gráficos y esquemas analíticos; <strong>imágenes</strong> para fotografías, dibujos y otros registros visuales. Ambas llevan número, pie, identificador estable, referencia en el texto y datos de autoría y procedencia. Una misma pieza se incluirá en una sola serie según su función; esta decisión es propia del proyecto y queda sujeta a las normas institucionales que se confirmen. El <a href="./laboratorio-plataforma.html#imagen-y-comentario">laboratorio de la plataforma</a> muestra las dos series con materiales de prueba.</p>
+<p>Reservo <code>img-</code> para las imágenes y <code>fig-</code> para las figuras. El índice de imágenes reúne también fotografías y dibujos, sin crear series adicionales. La referencia cruzada es un identificador de localización, no sustituye la cita bibliográfica o la nota de derechos que corresponda.</p>
 <p>En APA 7, el número va en negrita y el título en cursiva sobre la figura; las notas se sitúan debajo. La salida habitual de Quarto puede necesitar ajustes para reproducir esa presentación. No consideraré que activar referencias cruzadas equivale a cumplir toda la maquetación APA.</p>
 <p>Plantilla orientativa desde un nodo de C02; la imagen y la clave deben existir antes de copiarla al contenido:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4"><pre class="sourceCode markdown code-with-copy"><code class="sourceCode markdown"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>Como se muestra en @fig-c02-res-tarima, …</span>
@@ -593,6 +599,8 @@ document.addEventListener("DOMContentLoaded", function () {
 </table>
 <p>Seleccionaré el tipo de referencia APA adecuado a cada objeto concreto y a su recuperabilidad; no reduciré todos estos materiales al formato de «página web». Evitaré duplicar DOI y URL cuando el DOI identifique suficientemente la publicación.</p>
 <p>Los materiales propios también necesitan trazabilidad: «elaboración propia» no sustituye fecha, versión, método y ubicación del registro. Un documento público de mi autoría puede requerir una autocita; una observación inédita se identifica como material de la investigación, sin inventarle una publicación.</p>
+<p>Los materiales audiovisuales citados dentro del ensayo tendrán identificadores estables y fichas recuperables en el laboratorio. En el PDF, el enlace a la ficha se acompañará de un QR con el mismo destino público, descripción e identificador; el QR facilita el acceso, pero no sustituye la referencia ni acredita la permanencia del enlace. Conservaré las anclas ya citadas y revisaré los destinos tras cada publicación.</p>
+<p>Los ejemplos Python del laboratorio se ejecutan durante el renderizado y muestran código y resultados. En los análisis reales documentaré también versiones, entradas, unidades y transformaciones. Un resultado reproducible no acredita por sí solo la validez del método ni la calibración de los registros.</p>
 <p>Las comunicaciones personales no recuperables se citan en el texto, no en la lista de referencias. Los testimonios obtenidos como datos de investigación se tratan según el protocolo ético y metodológico, no automáticamente como comunicaciones personales.</p>
 </section>
 <section id="ética-accesibilidad-y-derechos" class="level2">

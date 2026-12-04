@@ -33,6 +33,12 @@
 \makeatletter
 \AtBeginDocument{%
   \color{textoprincipal}%
+  \counterwithout{figure}{chapter}%
+  \renewcommand{\thefigure}{\arabic{figure}}%
+  \counterwithout{imagen}{chapter}%
+  \renewcommand{\theimagen}{\arabic{imagen}}%
+  \renewcommand{\listfigurename}{Índice de figuras}%
+  \renewcommand{\listofimagens}{\listof{imagen}{Índice de imágenes}}%
   \raggedright
   \g@addto@macro\@marginparreset{%
     \raggedright\setstretch{1}%

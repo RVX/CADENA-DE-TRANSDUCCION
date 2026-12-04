@@ -1,0 +1,265 @@
+---
+title: "Laboratorio de la plataforma"
+subtitle: "Imagen, escucha y documentación en una misma página"
+lightbox: true
+jupyter: python3
+execute:
+  echo: true
+  error: false
+  daemon: false
+---
+
+::: {.aviso-muestra}
+
+**Muestras de diseño, no contenido de la tesis.** Esta página permite probar los componentes antes de incorporar fotografías, registros y obras reales. Los ejemplos sintéticos no representan fenómenos ni resultados de investigación.
+
+:::
+
+:::: {.content-visible when-format="html"}
+
+[Descargar la maqueta PDF del laboratorio](downloads/laboratorio-plataforma.pdf){target="_blank" rel="noopener noreferrer"}
+
+::::
+
+En la tesis, los materiales audiovisuales podrán aparecer dentro del ensayo mediante su identificador y un enlace a su ficha en el laboratorio. En PDF, ese enlace se acompaña de un QR: remite al mismo material, no a la portada del sitio. Los destinos públicos de estas muestras estarán disponibles después de publicar la web.
+
+:::: {.content-visible when-format="html"}
+
+## Dos recorridos de lectura
+
+::: {.recorridos-lectura}
+
+::: {.recorrido-lectura}
+### Leer el argumento
+
+Seguir el orden de capítulos y nodos, manteniendo el texto como eje.
+
+[Ir al índice](indice.qmd)
+:::
+
+::: {.recorrido-lectura}
+### Explorar los materiales
+
+Consultar figuras, registros y documentación vinculada a cada apartado.
+
+[Ir al registro de materiales](registro-materiales.qmd)
+:::
+
+:::
+
+::::
+
+## Imagen y comentario
+
+**Imagen con número, pie y referencia.** En esta tesis, las fotografías y los dibujos se agrupan en el índice de imágenes y utilizan la serie independiente `img-`. La @img-muestra-plataforma es un dibujo sintético de prueba.
+
+::: {#img-muestra-plataforma}
+
+![](assets/img/muestras/diagrama.svg){fig-alt="Un círculo, un bloque y un conjunto de líneas representan captación, transformación y documentación."}
+
+Dibujo sintético de muestra sobre tres momentos de documentación. Elaboración propia para probar la plataforma; no es un resultado de investigación.
+
+:::
+
+**Figura con número, pie y referencia.** La serie `fig-` se reserva aquí para figuras analíticas, como esquemas o gráficos. El texto remite a @fig-muestra-plataforma. Se repite el mismo archivo únicamente para comparar ambas presentaciones; los materiales reales se clasificarán una sola vez según su función.
+
+![Esquema ilustrativo de tres momentos de documentación. Muestra gráfica creada para probar la plataforma; no describe una cadena física universal.](assets/img/muestras/diagrama.svg){#fig-muestra-plataforma fig-pos="H" fig-alt="Un círculo, un bloque y un conjunto de líneas representan captación, transformación y documentación."}
+
+:::: {.content-visible when-format="html"}
+Pulsa cualquiera de las imágenes para ampliarla y utiliza **Esc** para regresar.
+::::
+
+::: {.column-margin}
+
+**Lectura del material.** En las figuras reales, este espacio puede explicar una decisión de montaje, una escala o un detalle que no debe interrumpir el argumento principal.
+
+:::
+
+## Audio con contexto {#audio-muestra}
+
+::: {.material-tesis}
+
+**MUESTRA-AUD-01 · Prueba del reproductor**
+
+:::: {.content-visible when-format="pdf"}
+::: {.column-margin}
+
+![](assets/img/muestras/qr-audio.png){width=26mm fig-alt="QR al apartado de audio de muestra en el laboratorio."}
+
+**MUESTRA-AUD-01** · Escanear para consultar la ficha y reproducir el audio.
+
+:::
+::::
+
+Señal sintética audible de 440 Hz, de seis segundos y amplitud digital reducida. No es infrasonido ni un registro de una obra. El nivel de escucha depende del dispositivo: comienza con el volumen bajo. No es necesario escuchar para consultar la página.
+
+:::: {.content-visible when-format="html"}
+```{=html}
+<audio controls preload="none" aria-label="Muestra sintética audible de seis segundos" aria-describedby="descripcion-audio-muestra">
+  <source src="assets/audio/muestras/tono.wav" type="audio/wav">
+  Tu navegador no admite este reproductor. Usa el enlace al archivo.
+</audio>
+```
+
+[Abrir el archivo de audio](assets/audio/muestras/tono.wav)
+
+```{=html}
+<details id="descripcion-audio-muestra">
+<summary>Descripción accesible y datos de la muestra</summary>
+<p>Un tono continuo entra y sale gradualmente, sin voces ni sonidos de entorno. Duración: 6 segundos. Formato: WAV, mono, 44,1 kHz. Generado digitalmente para comprobar reproducción y controles; no requiere transcripción verbal.</p>
+</details>
+```
+::::
+
+**Referencia desde el ensayo:** [MUESTRA-AUD-01 · ficha de audio en el laboratorio](https://rvx.github.io/CADENA-DE-TRANSDUCCION/laboratorio-plataforma.html#audio-muestra).
+
+:::: {.content-visible when-format="pdf"}
+Descripción: tono continuo que entra y sale gradualmente, sin voces ni sonidos de entorno. WAV mono, 44,1 kHz. El archivo se consulta en la ficha enlazada.
+::::
+
+:::
+
+## Vídeo y descripción {#video-muestra}
+
+::: {.material-tesis}
+
+**MUESTRA-VID-01 · Movimiento sin sonido**
+
+:::: {.content-visible when-format="pdf"}
+::: {.column-margin}
+
+![](assets/img/muestras/qr-video.png){width=26mm fig-alt="QR al apartado de vídeo de muestra en el laboratorio."}
+
+**MUESTRA-VID-01** · Escanear para consultar la ficha y reproducir el vídeo.
+
+:::
+::::
+
+Animación geométrica de seis segundos. Sirve para comprobar controles, subtítulos y presentación, no para simular una experiencia vibratoria.
+
+:::: {.content-visible when-format="html"}
+```{=html}
+<video controls playsinline preload="none" poster="assets/img/muestras/diagrama.svg" aria-label="Animación geométrica de muestra" aria-describedby="descripcion-video-muestra">
+  <source src="assets/video/muestras/movimiento.mp4" type="video/mp4">
+  <track kind="captions" src="assets/video/muestras/movimiento.vtt" srclang="es" label="Descripción en español" default>
+  Tu navegador no admite este reproductor. Usa el enlace al archivo.
+</video>
+```
+
+[Abrir el archivo de vídeo](assets/video/muestras/movimiento.mp4)
+
+```{=html}
+<details id="descripcion-video-muestra">
+<summary>Descripción accesible y datos de la muestra</summary>
+<p>Un cuadrado cobrizo se desplaza de izquierda a derecha sobre un fondo gris oscuro. No hay destellos, voces ni pista de audio. Duración: 6 segundos. Formato: MP4. Animación generada para probar la plataforma.</p>
+</details>
+```
+::::
+
+**Referencia desde el ensayo:** [MUESTRA-VID-01 · ficha de vídeo en el laboratorio](https://rvx.github.io/CADENA-DE-TRANSDUCCION/laboratorio-plataforma.html#video-muestra).
+
+:::: {.content-visible when-format="pdf"}
+Descripción: un cuadrado cobrizo recorre de izquierda a derecha un fondo gris oscuro. MP4 sin pista de audio. El archivo se consulta en la ficha enlazada.
+::::
+
+:::
+
+## Python: código, resultado y figura
+
+Este bloque se **ejecuta al generar la página**, no en el navegador del lector. Lee el WAV de muestra, calcula su duración y su amplitud eficaz y representa los primeros 20 milisegundos. El código visible permite inspeccionar el procedimiento; la salida permite contrastar el resultado. Los decibelios digitales no equivalen a un nivel de presión sonora ni describen la experiencia corporal de escucha.
+
+```{python}
+#| label: fig-muestra-python
+#| fig-cap: "Primeros 20 ms de la señal sintética de muestra; gráfico calculado a partir del WAV publicado."
+#| fig-alt: "Onda sinusoidal de pequeña amplitud, con aproximadamente nueve ciclos en veinte milisegundos."
+#| fig-width: 6
+#| fig-height: 2.5
+#| fig-pos: H
+
+import math
+import struct
+import wave
+from pathlib import Path
+
+import matplotlib.pyplot as plt
+
+source = Path("assets") / "audio" / "muestras" / "tono.wav"
+with wave.open(str(source), "rb") as audio:
+    sample_rate = audio.getframerate()
+    frames = audio.getnframes()
+    samples = struct.unpack(f"<{frames}h", audio.readframes(frames))
+
+normalized = [sample / 32768 for sample in samples]
+rms = math.sqrt(sum(value**2 for value in normalized) / frames)
+duration = frames / sample_rate
+level_dbfs = 20 * math.log10(rms)
+print(f"{duration:.2f} s | RMS {rms:.5f} | {level_dbfs:.2f} dBFS")
+
+window = round(sample_rate * 0.020)
+time_ms = [1000 * i / sample_rate for i in range(window)]
+fig, ax = plt.subplots()
+ax.plot(
+    time_ms, normalized[:window], color="#B44D31", linewidth=1
+)
+ax.set(
+    xlabel="Tiempo (ms)", ylabel="Amplitud digital", xlim=(0, 20)
+)
+ax.spines[["top", "right"]].set_visible(False)
+fig.tight_layout()
+plt.show()
+```
+
+La salida resume duración, amplitud eficaz digital (RMS) y nivel eficaz en dBFS. La referencia @fig-muestra-python permite citar el gráfico dentro del texto. No es una captura del código: es una figura producida por su ejecución. En la web hay resaltado de sintaxis y copia del código; en PDF quedan el código, la salida y el gráfico.
+
+## Documento técnico junto al argumento
+
+::: {.material-tesis}
+
+**MUESTRA-DOC-01 · Ficha de incorporación**
+
+Al incorporar un material real, acompáñalo de:
+
+- Identificador estable y nodo al que pertenece.
+- Autoría, fecha y contexto del registro.
+- Duración o dimensiones y formato.
+- Transformaciones aplicadas y relación con el original.
+- Descripción accesible, licencia y permisos pertinentes.
+
+:::
+
+La plataforma permite documentar y comparar distintas representaciones. Un archivo reproducido en un navegador no equivale a la experiencia corporal de una instalación ni garantiza la reproducción de frecuencias fuera del rango audible.
+
+## Índices de muestra
+
+Estas entradas corresponden solo a esta página de prueba. En la web, las referencias automáticas se numeran por página; los índices generales de la tesis deberán mantenerse sincronizados entre nodos. La maqueta PDF reúne automáticamente las dos listas, con su numeración y página.
+
+:::: {.content-visible when-format="html"}
+
+### Índice de imágenes
+
+- @img-muestra-plataforma · Dibujo sintético de muestra.
+
+### Índice de figuras
+
+- @fig-muestra-plataforma · Esquema ilustrativo de documentación.
+- @fig-muestra-python · Gráfico de la señal sintética.
+
+::::
+
+:::: {.content-visible when-format="pdf"}
+```{=latex}
+\renewcommand{\listfigurename}{Índice de figuras}
+\listoffigures
+\listofimagens
+```
+::::
+
+:::: {.content-visible when-format="html"}
+::: {.navegacion-nodos role="navigation" aria-label="Recorridos de la plataforma"}
+
+[← Portada](index.qmd)
+
+[Continuar con la introducción →](introduccion.qmd)
+
+:::
+::::

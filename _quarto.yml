@@ -1,10 +1,22 @@
 project:
   type: website
   output-dir: docs
+  resources:
+    - /assets/video/**/*.vtt
   post-render:
     - scripts/publish-pdf.ts
 
 lang: es
+
+crossref:
+  custom:
+    - kind: float
+      key: img
+      reference-prefix: "Imagen"
+      caption-prefix: "Imagen"
+      caption-location: margin
+      latex-env: imagen
+      latex-list-of-description: "Índice de imágenes"
 
 website:
   title: "Auditory Bodies · Cuerpos Auditivos"
@@ -49,6 +61,8 @@ website:
             text: "C02-IND-01 · Inducción"
       - text: "Documentación final"
         menu:
+          - href: laboratorio-plataforma.qmd
+            text: "Laboratorio · muestras de diseño"
           - href: conclusiones.qmd
             text: "Conclusiones"
           - href: referencias.qmd
@@ -61,7 +75,7 @@ website:
         text: "Glosario"
     right:
       - href: /downloads/auditory-bodies.pdf
-        text: "PDF"
+        text: "PDF · maqueta parcial"
         icon: file-pdf
         target: _blank
         rel: "noopener noreferrer"
@@ -76,9 +90,10 @@ format:
     toc-title: "Contenido"
     page-layout: article
     grid:
-      body-width: 800px
+      body-width: 760px
       margin-width: 350px
       gutter-width: 2.5rem
     reference-location: margin
     citation-location: margin
     code-overflow: wrap
+    lightbox: true

@@ -1,0 +1,41 @@
+project:
+  type: default
+  output-dir: build/laboratorio-pdf
+  render:
+    - laboratorio-plataforma.qmd
+
+format:
+  pdf:
+    output-file: laboratorio-plataforma.pdf
+    documentclass: scrbook
+    classoption:
+      - open=any
+      - oneside
+    papersize: a4
+    pdf-engine: lualatex
+    mainfont: "Segoe UI"
+    sansfont: "Segoe UI"
+    monofont: "TeX Gyre Cursor"
+    fontsize: 11pt
+    linestretch: 1.2
+    include-in-header:
+      - assets/tex/tufte-header.tex
+      - assets/tex/laboratorio-code.tex
+    geometry:
+      - inner=22mm
+      - outer=76mm
+      - top=22mm
+      - bottom=24mm
+      - marginparwidth=49mm
+      - marginparsep=6.5mm
+    toc: false
+    number-sections: false
+    colorlinks: true
+    linkcolor: black
+    urlcolor: black
+    citecolor: black
+    fig-cap-location: margin
+
+reference-location: margin
+citation-location: margin
+use-rsvg-convert: false

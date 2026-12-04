@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600">
+  <rect width="1200" height="600" fill="#f6f3ef"/>
+  <g fill="none" stroke="#b44d31" stroke-width="3">
+    <circle cx="240" cy="290" r="90"/>
+    <rect x="480" y="200" width="180" height="180" rx="12"/>
+    <path d="M810 290h170M330 290h150M660 290h150"/>
+    <path d="M840 250v80m30-120v160m30-200v240m30-160v80"/>
+  </g>
+  <g fill="#212529" font-family="sans-serif" font-size="26" text-anchor="middle">
+    <text x="240" y="440">Captación</text>
+    <text x="570" y="440">Transformación</text>
+    <text x="910" y="440">Documentación</text>
+  </g>
+  <text x="60" y="80" fill="#5a6570" font-family="sans-serif" font-size="20">MUESTRA DE DISEÑO · NO ES UN RESULTADO DE INVESTIGACIÓN</text>
+</svg>

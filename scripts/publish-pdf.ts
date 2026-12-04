@@ -10,25 +10,37 @@ if (htmlFiles.length > 0) {
   if (!outputDir) {
     throw new Error("Quarto no ha indicado el directorio de salida.");
   }
-  const source = join("build", "edicion-pdf", "auditory-bodies.pdf");
-  let bytes: Uint8Array;
-  try {
-    bytes = Deno.readFileSync(source);
-  } catch (error) {
-    if (error instanceof Deno.errors.NotFound) {
-      throw new Error(
-        "Falta la maqueta PDF. Ejecuta primero: quarto render --profile print --to pdf",
-        { cause: error },
-      );
-    }
-    throw error;
-  }
-  if (new TextDecoder().decode(bytes.subarray(0, 5)) !== "%PDF-") {
-    throw new Error(`El archivo ${source} no tiene una cabecera PDF válida.`);
-  }
+  const editions = [
+    {
+      source: join("build", "edicion-pdf", "auditory-bodies.pdf"),
+      name: "auditory-bodies.pdf",
+      command: "quarto render --profile print --to pdf",
+    },
+    {
+      source: join("build", "laboratorio-pdf", "laboratorio-plataforma.pdf"),
+      name: "laboratorio-plataforma.pdf",
+      command: "quarto render laboratorio-plataforma.qmd --profile laboratorio --to pdf",
+    },
+  ];
   const destination = join(outputDir, "downloads");
   Deno.mkdirSync(destination, { recursive: true });
-  const published = join(destination, "auditory-bodies.pdf");
-  Deno.writeFileSync(published, bytes);
-  console.log("PDF de trabajo publicado en la salida web: downloads/auditory-bodies.pdf");
+  for (const edition of editions) {
+    let bytes: Uint8Array;
+    try {
+      bytes = Deno.readFileSync(edition.source);
+    } catch (error) {
+      if (error instanceof Deno.errors.NotFound) {
+        throw new Error(
+          `Falta ${edition.name}. Ejecuta primero: ${edition.command}`,
+          { cause: error },
+        );
+      }
+      throw error;
+    }
+    if (new TextDecoder().decode(bytes.subarray(0, 5)) !== "%PDF-") {
+      throw new Error(`El archivo ${edition.source} no tiene una cabecera PDF válida.`);
+    }
+    Deno.writeFileSync(join(destination, edition.name), bytes);
+    console.log(`PDF publicado en la salida web: downloads/${edition.name}`);
+  }
 }
