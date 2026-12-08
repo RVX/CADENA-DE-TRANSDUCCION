@@ -8,7 +8,7 @@ Este glosario reúne, en orden alfabético, los términos especializados que apa
 **Estado editorial:** los términos de los capítulos 1–3 están contrastados con las fuentes citadas en las [referencias](referencias.qmd). Los de los capítulos todavía no desarrollados tienen carácter provisional.
 
 ::: {.content-visible when-format="html"}
-En la edición web, cada aparición de un término en el ensayo enlaza con esta página y muestra su definición al pasar el puntero.
+En la edición web, cada aparición de un término en los capítulos del ensayo enlaza con esta página y muestra su definición al pasar el puntero. La Síntesis y Proposición se mantiene sin enlaces para facilitar su lectura.
 :::
 
 <!--
@@ -73,6 +73,9 @@ MANTENIMIENTO (no se publica)
 
 [Deriva y escucha situada]{#g-deriva-y-escucha-situada formas="escucha situada|deriva de escucha|derivas de escucha"}
 :   Denomino deriva al recorrido exploratorio que atiende a encuentros y cambios del entorno; escucha situada, a la atención a sus condiciones materiales, espaciales y sociales. En cada caso debo explicitar el protocolo y la posición de quien investiga.
+
+[Ecología acústica]{#g-ecologia-acustica formas="ecología acústica"}
+:   Campo de estudio de las relaciones entre los seres vivos y su entorno sonoro, desarrollado por el World Soundscape Project, dirigido por R. Murray Schafer en la Universidad Simon Fraser (Canadá) desde finales de los años sesenta. En esta tesis se amplía a las señales vibratorias y electromagnéticas que quedan fuera del umbral coclear.
 
 [Ecologías de la escucha]{#g-ecologias-de-la-escucha formas="ecologías de la escucha|ecología de la escucha"}
 :   Marco de trabajo para estudiar relaciones entre cuerpos, tecnologías, espacios y prácticas de escucha. No presupone un equilibrio natural ni sustituye el análisis de esas relaciones.
@@ -196,6 +199,9 @@ MANTENIMIENTO (no se publica)
 
 [Ruido propio]{#g-ruido-propio formas="ruido propio"}
 :   Fluctuación no deseada generada por el propio sistema de medida. La expresión «ruido ultrabajo» requiere una especificación cuantitativa con banda, condiciones y unidad de medida.
+
+[Señales geogénicas y antropogénicas]{#g-senales-geogenicas-y-antropogenicas formas="señales geogénicas y antropogénicas|señales geogénicas|señales antropogénicas|geogénica|geogénicas|geogénico|geogénicos|antropogénica|antropogénicas"}
+:   Las señales geogénicas proceden de procesos físicos de la Tierra y su atmósfera, como la actividad sísmica, el oleaje o las descargas eléctricas atmosféricas. Las antropogénicas proceden de la actividad humana, como el tráfico, la maquinaria, las redes eléctricas o las emisiones de radio. La tesis estudia ambas mediante cadenas de transducción.
 
 [Sistema experimental]{#g-sistema-experimental formas="sistema experimental|sistemas experimentales"}
 :   Dispositivo de investigación que no confirma respuestas previstas, sino que genera preguntas que no podían formularse antes de construirlo (Rheinberger, 1997). Fundamenta el ciclo de retroalimentación recursiva de la tesis.

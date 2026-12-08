@@ -9,6 +9,7 @@ assets/head-theme.html la muestra al pasar el puntero.
 local EXCLUIDAS = {
   ["glosario.qmd"] = true,
   ["index.qmd"] = true,
+  ["sintesis.qmd"] = true,
   ["indice.qmd"] = true,
   ["referencias.qmd"] = true,
   ["bibliografia.qmd"] = true,
