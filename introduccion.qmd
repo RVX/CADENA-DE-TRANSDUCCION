@@ -10,7 +10,7 @@ NOTA EDITORIAL (no se publica)
 - La «Guía de lectura» y el «Orden del documento» de la versión anterior se han trasladado a 3.4 (protocolo documental) y al índice.
 -->
 
-## 1.1 El objeto: un entorno vibratorio más amplio que lo audible
+## 1.1 El objeto: un entorno vibratorio más amplio que lo audible {#limites-cocleares}
 
 La audición coclear humana responde, de forma nominal, a variaciones de presión comprendidas entre unos 20 Hz y 20 kHz, con una sensibilidad que depende de la frecuencia, de la intensidad y de la edad. Fuera de esa franja, el entorno no queda en silencio: la Tierra vibra en el rango infrasónico, la atmósfera y la magnetosfera emiten señales electromagnéticas de muy baja frecuencia, y las infraestructuras técnicas saturan el espacio de radiofrecuencias que ningún órgano humano percibe directamente. Lo inaudible no equivale a lo inexistente; designa una relación entre un fenómeno y un cuerpo receptor.
 
@@ -22,7 +22,7 @@ Esta condición tiene una historia material. La llamada *Gran Aceleración* desc
 
 <!-- RESUELTO: Morton, «Cómo derrotar a dioses invisibles», en LIMEN (2016), p. 274, cotejado con el facsímil aportado por el autor. Gallagher et al.: se cita el número impreso (2017, 41[5], 618–637). Frase OMS reintroducida en verde con la banda corregida; cotejar con WHO/EHG/98.13. -->
 
-## 1.2 El problema: la escucha como representación y la opacidad de los instrumentos
+## 1.2 El problema: la escucha como representación y la opacidad de los instrumentos {#opacidad-instrumentos}
 
 Dos reducciones dificultan el acceso crítico a ese entorno. La primera identifica el fenómeno acústico con su representación sonora: aquello que no se convierte en sonido audible queda fuera de la experiencia estética y del análisis. La segunda delega la mediación en instrumentos comerciales cuyo funcionamiento queda oculto. En términos de Bruno Latour, un dispositivo se convierte en *caja negra* cuando su éxito hace invisible su funcionamiento interno y solo atendemos a sus entradas y salidas (Latour, 1999).
 
@@ -33,13 +33,13 @@ Para la segunda crítica, la arqueología de los medios de Siegfried Zielinski p
 <!-- RESUELTO: Latour se parafrasea sin número de página (definición de *blackboxing* del glosario de Pandora's Hope, 1999). Si se cita literalmente, añadir la página cotejada en la edición usada. -->
 <!-- ELIMINADO: la cita atribuida como «adaptado de Kim-Cohen» del borrador. No es una cita textual verificable y no debe presentarse entre comillas. -->
 
-## 1.3 La propuesta: una organología crítica de la transducción
+## 1.3 La propuesta: una organología crítica de la transducción {#organologia-critica}
 
 La *transducción* designa la conversión de energía de un dominio físico a otro: presión en voltaje, campo electromagnético en corriente, datos en vibración. Todo instrumento de escucha es una cadena de transducciones, y cada conversión selecciona, escala y transforma el fenómeno de partida. Una **organología crítica de la transducción** estudia estos instrumentos como órganos técnicos que configuran lo que puede percibirse. El interés no reside solo en su función, sino en las decisiones materiales y epistémicas que incorporan.
 
 El término *organología* se toma aquí en un sentido amplio: no remite únicamente a la clasificación de instrumentos musicales, sino al estudio de los órganos —biológicos, técnicos y arquitectónicos— mediante los cuales un cuerpo se relaciona con su entorno. El calificativo *crítica* indica que esos órganos no se consideran neutrales: se construyen, se documentan y se abren para que sus efectos puedan examinarse. Por ello, la investigación desarrolla hardware y software propios, y no recurre a dispositivos cerrados.
 
-## 1.4 Tres cuerpos de escucha
+## 1.4 Tres cuerpos de escucha {#tres-cuerpos}
 
 La investigación articula la escucha entre tres cuerpos. Se emplean como *conceptos viajeros* en el sentido de Mieke Bal: nociones que se desplazan entre disciplinas y adquieren precisión en cada uso, en lugar de funcionar como definiciones cerradas (Bal, 2002).
 
@@ -55,7 +55,7 @@ El borrador de trabajo contemplaba un cuarto cuerpo, *sin memoria* o *abierto*, 
 
 Es necesaria una precisión fisiológica. La conducción ósea no es, en sentido estricto, una escucha no coclear: la vibración del cráneo estimula la cóclea sin pasar por el oído externo y medio. Son extracocleares, en cambio, las percepciones vibrotáctiles mediadas por mecanorreceptores de la piel y de los tejidos profundos. En esta tesis, *no coclear* tiene un sentido doble. En sentido fisiológico designa las vías de recepción distintas de la cóclea; en sentido estético, siguiendo a Kim-Cohen, una escucha que no se agota en la sensación auditiva. Cada capítulo indicará cuál de los dos sentidos emplea.
 
-## 1.5 Motivación: una trayectoria entre la imagen, la radio y el hardware abierto
+## 1.5 Motivación: una trayectoria entre la imagen, la radio y el hardware abierto {#motivacion}
 
 Esta investigación se apoya en una práctica artística desarrollada desde [2010]{.por-verificar}, que aquí se presenta como antecedente y no como prueba. Tres experiencias formativas explican su orientación.
 
@@ -92,7 +92,7 @@ Estos antecedentes motivan la investigación, pero no la sustituyen. La tesis no
 - Cita OMS WHO/EHG/98.13: el borrador asociaba la banda 850 MHz–5 GHz a la «transmisión y uso de energía eléctrica». Es un error técnico: esa banda corresponde a comunicaciones por radiofrecuencia (telefonía móvil, wifi); la red eléctrica opera a 50/60 Hz. Revisar el documento y la frase antes de reintroducirla.
 -->
 
-## 1.6 Estructura de la tesis
+## 1.6 Estructura de la tesis {#estructura-tesis}
 
 Tras esta introducción, el capítulo de [Hipótesis y objetivos](hipotesis-objetivos.qmd) formula las proposiciones que la investigación somete a contraste. La [Metodología](metodologia.qmd) establece su estatuto probatorio, el modelo operativo de la cadena de transducción, el diseño de los cinco casos y el protocolo documental. El marco teórico desarrolla la organología crítica de lo inaudible. Los cinco capítulos del desarrollo práctico-experimental (C01–C05) aplican un mismo esquema de cinco nodos. Las [conclusiones](conclusiones.qmd) contrastan los resultados con las hipótesis. El [índice](indice.qmd) ofrece el mapa completo de lectura.
 

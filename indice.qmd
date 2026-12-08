@@ -21,15 +21,28 @@ Este mapa recoge la estructura prevista de la investigación. En esta maqueta pa
 
 ## Síntesis y Proposición
 
-[Resumen, abstract, palabras clave, proposición de tesis, preguntas y premisas de investigación](sintesis.qmd).
+- [Resumen](sintesis.qmd#resumen)
+- [Palabras clave](sintesis.qmd#palabras-clave)
+- [Abstract](sintesis.qmd#abstract)
+- [Keywords](sintesis.qmd#keywords)
+- [Proposición de tesis](sintesis.qmd#proposicion-tesis)
+- [Preguntas y premisas de investigación](sintesis.qmd#preguntas-premisas)
 
 ## 1. Introducción y motivación
 
-[Límites cocleares, organología crítica de la transducción, tres cuerpos de escucha y motivación](introduccion.qmd).
+- [1.1 El objeto: un entorno vibratorio más amplio que lo audible](introduccion.qmd#limites-cocleares)
+- [1.2 El problema: la escucha como representación y la opacidad de los instrumentos](introduccion.qmd#opacidad-instrumentos)
+- [1.3 La propuesta: una organología crítica de la transducción](introduccion.qmd#organologia-critica)
+- [1.4 Tres cuerpos de escucha](introduccion.qmd#tres-cuerpos)
+- [1.5 Motivación: una trayectoria entre la imagen, la radio y el hardware abierto](introduccion.qmd#motivacion)
+- [1.6 Estructura de la tesis](introduccion.qmd#estructura-tesis)
 
 ## 2. Hipótesis y objetivos
 
-[Hipótesis epistemológica y organológica, objetivo general, objetivos específicos y alcance](hipotesis-objetivos.qmd).
+- [2.1 Hipótesis epistemológica y organológica](hipotesis-objetivos.qmd#hipotesis)
+- [2.2 Objetivo general](hipotesis-objetivos.qmd#objetivo-general)
+- [2.3 Objetivos específicos](hipotesis-objetivos.qmd#objetivos-especificos)
+- [2.4 Alcance y límites](hipotesis-objetivos.qmd#alcance)
 
 ## 3. Metodología: investigación *practice-led*, cadena de transducción y retroalimentación recursiva
 

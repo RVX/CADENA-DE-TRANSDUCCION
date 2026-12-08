@@ -12,7 +12,7 @@ NOTA EDITORIAL (no se publica)
 
 <!-- EPÍGRAFE PENDIENTE: el borrador incluía una cita de Heidegger (1971, p. 48; edición inglesa en Poetry, Language, Thought). Se reincorporará literalmente desde una edición castellana verificada de «El origen de la obra de arte», con su paginación. -->
 
-## 2.1 Hipótesis
+## 2.1 Hipótesis epistemológica y organológica {#hipotesis}
 
 Las hipótesis se formulan como proposiciones que la práctica puede apoyar, matizar o refutar. No se presentan como resultados. Cada una indica qué observaciones la sostendrían y cuáles la debilitarían, de acuerdo con la demarcación de registros establecida en la [Metodología](metodologia.qmd#epistemologia).
 
@@ -34,7 +34,7 @@ Las hipótesis se formulan como proposiciones que la práctica puede apoyar, mat
 - **Apoyarían H2:** diferencias documentadas en la experiencia y en los registros al variar un solo elemento de la cadena entre versiones de un dispositivo (iteraciones A/B/C). También que terceros reproduzcan o modifiquen los instrumentos a partir de la documentación publicada.
 - **Debilitarían H2:** que los cambios de configuración no produzcan diferencias perceptibles o documentables, o que la apertura del instrumento no amplíe en la práctica la capacidad de examen de otras personas.
 
-## 2.2 Objetivo general
+## 2.2 Objetivo general {#objetivo-general}
 
 Desarrollar, documentar y analizar una organología crítica de la transducción. Esta se compone de instrumentos, procesos de campo, obras y situaciones de mediación que hacen perceptibles fenómenos vibratorios y electromagnéticos situados fuera del umbral coclear, con el fin de contrastar H1 y H2 en cinco casos de estudio (C01–C05).
 
@@ -56,7 +56,7 @@ FLOSSH (*Free/Libre and Open Source Software and Hardware*) designa aquí la pub
 
 <!-- Crowston et al. (2012): referencia verificada en Crossref (DOI 10.1145/2089125.2089127). En verde solo la correspondencia con la nota 9 del borrador. -->
 
-## 2.4 Alcance y límites
+## 2.4 Alcance y límites {#alcance}
 
 La investigación no pretende demostrar mecanismos fisiológicos ni efectos sobre la salud. Tampoco busca establecer mediciones con valor metrológico certificado. Cuando una afirmación dependa de esos ámbitos, se apoyará en literatura científica identificable. Los instrumentos propios se describen con su precisión y sus límites, y las experiencias relatadas se presentan como testimonios situados, no como pruebas generalizables. El alcance de las conclusiones se limita a los cinco casos y a sus condiciones documentadas.
 
