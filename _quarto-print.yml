@@ -17,6 +17,8 @@ book:
     - indice.qmd
     - sintesis.qmd
     - introduccion.qmd
+    - hipotesis-objetivos.qmd
+    - metodologia.qmd
     - part: "Material disponible · C02 No coclear"
       chapters:
         - c02/index.qmd

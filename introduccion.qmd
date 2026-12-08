@@ -1,82 +1,133 @@
 ---
-title: "Introducción y motivación"
-subtitle: "Una organología crítica de la transducción en la investigación artística practice-led"
+title: "1. Introducción y motivación"
+subtitle: "Límites cocleares, organología crítica y tres cuerpos de escucha"
 ---
 
-## Escucha expandida y percepción más allá de los umbrales auditivos
+<!--
+NOTA EDITORIAL (no se publica)
+- Las citas aparecen en formato autor-fecha provisional. Hasta disponer de un archivo .bib validado no se convierten en citas Quarto.
+- Las marcas «[verificar: …]» de los comentarios señalan datos bibliográficos o fácticos pendientes de comprobar con la fuente original.
+- La «Guía de lectura» y el «Orden del documento» de la versión anterior se han trasladado a 3.4 (protocolo documental) y al índice.
+-->
 
-En *Auditory Bodies / Cuerpos Auditivos* investigo cómo la práctica artística puede contribuir a sentir e interrogar el mundo vibracional. La escucha se plantea como una relación entre cuerpos, instrumentos y entornos, no exclusivamente como recepción de sonidos reconocibles. La construcción de dispositivos, el trabajo de campo, la creación de obras y la mediación constituyen vías para formular preguntas y contrastar decisiones.[^mediacion]
+## 1.1 El objeto: un entorno vibratorio más amplio que lo audible
 
-[^mediacion]: Aquí, la mediación comprende las situaciones de encuentro y trabajo compartido en torno a los dispositivos y las obras.
+La audición coclear humana responde, de forma nominal, a variaciones de presión comprendidas entre unos 20 Hz y 20 kHz, con una sensibilidad que depende de la frecuencia, de la intensidad y de la edad. Fuera de esa franja, el entorno no queda en silencio: la Tierra vibra en el rango infrasónico, la atmósfera y la magnetosfera emiten señales electromagnéticas de muy baja frecuencia, y las infraestructuras técnicas saturan el espacio de radiofrecuencias que ningún órgano humano percibe directamente. Lo inaudible no equivale a lo inexistente; designa una relación entre un fenómeno y un cuerpo receptor.
 
-La pregunta que articula el trabajo es cómo las estrategias artísticas basadas en la práctica permiten hacer perceptibles fenómenos que exceden, o cuestionan, las condiciones habituales de la escucha. Me interesa examinar tanto lo que un dispositivo permite conocer como las transformaciones y pérdidas que introduce.
+Douglas Kahn ha mostrado cómo las artes del siglo XX se ocuparon de estas energías de la Tierra, y cómo las señales electromagnéticas naturales se escucharon en las líneas telefónicas antes de la invención de la radio (Kahn, 2013). Timothy Morton propone el concepto de *hiperobjeto* para nombrar entidades distribuidas en el tiempo y el espacio de tal modo que nunca se presentan enteras a la percepción. Las describe como viscosas, fundidas, no locales, desfasadas e interobjetivas (Morton, 2013). El propio Morton aplica el concepto al entorno técnico: «el gigantesco océano de ondas electromagnéticas que ahora nos baña es exactamente ejemplo de un hiperobjeto» (Morton, 2016, p. 274). Ese *océano electromagnético* está en todas partes, condiciona la vida cotidiana y solo se manifiesta por sus efectos o mediante instrumentos.
 
-El objetivo general es desarrollar y analizar esas estrategias a través de procesos documentados. De él se desprenden tres objetivos de trabajo: examinar las cadenas técnicas de captación y reproducción; estudiar su relación con la experiencia corporal y espacial; y valorar las formas de colaboración, mediación y transmisión de conocimiento que generan.
+Esta condición tiene una historia material. La llamada *Gran Aceleración* describe el crecimiento simultáneo, desde mediados del siglo XX, de los indicadores socioeconómicos y de sus huellas en el sistema terrestre (Steffen et al., 2015). La densificación del espectro radioeléctrico forma parte de ese proceso. Desde la geografía cultural se ha propuesto atender a la escucha como práctica de conocimiento del territorio, capaz de registrar relaciones que la representación visual no capta (Gallagher et al., 2017). Esta tesis parte de esa doble constatación: el entorno vibratorio es más amplio que lo audible, y su porción inaudible está cada vez más modelada por la actividad humana.
 
-## Enfoque y criterios de análisis
+[La Organización Mundial de la Salud ha descrito la exposición creciente a campos electromagnéticos de origen técnico, desde las frecuencias extremadamente bajas de la red eléctrica (50/60 Hz) hasta las radiofrecuencias de la telefonía móvil y las redes inalámbricas, en torno a 850 MHz–5 GHz (OMS, 1998).]{.por-verificar}
 
-La práctica no se presenta únicamente como ilustración de una teoría previa: interviene en la formulación de los problemas y en la producción de materiales para su análisis. Para sostener ese recorrido distinguiré entre mediciones instrumentales, observaciones de proceso, experiencias relatadas e interpretaciones críticas. Una experiencia perceptiva no demuestra por sí sola un mecanismo fisiológico, del mismo modo que una medida no agota el sentido de una obra.
+<!-- RESUELTO: Morton, «Cómo derrotar a dioses invisibles», en LIMEN (2016), p. 274, cotejado con el facsímil aportado por el autor. Gallagher et al.: se cita el número impreso (2017, 41[5], 618–637). Frase OMS reintroducida en verde con la banda corregida; cotejar con WHO/EHG/98.13. -->
 
-La comparación entre versiones de dispositivos, bitácoras, registros y decisiones permitirá explicar cómo evoluciona la investigación.[^registro-proceso] Las afirmaciones históricas, científicas y conceptuales deberán contrastarse con fuentes identificables conforme a los [criterios de documentación](criterios-editoriales.qmd).
+## 1.2 El problema: la escucha como representación y la opacidad de los instrumentos
 
-[^registro-proceso]: Una bitácora puede recoger cambios de montaje, observaciones y decisiones, junto con su fecha y contexto.
+Dos reducciones dificultan el acceso crítico a ese entorno. La primera identifica el fenómeno acústico con su representación sonora: aquello que no se convierte en sonido audible queda fuera de la experiencia estética y del análisis. La segunda delega la mediación en instrumentos comerciales cuyo funcionamiento queda oculto. En términos de Bruno Latour, un dispositivo se convierte en *caja negra* cuando su éxito hace invisible su funcionamiento interno y solo atendemos a sus entradas y salidas (Latour, 1999).
 
-## La cadena de transducción: enfoque ontológico-material
+La tradición artística ofrece herramientas para la primera crítica. Marcel Duchamp opuso a la pintura «retiniana» una práctica dirigida al pensamiento, y Thierry de Duve analizó las consecuencias de ese desplazamiento para la definición misma de arte (de Duve, 1996). Seth Kim-Cohen trasladó el argumento al sonido y propuso un arte sonoro *no coclear*, atento a las condiciones conceptuales, sociales y técnicas de la escucha y no solo a la sensación (Kim-Cohen, 2009). Rosalind Krauss caracterizó como *índice* la huella física que una causa deja en un soporte (Krauss, 1977). La categoría resulta útil aquí porque toda transducción produce una huella indicial de un fenómeno que no se percibe directamente.
 
-Esta investigación artística *practice-led* se articula a través del principio físico, electrónico y perceptual de la transducción: la transformación continua de la energía entre diferentes dominios materiales y perceptivos. El proceso opera como marco epistemológico que cuestiona la opacidad de las cajas negras técnicas e indaga en las fronteras de la sensibilidad corporal.
+Para la segunda crítica, la arqueología de los medios de Siegfried Zielinski propone leer los aparatos técnicos en el tiempo profundo de sus variantes y desvíos, no como una línea de progreso (Zielinski, 2006). Martin Heidegger distingue entre lo que está *a la mano* (*Zuhandenheit*), que funciona sin ser advertido, y lo que se muestra como mero *estar-ahí* (*Vorhandenheit*) cuando el útil se avería o falta (Heidegger, 1927/2003, § 16). Abrir la caja negra equivale a provocar esa interrupción de forma deliberada y con método.
 
-::: {.column-page-right}
+<!-- RESUELTO: Latour se parafrasea sin número de página (definición de *blackboxing* del glosario de Pandora's Hope, 1999). Si se cita literalmente, añadir la página cotejada en la edición usada. -->
+<!-- ELIMINADO: la cita atribuida como «adaptado de Kim-Cohen» del borrador. No es una cita textual verificable y no debe presentarse entre comillas. -->
 
-| Fase | Dominio | Función en la cadena |
-| :--- | :--- | :--- |
-| **1. Presión mecánica** | Fenómeno físico / campo | Oscilación, onda, campo o vibración inicial |
-| **2. Voltaje** | Captación / modulación | Conversión eléctrica mediante sensor o transductor |
-| **3. Flujo de datos** | Procesamiento / algoritmo | Escalado, filtrado, análisis o mapeo en software |
-| **4. Vibración somática** | Reemisión material | Traducción a sonido, subgraves, luz o vibración física |
-| **5. Cognición** | Experiencia *embodied* | Percepción somática, arquitectónica y conceptual |
+## 1.3 La propuesta: una organología crítica de la transducción
+
+La *transducción* designa la conversión de energía de un dominio físico a otro: presión en voltaje, campo electromagnético en corriente, datos en vibración. Todo instrumento de escucha es una cadena de transducciones, y cada conversión selecciona, escala y transforma el fenómeno de partida. Una **organología crítica de la transducción** estudia estos instrumentos como órganos técnicos que configuran lo que puede percibirse. El interés no reside solo en su función, sino en las decisiones materiales y epistémicas que incorporan.
+
+El término *organología* se toma aquí en un sentido amplio: no remite únicamente a la clasificación de instrumentos musicales, sino al estudio de los órganos —biológicos, técnicos y arquitectónicos— mediante los cuales un cuerpo se relaciona con su entorno. El calificativo *crítica* indica que esos órganos no se consideran neutrales: se construyen, se documentan y se abren para que sus efectos puedan examinarse. Por ello, la investigación desarrolla hardware y software propios, y no recurre a dispositivos cerrados.
+
+## 1.4 Tres cuerpos de escucha
+
+La investigación articula la escucha entre tres cuerpos. Se emplean como *conceptos viajeros* en el sentido de Mieke Bal: nociones que se desplazan entre disciplinas y adquieren precisión en cada uso, en lugar de funcionar como definiciones cerradas (Bal, 2002).
+
+| Cuerpo | Formulación en el borrador | Vías de recepción y transducción | Casos donde predomina |
+| :--- | :--- | :--- | :--- |
+| **Humano** | Cuerpo sin oídos | Vía coclear (aérea y ósea), vibrotáctil y propioceptiva | C02, C01 |
+| **Arquitectónico** | Cuerpo sin cercha | Resonancia de estructuras, salas y suelos; acoplamiento con el terreno | C01, C02, C05 |
+| **Tecnológico** | Cuerpo sin energía | Sensores, antenas, circuitos y algoritmos como órganos de captación y reemisión | C03, C04, C05 |
+
+: Tres cuerpos de escucha y su papel en los casos de estudio. {#tbl-tres-cuerpos .column-page-right}
+
+El borrador de trabajo contemplaba un cuarto cuerpo, *sin memoria* o *abierto*, asociado al código y al archivo. En esta redacción no se trata como un cuerpo receptor, sino como una condición transversal de los otros tres: la apertura y la memoria de los instrumentos. Se desarrolla en el [protocolo documental](metodologia.qmd#protocolo-documental). Esta decisión mantiene la coherencia con la [Síntesis y Proposición](sintesis.qmd).
+
+Es necesaria una precisión fisiológica. La conducción ósea no es, en sentido estricto, una escucha no coclear: la vibración del cráneo estimula la cóclea sin pasar por el oído externo y medio. Son extracocleares, en cambio, las percepciones vibrotáctiles mediadas por mecanorreceptores de la piel y de los tejidos profundos. En esta tesis, *no coclear* tiene un sentido doble. En sentido fisiológico designa las vías de recepción distintas de la cóclea; en sentido estético, siguiendo a Kim-Cohen, una escucha que no se agota en la sensación auditiva. Cada capítulo indicará cuál de los dos sentidos emplea.
+
+## 1.5 Motivación: una trayectoria entre la imagen, la radio y el hardware abierto
+
+Esta investigación se apoya en una práctica artística desarrollada desde [2010]{.por-verificar}, que aquí se presenta como antecedente y no como prueba. Tres experiencias formativas explican su orientación.
+
+La primera es la **imagen técnica**. El revelado fotográfico doméstico y, más tarde, los estudios de grabado en la [Universidad del País Vasco (Leioa)]{.por-verificar} familiarizaron al autor con procesos en los que la huella material depende de una cadena química o mecánica que puede intervenirse. El interés por el error, la pareidolia y el *glitch* procede de esa práctica: el artefacto del proceso también informa sobre el proceso.
+
+La segunda es la **radio**. La escucha de receptores de onda corta y onda larga, el montaje de receptores VLF del proyecto educativo [INSPIRE](https://theinspireproject.org/) (*Interactive NASA Space Physics Ionosphere Radio Experiments*), vinculado a la NASA, y, después, la construcción de transmisores propios plantearon preguntas que reaparecen en esta tesis. ¿Qué significa emitir en una frecuencia? ¿Quién ocupa el espectro y con qué derecho? ¿Qué parte del entorno radioeléctrico queda fuera de toda escucha? A partir de la *noosfera* de Vernadsky y Teilhard de Chardin, el autor ha propuesto el término *radionoosfera* para designar el estado de la hertziosfera electromagnética que almacena los restos culturales y naturales de las transmisiones refractadas y reflejadas en la ionosfera terrestre (Mazón Gardoqui, 2023).
+
+La tercera es la **construcción de instrumentos abiertos**. Una serie de proyectos desarrollados entre [2010 y 2019]{.por-verificar} hizo perceptibles infraestructuras y fenómenos invisibles:
+
+- [*IEEE 802.11X Direct Sequence*]{.por-verificar} ([2010]{.por-verificar}), sobre las redes inalámbricas;
+- [*Orbitando satélites*]{.por-verificar} ([2011]{.por-verificar});
+- [*O*]{.por-verificar} ([2013]{.por-verificar});
+- el mapeo de la red eléctrica de la [costa este de Estados Unidos]{.por-verificar} ([2013]{.por-verificar});
+- el trabajo con parques eólicos en [Alemania]{.por-verificar} ([2014]{.por-verificar});
+- [*LIMENIA*]{.por-verificar} ([2014]{.por-verificar}), con Mario de Vega en el marco de ://R;
+- [*SIGNUM*]{.por-verificar} ([2015]{.por-verificar}), un conjunto de receptores de hardware abierto para ocho rangos de frecuencia;
+- *LIMEN: Ecologies of Transmission* (2016), publicación editada con Mario de Vega y Daniela Silvestrin (de Vega et al., 2016);
+- la instalación de una antena ELF-VLF en la Estación Alemana de Recepción Antártica [GARS O'Higgins](https://es.wikipedia.org/wiki/Estaci%C3%B3n_Alemana_de_Recepci%C3%B3n_Ant%C3%A1rtica), en la península Antártica ([2019]{.por-verificar}).
+
+Los datos resaltados en verde están pendientes de verificación documental.
+
+La experiencia de [dispositivos inhibidores de frecuencia (*jammers*) en vehículos blindados en Bilbao]{.por-verificar} añadió una dimensión política: el espectro también es un territorio de control.
+
+Estos antecedentes motivan la investigación, pero no la sustituyen. La tesis no reconstruye una trayectoria. Formula un problema —cómo puede la práctica artística producir conocimiento sobre lo inaudible sin reducirlo a sonido ni delegarlo en cajas negras— y lo somete a un diseño metodológico explícito (véase la [Metodología](metodologia.qmd)).
+
+<!--
+[verificar] Datos del apartado 1.5 que deben contrastarse antes del depósito:
+- Fechas, títulos exactos y lugares de cada obra; título de O. Las fechas se marcan con la clase .por-verificar (verde) hasta su comprobación.
+- RESUELTO: base antártica = GARS O'Higgins (Estación Alemana de Recepción Antártica). Año 2019 según el autor, en verde hasta documentarlo.
+- RESUELTO: «Ispirer» = programa INSPIRE de la NASA.
+- RESUELTO: LIMEN (2016), ISBN 978-607-96131-6-7, verificado con la página de créditos.
+- RESUELTO: «radionoosfera» procede de Mazón Gardoqui, «Radio)))noosphere», Terra Ignota, 9-IX-2023, texto original en inglés que acredita al autor (versión española «Radio)))noosfera», 7-VI-2024, donde se escribe «radionoesfera»).
+- «Ispirer» (NASA): probablemente el proyecto educativo INSPIRE de recepción VLF; confirmar antes de citarlo.
+- Cita OMS WHO/EHG/98.13: el borrador asociaba la banda 850 MHz–5 GHz a la «transmisión y uso de energía eléctrica». Es un error técnico: esa banda corresponde a comunicaciones por radiofrecuencia (telefonía móvil, wifi); la red eléctrica opera a 50/60 Hz. Revisar el documento y la frase antes de reintroducirla.
+-->
+
+## 1.6 Estructura de la tesis
+
+Tras esta introducción, el capítulo de [Hipótesis y objetivos](hipotesis-objetivos.qmd) formula las proposiciones que la investigación somete a contraste. La [Metodología](metodologia.qmd) establece su estatuto probatorio, el modelo operativo de la cadena de transducción, el diseño de los cinco casos y el protocolo documental. El marco teórico desarrolla la organología crítica de lo inaudible. Los cinco capítulos del desarrollo práctico-experimental (C01–C05) aplican un mismo esquema de cinco nodos. Las [conclusiones](conclusiones.qmd) contrastan los resultados con las hipótesis. El [índice](indice.qmd) ofrece el mapa completo de lectura.
+
+## Referencias del capítulo
+
+::: {.referencias-capitulo}
+
+Bal, M. (2002). *Travelling concepts in the humanities: A rough guide*. University of Toronto Press.
+
+de Duve, T. (1996). *Kant after Duchamp*. MIT Press.
+
+de Vega, M., Mazón Gardoqui, V., y Silvestrin, D. (Eds.). (2016). *LIMEN: Ecologies of transmission*. 17, Consultoría. ISBN 978-607-96131-6-7. <http://r-aw.cc/limen>
+
+Gallagher, M., Kanngieser, A., y Prior, J. (2017). Listening geographies: Landscape, affect and geotechnologies. *Progress in Human Geography*, *41*(5), 618–637.
+
+Heidegger, M. (2003). *Ser y tiempo* (J. E. Rivera, Trad.). Trotta. (Obra original publicada en 1927).
+
+Kahn, D. (2013). *Earth sound earth signal: Energies and earth magnitude in the arts*. University of California Press.
+
+Kim-Cohen, S. (2009). *In the blink of an ear: Toward a non-cochlear sonic art*. Continuum.
+
+Krauss, R. (1977). Notes on the index: Seventies art in America. *October*, *3*, 68–81. Segunda parte en *October*, *4*, 58–67.
+
+Latour, B. (1999). *Pandora's hope: Essays on the reality of science studies*. Harvard University Press.
+
+Mazón Gardoqui, V. (2023, 9 de septiembre). *Radio)))noosphere*. Terra Ignota. <https://terra-ignota.net/2023/09/09/radionoosphere/>. Versión en español: *Radio)))noosfera* (2024, 7 de junio), <https://terra-ignota.net/es/2024/06/07/radionoosfera/>.
+
+Morton, T. (2013). *Hyperobjects: Philosophy and ecology after the end of the world*. University of Minnesota Press.
+
+Morton, T. (2016). Cómo derrotar a dioses invisibles. En M. de Vega, V. Mazón Gardoqui y D. Silvestrin (Eds.), *LIMEN: Ecologies of transmission* (p. 274). 17, Consultoría. ISBN 978-607-96131-6-7.
+
+[Organización Mundial de la Salud. (1998). *Título pendiente de cotejo* (WHO/EHG/98.13). OMS.]{.por-verificar}
+
+Steffen, W., Broadgate, W., Deutsch, L., Gaffney, O., y Ludwig, C. (2015). The trajectory of the Anthropocene: The Great Acceleration. *The Anthropocene Review*, *2*(1), 81–98.
+
+Zielinski, S. (2006). *Deep time of the media: Toward an archaeology of hearing and seeing by technical means*. MIT Press.
 
 :::
-
-Esta tabla es un esquema de trabajo, no una secuencia física universal. La captación de campos electromagnéticos, por ejemplo, no parte necesariamente de presión mecánica; tampoco toda cadena necesita procesamiento digital. En cada caso especificaré las conversiones que realmente intervienen.
-
-### Regímenes y capítulos
-
-* **C01 · Geogenia:** lo telúrico y lo abisal.
-* **C02 · Conducción ósea:** lo somático.
-* **C03 · Radio natural (3 kHz–30 kHz):** el espectro electromagnético.
-* **C04 · *Human Made Radio* (MHz–GHz):** infraestructuras silenciosas.
-* **C05 · Síntesis espectral:** la ecología de lo imperceptible.
-
-### Secuencia interna de cada capítulo
-
-Cada capítulo se organiza en cinco nodos secuenciales:
-
-1. **UMB** — Umbral de inaudibilidad (pregunta, límite perceptual e hipótesis).
-2. **PRO** — El órgano protésico (hardware/software propio como instrumento epistémico).
-3. **DER** — Acoplamiento y deriva (trabajo de campo, fricción material y colaboración).
-4. **RES** — Resonancia espacial (obra, instalación o pieza y su lectura fenomenológica).
-5. **IND** — Inducción (mediación, pedagogía crítica, código abierto y archivo).
-
-### Por qué esta estructura
-
-El recorrido va de los límites perceptivos y los fenómenos materiales hacia los instrumentos, las situaciones de encuentro, las obras y su dimensión compartida. Mantener los cinco nodos permite comparar capítulos sin reducir sus diferencias a un único protocolo.
-
-Los capítulos no representan bandas de una misma escala: combinan regímenes acústicos, vías corporales y fenómenos electromagnéticos. C01 aborda lo telúrico y lo abisal; C02 desplaza la atención hacia el contacto y la experiencia somática; C03 examina la captación de señales de radio natural; C04 se dedica a las emisiones de radio de origen humano y a sus infraestructuras; C05 reunirá las relaciones y tensiones entre esos recorridos.
-
-### Orden del documento
-
-La [portada](index.qmd) identifica el trabajo y su adscripción doctoral. El [índice](indice.qmd) ofrece el mapa de lectura. La [Síntesis y Proposición](sintesis.qmd) reúne el resumen, el abstract, las palabras clave, la proposición de tesis, las preguntas y las premisas de investigación. Tras la introducción, la estructura prevista distingue las hipótesis y los objetivos, la metodología y el marco teórico. El desarrollo práctico-experimental reúne cinco capítulos y da paso a las [conclusiones](conclusiones.qmd).
-
-La parte final reúne las [referencias citadas](referencias.qmd), la [bibliografía complementaria](bibliografia.qmd) y el [registro de figuras y otros materiales](registro-materiales.qmd). El [glosario](glosario.qmd) cierra el documento como herramienta de consulta. La guía de criterios editoriales es un recurso de preparación, no un capítulo de resultados.
-
----
-
-## Guía de lectura y escucha expandida
-
-El trabajo combina el texto estructurado en nodos (`C0X-YYY-01`) con un archivo técnico y sonoro vinculado en el servidor (`/tesis/c0x/` y `http://infra.soy`).
-
-* **Lectura secuencial o nodal:** Puedes leer un capítulo completo de `UMB` a `IND` o saltar directamente a un código concreto (`C02-PRO-01`, `C02-DER-01`, etc.).
-* **Escucha y documentación:** Los registros de audio o vídeo se leen como documentación analítica, no como sustitutos de la experiencia física en sala. No es necesario reproducir las condiciones vibratorias de las obras para consultar la tesis.
-* **Respaldo local:** Mantén una copia actualizada del repositorio y sus archivos multimedia en local para trabajar sin depender de conexión a red.
-
-**Estado de redacción:** esta introducción establece el recorrido previsto. La delimitación definitiva del corpus, las hipótesis específicas y los criterios de evaluación deberán ajustarse a los capítulos completados; no se presentan aquí como resultados demostrados.

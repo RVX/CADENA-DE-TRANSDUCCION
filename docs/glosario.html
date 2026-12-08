@@ -214,10 +214,25 @@ document.addEventListener("DOMContentLoaded", function () {
     <a class="nav-link" href="./sintesis.html"> 
 <span class="menu-text">Síntesis</span></a>
   </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./introduccion.html"> 
-<span class="menu-text">Introducción</span></a>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-introducción" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Introducción</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-introducción">    
+        <li>
+    <a class="dropdown-item" href="./introduccion.html">
+ <span class="dropdown-text">1. Introducción y motivación</span></a>
   </li>  
+        <li>
+    <a class="dropdown-item" href="./hipotesis-objetivos.html">
+ <span class="dropdown-text">2. Hipótesis y objetivos</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./metodologia.html">
+ <span class="dropdown-text">3. Metodología</span></a>
+  </li>  
+    </ul>
+  </li>
   <li class="nav-item dropdown ">
     <a class="nav-link dropdown-toggle" href="#" id="nav-menu-c01-·-telúrico" role="link" data-bs-toggle="dropdown" aria-expanded="false">
  <span class="menu-text">C01 · Telúrico</span>
@@ -352,6 +367,7 @@ document.addEventListener("DOMContentLoaded", function () {
   <ul class="collapse">
   <li><a href="#amplificación-y-ganancia" id="toc-amplificación-y-ganancia" class="nav-link" data-scroll-target="#amplificación-y-ganancia">Amplificación y ganancia</a></li>
   <li><a href="#cadena-de-señal" id="toc-cadena-de-señal" class="nav-link" data-scroll-target="#cadena-de-señal">Cadena de señal</a></li>
+  <li><a href="#cadena-de-transducción" id="toc-cadena-de-transducción" class="nav-link" data-scroll-target="#cadena-de-transducción">Cadena de transducción</a></li>
   <li><a href="#compresión-temporal" id="toc-compresión-temporal" class="nav-link" data-scroll-target="#compresión-temporal">Compresión temporal</a></li>
   <li><a href="#envolvente" id="toc-envolvente" class="nav-link" data-scroll-target="#envolvente">Envolvente</a></li>
   <li><a href="#espectro" id="toc-espectro" class="nav-link" data-scroll-target="#espectro">Espectro</a></li>
@@ -371,6 +387,7 @@ document.addEventListener("DOMContentLoaded", function () {
   <ul class="collapse">
   <li><a href="#campo-electromagnético" id="toc-campo-electromagnético" class="nav-link" data-scroll-target="#campo-electromagnético">Campo electromagnético</a></li>
   <li><a href="#cóclea-y-membrana-basilar" id="toc-cóclea-y-membrana-basilar" class="nav-link" data-scroll-target="#cóclea-y-membrana-basilar">Cóclea y membrana basilar</a></li>
+  <li><a href="#elf-extremely-low-frequency" id="toc-elf-extremely-low-frequency" class="nav-link" data-scroll-target="#elf-extremely-low-frequency">ELF (<em>extremely low frequency</em>)</a></li>
   <li><a href="#escucha-no-coclear" id="toc-escucha-no-coclear" class="nav-link" data-scroll-target="#escucha-no-coclear">Escucha no coclear</a></li>
   <li><a href="#espectro-electromagnético-antropogénico-y-radio-natural" id="toc-espectro-electromagnético-antropogénico-y-radio-natural" class="nav-link" data-scroll-target="#espectro-electromagnético-antropogénico-y-radio-natural">Espectro electromagnético antropogénico y radio natural</a></li>
   <li><a href="#háptico-táctil-y-somático" id="toc-háptico-táctil-y-somático" class="nav-link" data-scroll-target="#háptico-táctil-y-somático">Háptico, táctil y somático</a></li>
@@ -390,16 +407,26 @@ document.addEventListener("DOMContentLoaded", function () {
   <ul class="collapse">
   <li><a href="#bioacústica" id="toc-bioacústica" class="nav-link" data-scroll-target="#bioacústica">Bioacústica</a></li>
   <li><a href="#caja-negra-tecnológica" id="toc-caja-negra-tecnológica" class="nav-link" data-scroll-target="#caja-negra-tecnológica">Caja negra tecnológica</a></li>
+  <li><a href="#conceptos-viajeros" id="toc-conceptos-viajeros" class="nav-link" data-scroll-target="#conceptos-viajeros">Conceptos viajeros</a></li>
+  <li><a href="#cuerpos-de-escucha" id="toc-cuerpos-de-escucha" class="nav-link" data-scroll-target="#cuerpos-de-escucha">Cuerpos de escucha</a></li>
   <li><a href="#deriva-y-escucha-situada" id="toc-deriva-y-escucha-situada" class="nav-link" data-scroll-target="#deriva-y-escucha-situada">Deriva y escucha situada</a></li>
   <li><a href="#ecologías-de-la-escucha" id="toc-ecologías-de-la-escucha" class="nav-link" data-scroll-target="#ecologías-de-la-escucha">Ecologías de la escucha</a></li>
   <li><a href="#escucha-profunda-deep-listening" id="toc-escucha-profunda-deep-listening" class="nav-link" data-scroll-target="#escucha-profunda-deep-listening">Escucha profunda (<em>deep listening</em>)</a></li>
+  <li><a href="#estar-a-la-mano-y-estar-ahí" id="toc-estar-a-la-mano-y-estar-ahí" class="nav-link" data-scroll-target="#estar-a-la-mano-y-estar-ahí">Estar a la mano y estar-ahí</a></li>
   <li><a href="#fenomenología" id="toc-fenomenología" class="nav-link" data-scroll-target="#fenomenología">Fenomenología</a></li>
+  <li><a href="#gran-aceleración" id="toc-gran-aceleración" class="nav-link" data-scroll-target="#gran-aceleración">Gran Aceleración</a></li>
+  <li><a href="#hiperobjeto" id="toc-hiperobjeto" class="nav-link" data-scroll-target="#hiperobjeto">Hiperobjeto</a></li>
+  <li><a href="#índice" id="toc-índice" class="nav-link" data-scroll-target="#índice">Índice</a></li>
   <li><a href="#instrumento-epistémico" id="toc-instrumento-epistémico" class="nav-link" data-scroll-target="#instrumento-epistémico">Instrumento epistémico</a></li>
   <li><a href="#investigación-guiada-por-la-práctica-practice-led" id="toc-investigación-guiada-por-la-práctica-practice-led" class="nav-link" data-scroll-target="#investigación-guiada-por-la-práctica-practice-led">Investigación guiada por la práctica (<em>practice-led</em>)</a></li>
   <li><a href="#mediación-y-cocreación" id="toc-mediación-y-cocreación" class="nav-link" data-scroll-target="#mediación-y-cocreación">Mediación y cocreación</a></li>
   <li><a href="#metodología-recursiva-y-retroalimentación" id="toc-metodología-recursiva-y-retroalimentación" class="nav-link" data-scroll-target="#metodología-recursiva-y-retroalimentación">Metodología recursiva y retroalimentación</a></li>
-  <li><a href="#organología-crítica" id="toc-organología-crítica" class="nav-link" data-scroll-target="#organología-crítica">Organología crítica</a></li>
+  <li><a href="#nodos-umb-pro-der-res-ind" id="toc-nodos-umb-pro-der-res-ind" class="nav-link" data-scroll-target="#nodos-umb-pro-der-res-ind">Nodos (UMB, PRO, DER, RES, IND)</a></li>
+  <li><a href="#organología-crítica-de-la-transducción" id="toc-organología-crítica-de-la-transducción" class="nav-link" data-scroll-target="#organología-crítica-de-la-transducción">Organología crítica de la transducción</a></li>
   <li><a href="#prototipado" id="toc-prototipado" class="nav-link" data-scroll-target="#prototipado">Prototipado</a></li>
+  <li><a href="#radionoosfera" id="toc-radionoosfera" class="nav-link" data-scroll-target="#radionoosfera">Radionoosfera</a></li>
+  <li><a href="#registros-medición-bitácora-experiencia-y-crítica" id="toc-registros-medición-bitácora-experiencia-y-crítica" class="nav-link" data-scroll-target="#registros-medición-bitácora-experiencia-y-crítica">Registros (medición, bitácora, experiencia y crítica)</a></li>
+  <li><a href="#sistema-experimental" id="toc-sistema-experimental" class="nav-link" data-scroll-target="#sistema-experimental">Sistema experimental</a></li>
   </ul></li>
   </ul>
 </nav>
@@ -432,7 +459,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
 
 <p>Este glosario reúne los términos especializados que aparecen en los capítulos escritos y en el índice de la tesis. Distingo las definiciones físicas y técnicas de los usos metodológicos que propongo en la investigación artística. No sustituye la argumentación ni las fuentes de cada capítulo.</p>
-<p><strong>Estado editorial:</strong> definiciones de trabajo pendientes de contrastar con bibliografía especializada e incorporar a la estrategia de <a href="./criterios-editoriales.html">citas y documentación</a>. Los términos de los capítulos todavía no desarrollados tienen carácter provisional.</p>
+<p><strong>Estado editorial:</strong> los términos de los capítulos 1–3 están contrastados con las fuentes citadas en las <a href="./referencias.html">referencias</a>. Los de los capítulos todavía no desarrollados tienen carácter provisional.</p>
 <section id="acústica-y-vibración" class="level2">
 <h2 class="anchored" data-anchor-id="acústica-y-vibración">Acústica y vibración</h2>
 <section id="absorción-acústica" class="level3">
@@ -506,6 +533,10 @@ document.addEventListener("DOMContentLoaded", function () {
 <h3 class="anchored" data-anchor-id="cadena-de-señal">Cadena de señal</h3>
 <p>Secuencia de captación, conversión, procesamiento y reproducción por la que pasa una señal. Cada etapa introduce límites, ruido, filtrado o transformaciones que deben documentarse.</p>
 </section>
+<section id="cadena-de-transducción" class="level3">
+<h3 class="anchored" data-anchor-id="cadena-de-transducción">Cadena de transducción</h3>
+<p>Modelo operativo de la tesis que describe cada dispositivo en cinco fases: excitación física, voltaje, flujo de datos, reemisión y cognición. No es una secuencia física universal; las excepciones de cada fase se detallan en la <a href="./metodologia.html#modelo-operativo">Metodología</a>.</p>
+</section>
 <section id="compresión-temporal" class="level3">
 <h3 class="anchored" data-anchor-id="compresión-temporal">Compresión temporal</h3>
 <p>Reducción de la duración de un registro. Si se acelera su reproducción sin compensación, también aumentan sus frecuencias; otros procedimientos pueden modificar el tiempo conservando aproximadamente la altura tonal. Debo declarar el método y el factor aplicado.</p>
@@ -573,9 +604,13 @@ document.addEventListener("DOMContentLoaded", function () {
 <h3 class="anchored" data-anchor-id="cóclea-y-membrana-basilar">Cóclea y membrana basilar</h3>
 <p>La cóclea es una estructura del oído interno implicada en la audición. La vibración de su membrana basilar participa en la respuesta mecánica que permite la transducción sensorial auditiva.</p>
 </section>
+<section id="elf-extremely-low-frequency" class="level3">
+<h3 class="anchored" data-anchor-id="elf-extremely-low-frequency">ELF (<em>extremely low frequency</em>)</h3>
+<p>Banda radioeléctrica de 3 a 30 Hz según la nomenclatura de la UIT. En la literatura geofísica el término se emplea a menudo de forma más amplia; debo indicar el rango exacto cuando lo use.</p>
+</section>
 <section id="escucha-no-coclear" class="level3">
 <h3 class="anchored" data-anchor-id="escucha-no-coclear">Escucha no coclear</h3>
-<p>Expresión de trabajo para interrogar experiencias de escucha que no se reducen a la audición convencional. No designa aquí un diagnóstico ni permite deducir mecanismos fisiológicos: la conducción ósea puede implicar la cóclea.</p>
+<p>Expresión con un sentido doble. En sentido fisiológico, designa vías de recepción distintas de la cóclea, como la percepción vibrotáctil; la conducción ósea no lo es en sentido estricto, porque estimula la cóclea. En sentido estético, siguiendo a Kim-Cohen (2009), designa una escucha que no se agota en la sensación auditiva. No es un diagnóstico ni permite deducir mecanismos fisiológicos.</p>
 </section>
 <section id="espectro-electromagnético-antropogénico-y-radio-natural" class="level3">
 <h3 class="anchored" data-anchor-id="espectro-electromagnético-antropogénico-y-radio-natural">Espectro electromagnético antropogénico y radio natural</h3>
@@ -614,7 +649,7 @@ document.addEventListener("DOMContentLoaded", function () {
 </section>
 <section id="hardware-y-software-libres" class="level3">
 <h3 class="anchored" data-anchor-id="hardware-y-software-libres">Hardware y software libres</h3>
-<p>Dispositivos y programas cuyos términos de licencia permiten determinadas formas de estudio, modificación y redistribución. El acceso a un archivo no basta para considerarlo libre: debo comprobar licencia y documentación disponible.</p>
+<p>Dispositivos y programas cuyos términos de licencia permiten determinadas formas de estudio, modificación y redistribución. El acceso a un archivo no basta para considerarlo libre: debo comprobar licencia y documentación disponible. En la tesis, FLOSSH (<em>Free/Libre and Open Source Software and Hardware</em>) designa la publicación conjunta de software y hardware bajo esas condiciones, con las definiciones de la Open Source Hardware Association (OSHWA) como referencia.</p>
 </section>
 <section id="interoperabilidad" class="level3">
 <h3 class="anchored" data-anchor-id="interoperabilidad">Interoperabilidad</h3>
@@ -629,7 +664,15 @@ document.addEventListener("DOMContentLoaded", function () {
 </section>
 <section id="caja-negra-tecnológica" class="level3">
 <h3 class="anchored" data-anchor-id="caja-negra-tecnológica">Caja negra tecnológica</h3>
-<p>Concepto crítico para describir sistemas utilizados sin acceso suficiente a sus operaciones internas. No implica necesariamente secreto deliberado ni equivale a una categoría de licencia.</p>
+<p>Dispositivo cuyo éxito hace invisible su funcionamiento interno, de modo que solo se atiende a sus entradas y salidas (Latour, 1999). No implica necesariamente secreto deliberado ni equivale a una categoría de licencia.</p>
+</section>
+<section id="conceptos-viajeros" class="level3">
+<h3 class="anchored" data-anchor-id="conceptos-viajeros">Conceptos viajeros</h3>
+<p>Nociones que se desplazan entre disciplinas y adquieren precisión en cada uso, en lugar de funcionar como definiciones cerradas (Bal, 2002). La tesis emplea así los tres cuerpos de escucha.</p>
+</section>
+<section id="cuerpos-de-escucha" class="level3">
+<h3 class="anchored" data-anchor-id="cuerpos-de-escucha">Cuerpos de escucha</h3>
+<p>Los tres ámbitos entre los que la tesis articula la escucha: <strong>humano</strong> (vías coclear, vibrotáctil y propioceptiva), <strong>arquitectónico</strong> (resonancia de estructuras, salas y suelos) y <strong>tecnológico</strong> (sensores, antenas, circuitos y algoritmos). La apertura y la memoria de los instrumentos no se tratan como un cuarto cuerpo, sino como condición del protocolo documental.</p>
 </section>
 <section id="deriva-y-escucha-situada" class="level3">
 <h3 class="anchored" data-anchor-id="deriva-y-escucha-situada">Deriva y escucha situada</h3>
@@ -643,9 +686,25 @@ document.addEventListener("DOMContentLoaded", function () {
 <h3 class="anchored" data-anchor-id="escucha-profunda-deep-listening">Escucha profunda (<em>deep listening</em>)</h3>
 <p>Práctica de atención ampliada a la experiencia sonora y corporal. Su uso como tradición o metodología concreta requiere atribución y contextualización bibliográfica, no solo una traducción del término.</p>
 </section>
+<section id="estar-a-la-mano-y-estar-ahí" class="level3">
+<h3 class="anchored" data-anchor-id="estar-a-la-mano-y-estar-ahí">Estar a la mano y estar-ahí</h3>
+<p>Distinción de Heidegger (1927/2003, § 16), en la traducción de Rivera: lo que está <em>a la mano</em> (<em>Zuhandenheit</em>) funciona sin ser advertido; cuando el útil se avería o falta, se muestra como mero <em>estar-ahí</em> (<em>Vorhandenheit</em>). La tesis lee la apertura de la caja negra como una interrupción deliberada y metódica de ese funcionamiento.</p>
+</section>
 <section id="fenomenología" class="level3">
 <h3 class="anchored" data-anchor-id="fenomenología">Fenomenología</h3>
 <p>Enfoque filosófico que atiende a cómo se presenta la experiencia. En la tesis debo precisar la tradición y el procedimiento adoptados; una descripción vivencial no demuestra por sí sola un mecanismo físico.</p>
+</section>
+<section id="gran-aceleración" class="level3">
+<h3 class="anchored" data-anchor-id="gran-aceleración">Gran Aceleración</h3>
+<p>Crecimiento simultáneo, desde mediados del siglo XX, de los indicadores socioeconómicos y de sus huellas en el sistema terrestre (Steffen et al., 2015).</p>
+</section>
+<section id="hiperobjeto" class="level3">
+<h3 class="anchored" data-anchor-id="hiperobjeto">Hiperobjeto</h3>
+<p>Entidad distribuida en el tiempo y el espacio de tal modo que nunca se presenta entera a la percepción; Morton la describe como viscosa, fundida, no local, desfasada e interobjetiva (Morton, 2013). Morton aplica el concepto al «océano de ondas electromagnéticas» que nos rodea (Morton, 2016, p.&nbsp;274).</p>
+</section>
+<section id="índice" class="level3">
+<h3 class="anchored" data-anchor-id="índice">Índice</h3>
+<p>Signo producido por una conexión física con su causa, como una huella (Krauss, 1977). Toda transducción genera una huella indicial de un fenómeno que no se percibe directamente.</p>
 </section>
 <section id="instrumento-epistémico" class="level3">
 <h3 class="anchored" data-anchor-id="instrumento-epistémico">Instrumento epistémico</h3>
@@ -663,13 +722,29 @@ document.addEventListener("DOMContentLoaded", function () {
 <h3 class="anchored" data-anchor-id="metodología-recursiva-y-retroalimentación">Metodología recursiva y retroalimentación</h3>
 <p>Proceso en el que los resultados de una fase modifican preguntas o decisiones posteriores. Debo registrar qué cambió y por qué para distinguir una iteración documentada de una reconstrucción retrospectiva.</p>
 </section>
-<section id="organología-crítica" class="level3">
-<h3 class="anchored" data-anchor-id="organología-crítica">Organología crítica</h3>
-<p>Uso metodológico que amplía el estudio de los instrumentos hacia sus condiciones técnicas, perceptivas, sociales y políticas. Su genealogía y alcance deben justificarse mediante fuentes y análisis de casos.</p>
+<section id="nodos-umb-pro-der-res-ind" class="level3">
+<h3 class="anchored" data-anchor-id="nodos-umb-pro-der-res-ind">Nodos (UMB, PRO, DER, RES, IND)</h3>
+<p>Rejilla constante de cinco apartados que estructura cada caso C01–C05: umbral de inaudibilidad (UMB), órgano protésico (PRO), acoplamiento y deriva (DER), resonancia espacial (RES) e inducción (IND). Cada nodo corresponde a un objetivo específico; cada apartado se cita con un código <code>C0X-NOD-NN</code>.</p>
+</section>
+<section id="organología-crítica-de-la-transducción" class="level3">
+<h3 class="anchored" data-anchor-id="organología-crítica-de-la-transducción">Organología crítica de la transducción</h3>
+<p>Estudio de los instrumentos de escucha como órganos —biológicos, técnicos y arquitectónicos— que configuran lo que puede percibirse, atendiendo a sus condiciones técnicas, perceptivas, sociales y políticas. <em>Crítica</em> indica que esos órganos no se consideran neutrales: se construyen, se documentan y se abren para examinar sus efectos.</p>
 </section>
 <section id="prototipado" class="level3">
 <h3 class="anchored" data-anchor-id="prototipado">Prototipado</h3>
 <p>Construcción de versiones de prueba para contrastar decisiones técnicas o artísticas. Registro versiones, materiales, fallos y criterios de evaluación para que el prototipo pueda analizarse como parte de la investigación.</p>
+</section>
+<section id="radionoosfera" class="level3">
+<h3 class="anchored" data-anchor-id="radionoosfera">Radionoosfera</h3>
+<p>Término propuesto por el autor a partir de la <em>noosfera</em> de Vernadsky y Teilhard de Chardin: estado de la hertziosfera electromagnética que almacena los restos culturales y naturales de las transmisiones refractadas y reflejadas en la ionosfera terrestre (Mazón Gardoqui, 2023).</p>
+</section>
+<section id="registros-medición-bitácora-experiencia-y-crítica" class="level3">
+<h3 class="anchored" data-anchor-id="registros-medición-bitácora-experiencia-y-crítica">Registros (medición, bitácora, experiencia y crítica)</h3>
+<p>Los cuatro tipos de material de la investigación, cada uno con un valor probatorio distinto. Cada afirmación de la tesis indica de qué registro procede (véase la <a href="./metodologia.html#epistemologia">Metodología</a>).</p>
+</section>
+<section id="sistema-experimental" class="level3">
+<h3 class="anchored" data-anchor-id="sistema-experimental">Sistema experimental</h3>
+<p>Dispositivo de investigación que no confirma respuestas previstas, sino que genera preguntas que no podían formularse antes de construirlo (Rheinberger, 1997). Fundamenta el ciclo de retroalimentación recursiva de la tesis.</p>
 
 
 </section>

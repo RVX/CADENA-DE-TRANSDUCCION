@@ -25,15 +25,18 @@ Este mapa recoge la estructura prevista de la investigación. En esta maqueta pa
 
 ## 1. Introducción y motivación
 
-[Planteamiento y motivación de la investigación](introduccion.qmd).
+[Límites cocleares, organología crítica de la transducción, tres cuerpos de escucha y motivación](introduccion.qmd).
 
 ## 2. Hipótesis y objetivos
 
-La [introducción](introduccion.qmd) recoge la pregunta general y los objetivos de trabajo. Las hipótesis específicas están pendientes de formulación.
+[Hipótesis epistemológica y organológica, objetivo general, objetivos específicos y alcance](hipotesis-objetivos.qmd).
 
 ## 3. Metodología: investigación *practice-led*, cadena de transducción y retroalimentación recursiva
 
-La [introducción](introduccion.qmd) presenta la cadena de transducción. El desarrollo metodológico, incluida la retroalimentación recursiva (*recursive feedback*), está pendiente de incorporación.
+- [3.1 Epistemología](metodologia.qmd#epistemologia) · demarcación de registros y *recursive feedback*
+- [3.2 Modelo operativo](metodologia.qmd#modelo-operativo) · las cinco fases de la cadena de transducción
+- [3.3 Diseño experimental](metodologia.qmd#diseno-experimental) · cinco casos y cinco nodos
+- [3.4 Protocolo documental](metodologia.qmd#protocolo-documental) · texto, archivo y corpus
 
 ## 4. Marco teórico: hacia una organología crítica de lo inaudible
 

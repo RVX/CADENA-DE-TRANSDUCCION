@@ -1,0 +1,69 @@
+---
+title: "2. Hipótesis y objetivos"
+subtitle: "Proposiciones contrastables y alcance de la investigación"
+---
+
+<!--
+NOTA EDITORIAL (no se publica)
+- El borrador reunía en una sola hipótesis el hiperobjeto, los cuerpos auditivos, la aletheia, los cuasiobjetos de Serres y el Novum Organum. Era una tesis de fondo, no una proposición contrastable. Se divide en H1 (epistemológica) y H2 (organológica), cada una con criterios de apoyo y de refutación.
+- Se suprime la digresión sobre Bacon del borrador. Contenía errores fácticos: situaba a Bacon «al comienzo de la Ilustración», le atribuía «experimentos con el microscopio» y generalizaba sobre los griegos. La referencia al Novum Organum se conserva solo como genealogía del término «organología».
+- Se corrige «Entbergen» por «Entbergung» (desocultamiento) y se elimina la afirmación de que el conocimiento fallido sea «la única herramienta».
+-->
+
+<!-- EPÍGRAFE PENDIENTE: el borrador incluía una cita de Heidegger (1971, p. 48; edición inglesa en Poetry, Language, Thought). Se reincorporará literalmente desde una edición castellana verificada de «El origen de la obra de arte», con su paginación. -->
+
+## 2.1 Hipótesis
+
+Las hipótesis se formulan como proposiciones que la práctica puede apoyar, matizar o refutar. No se presentan como resultados. Cada una indica qué observaciones la sostendrían y cuáles la debilitarían, de acuerdo con la demarcación de registros establecida en la [Metodología](metodologia.qmd#epistemologia).
+
+::: {.hipotesis}
+
+**H1 · Hipótesis epistemológica.** Cuando un fenómeno vibratorio o electromagnético situado fuera del umbral coclear se transduce mediante una cadena documentada y abierta, la experiencia resultante produce un conocimiento del fenómeno que no se reduce a su medición ni a su representación sonora. Esta condición se cumple siempre que se mantenga la trazabilidad entre la señal de origen, las transformaciones aplicadas y la experiencia.
+
+:::
+
+- **Apoyarían H1:** la posibilidad de reconstruir, para cada obra o dispositivo, qué conversiones intervienen y qué artefactos introducen. También la aparición en la experiencia de rasgos del fenómeno (ritmos, escalas, variaciones) que coincidan con lo medido, y testimonios o bitácoras que registren comprensiones no derivables solo de la medición.
+- **Debilitarían H1:** que la experiencia dependa sobre todo de decisiones expresivas ajenas al fenómeno, que los rasgos percibidos sean artefactos de la cadena o que la trazabilidad no pueda mantenerse en la práctica.
+
+::: {.hipotesis}
+
+**H2 · Hipótesis organológica.** La configuración técnica de una cadena de transducción determina qué aspectos de un fenómeno inaudible se vuelven perceptibles para los cuerpos humano, arquitectónico y tecnológico. Esa configuración comprende el sensor, la escala temporal o frecuencial, el procesamiento y el medio de reemisión. Los instrumentos propios y abiertos permiten examinar, modificar y discutir esa determinación, algo que los dispositivos cerrados impiden.
+
+:::
+
+- **Apoyarían H2:** diferencias documentadas en la experiencia y en los registros al variar un solo elemento de la cadena entre versiones de un dispositivo (iteraciones A/B/C). También que terceros reproduzcan o modifiquen los instrumentos a partir de la documentación publicada.
+- **Debilitarían H2:** que los cambios de configuración no produzcan diferencias perceptibles o documentables, o que la apertura del instrumento no amplíe en la práctica la capacidad de examen de otras personas.
+
+## 2.2 Objetivo general
+
+Desarrollar, documentar y analizar una organología crítica de la transducción. Esta se compone de instrumentos, procesos de campo, obras y situaciones de mediación que hacen perceptibles fenómenos vibratorios y electromagnéticos situados fuera del umbral coclear, con el fin de contrastar H1 y H2 en cinco casos de estudio (C01–C05).
+
+## 2.3 Objetivos específicos {#objetivos-especificos}
+
+Cada objetivo específico corresponde a uno de los cinco nodos que estructuran todos los capítulos del desarrollo práctico-experimental. Así, el cumplimiento de los objetivos puede comprobarse caso por caso.
+
+| Objetivo | Nodo | Hipótesis | Resultados verificables |
+| :--- | :--- | :--- | :--- |
+| **OE1.** Caracterizar en cada caso el fenómeno, su rango y el umbral perceptivo que lo vuelve inaudible. | UMB | H1 | Ficha de fenómeno con rango, fuentes y límites perceptivos documentados. |
+| **OE2.** Diseñar, construir y versionar instrumentos propios de captación, escalado y reemisión. | PRO | H2 | Esquemas, código y registros de versiones bajo licencias abiertas. |
+| **OE3.** Ensayar los instrumentos en campo y en colaboración, y registrar las fricciones entre dispositivo, entorno y cuerpos. | DER | H1, H2 | Bitácoras fechadas, registros brutos y procesados, notas de colaboración. |
+| **OE4.** Materializar las señales en obras o instalaciones y analizar la experiencia de los tres cuerpos de escucha. | RES | H1 | Documentación de obra, configuración espacial y testimonios recogidos. |
+| **OE5.** Transferir los instrumentos y el método mediante mediación, talleres y publicación abierta (FLOSSH). | IND | H2 | Materiales de taller, repositorios públicos y evidencias de reutilización. |
+
+: Correspondencia entre objetivos específicos, nodos, hipótesis y resultados. {#tbl-objetivos .column-page-right}
+
+FLOSSH (*Free/Libre and Open Source Software and Hardware*) designa aquí la publicación conjunta del software y del hardware bajo licencias que permiten estudiarlos, modificarlos y redistribuirlos. Las definiciones de referencia son las de la Open Source Hardware Association (OSHWA). [Sobre los modelos de desarrollo colaborativo del software libre, véase la revisión de Crowston et al. (2012).]{.por-verificar} Los textos y materiales de la tesis se publican bajo licencia CC BY-SA 4.0.
+
+<!-- Crowston et al. (2012): referencia verificada en Crossref (DOI 10.1145/2089125.2089127). En verde solo la correspondencia con la nota 9 del borrador. -->
+
+## 2.4 Alcance y límites
+
+La investigación no pretende demostrar mecanismos fisiológicos ni efectos sobre la salud. Tampoco busca establecer mediciones con valor metrológico certificado. Cuando una afirmación dependa de esos ámbitos, se apoyará en literatura científica identificable. Los instrumentos propios se describen con su precisión y sus límites, y las experiencias relatadas se presentan como testimonios situados, no como pruebas generalizables. El alcance de las conclusiones se limita a los cinco casos y a sus condiciones documentadas.
+
+## Referencias del capítulo
+
+::: {.referencias-capitulo}
+
+Crowston, K., Wei, K., Howison, J., y Wiggins, A. (2012). Free/Libre open-source software development: What we know and what we do not know. *ACM Computing Surveys*, *44*(2), 1–35. <https://doi.org/10.1145/2089125.2089127>
+
+:::

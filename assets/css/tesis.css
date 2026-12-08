@@ -12,6 +12,8 @@
   --accent-strong: #292929;
   --link-color: #b44d31;
   --index-link-bg: #f6f6f6;
+  --verificar-bg: #dcf2e3;
+  --verificar-ink: #14532d;
   --font-sans: "Segoe UI", system-ui, -apple-system, sans-serif;
   --font-serif: "Georgia", "Times New Roman", serif;
   --font-mono: "JetBrains Mono", Consolas, monospace;
@@ -270,6 +272,32 @@ button:focus-visible {
   font-weight: 650;
 }
 
+.hipotesis {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-left: 3px solid var(--accent);
+  border-radius: 0.45rem;
+  margin: 1.6rem 0 0.9rem;
+  padding: 1rem 1.2rem;
+}
+
+.hipotesis p:last-child {
+  margin-bottom: 0;
+}
+
+.hipotesis strong {
+  color: var(--ink-main);
+}
+
+.referencias-capitulo p {
+  color: var(--ink-soft);
+  font-size: 0.9rem;
+  line-height: 1.55;
+  margin-bottom: 0.6rem;
+  padding-left: 1.6rem;
+  text-indent: -1.6rem;
+}
+
 table {
   background-color: var(--bg-surface);
   border: 1px solid var(--border-subtle);
@@ -408,8 +436,20 @@ body.modo-oscuro {
   --accent-strong: #e0e0e0;
   --link-color: #e8a590;
   --index-link-bg: #272727;
+  --verificar-bg: #163d25;
+  --verificar-ink: #9be7b4;
   background-color: var(--bg-page);
   color: var(--ink-main);
+}
+
+/* Datos pendientes de verificación por el autor. */
+.por-verificar {
+  background-color: var(--verificar-bg);
+  color: var(--verificar-ink);
+  border-radius: 0.2em;
+  padding: 0 0.2em;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
 }
 
 body.modo-oscuro .navbar {

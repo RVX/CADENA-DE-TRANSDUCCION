@@ -1,0 +1,1303 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es" xml:lang="es"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>3. Metodología – Auditory Bodies · Cuerpos Auditivos</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-63b27ef493cef3f6c692de3fa3d19941.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No se han encontrado resultados",
+    "search-matching-documents-text": "documentos encontrados",
+    "search-copy-link-title": "Copiar el enlace en la búsqueda",
+    "search-hide-matches-text": "Ocultar resultados adicionales",
+    "search-more-match-text": "resultado adicional en este documento",
+    "search-more-matches-text": "resultados adicionales en este documento",
+    "search-clear-button-title": "Borrar",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancelar",
+    "search-submit-button-title": "Enviar",
+    "search-label": "Buscar"
+  }
+}</script>
+<script>
+
+document.addEventListener("DOMContentLoaded", function () {
+
+  var STORAGE_KEY = "cadena-transduccion-theme";
+
+  var body = document.body;
+
+
+
+  var existingLink = document.querySelector('a[href="#toggle-dark"]');
+
+  if (existingLink && existingLink.parentElement) {
+
+    existingLink.parentElement.remove();
+
+  }
+
+
+
+  var btn = document.createElement("button");
+
+  btn.type = "button";
+
+  btn.id = "btn-modo-visual";
+
+  btn.className = "btn-modo-visual";
+
+  btn.setAttribute("aria-label", "Alternar entre modo claro y modo oscuro");
+
+
+
+  function aplicarTema(modo) {
+
+    if (modo === "dark") {
+
+      body.classList.add("modo-oscuro");
+
+      body.classList.remove("modo-claro");
+
+      btn.textContent = "Claro";
+
+      btn.title = "Cambiar a modo claro";
+
+    } else {
+
+      body.classList.remove("modo-oscuro");
+
+      body.classList.add("modo-claro");
+
+      btn.textContent = "Oscuro";
+
+      btn.title = "Cambiar a modo oscuro";
+
+    }
+
+    try {
+
+      localStorage.setItem(STORAGE_KEY, modo);
+
+    } catch (e) {}
+
+  }
+
+
+
+  btn.addEventListener("click", function (ev) {
+
+    ev.preventDefault();
+
+    var esOscuro = body.classList.contains("modo-oscuro");
+
+    aplicarTema(esOscuro ? "light" : "dark");
+
+  });
+
+
+
+  var navbar = document.querySelector(".navbar");
+
+  var searchBox = navbar ? navbar.querySelector("#quarto-search, .aa-Autocomplete, .search") : null;
+
+
+
+  if (navbar && searchBox && searchBox.parentElement) {
+
+    searchBox.parentElement.insertAdjacentElement("afterend", btn);
+
+  } else if (navbar) {
+
+    var rightContainer = navbar.querySelector(".navbar-nav.ms-auto") || navbar;
+
+    rightContainer.appendChild(btn);
+
+  }
+
+
+
+  var guardado = "light";
+
+  try {
+
+    guardado = localStorage.getItem(STORAGE_KEY) || "light";
+
+  } catch (e) {}
+
+  aplicarTema(guardado);
+
+});
+
+</script>
+
+
+<link rel="stylesheet" href="assets/css/tesis.css">
+</head>
+
+<body class="floating nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Saltar al contenido principal</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Sitio web">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="./index.html">
+    <span class="navbar-title">Auditory Bodies · Cuerpos Auditivos</span>
+    </a>
+  </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Navegación de palanca" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./indice.html"> 
+<span class="menu-text">Índice</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./sintesis.html"> 
+<span class="menu-text">Síntesis</span></a>
+  </li>  
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-introducción" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Introducción</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-introducción">    
+        <li>
+    <a class="dropdown-item" href="./introduccion.html">
+ <span class="dropdown-text">1. Introducción y motivación</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./hipotesis-objetivos.html">
+ <span class="dropdown-text">2. Hipótesis y objetivos</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./metodologia.html">
+ <span class="dropdown-text">3. Metodología</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-c01-·-telúrico" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">C01 · Telúrico</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-c01-·-telúrico">    
+        <li>
+    <a class="dropdown-item" href="./c01/umb-01.html">
+ <span class="dropdown-text">C01-UMB-01 · Umbral</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./c01/pro-01.html">
+ <span class="dropdown-text">C01-PRO-01 · Prótesis</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./c01/der-01.html">
+ <span class="dropdown-text">C01-DER-01 · Deriva</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./c01/res-01.html">
+ <span class="dropdown-text">C01-RES-01 · Resonancia</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./c01/ind-01.html">
+ <span class="dropdown-text">C01-IND-01 · Inducción</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-c02-·-no-coclear" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">C02 · No coclear</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-c02-·-no-coclear">    
+        <li>
+    <a class="dropdown-item" href="./c02/index.html">
+ <span class="dropdown-text">Capítulo C02</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./c02/umb-01.html">
+ <span class="dropdown-text">C02-UMB-01 · Umbral</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./c02/pro-01.html">
+ <span class="dropdown-text">C02-PRO-01 · Prótesis</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./c02/der-01.html">
+ <span class="dropdown-text">C02-DER-01 · Deriva</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./c02/res-01.html">
+ <span class="dropdown-text">C02-RES-01 · Resonancia</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./c02/ind-01.html">
+ <span class="dropdown-text">C02-IND-01 · Inducción</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-documentación-final" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Documentación final</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-documentación-final">    
+        <li>
+    <a class="dropdown-item" href="./laboratorio-plataforma.html">
+ <span class="dropdown-text">Laboratorio · muestras de diseño</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./conclusiones.html">
+ <span class="dropdown-text">Conclusiones</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./referencias.html">
+ <span class="dropdown-text">Referencias</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./bibliografia.html">
+ <span class="dropdown-text">Bibliografía complementaria</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./registro-materiales.html">
+ <span class="dropdown-text">Figuras y otros materiales</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="./glosario.html"> 
+<span class="menu-text">Glosario</span></a>
+  </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./downloads/auditory-bodies.pdf" rel="noopener noreferrer" target="_blank"> <i class="bi bi-file-pdf" role="img">
+</i> 
+<span class="menu-text">PDF · maqueta parcial</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+            <div id="quarto-search" class="" title="Buscar"></div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Sección">
+    <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Contenido</h2>
+   
+  <ul>
+  <li><a href="#epistemologia" id="toc-epistemologia" class="nav-link active" data-scroll-target="#epistemologia">3.1 Epistemología: demarcación de registros y <em>recursive feedback</em></a>
+  <ul class="collapse">
+  <li><a href="#cuatro-registros-cuatro-estatutos" id="toc-cuatro-registros-cuatro-estatutos" class="nav-link" data-scroll-target="#cuatro-registros-cuatro-estatutos">Cuatro registros, cuatro estatutos</a></li>
+  <li><a href="#retroalimentación-recursiva-recursive-feedback" id="toc-retroalimentación-recursiva-recursive-feedback" class="nav-link" data-scroll-target="#retroalimentación-recursiva-recursive-feedback">Retroalimentación recursiva (<em>recursive feedback</em>)</a></li>
+  </ul></li>
+  <li><a href="#modelo-operativo" id="toc-modelo-operativo" class="nav-link" data-scroll-target="#modelo-operativo">3.2 Modelo operativo: la cadena de transducción</a></li>
+  <li><a href="#diseno-experimental" id="toc-diseno-experimental" class="nav-link" data-scroll-target="#diseno-experimental">3.3 Diseño experimental: cinco casos y cinco nodos</a>
+  <ul class="collapse">
+  <li><a href="#por-qué-cinco-casos-heterogéneos" id="toc-por-qué-cinco-casos-heterogéneos" class="nav-link" data-scroll-target="#por-qué-cinco-casos-heterogéneos">Por qué cinco casos heterogéneos</a></li>
+  <li><a href="#por-qué-cinco-nodos-constantes" id="toc-por-qué-cinco-nodos-constantes" class="nav-link" data-scroll-target="#por-qué-cinco-nodos-constantes">Por qué cinco nodos constantes</a></li>
+  </ul></li>
+  <li><a href="#protocolo-documental" id="toc-protocolo-documental" class="nav-link" data-scroll-target="#protocolo-documental">3.4 Protocolo documental: texto, archivo y corpus</a>
+  <ul class="collapse">
+  <li><a href="#relación-entre-el-texto-y-el-archivo-audible-y-visible" id="toc-relación-entre-el-texto-y-el-archivo-audible-y-visible" class="nav-link" data-scroll-target="#relación-entre-el-texto-y-el-archivo-audible-y-visible">Relación entre el texto y el archivo audible y visible</a></li>
+  <li><a href="#estatuto-de-los-registros" id="toc-estatuto-de-los-registros" class="nav-link" data-scroll-target="#estatuto-de-los-registros">Estatuto de los registros</a></li>
+  <li><a href="#apertura-y-memoria-de-los-instrumentos" id="toc-apertura-y-memoria-de-los-instrumentos" class="nav-link" data-scroll-target="#apertura-y-memoria-de-los-instrumentos">Apertura y memoria de los instrumentos</a></li>
+  <li><a href="#delimitación-del-corpus" id="toc-delimitación-del-corpus" class="nav-link" data-scroll-target="#delimitación-del-corpus">Delimitación del corpus</a></li>
+  <li><a href="#ética-y-conservación" id="toc-ética-y-conservación" class="nav-link" data-scroll-target="#ética-y-conservación">Ética y conservación</a></li>
+  <li><a href="#guía-de-lectura" id="toc-guía-de-lectura" class="nav-link" data-scroll-target="#guía-de-lectura">Guía de lectura</a></li>
+  </ul></li>
+  <li><a href="#referencias-del-capítulo" id="toc-referencias-del-capítulo" class="nav-link" data-scroll-target="#referencias-del-capítulo">Referencias del capítulo</a></li>
+  </ul>
+</nav>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
+    </div>
+<!-- main -->
+<main class="content page-columns page-full" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">3. Metodología</h1>
+<p class="subtitle lead">Investigación <em>practice-led</em>, cadena de transducción y <em>recursive feedback</em></p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<!--
+NOTA EDITORIAL (no se publica)
+- Se corrige el rango de infrasonidos del borrador («10–100 Hz»): se denomina infrasonido a la presión acústica por debajo de unos 20 Hz.
+- Se corrigen «Reflection» por «Reflexión» y «Analisis» por «Análisis».
+- Las cuatro capas del borrador (colectiva, técnica, artística y transdisciplinar) se integran en los nodos (3.3), para no duplicar estructuras.
+- Cronología: pendiente. Se recomienda una tabla de iteraciones por caso en 3.1 cuando existan fechas verificadas.
+- Chion, «grumos de sensación»: reintroducido en verde (3.1) hasta cotejar obra y página.
+- Bibliografía metodológica de contexto (Smith y Dean, 2009; Borgdorff, 2012; Yin, 2018): incorporada a la bibliografía complementaria; pasará a referencias si se cita.
+-->
+<p>La investigación es <em>practice-led</em>: la práctica artística no ilustra una teoría previa, sino que formula problemas, produce los materiales de análisis y orienta las decisiones. Para que ese recorrido sea evaluable, la metodología establece cuatro cosas: qué valor probatorio tiene cada tipo de registro (3.1), qué transformaciones de energía intervienen en cada dispositivo (3.2), por qué se comparan cinco casos con una misma estructura (3.3) y cómo se relaciona el texto con el archivo audible y visible (3.4).</p>
+<section id="epistemologia" class="level2 page-columns page-full">
+<h2 class="anchored" data-anchor-id="epistemologia">3.1 Epistemología: demarcación de registros y <em>recursive feedback</em></h2>
+<section id="cuatro-registros-cuatro-estatutos" class="level3 page-columns page-full">
+<h3 class="anchored" data-anchor-id="cuatro-registros-cuatro-estatutos">Cuatro registros, cuatro estatutos</h3>
+<p>Una investigación que combina instrumentos, obras y experiencias debe distinguir qué puede sostener cada tipo de material. Una experiencia perceptiva no demuestra por sí sola un mecanismo fisiológico, del mismo modo que una medida no agota el sentido de una obra. Por ello, cada afirmación de la tesis indicará de qué registro procede.</p>
+<div id="tbl-registros" class="column-page-right quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-registros-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tabla&nbsp;1: Demarcación de los registros de la investigación.
+</figcaption>
+<div aria-describedby="tbl-registros-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Registro</th>
+<th style="text-align: left;">Qué es</th>
+<th style="text-align: left;">Qué puede sostener</th>
+<th style="text-align: left;">Qué no puede sostener</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>Medición</strong></td>
+<td style="text-align: left;">Datos obtenidos con un instrumento descrito, con su rango, resolución y ruido propio</td>
+<td style="text-align: left;">La presencia, magnitud y evolución de una señal dentro de los límites del instrumento</td>
+<td style="text-align: left;">El sentido de la experiencia; efectos fisiológicos no medidos</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Bitácora</strong></td>
+<td style="text-align: left;">Registro fechado de montajes, cambios, fallos y decisiones</td>
+<td style="text-align: left;">La trazabilidad del proceso y la secuencia de iteraciones</td>
+<td style="text-align: left;">La validez general de una decisión</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Experiencia</strong></td>
+<td style="text-align: left;">Testimonio en primera persona o de participantes, recogido con consentimiento</td>
+<td style="text-align: left;">Cómo se vive una configuración situada</td>
+<td style="text-align: left;">Mecanismos causales o resultados generalizables</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Crítica</strong></td>
+<td style="text-align: left;">Interpretación apoyada en fuentes identificables</td>
+<td style="text-align: left;">El alcance conceptual, histórico y estético de los resultados</td>
+<td style="text-align: left;">Hechos empíricos no registrados</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p><span class="por-verificar">El registro de experiencia no aspira a describir objetos sonoros cerrados, sino lo que Michel Chion denomina «grumos de sensación» (Chion, 1998).</span></p>
+</section>
+<section id="retroalimentación-recursiva-recursive-feedback" class="level3 page-columns page-full">
+<h3 class="anchored" data-anchor-id="retroalimentación-recursiva-recursive-feedback">Retroalimentación recursiva (<em>recursive feedback</em>)</h3>
+<p>El proceso se organiza en ciclos de cuatro momentos: <strong>registro</strong>, <strong>análisis</strong>, <strong>reflexión</strong> y <strong>transformación</strong>. Cada ciclo produce una nueva versión del dispositivo, del montaje o de la situación de mediación, identificada como iteración A, B, C… Una iteración solo se considera tal si la bitácora documenta qué se cambió, por qué y con qué efecto. Así, las versiones pueden compararse y H2 puede contrastarse (véase <a href="./hipotesis-objetivos.html">Hipótesis y objetivos</a>).</p>
+<div id="tbl-ciclo" class="column-page-right quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-ciclo-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tabla&nbsp;2: Ciclo de retroalimentación recursiva.
+</figcaption>
+<div aria-describedby="tbl-ciclo-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Momento</th>
+<th style="text-align: left;">Operación</th>
+<th style="text-align: left;">Material producido</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>1. Registro</strong></td>
+<td style="text-align: left;">Captar la señal y documentar la configuración y el contexto</td>
+<td style="text-align: left;">Archivos brutos, metadatos y bitácora</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>2. Análisis</strong></td>
+<td style="text-align: left;">Examinar la señal y los artefactos de la cadena</td>
+<td style="text-align: left;">Espectrogramas, mediciones y notas técnicas</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>3. Reflexión</strong></td>
+<td style="text-align: left;">Contrastar con la experiencia, las fuentes y las hipótesis</td>
+<td style="text-align: left;">Notas críticas y testimonios</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>4. Transformación</strong></td>
+<td style="text-align: left;">Modificar un elemento de la cadena o del montaje</td>
+<td style="text-align: left;">Nueva iteración (A → B → C)</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>El modelo toma de Hans-Jörg Rheinberger la noción de <em>sistema experimental</em>: un dispositivo de investigación que no confirma respuestas previstas, sino que genera preguntas que no podían formularse antes de construirlo (Rheinberger, 1997). La organización en iteraciones breves y revisables adapta, fuera de su ámbito de origen, principios del desarrollo ágil de software (Beck et al., 2001). La adaptación es metodológica y no implica adoptar sus herramientas de gestión.</p>
+</section>
+</section>
+<section id="modelo-operativo" class="level2 page-columns page-full">
+<h2 class="anchored" data-anchor-id="modelo-operativo">3.2 Modelo operativo: la cadena de transducción</h2>
+<p>Cada dispositivo de la tesis se describe como una cadena de transducción. Este modelo de cinco fases sirve para explicitar qué conversiones de energía intervienen y dónde se introducen selecciones, escalas y artefactos. No es una secuencia física universal: la columna de excepciones indica cuándo una fase cambia de naturaleza o desaparece.</p>
+<div id="tbl-cadena" class="column-page-right quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-cadena-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tabla&nbsp;3: Las cinco fases de la cadena de transducción y sus excepciones físicas.
+</figcaption>
+<div aria-describedby="tbl-cadena-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Fase</th>
+<th style="text-align: left;">Dominio</th>
+<th style="text-align: left;">Operación</th>
+<th style="text-align: left;">Excepciones y precauciones</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>1. Excitación física</strong></td>
+<td style="text-align: left;">Fenómeno o campo</td>
+<td style="text-align: left;">Presión, vibración elástica u oscilación electromagnética de origen</td>
+<td style="text-align: left;">Las ondas mecánicas necesitan un medio; las electromagnéticas se propagan también en el vacío. En C03 y C04 no hay presión mecánica de partida.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>2. Voltaje</strong></td>
+<td style="text-align: left;">Captación</td>
+<td style="text-align: left;">Conversión en señal eléctrica mediante un transductor: geófono, hidrófono, piezoeléctrico o antena</td>
+<td style="text-align: left;">El ancho de banda y el ruido propio del sensor delimitan lo captable. Una antena convierte el campo en corriente sin mediación mecánica.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>3. Flujo de datos</strong></td>
+<td style="text-align: left;">Procesamiento</td>
+<td style="text-align: left;">Digitalización, filtrado, escalado temporal o frecuencial, demodulación y mapeo</td>
+<td style="text-align: left;">Las cadenas analógicas omiten esta fase. La frecuencia de muestreo limita el contenido representable (criterio de Nyquist). Acelerar un registro eleva todas sus frecuencias en el mismo factor; el factor aplicado debe declararse.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>4. Reemisión</strong></td>
+<td style="text-align: left;">Materialización</td>
+<td style="text-align: left;">Sonido, subgraves, vibración por contacto o luz</td>
+<td style="text-align: left;">Los altavoces reproducen mal el infrasonido; una parte de lo percibido pueden ser armónicos o vibración estructural. La sala y los soportes participan como cuerpo arquitectónico.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>5. Cognición</strong></td>
+<td style="text-align: left;">Experiencia</td>
+<td style="text-align: left;">Percepción coclear, vibrotáctil o propioceptiva, e interpretación</td>
+<td style="text-align: left;">No es una etapa final pasiva: atención, contexto y expectativas la condicionan. Cuando el receptor es una estructura o un registro, se habla de respuesta, no de cognición.</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>La tabla funciona como plantilla de descripción. En cada nodo PRO se indicará qué fases intervienen, con qué componentes y con qué parámetros. Esta declaración es la condición de trazabilidad que exige H1.</p>
+</section>
+<section id="diseno-experimental" class="level2 page-columns page-full">
+<h2 class="anchored" data-anchor-id="diseno-experimental">3.3 Diseño experimental: cinco casos y cinco nodos</h2>
+<section id="por-qué-cinco-casos-heterogéneos" class="level3 page-columns page-full">
+<h3 class="anchored" data-anchor-id="por-qué-cinco-casos-heterogéneos">Por qué cinco casos heterogéneos</h3>
+<p>La tesis compara cinco casos (C01–C05) que no son bandas sucesivas de una misma escala. Cada uno representa un régimen distinto de lo inaudible y una ruta de transducción diferente. La heterogeneidad es deliberada: si H1 y H2 se sostienen en dominios físicos distintos, su alcance es mayor que si se ensayaran en un solo dominio.</p>
+<div id="tbl-casos" class="column-page-right quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-casos-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tabla&nbsp;4: Casos de estudio, dominios físicos y rutas de transducción.
+</figcaption>
+<div aria-describedby="tbl-casos-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Caso</th>
+<th style="text-align: left;">Régimen</th>
+<th style="text-align: left;">Dominio físico</th>
+<th style="text-align: left;">Transducción característica</th>
+<th style="text-align: left;">Cuerpo predominante</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>C01</strong> · Geogenia</td>
+<td style="text-align: left;">Lo telúrico y lo abisal</td>
+<td style="text-align: left;">Ondas elásticas en sólidos y fluidos; infrasonido (&lt; 20 Hz)</td>
+<td style="text-align: left;">Geófonos, hidrófonos; compresión temporal</td>
+<td style="text-align: left;">Arquitectónico y humano</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>C02</strong> · Conducción ósea</td>
+<td style="text-align: left;">Lo somático</td>
+<td style="text-align: left;">Vibración por contacto; graves y subgraves</td>
+<td style="text-align: left;">Actuadores de contacto, amplificación de baja frecuencia</td>
+<td style="text-align: left;">Humano</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>C03</strong> · Radio natural</td>
+<td style="text-align: left;">El espectro electromagnético</td>
+<td style="text-align: left;">Emisiones electromagnéticas naturales VLF (3–30 kHz)</td>
+<td style="text-align: left;">Antenas de cuadro y de campo eléctrico; conversión directa a sonido</td>
+<td style="text-align: left;">Tecnológico</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>C04</strong> · <em>Human Made Radio</em></td>
+<td style="text-align: left;">Infraestructuras silenciosas</td>
+<td style="text-align: left;">Radiofrecuencias de origen humano (MHz–GHz)</td>
+<td style="text-align: left;">Receptores SDR; demodulación y detección de envolvente</td>
+<td style="text-align: left;">Tecnológico y arquitectónico</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>C05</strong> · Síntesis espectral</td>
+<td style="text-align: left;">La ecología de lo imperceptible</td>
+<td style="text-align: left;">Transversal</td>
+<td style="text-align: left;">Integración y comparación de las cadenas anteriores</td>
+<td style="text-align: left;">Los tres cuerpos</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>Se han seleccionado según cuatro criterios:</p>
+<ul>
+<li><strong>Diversidad física:</strong> cubren los casos mecánico, de contacto, electromagnético natural y electromagnético antrópico.</li>
+<li><strong>Diversidad de rutas:</strong> cada uno exige operaciones distintas en las fases 2 a 4.</li>
+<li><strong>Práctica propia:</strong> en todos existe o se desarrolla obra e instrumentación del autor.</li>
+<li><strong>Relación con los tres cuerpos:</strong> cada caso pone en primer plano un cuerpo de escucha distinto.</li>
+</ul>
+<p>C05 no introduce un régimen nuevo: es el caso de síntesis donde se comparan los resultados de los cuatro anteriores.</p>
+<!-- PENDIENTE: la Síntesis menciona los ultrasonidos. Tras redefinir C04 como radio de origen humano, decidir si los ultrasonidos se tratan en C05, en un apartado de C04 o se retiran del resumen. -->
+</section>
+<section id="por-qué-cinco-nodos-constantes" class="level3 page-columns page-full">
+<h3 class="anchored" data-anchor-id="por-qué-cinco-nodos-constantes">Por qué cinco nodos constantes</h3>
+<p>Todos los casos siguen la misma secuencia de cinco nodos. Esta rejilla constante permite comparar los casos entre sí sin reducir sus diferencias a un único protocolo técnico. Cada nodo corresponde a un objetivo específico (véase la tabla de correspondencias en <a href="./hipotesis-objetivos.html#objetivos-especificos">Hipótesis y objetivos</a>) y reúne las capas de indagación que el borrador presentaba por separado: técnica, de campo, artística y colectiva.</p>
+<div id="tbl-nodos" class="column-page-right quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-nodos-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tabla&nbsp;5: Los cinco nodos de cada capítulo.
+</figcaption>
+<div aria-describedby="tbl-nodos-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Nodo</th>
+<th style="text-align: left;">Nombre</th>
+<th style="text-align: left;">Pregunta que responde</th>
+<th style="text-align: left;">Capa de indagación</th>
+<th style="text-align: left;">Objetivo</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>UMB</strong></td>
+<td style="text-align: left;">Umbral de inaudibilidad</td>
+<td style="text-align: left;">¿Qué fenómeno, en qué rango, y por qué escapa a la escucha?</td>
+<td style="text-align: left;">Transdisciplinar</td>
+<td style="text-align: left;">OE1</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>PRO</strong></td>
+<td style="text-align: left;">Órgano protésico</td>
+<td style="text-align: left;">¿Con qué cadena de transducción se capta y se escala?</td>
+<td style="text-align: left;">Técnica</td>
+<td style="text-align: left;">OE2</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>DER</strong></td>
+<td style="text-align: left;">Acoplamiento y deriva</td>
+<td style="text-align: left;">¿Qué ocurre en el campo y en la colaboración?</td>
+<td style="text-align: left;">Técnica y colectiva</td>
+<td style="text-align: left;">OE3</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>RES</strong></td>
+<td style="text-align: left;">Resonancia espacial</td>
+<td style="text-align: left;">¿Cómo se materializa y se experimenta?</td>
+<td style="text-align: left;">Artística</td>
+<td style="text-align: left;">OE4</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>IND</strong></td>
+<td style="text-align: left;">Inducción</td>
+<td style="text-align: left;">¿Cómo se transfiere y se abre a otros?</td>
+<td style="text-align: left;">Colectiva</td>
+<td style="text-align: left;">OE5</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+<p>Cada apartado se identifica con un código <code>C0X-NOD-NN</code> (por ejemplo, <code>C02-PRO-01</code>). El código permite citar con precisión desde el texto, desde el archivo multimedia y desde las conclusiones.</p>
+</section>
+</section>
+<section id="protocolo-documental" class="level2 page-columns page-full">
+<h2 class="anchored" data-anchor-id="protocolo-documental">3.4 Protocolo documental: texto, archivo y corpus</h2>
+<section id="relación-entre-el-texto-y-el-archivo-audible-y-visible" class="level3">
+<h3 class="anchored" data-anchor-id="relación-entre-el-texto-y-el-archivo-audible-y-visible">Relación entre el texto y el archivo audible y visible</h3>
+<p>La tesis se presenta en formato híbrido. El <strong>texto escrito sostiene el argumento</strong>: toda afirmación debe poder leerse y evaluarse en él. El <strong>archivo web</strong> (audio, vídeo, imágenes, código, esquemas y datos) aporta evidencia y da acceso a la dimensión sensible de los resultados, pero no sustituye a la argumentación. Cuando una afirmación se apoya en un registro, el texto remite a su código.</p>
+<p>La edición web es la de consulta; la edición PDF, la de depósito. En el PDF, cada material multimedia se representa mediante una imagen o un fotograma, un pie, un enlace y un código QR que lleva a la versión en línea. Las figuras (diagramas, gráficos y esquemas) y las imágenes (fotografías y dibujos) siguen series de numeración independientes, conforme a los <a href="./criterios-editoriales.html">criterios editoriales</a>.</p>
+</section>
+<section id="estatuto-de-los-registros" class="level3 page-columns page-full">
+<h3 class="anchored" data-anchor-id="estatuto-de-los-registros">Estatuto de los registros</h3>
+<p>Un registro de audio o de vídeo de una obra vibratoria es documentación, no reproducción. Los infrasonidos, la vibración por contacto y la escala espacial de una instalación no se transmiten a través de unos auriculares o de una pantalla. Por ello, cada registro se clasifica y se describe con metadatos mínimos.</p>
+<div id="tbl-tipos-registro" class="column-page-right quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-tipos-registro-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tabla&nbsp;6: Tipos de registro, estatuto y metadatos.
+</figcaption>
+<div aria-describedby="tbl-tipos-registro-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Tipo</th>
+<th style="text-align: left;">Estatuto</th>
+<th style="text-align: left;">Metadatos mínimos</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><strong>Registro bruto</strong></td>
+<td style="text-align: left;">Evidencia de la señal captada</td>
+<td style="text-align: left;">Código, fecha, lugar, dispositivo y versión, fases de la cadena, frecuencia de muestreo</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Registro procesado</strong></td>
+<td style="text-align: left;">Evidencia transformada</td>
+<td style="text-align: left;">Lo anterior más los procesos aplicados (filtros, factor de escala, demodulación)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Documentación de obra</strong></td>
+<td style="text-align: left;">Testimonio de una situación</td>
+<td style="text-align: left;">Código, fecha, espacio, configuración, autoría de la captación</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Material de proceso</strong></td>
+<td style="text-align: left;">Trazabilidad</td>
+<td style="text-align: left;">Fecha, iteración (A/B/C) y decisión asociada</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Código y esquemas</strong></td>
+<td style="text-align: left;">Instrumento reproducible</td>
+<td style="text-align: left;">Versión, repositorio, licencia</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure>
+</div>
+</section>
+<section id="apertura-y-memoria-de-los-instrumentos" class="level3">
+<h3 class="anchored" data-anchor-id="apertura-y-memoria-de-los-instrumentos">Apertura y memoria de los instrumentos</h3>
+<p>El borrador describía un cuarto cuerpo de escucha, <em>sin memoria</em> o <em>abierto</em>. En esta redacción se integra como condición del protocolo: un instrumento abierto es aquel cuya configuración queda registrada, publicada y disponible para ser reconstruida. La memoria del instrumento —código versionado, esquemas, bitácoras— es lo que permite que los cuerpos tecnológicos de la tesis sean examinables y no cajas negras.</p>
+</section>
+<section id="delimitación-del-corpus" class="level3">
+<h3 class="anchored" data-anchor-id="delimitación-del-corpus">Delimitación del corpus</h3>
+<p>El corpus de la investigación está formado por los dispositivos, registros, obras y situaciones de mediación producidos durante el periodo doctoral dentro de los casos C01–C05. Las obras anteriores (<span class="por-verificar">2010–2019</span>), citadas en la <a href="./introduccion.html">motivación</a>, son antecedentes: explican la orientación del trabajo, pero no se utilizan como evidencia para contrastar las hipótesis.</p>
+</section>
+<section id="ética-y-conservación" class="level3">
+<h3 class="anchored" data-anchor-id="ética-y-conservación">Ética y conservación</h3>
+<p>Los testimonios de participantes, en especial en los procesos de mediación con comunidades sordas, se recogen con consentimiento informado y se anonimizan salvo autorización expresa. Los procedimientos con participantes se ajustarán a la normativa ética de la universidad. La tesis se inscribe en el <a href="https://www.ehu.eus/es/web/doktoregoa/doctorado-en-investigacion-en-arte-contemporaneo">Programa de Doctorado en Investigación en Arte Contemporáneo</a> de la Universidad del País Vasco / Euskal Herriko Unibertsitatea (UPV/EHU) y se depositará en el repositorio institucional de la universidad. El repositorio y sus archivos multimedia se conservan, además, en una copia local y con identificador persistente, para que los enlaces de la edición PDF sigan siendo válidos tras la defensa.</p>
+</section>
+<section id="guía-de-lectura" class="level3">
+<h3 class="anchored" data-anchor-id="guía-de-lectura">Guía de lectura</h3>
+<ul>
+<li><strong>Lectura secuencial o nodal:</strong> cada capítulo puede leerse completo, de <code>UMB</code> a <code>IND</code>, o consultarse por códigos concretos (<code>C02-PRO-01</code>, <code>C02-DER-01</code>, etc.).</li>
+<li><strong>Escucha y documentación:</strong> los registros se consultan como documentación analítica. No es necesario reproducir las condiciones vibratorias de las obras para evaluar la tesis.</li>
+</ul>
+</section>
+</section>
+<section id="referencias-del-capítulo" class="level2">
+<h2 class="anchored" data-anchor-id="referencias-del-capítulo">Referencias del capítulo</h2>
+<div class="referencias-capitulo">
+<p>Beck, K., Beedle, M., van Bennekum, A., Cockburn, A., Cunningham, W., Fowler, M., … Thomas, D. (2001). <em>Manifesto for Agile Software Development</em>. <a href="https://agilemanifesto.org/" class="uri">https://agilemanifesto.org/</a></p>
+<p><span class="por-verificar">Chion, M. (1998). <em>El sonido: Música, cine, literatura…</em> Paidós.</span></p>
+<p>Rheinberger, H.-J. (1997). <em>Toward a history of epistemic things: Synthesizing proteins in the test tube</em>. Stanford University Press.</p>
+</div>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copiado");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copiado");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/rvx\.github\.io\/CADENA-DE-TRANSDUCCION\/");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Código desplazable","output":"Salida desplazable"};
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

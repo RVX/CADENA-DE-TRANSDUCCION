@@ -5,4 +5,16 @@ subtitle: "Lecturas de contexto no citadas en el texto"
 
 Esta sección se reserva para las obras consultadas que aporten contexto a la investigación sin estar citadas en el cuerpo de la tesis. Se mantendrá separada de las [referencias citadas](referencias.qmd), para no confundir ambas funciones.
 
-**Pendiente de selección y verificación.** No se incorporarán registros sin comprobar su autoría, fecha, título y procedencia. La inclusión de esta sección en la entrega final se ajustará a las normas del programa doctoral.
+**En curso de selección.** No se incorporan registros sin comprobar su autoría, fecha, título y procedencia. La inclusión de esta sección en la entrega final se ajustará a las normas del programa doctoral.
+
+## Metodología de la investigación artística
+
+::: {.referencias-capitulo}
+
+Borgdorff, H. (2012). *The conflict of the faculties: Perspectives on artistic research and academia*. Leiden University Press.
+
+Smith, H., y Dean, R. T. (Eds.). (2009). *Practice-led research, research-led practice in the creative arts*. Edinburgh University Press.
+
+Yin, R. K. (2018). *Case study research and applications: Design and methods* (6.ª ed.). SAGE.
+
+:::

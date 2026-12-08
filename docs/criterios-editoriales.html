@@ -249,10 +249,25 @@ document.addEventListener("DOMContentLoaded", function () {
     <a class="nav-link" href="./sintesis.html"> 
 <span class="menu-text">Síntesis</span></a>
   </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./introduccion.html"> 
-<span class="menu-text">Introducción</span></a>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-introducción" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Introducción</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-introducción">    
+        <li>
+    <a class="dropdown-item" href="./introduccion.html">
+ <span class="dropdown-text">1. Introducción y motivación</span></a>
   </li>  
+        <li>
+    <a class="dropdown-item" href="./hipotesis-objetivos.html">
+ <span class="dropdown-text">2. Hipótesis y objetivos</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./metodologia.html">
+ <span class="dropdown-text">3. Metodología</span></a>
+  </li>  
+    </ul>
+  </li>
   <li class="nav-item dropdown ">
     <a class="nav-link dropdown-toggle" href="#" id="nav-menu-c01-·-telúrico" role="link" data-bs-toggle="dropdown" aria-expanded="false">
  <span class="menu-text">C01 · Telúrico</span>
@@ -629,7 +644,7 @@ document.addEventListener("DOMContentLoaded", function () {
 <h2 class="anchored" data-anchor-id="impresión-y-edición-pdf-de-trabajo">8. Impresión y edición PDF de trabajo</h2>
 <p>El sitio <code>website</code> sigue siendo la edición de consulta. El perfil independiente <code>_quarto-print.yml</code> configura una maqueta PDF de libro con márgenes amplios y opciones de composición inspiradas en Tufte. Se genera con <code>quarto render --profile print --to pdf</code> y escribe en <code>build/edicion-pdf/</code>, sin reutilizar <code>docs/</code>.</p>
 <p>La maqueta utiliza A4 y Segoe UI: texto de 11 puntos alineado a la izquierda, títulos en Semibold y subtítulos en Light. La columna principal mide 112 mm y la de notas 49 mm, separadas por 6,5 mm. Las notas son de 9 puntos y color gris <code>#5A6570</code>. Esta prueba se compone a una cara, con notas a la derecha, una portada propia y tabla de contenidos; los capítulos no fuerzan hojas en blanco. Las tablas anchas pueden ocupar también la columna marginal mediante <code>.column-page-right</code>. Son <strong>decisiones provisionales de diseño</strong>, no una declaración de cumplimiento de las normas del programa. La encuadernación y una futura edición a doble cara exigirán revisar estos valores. Las fuentes Segoe UI deben estar instaladas; no se redistribuyen con el proyecto.</p>
-<p>El perfil incluye un índice del recorrido previsto, la introducción, el material actualmente disponible de C02 y las secciones finales de trabajo. El índice conserva cajas para los códigos, descripciones en Georgia y separadores finos, como en la web. Solo tienen enlace interno los códigos con un apartado incluido en el PDF. No se incorpora el cuerpo de C01, cuyos archivos fuente están vacíos, ni C03–C05, para los que todavía no hay fuentes. Las marcas <code>[cite: ...]</code> presentes en C02 tampoco son citas Quarto: no se formatean como APA ni se convierten en referencias por activar la salida PDF. No presentaré esta maqueta parcial como una tesis completa ni como una bibliografía validada.</p>
+<p>El perfil incluye un índice del recorrido previsto, la introducción, las hipótesis y objetivos, la metodología, el material actualmente disponible de C02 y las secciones finales de trabajo. El índice conserva cajas para los códigos, descripciones en Georgia y separadores finos, como en la web. Solo tienen enlace interno los códigos con un apartado incluido en el PDF. No se incorpora el cuerpo de C01, cuyos archivos fuente están vacíos, ni C03–C05, para los que todavía no hay fuentes. Las marcas <code>[cite: ...]</code> presentes en C02 tampoco son citas Quarto: no se formatean como APA ni se convierten en referencias por activar la salida PDF. No presentaré esta maqueta parcial como una tesis completa ni como una bibliografía validada.</p>
 <p>La web comparte la identidad visual de la maqueta y ofrece el libro mediante el enlace PDF del menú superior, que se abre en una nueva pestaña. La descarga corresponde al conjunto de material disponible, no únicamente a la página web abierta. Antes de publicar, generaré primero el PDF y después el HTML, que copia el libro a su carpeta pública de descargas. La adaptación web y la paginación impresa impiden garantizar saltos de línea o de página idénticos.</p>
 <p>Para añadir una nota explicativa al margen en un pasaje concreto, Quarto admite esta sintaxis:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb7"><pre class="sourceCode markdown code-with-copy"><code class="sourceCode markdown"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a>::: {.column-margin}</span>

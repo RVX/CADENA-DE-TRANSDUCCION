@@ -134,7 +134,37 @@ function CodeBlock(block)
     "{\\lightfont\\fontsize{14}{20}\\selectfont " .. subtitle .. "\\par}")
 end
 
+function Span(span)
+  if not FORMAT:match("latex") or not span.classes:includes("por-verificar") then
+    return
+  end
+  local content = pandoc.List({pandoc.RawInline("latex", "\\textcolor[HTML]{1B7A3E}{")})
+  content:extend(span.content)
+  content:insert(pandoc.RawInline("latex", "}"))
+  return content
+end
+
+local function wide_float(float)
+  if not FORMAT:match("latex") or not float.classes:includes("column-page-right") then
+    return
+  end
+  -- Quarto would emit a floating table*; keep wide tables in the text flow instead.
+  float.classes = float.classes:filter(function(class)
+    return class ~= "column-page-right"
+  end)
+  float.attributes["tbl-pos"] = "H"
+  float.attributes["tbl-cap-location"] = "top"
+  return {
+    pandoc.RawBlock("latex",
+      "\\begin{addmargin}[0pt]{-\\dimexpr\\marginparwidth+\\marginparsep\\relax}"
+      .. "\\setstretch{1}\\fontsize{9.5}{13}\\selectfont"),
+    float,
+    pandoc.RawBlock("latex", "\\end{addmargin}")
+  }
+end
+
 return {
   {Pandoc = collect_targets},
-  {Header = Header, Link = Link, Div = Div, CodeBlock = CodeBlock}
+  {Header = Header, Link = Link, Div = Div, CodeBlock = CodeBlock, Span = Span,
+   FloatRefTarget = wide_float}
 }

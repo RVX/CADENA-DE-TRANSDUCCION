@@ -214,10 +214,25 @@ document.addEventListener("DOMContentLoaded", function () {
     <a class="nav-link" href="./sintesis.html"> 
 <span class="menu-text">Síntesis</span></a>
   </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./introduccion.html"> 
-<span class="menu-text">Introducción</span></a>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-introducción" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Introducción</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-introducción">    
+        <li>
+    <a class="dropdown-item" href="./introduccion.html">
+ <span class="dropdown-text">1. Introducción y motivación</span></a>
   </li>  
+        <li>
+    <a class="dropdown-item" href="./hipotesis-objetivos.html">
+ <span class="dropdown-text">2. Hipótesis y objetivos</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./metodologia.html">
+ <span class="dropdown-text">3. Metodología</span></a>
+  </li>  
+    </ul>
+  </li>
   <li class="nav-item dropdown ">
     <a class="nav-link dropdown-toggle" href="#" id="nav-menu-c01-·-telúrico" role="link" data-bs-toggle="dropdown" aria-expanded="false">
  <span class="menu-text">C01 · Telúrico</span>
@@ -326,7 +341,13 @@ document.addEventListener("DOMContentLoaded", function () {
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
   <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Sección">
-    
+    <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Contenido</h2>
+   
+  <ul>
+  <li><a href="#metodología-de-la-investigación-artística" id="toc-metodología-de-la-investigación-artística" class="nav-link active" data-scroll-target="#metodología-de-la-investigación-artística">Metodología de la investigación artística</a></li>
+  </ul>
+</nav>
 </nav>
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
@@ -356,9 +377,17 @@ document.addEventListener("DOMContentLoaded", function () {
 
 
 <p>Esta sección se reserva para las obras consultadas que aporten contexto a la investigación sin estar citadas en el cuerpo de la tesis. Se mantendrá separada de las <a href="./referencias.html">referencias citadas</a>, para no confundir ambas funciones.</p>
-<p><strong>Pendiente de selección y verificación.</strong> No se incorporarán registros sin comprobar su autoría, fecha, título y procedencia. La inclusión de esta sección en la entrega final se ajustará a las normas del programa doctoral.</p>
+<p><strong>En curso de selección.</strong> No se incorporan registros sin comprobar su autoría, fecha, título y procedencia. La inclusión de esta sección en la entrega final se ajustará a las normas del programa doctoral.</p>
+<section id="metodología-de-la-investigación-artística" class="level2">
+<h2 class="anchored" data-anchor-id="metodología-de-la-investigación-artística">Metodología de la investigación artística</h2>
+<div class="referencias-capitulo">
+<p>Borgdorff, H. (2012). <em>The conflict of the faculties: Perspectives on artistic research and academia</em>. Leiden University Press.</p>
+<p>Smith, H., y Dean, R. T. (Eds.). (2009). <em>Practice-led research, research-led practice in the creative arts</em>. Edinburgh University Press.</p>
+<p>Yin, R. K. (2018). <em>Case study research and applications: Design and methods</em> (6.ª ed.). SAGE.</p>
+</div>
 
 
+</section>
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">

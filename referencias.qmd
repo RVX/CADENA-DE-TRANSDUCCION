@@ -3,8 +3,50 @@ title: "Referencias"
 subtitle: "Fuentes citadas en la tesis"
 ---
 
-Esta sección reunirá exclusivamente las fuentes citadas en el texto, con formato APA 7 y orden alfabético por autoría.
+Esta sección reúne exclusivamente las fuentes citadas en el texto, con formato APA 7 y orden alfabético por autoría. Cada capítulo incluye además sus propias referencias al final. Las entradas resaltadas en verde están pendientes de cotejo con la fuente original.
 
-**Pendiente de integración:** todavía no se dispone de una base bibliográfica validada ni del estilo CSL configurado. Los marcadores numéricos de los borradores no permiten reconstruir referencias fiables sin su lista original. No se incluyen entradas ficticias.
+::: {.referencias-capitulo}
 
-El procedimiento de verificación y generación se detalla en los [criterios editoriales](criterios-editoriales.qmd). Las lecturas no citadas se distinguirán en la [bibliografía complementaria](bibliografia.qmd).
+Bal, M. (2002). *Travelling concepts in the humanities: A rough guide*. University of Toronto Press.
+
+Beck, K., Beedle, M., van Bennekum, A., Cockburn, A., Cunningham, W., Fowler, M., … Thomas, D. (2001). *Manifesto for Agile Software Development*. <https://agilemanifesto.org/>
+
+[Chion, M. (1998). *El sonido: Música, cine, literatura…* Paidós.]{.por-verificar}
+
+Crowston, K., Wei, K., Howison, J., y Wiggins, A. (2012). Free/Libre open-source software development: What we know and what we do not know. *ACM Computing Surveys*, *44*(2), 1–35. <https://doi.org/10.1145/2089125.2089127>
+
+de Duve, T. (1996). *Kant after Duchamp*. MIT Press.
+
+de Vega, M., Mazón Gardoqui, V., y Silvestrin, D. (Eds.). (2016). *LIMEN: Ecologies of transmission*. 17, Consultoría. ISBN 978-607-96131-6-7. <http://r-aw.cc/limen>
+
+Gallagher, M., Kanngieser, A., y Prior, J. (2017). Listening geographies: Landscape, affect and geotechnologies. *Progress in Human Geography*, *41*(5), 618–637.
+
+Heidegger, M. (2003). *Ser y tiempo* (J. E. Rivera, Trad.). Trotta. (Obra original publicada en 1927).
+
+Kahn, D. (2013). *Earth sound earth signal: Energies and earth magnitude in the arts*. University of California Press.
+
+Kim-Cohen, S. (2009). *In the blink of an ear: Toward a non-cochlear sonic art*. Continuum.
+
+Krauss, R. (1977). Notes on the index: Seventies art in America. *October*, *3*, 68–81. Segunda parte en *October*, *4*, 58–67.
+
+Latour, B. (1999). *Pandora's hope: Essays on the reality of science studies*. Harvard University Press.
+
+Mazón Gardoqui, V. (2023, 9 de septiembre). *Radio)))noosphere*. Terra Ignota. <https://terra-ignota.net/2023/09/09/radionoosphere/>. Versión en español: *Radio)))noosfera* (2024, 7 de junio), <https://terra-ignota.net/es/2024/06/07/radionoosfera/>.
+
+Morton, T. (2013). *Hyperobjects: Philosophy and ecology after the end of the world*. University of Minnesota Press.
+
+Morton, T. (2016). Cómo derrotar a dioses invisibles. En M. de Vega, V. Mazón Gardoqui y D. Silvestrin (Eds.), *LIMEN: Ecologies of transmission* (p. 274). 17, Consultoría. ISBN 978-607-96131-6-7.
+
+[Organización Mundial de la Salud. (1998). *Título pendiente de cotejo* (WHO/EHG/98.13). OMS.]{.por-verificar}
+
+Rheinberger, H.-J. (1997). *Toward a history of epistemic things: Synthesizing proteins in the test tube*. Stanford University Press.
+
+Steffen, W., Broadgate, W., Deutsch, L., Gaffney, O., y Ludwig, C. (2015). The trajectory of the Anthropocene: The Great Acceleration. *The Anthropocene Review*, *2*(1), 81–98.
+
+Zielinski, S. (2006). *Deep time of the media: Toward an archaeology of hearing and seeing by technical means*. MIT Press.
+
+:::
+
+<!-- MANTENIMIENTO: al añadir una cita en un capítulo, incorporarla también aquí. Fuentes de los capítulos C01–C05 pendientes de integración cuando se redacten. -->
+
+El procedimiento de verificación y generación se detalla en los [criterios editoriales](criterios-editoriales.qmd). Las lecturas no citadas se distinguen en la [bibliografía complementaria](bibliografia.qmd).

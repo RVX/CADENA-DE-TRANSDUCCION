@@ -1,0 +1,158 @@
+---
+title: "3. Metodología"
+subtitle: "Investigación *practice-led*, cadena de transducción y *recursive feedback*"
+---
+
+<!--
+NOTA EDITORIAL (no se publica)
+- Se corrige el rango de infrasonidos del borrador («10–100 Hz»): se denomina infrasonido a la presión acústica por debajo de unos 20 Hz.
+- Se corrigen «Reflection» por «Reflexión» y «Analisis» por «Análisis».
+- Las cuatro capas del borrador (colectiva, técnica, artística y transdisciplinar) se integran en los nodos (3.3), para no duplicar estructuras.
+- Cronología: pendiente. Se recomienda una tabla de iteraciones por caso en 3.1 cuando existan fechas verificadas.
+- Chion, «grumos de sensación»: reintroducido en verde (3.1) hasta cotejar obra y página.
+- Bibliografía metodológica de contexto (Smith y Dean, 2009; Borgdorff, 2012; Yin, 2018): incorporada a la bibliografía complementaria; pasará a referencias si se cita.
+-->
+
+La investigación es *practice-led*: la práctica artística no ilustra una teoría previa, sino que formula problemas, produce los materiales de análisis y orienta las decisiones. Para que ese recorrido sea evaluable, la metodología establece cuatro cosas: qué valor probatorio tiene cada tipo de registro (3.1), qué transformaciones de energía intervienen en cada dispositivo (3.2), por qué se comparan cinco casos con una misma estructura (3.3) y cómo se relaciona el texto con el archivo audible y visible (3.4).
+
+## 3.1 Epistemología: demarcación de registros y *recursive feedback* {#epistemologia}
+
+### Cuatro registros, cuatro estatutos
+
+Una investigación que combina instrumentos, obras y experiencias debe distinguir qué puede sostener cada tipo de material. Una experiencia perceptiva no demuestra por sí sola un mecanismo fisiológico, del mismo modo que una medida no agota el sentido de una obra. Por ello, cada afirmación de la tesis indicará de qué registro procede.
+
+| Registro | Qué es | Qué puede sostener | Qué no puede sostener |
+| :--- | :--- | :--- | :--- |
+| **Medición** | Datos obtenidos con un instrumento descrito, con su rango, resolución y ruido propio | La presencia, magnitud y evolución de una señal dentro de los límites del instrumento | El sentido de la experiencia; efectos fisiológicos no medidos |
+| **Bitácora** | Registro fechado de montajes, cambios, fallos y decisiones | La trazabilidad del proceso y la secuencia de iteraciones | La validez general de una decisión |
+| **Experiencia** | Testimonio en primera persona o de participantes, recogido con consentimiento | Cómo se vive una configuración situada | Mecanismos causales o resultados generalizables |
+| **Crítica** | Interpretación apoyada en fuentes identificables | El alcance conceptual, histórico y estético de los resultados | Hechos empíricos no registrados |
+
+: Demarcación de los registros de la investigación. {#tbl-registros .column-page-right}
+
+[El registro de experiencia no aspira a describir objetos sonoros cerrados, sino lo que Michel Chion denomina «grumos de sensación» (Chion, 1998).]{.por-verificar}
+
+### Retroalimentación recursiva (*recursive feedback*)
+
+El proceso se organiza en ciclos de cuatro momentos: **registro**, **análisis**, **reflexión** y **transformación**. Cada ciclo produce una nueva versión del dispositivo, del montaje o de la situación de mediación, identificada como iteración A, B, C… Una iteración solo se considera tal si la bitácora documenta qué se cambió, por qué y con qué efecto. Así, las versiones pueden compararse y H2 puede contrastarse (véase [Hipótesis y objetivos](hipotesis-objetivos.qmd)).
+
+| Momento | Operación | Material producido |
+| :--- | :--- | :--- |
+| **1. Registro** | Captar la señal y documentar la configuración y el contexto | Archivos brutos, metadatos y bitácora |
+| **2. Análisis** | Examinar la señal y los artefactos de la cadena | Espectrogramas, mediciones y notas técnicas |
+| **3. Reflexión** | Contrastar con la experiencia, las fuentes y las hipótesis | Notas críticas y testimonios |
+| **4. Transformación** | Modificar un elemento de la cadena o del montaje | Nueva iteración (A → B → C) |
+
+: Ciclo de retroalimentación recursiva. {#tbl-ciclo .column-page-right}
+
+El modelo toma de Hans-Jörg Rheinberger la noción de *sistema experimental*: un dispositivo de investigación que no confirma respuestas previstas, sino que genera preguntas que no podían formularse antes de construirlo (Rheinberger, 1997). La organización en iteraciones breves y revisables adapta, fuera de su ámbito de origen, principios del desarrollo ágil de software (Beck et al., 2001). La adaptación es metodológica y no implica adoptar sus herramientas de gestión.
+
+## 3.2 Modelo operativo: la cadena de transducción {#modelo-operativo}
+
+Cada dispositivo de la tesis se describe como una cadena de transducción. Este modelo de cinco fases sirve para explicitar qué conversiones de energía intervienen y dónde se introducen selecciones, escalas y artefactos. No es una secuencia física universal: la columna de excepciones indica cuándo una fase cambia de naturaleza o desaparece.
+
+| Fase | Dominio | Operación | Excepciones y precauciones |
+| :--- | :--- | :--- | :--- |
+| **1. Excitación física** | Fenómeno o campo | Presión, vibración elástica u oscilación electromagnética de origen | Las ondas mecánicas necesitan un medio; las electromagnéticas se propagan también en el vacío. En C03 y C04 no hay presión mecánica de partida. |
+| **2. Voltaje** | Captación | Conversión en señal eléctrica mediante un transductor: geófono, hidrófono, piezoeléctrico o antena | El ancho de banda y el ruido propio del sensor delimitan lo captable. Una antena convierte el campo en corriente sin mediación mecánica. |
+| **3. Flujo de datos** | Procesamiento | Digitalización, filtrado, escalado temporal o frecuencial, demodulación y mapeo | Las cadenas analógicas omiten esta fase. La frecuencia de muestreo limita el contenido representable (criterio de Nyquist). Acelerar un registro eleva todas sus frecuencias en el mismo factor; el factor aplicado debe declararse. |
+| **4. Reemisión** | Materialización | Sonido, subgraves, vibración por contacto o luz | Los altavoces reproducen mal el infrasonido; una parte de lo percibido pueden ser armónicos o vibración estructural. La sala y los soportes participan como cuerpo arquitectónico. |
+| **5. Cognición** | Experiencia | Percepción coclear, vibrotáctil o propioceptiva, e interpretación | No es una etapa final pasiva: atención, contexto y expectativas la condicionan. Cuando el receptor es una estructura o un registro, se habla de respuesta, no de cognición. |
+
+: Las cinco fases de la cadena de transducción y sus excepciones físicas. {#tbl-cadena .column-page-right}
+
+La tabla funciona como plantilla de descripción. En cada nodo PRO se indicará qué fases intervienen, con qué componentes y con qué parámetros. Esta declaración es la condición de trazabilidad que exige H1.
+
+## 3.3 Diseño experimental: cinco casos y cinco nodos {#diseno-experimental}
+
+### Por qué cinco casos heterogéneos
+
+La tesis compara cinco casos (C01–C05) que no son bandas sucesivas de una misma escala. Cada uno representa un régimen distinto de lo inaudible y una ruta de transducción diferente. La heterogeneidad es deliberada: si H1 y H2 se sostienen en dominios físicos distintos, su alcance es mayor que si se ensayaran en un solo dominio.
+
+| Caso | Régimen | Dominio físico | Transducción característica | Cuerpo predominante |
+| :--- | :--- | :--- | :--- | :--- |
+| **C01** · Geogenia | Lo telúrico y lo abisal | Ondas elásticas en sólidos y fluidos; infrasonido (< 20 Hz) | Geófonos, hidrófonos; compresión temporal | Arquitectónico y humano |
+| **C02** · Conducción ósea | Lo somático | Vibración por contacto; graves y subgraves | Actuadores de contacto, amplificación de baja frecuencia | Humano |
+| **C03** · Radio natural | El espectro electromagnético | Emisiones electromagnéticas naturales VLF (3–30 kHz) | Antenas de cuadro y de campo eléctrico; conversión directa a sonido | Tecnológico |
+| **C04** · *Human Made Radio* | Infraestructuras silenciosas | Radiofrecuencias de origen humano (MHz–GHz) | Receptores SDR; demodulación y detección de envolvente | Tecnológico y arquitectónico |
+| **C05** · Síntesis espectral | La ecología de lo imperceptible | Transversal | Integración y comparación de las cadenas anteriores | Los tres cuerpos |
+
+: Casos de estudio, dominios físicos y rutas de transducción. {#tbl-casos .column-page-right}
+
+Se han seleccionado según cuatro criterios:
+
+- **Diversidad física:** cubren los casos mecánico, de contacto, electromagnético natural y electromagnético antrópico.
+- **Diversidad de rutas:** cada uno exige operaciones distintas en las fases 2 a 4.
+- **Práctica propia:** en todos existe o se desarrolla obra e instrumentación del autor.
+- **Relación con los tres cuerpos:** cada caso pone en primer plano un cuerpo de escucha distinto.
+
+C05 no introduce un régimen nuevo: es el caso de síntesis donde se comparan los resultados de los cuatro anteriores.
+
+<!-- PENDIENTE: la Síntesis menciona los ultrasonidos. Tras redefinir C04 como radio de origen humano, decidir si los ultrasonidos se tratan en C05, en un apartado de C04 o se retiran del resumen. -->
+
+### Por qué cinco nodos constantes
+
+Todos los casos siguen la misma secuencia de cinco nodos. Esta rejilla constante permite comparar los casos entre sí sin reducir sus diferencias a un único protocolo técnico. Cada nodo corresponde a un objetivo específico (véase la tabla de correspondencias en [Hipótesis y objetivos](hipotesis-objetivos.qmd#objetivos-especificos)) y reúne las capas de indagación que el borrador presentaba por separado: técnica, de campo, artística y colectiva.
+
+| Nodo | Nombre | Pregunta que responde | Capa de indagación | Objetivo |
+| :--- | :--- | :--- | :--- | :--- |
+| **UMB** | Umbral de inaudibilidad | ¿Qué fenómeno, en qué rango, y por qué escapa a la escucha? | Transdisciplinar | OE1 |
+| **PRO** | Órgano protésico | ¿Con qué cadena de transducción se capta y se escala? | Técnica | OE2 |
+| **DER** | Acoplamiento y deriva | ¿Qué ocurre en el campo y en la colaboración? | Técnica y colectiva | OE3 |
+| **RES** | Resonancia espacial | ¿Cómo se materializa y se experimenta? | Artística | OE4 |
+| **IND** | Inducción | ¿Cómo se transfiere y se abre a otros? | Colectiva | OE5 |
+
+: Los cinco nodos de cada capítulo. {#tbl-nodos .column-page-right}
+
+Cada apartado se identifica con un código `C0X-NOD-NN` (por ejemplo, `C02-PRO-01`). El código permite citar con precisión desde el texto, desde el archivo multimedia y desde las conclusiones.
+
+## 3.4 Protocolo documental: texto, archivo y corpus {#protocolo-documental}
+
+### Relación entre el texto y el archivo audible y visible
+
+La tesis se presenta en formato híbrido. El **texto escrito sostiene el argumento**: toda afirmación debe poder leerse y evaluarse en él. El **archivo web** (audio, vídeo, imágenes, código, esquemas y datos) aporta evidencia y da acceso a la dimensión sensible de los resultados, pero no sustituye a la argumentación. Cuando una afirmación se apoya en un registro, el texto remite a su código.
+
+La edición web es la de consulta; la edición PDF, la de depósito. En el PDF, cada material multimedia se representa mediante una imagen o un fotograma, un pie, un enlace y un código QR que lleva a la versión en línea. Las figuras (diagramas, gráficos y esquemas) y las imágenes (fotografías y dibujos) siguen series de numeración independientes, conforme a los [criterios editoriales](criterios-editoriales.qmd).
+
+### Estatuto de los registros
+
+Un registro de audio o de vídeo de una obra vibratoria es documentación, no reproducción. Los infrasonidos, la vibración por contacto y la escala espacial de una instalación no se transmiten a través de unos auriculares o de una pantalla. Por ello, cada registro se clasifica y se describe con metadatos mínimos.
+
+| Tipo | Estatuto | Metadatos mínimos |
+| :--- | :--- | :--- |
+| **Registro bruto** | Evidencia de la señal captada | Código, fecha, lugar, dispositivo y versión, fases de la cadena, frecuencia de muestreo |
+| **Registro procesado** | Evidencia transformada | Lo anterior más los procesos aplicados (filtros, factor de escala, demodulación) |
+| **Documentación de obra** | Testimonio de una situación | Código, fecha, espacio, configuración, autoría de la captación |
+| **Material de proceso** | Trazabilidad | Fecha, iteración (A/B/C) y decisión asociada |
+| **Código y esquemas** | Instrumento reproducible | Versión, repositorio, licencia |
+
+: Tipos de registro, estatuto y metadatos. {#tbl-tipos-registro .column-page-right}
+
+### Apertura y memoria de los instrumentos
+
+El borrador describía un cuarto cuerpo de escucha, *sin memoria* o *abierto*. En esta redacción se integra como condición del protocolo: un instrumento abierto es aquel cuya configuración queda registrada, publicada y disponible para ser reconstruida. La memoria del instrumento —código versionado, esquemas, bitácoras— es lo que permite que los cuerpos tecnológicos de la tesis sean examinables y no cajas negras.
+
+### Delimitación del corpus
+
+El corpus de la investigación está formado por los dispositivos, registros, obras y situaciones de mediación producidos durante el periodo doctoral dentro de los casos C01–C05. Las obras anteriores ([2010–2019]{.por-verificar}), citadas en la [motivación](introduccion.qmd), son antecedentes: explican la orientación del trabajo, pero no se utilizan como evidencia para contrastar las hipótesis.
+
+### Ética y conservación
+
+Los testimonios de participantes, en especial en los procesos de mediación con comunidades sordas, se recogen con consentimiento informado y se anonimizan salvo autorización expresa. Los procedimientos con participantes se ajustarán a la normativa ética de la universidad. La tesis se inscribe en el [Programa de Doctorado en Investigación en Arte Contemporáneo](https://www.ehu.eus/es/web/doktoregoa/doctorado-en-investigacion-en-arte-contemporaneo) de la Universidad del País Vasco / Euskal Herriko Unibertsitatea (UPV/EHU) y se depositará en el repositorio institucional de la universidad. El repositorio y sus archivos multimedia se conservan, además, en una copia local y con identificador persistente, para que los enlaces de la edición PDF sigan siendo válidos tras la defensa.
+
+### Guía de lectura
+
+- **Lectura secuencial o nodal:** cada capítulo puede leerse completo, de `UMB` a `IND`, o consultarse por códigos concretos (`C02-PRO-01`, `C02-DER-01`, etc.).
+- **Escucha y documentación:** los registros se consultan como documentación analítica. No es necesario reproducir las condiciones vibratorias de las obras para evaluar la tesis.
+
+## Referencias del capítulo
+
+::: {.referencias-capitulo}
+
+Beck, K., Beedle, M., van Bennekum, A., Cockburn, A., Cunningham, W., Fowler, M., … Thomas, D. (2001). *Manifesto for Agile Software Development*. <https://agilemanifesto.org/>
+
+[Chion, M. (1998). *El sonido: Música, cine, literatura…* Paidós.]{.por-verificar}
+
+Rheinberger, H.-J. (1997). *Toward a history of epistemic things: Synthesizing proteins in the test tube*. Stanford University Press.
+
+:::

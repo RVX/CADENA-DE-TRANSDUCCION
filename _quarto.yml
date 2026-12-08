@@ -31,8 +31,14 @@ website:
         text: "Índice"
       - href: sintesis.qmd
         text: "Síntesis"
-      - href: introduccion.qmd
-        text: "Introducción"
+      - text: "Introducción"
+        menu:
+          - href: introduccion.qmd
+            text: "1. Introducción y motivación"
+          - href: hipotesis-objetivos.qmd
+            text: "2. Hipótesis y objetivos"
+          - href: metodologia.qmd
+            text: "3. Metodología"
       - text: "C01 · Telúrico"
         menu:
           - href: c01/umb-01.qmd

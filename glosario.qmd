@@ -5,7 +5,7 @@ subtitle: "Conceptos técnicos y operativos de la investigación"
 
 Este glosario reúne los términos especializados que aparecen en los capítulos escritos y en el índice de la tesis. Distingo las definiciones físicas y técnicas de los usos metodológicos que propongo en la investigación artística. No sustituye la argumentación ni las fuentes de cada capítulo.
 
-**Estado editorial:** definiciones de trabajo pendientes de contrastar con bibliografía especializada e incorporar a la estrategia de [citas y documentación](criterios-editoriales.qmd). Los términos de los capítulos todavía no desarrollados tienen carácter provisional.
+**Estado editorial:** los términos de los capítulos 1–3 están contrastados con las fuentes citadas en las [referencias](referencias.qmd). Los de los capítulos todavía no desarrollados tienen carácter provisional.
 
 ## Acústica y vibración
 
@@ -79,6 +79,10 @@ La amplificación modifica la magnitud de una señal mediante un sistema aliment
 
 Secuencia de captación, conversión, procesamiento y reproducción por la que pasa una señal. Cada etapa introduce límites, ruido, filtrado o transformaciones que deben documentarse.
 
+### Cadena de transducción
+
+Modelo operativo de la tesis que describe cada dispositivo en cinco fases: excitación física, voltaje, flujo de datos, reemisión y cognición. No es una secuencia física universal; las excepciones de cada fase se detallan en la [Metodología](metodologia.qmd#modelo-operativo).
+
 ### Compresión temporal
 
 Reducción de la duración de un registro. Si se acelera su reproducción sin compensación, también aumentan sus frecuencias; otros procedimientos pueden modificar el tiempo conservando aproximadamente la altura tonal. Debo declarar el método y el factor aplicado.
@@ -145,9 +149,13 @@ Descripción de los campos eléctricos y magnéticos y sus interacciones. No es 
 
 La cóclea es una estructura del oído interno implicada en la audición. La vibración de su membrana basilar participa en la respuesta mecánica que permite la transducción sensorial auditiva.
 
+### ELF (*extremely low frequency*)
+
+Banda radioeléctrica de 3 a 30 Hz según la nomenclatura de la UIT. En la literatura geofísica el término se emplea a menudo de forma más amplia; debo indicar el rango exacto cuando lo use.
+
 ### Escucha no coclear
 
-Expresión de trabajo para interrogar experiencias de escucha que no se reducen a la audición convencional. No designa aquí un diagnóstico ni permite deducir mecanismos fisiológicos: la conducción ósea puede implicar la cóclea.
+Expresión con un sentido doble. En sentido fisiológico, designa vías de recepción distintas de la cóclea, como la percepción vibrotáctil; la conducción ósea no lo es en sentido estricto, porque estimula la cóclea. En sentido estético, siguiendo a Kim-Cohen (2009), designa una escucha que no se agota en la sensación auditiva. No es un diagnóstico ni permite deducir mecanismos fisiológicos.
 
 ### Espectro electromagnético antropogénico y radio natural
 
@@ -185,7 +193,7 @@ La memoria de núcleos de ferrita almacena información mediante estados magnét
 
 ### Hardware y software libres
 
-Dispositivos y programas cuyos términos de licencia permiten determinadas formas de estudio, modificación y redistribución. El acceso a un archivo no basta para considerarlo libre: debo comprobar licencia y documentación disponible.
+Dispositivos y programas cuyos términos de licencia permiten determinadas formas de estudio, modificación y redistribución. El acceso a un archivo no basta para considerarlo libre: debo comprobar licencia y documentación disponible. En la tesis, FLOSSH (*Free/Libre and Open Source Software and Hardware*) designa la publicación conjunta de software y hardware bajo esas condiciones, con las definiciones de la Open Source Hardware Association (OSHWA) como referencia.
 
 ### Interoperabilidad
 
@@ -199,7 +207,15 @@ Estudio de los sonidos producidos o utilizados por organismos y de sus relacione
 
 ### Caja negra tecnológica
 
-Concepto crítico para describir sistemas utilizados sin acceso suficiente a sus operaciones internas. No implica necesariamente secreto deliberado ni equivale a una categoría de licencia.
+Dispositivo cuyo éxito hace invisible su funcionamiento interno, de modo que solo se atiende a sus entradas y salidas (Latour, 1999). No implica necesariamente secreto deliberado ni equivale a una categoría de licencia.
+
+### Conceptos viajeros
+
+Nociones que se desplazan entre disciplinas y adquieren precisión en cada uso, en lugar de funcionar como definiciones cerradas (Bal, 2002). La tesis emplea así los tres cuerpos de escucha.
+
+### Cuerpos de escucha
+
+Los tres ámbitos entre los que la tesis articula la escucha: **humano** (vías coclear, vibrotáctil y propioceptiva), **arquitectónico** (resonancia de estructuras, salas y suelos) y **tecnológico** (sensores, antenas, circuitos y algoritmos). La apertura y la memoria de los instrumentos no se tratan como un cuarto cuerpo, sino como condición del protocolo documental.
 
 ### Deriva y escucha situada
 
@@ -213,9 +229,25 @@ Marco de trabajo para estudiar relaciones entre cuerpos, tecnologías, espacios 
 
 Práctica de atención ampliada a la experiencia sonora y corporal. Su uso como tradición o metodología concreta requiere atribución y contextualización bibliográfica, no solo una traducción del término.
 
+### Estar a la mano y estar-ahí
+
+Distinción de Heidegger (1927/2003, § 16), en la traducción de Rivera: lo que está *a la mano* (*Zuhandenheit*) funciona sin ser advertido; cuando el útil se avería o falta, se muestra como mero *estar-ahí* (*Vorhandenheit*). La tesis lee la apertura de la caja negra como una interrupción deliberada y metódica de ese funcionamiento.
+
 ### Fenomenología
 
 Enfoque filosófico que atiende a cómo se presenta la experiencia. En la tesis debo precisar la tradición y el procedimiento adoptados; una descripción vivencial no demuestra por sí sola un mecanismo físico.
+
+### Gran Aceleración
+
+Crecimiento simultáneo, desde mediados del siglo XX, de los indicadores socioeconómicos y de sus huellas en el sistema terrestre (Steffen et al., 2015).
+
+### Hiperobjeto
+
+Entidad distribuida en el tiempo y el espacio de tal modo que nunca se presenta entera a la percepción; Morton la describe como viscosa, fundida, no local, desfasada e interobjetiva (Morton, 2013). Morton aplica el concepto al «océano de ondas electromagnéticas» que nos rodea (Morton, 2016, p. 274).
+
+### Índice
+
+Signo producido por una conexión física con su causa, como una huella (Krauss, 1977). Toda transducción genera una huella indicial de un fenómeno que no se percibe directamente.
 
 ### Instrumento epistémico
 
@@ -233,10 +265,26 @@ La mediación articula relaciones de interpretación y participación; la cocrea
 
 Proceso en el que los resultados de una fase modifican preguntas o decisiones posteriores. Debo registrar qué cambió y por qué para distinguir una iteración documentada de una reconstrucción retrospectiva.
 
-### Organología crítica
+### Nodos (UMB, PRO, DER, RES, IND)
 
-Uso metodológico que amplía el estudio de los instrumentos hacia sus condiciones técnicas, perceptivas, sociales y políticas. Su genealogía y alcance deben justificarse mediante fuentes y análisis de casos.
+Rejilla constante de cinco apartados que estructura cada caso C01–C05: umbral de inaudibilidad (UMB), órgano protésico (PRO), acoplamiento y deriva (DER), resonancia espacial (RES) e inducción (IND). Cada nodo corresponde a un objetivo específico; cada apartado se cita con un código `C0X-NOD-NN`.
+
+### Organología crítica de la transducción
+
+Estudio de los instrumentos de escucha como órganos —biológicos, técnicos y arquitectónicos— que configuran lo que puede percibirse, atendiendo a sus condiciones técnicas, perceptivas, sociales y políticas. *Crítica* indica que esos órganos no se consideran neutrales: se construyen, se documentan y se abren para examinar sus efectos.
 
 ### Prototipado
 
 Construcción de versiones de prueba para contrastar decisiones técnicas o artísticas. Registro versiones, materiales, fallos y criterios de evaluación para que el prototipo pueda analizarse como parte de la investigación.
+
+### Radionoosfera
+
+Término propuesto por el autor a partir de la *noosfera* de Vernadsky y Teilhard de Chardin: estado de la hertziosfera electromagnética que almacena los restos culturales y naturales de las transmisiones refractadas y reflejadas en la ionosfera terrestre (Mazón Gardoqui, 2023).
+
+### Registros (medición, bitácora, experiencia y crítica)
+
+Los cuatro tipos de material de la investigación, cada uno con un valor probatorio distinto. Cada afirmación de la tesis indica de qué registro procede (véase la [Metodología](metodologia.qmd#epistemologia)).
+
+### Sistema experimental
+
+Dispositivo de investigación que no confirma respuestas previstas, sino que genera preguntas que no podían formularse antes de construirlo (Rheinberger, 1997). Fundamenta el ciclo de retroalimentación recursiva de la tesis.
