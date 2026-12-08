@@ -15,6 +15,12 @@ Antes de publicar revisaré ortografía, tildes, concordancia, puntuación y coh
 
 La corrección lingüística no acredita la validez científica de una afirmación. Las dudas conceptuales, los datos históricos y las atribuciones se contrastarán con fuentes, sin convertir una corrección de estilo en una modificación no justificada del contenido.
 
+### Incorporación y revisión por apartados
+
+Trabajaré con un apartado argumental cada vez, conservando su ubicación en el mapa general y sus transiciones con el texto anterior y posterior. Primero revisaré la estructura y el argumento; después, la lengua, la terminología y el respaldo de las afirmaciones; por último, su integración en Markdown y su lectura en la web. No reduciré la extensión del ensayo ni completaré lagunas bibliográficas por conjetura.
+
+La web será la edición principal de consulta durante la redacción. Las correcciones textuales se revisarán sin recompilar toda la tesis; el HTML de la página se comprobará al cerrar un bloque o al modificar su presentación. El PDF se generará desde las mismas fuentes por hitos de composición y antes de publicar, con revisión propia de paginación, notas, índices y materiales.
+
 ## 1. Recuperar y verificar las fuentes
 
 Mantendré una biblioteca en Zotero como registro bibliográfico principal. Para cada obra registraré autoría, fecha, título, tipo de documento, publicación o institución, volumen, número, páginas, edición y DOI o URL, según corresponda. Comprobaré esos datos en el documento o en la página de la editorial o del archivo; una exportación automática no garantiza que sean correctos.

@@ -1,5 +1,5 @@
 ---
-title: "Índice general"
+title: "Índice"
 subtitle: "Auditory Bodies · Cuerpos Auditivos"
 ---
 
@@ -7,85 +7,96 @@ subtitle: "Auditory Bodies · Cuerpos Auditivos"
 
 ::: {.content-visible when-format="html"}
 
-Los códigos enlazados llevan a los apartados disponibles; las cajas sin enlace indican material pendiente.
+Los enlaces llevan a los apartados disponibles. Los códigos sin enlace identifican nodos pendientes de incorporación.
 
 :::
 
 ::: {.content-visible when-format="pdf"}
 
-Este mapa recoge la estructura prevista de la investigación. En esta maqueta parcial, solo los códigos de los apartados incluidos en el libro tienen enlace; las demás cajas identifican material pendiente.
+Este mapa recoge la estructura prevista de la investigación. En esta maqueta parcial, los enlaces llevan a los apartados incluidos en el libro. Los códigos sin enlace identifican nodos pendientes de incorporación.
 
 :::
 
 ::: {.indice-tesis .column-page-right}
 
-## Introducción
+## Síntesis y Proposición
 
-[Planteamiento, estructura y recorrido de la investigación](introduccion.qmd).
+[Resumen, abstract, palabras clave, proposición de tesis, preguntas y premisas de investigación](sintesis.qmd).
 
-- Pregunta de investigación y objetivos
-- Enfoque metodológico y cadena de transducción
-- Organización de los capítulos y justificación de los cinco nodos
-- Guía de lectura y documentación
+## 1. Introducción y motivación
 
-## Capítulo 1 | < 20 Hz: Lo telúrico y lo abisal (infrasonidos)
+[Planteamiento y motivación de la investigación](introduccion.qmd).
 
-- `C01-UMB-01` · 1.1 Umbral: La escucha geológica temporal de la Tierra y el límite coclear
-- `C01-PRO-01` · 1.2 Prótesis: Geófonos, hidrófonos de ruido ultrabajo y algoritmos de compresión temporal en Python
-- `C01-DER-01` · 1.3 Acoplamiento: Sonificación sísmica y bioacústica submarina en diálogo con las ciencias de la Tierra
-- `C01-RES-01` · 1.4 Resonancia: Instalación multicanal y arquitectura vibracional
-- `C01-IND-01` · 1.5 Inducción: Seminarios y transferencia metodológica
+## 2. Hipótesis y objetivos
 
-## Capítulo 2 | Conducción ósea y táctil: Lo somático (escucha no coclear)
+La [introducción](introduccion.qmd) recoge la pregunta general y los objetivos de trabajo. Las hipótesis específicas están pendientes de formulación.
 
-- [C02-UMB-01](c02/umb-01.qmd) · 2.1 Umbral: Límites de la percepción coclear, conducción ósea y fisicalidad vibratoria
-- [C02-PRO-01](c02/pro-01.qmd) · 2.2 Prótesis: Módulos generadores de onda/ruido, amplificación de bajas frecuencias y transducción de campos/señales
-- [C02-DER-01](c02/der-01.qmd) · 2.3 Acoplamiento y deriva: Metodología recursiva, deriva entre cuerpos, arquitectura y espectro
-- [C02-RES-01](c02/res-01.qmd) · 2.4 Resonancia: *I N F R A — Variaciones para Cuerpo, Espacio y Sistema de amplificación*
-- [C02-IND-01](c02/ind-01.qmd) · 2.5 Inducción: Mediación con comunidades sordas, laboratorios abiertos y banco de herramientas
+## 3. Metodología: investigación *practice-led*, cadena de transducción y retroalimentación recursiva
 
-## Capítulo 3 | 3 kHz–30 kHz: El espectro electromagnético cercano (VLF)
+La [introducción](introduccion.qmd) presenta la cadena de transducción. El desarrollo metodológico, incluida la retroalimentación recursiva (*recursive feedback*), está pendiente de incorporación.
 
-- `C03-UMB-01` · 3.1 Umbral: Campos electromagnéticos de muy baja frecuencia y umbrales de percepción mediada
-- `C03-PRO-01` · 3.2 Prótesis: Receptores, antenas y preamplificación para el rango VLF
-- `C03-DER-01` · 3.3 Acoplamiento: Registro de señales atmosféricas/electromagnéticas y derivas de escucha
-- `C03-RES-01` · 3.4 Resonancia: Traducción espacial y sonora del espectro VLF
-- `C03-IND-01` · 3.5 Inducción: Seminarios, talleres y transferencia abierta
+## 4. Marco teórico: hacia una organología crítica de lo inaudible
 
-## Capítulo 4 | > 18 kHz: Infraestructuras silenciosas (ultrasonidos y dispositivos móviles)
+Apartado pendiente de incorporación.
 
+## 5. Desarrollo práctico-experimental
+
+Los cinco capítulos se organizan en nodos de umbral, prótesis, acoplamiento y deriva, resonancia e inducción.
+
+### 5.1 (C01) · Geogenia: lo telúrico y lo abisal
+
+- `C01-UMB-01` · Umbral: la escucha geológica temporal de la Tierra y el límite coclear
+- `C01-PRO-01` · Prótesis: geófonos, hidrófonos de ruido ultrabajo y algoritmos de compresión temporal en Python
+- `C01-DER-01` · Acoplamiento: sonificación sísmica y bioacústica submarina en diálogo con las ciencias de la Tierra
+- `C01-RES-01` · Resonancia: instalación multicanal y arquitectura vibracional
+- `C01-IND-01` · Inducción: seminarios y transferencia metodológica
+
+### 5.2 (C02) · Conducción ósea: lo somático
+
+[Presentación del capítulo C02](c02/index.qmd).
+
+- [C02-UMB-01](c02/umb-01.qmd) · Umbral: límites de la percepción coclear, conducción ósea y fisicalidad vibratoria
+- [C02-PRO-01](c02/pro-01.qmd) · Prótesis: módulos generadores de onda y ruido, amplificación de bajas frecuencias y transducción de campos y señales
+- [C02-DER-01](c02/der-01.qmd) · Acoplamiento y deriva: metodología recursiva, deriva entre cuerpos, arquitectura y espectro
+- [C02-RES-01](c02/res-01.qmd) · Resonancia: *I N F R A — Variaciones para Cuerpo, Espacio y Sistema de amplificación*
+- [C02-IND-01](c02/ind-01.qmd) · Inducción: mediación con comunidades sordas, laboratorios abiertos y banco de herramientas
+
+### 5.3 (C03) · Radio natural (3 kHz–30 kHz): el espectro electromagnético
+
+- `C03-UMB-01` · Umbral: campos electromagnéticos de muy baja frecuencia y umbrales de percepción mediada
+- `C03-PRO-01` · Prótesis: receptores, antenas y preamplificación para el rango VLF
+- `C03-DER-01` · Acoplamiento: registro de señales atmosféricas y electromagnéticas y derivas de escucha
+- `C03-RES-01` · Resonancia: traducción espacial y sonora del espectro VLF
+- `C03-IND-01` · Inducción: seminarios, talleres y transferencia abierta
+
+### 5.4 (C04) · *Human Made Radio* (MHz–GHz): infraestructuras silenciosas
+
+Capítulo pendiente de incorporación. El contenido y los nodos se definirán para el ámbito de la radio de origen humano.
+
+<!-- Esquema anterior sobre ultrasonidos, conservado hasta decidir su ubicación:
 - `C04-UMB-01` · 4.1 Umbral: Frecuencias ultrasónicas, atenuación coclear y emisiones silenciosas de dispositivos
 - `C04-PRO-01` · 4.2 Prótesis: Sensores, captación de alta frecuencia y procesamiento en Python
 - `C04-DER-01` · 4.3 Acoplamiento: Ecosistemas tecnológicos cotidianos y procesos de escucha crítica
 - `C04-RES-01` · 4.4 Resonancia: Arquitectura acústica y espacialización de alta frecuencia
 - `C04-IND-01` · 4.5 Inducción: Mediación pedagógica, laboratorios y publicaciones
+-->
 
-## Capítulo 5 | Síntesis espectral: La ecología de lo imperceptible
+### 5.5 (C05) · Síntesis espectral: la ecología de lo imperceptible
 
-- `C05-UMB-01` · 5.1 Umbral: Continuidad entre bandas perceptuales y ecología de lo inaudible
-- `C05-PRO-01` · 5.2 Prótesis: Interoperabilidad instrumental y arquitectura de sistemas abiertos
-- `C05-DER-01` · 5.3 Acoplamiento: Cruces disciplinarios entre arte, ciencia y prácticas situadas
-- `C05-RES-01` · 5.4 Resonancia: Dispositivos integradores y espacialidad expandida
-- `C05-IND-01` · 5.5 Inducción: Pedagogías de la escucha expandida y archivo vivo
+- `C05-UMB-01` · Umbral: continuidad entre bandas perceptuales y ecología de lo inaudible
+- `C05-PRO-01` · Prótesis: interoperabilidad instrumental y arquitectura de sistemas abiertos
+- `C05-DER-01` · Acoplamiento: cruces disciplinarios entre arte, ciencia y prácticas situadas
+- `C05-RES-01` · Resonancia: dispositivos integradores y espacialidad expandida
+- `C05-IND-01` · Inducción: pedagogías de la escucha expandida y archivo vivo
 
-## Conclusiones: El cuerpo como transductor
+## 6. Conclusiones finales: el cuerpo como transductor
 
-[Conclusiones generales](conclusiones.qmd): aportaciones, limitaciones y líneas de continuidad.
+[Conclusiones](conclusiones.qmd): aportaciones, limitaciones y líneas de continuidad.
 
-## Referencias
+## Referencias y glosario
 
-[Fuentes citadas en la tesis](referencias.qmd).
+[Referencias citadas](referencias.qmd), [bibliografía complementaria](bibliografia.qmd) y [glosario de conceptos técnicos y metodológicos](glosario.qmd).
 
-## Bibliografía complementaria
-
-[Lecturas de contexto no citadas](bibliografia.qmd).
-
-## Figuras y otros materiales
-
-[Índices de figuras y tablas, registros audiovisuales y anexos](registro-materiales.qmd).
-
-## Glosario
-
-[Glosario de conceptos técnicos y metodológicos](glosario.qmd).
+Consulta también el [registro de figuras y otros materiales](registro-materiales.qmd).
 
 :::

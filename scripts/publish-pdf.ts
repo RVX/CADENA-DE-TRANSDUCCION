@@ -5,7 +5,11 @@ if (outputs === undefined) {
   throw new Error("Este script debe ejecutarse como post-render de Quarto.");
 }
 const htmlFiles = outputs.split(/\r?\n/).filter((file) => file.endsWith(".html"));
-if (htmlFiles.length > 0) {
+const htmlOnly = Deno.env.get("TESIS_SOLO_HTML") === "1";
+if (htmlFiles.length > 0 && htmlOnly) {
+  console.log("Modo de redacción: solo HTML; las descargas PDF no se han actualizado. No publicar esta vista como edición completa.");
+}
+if (htmlFiles.length > 0 && !htmlOnly) {
   const outputDir = Deno.env.get("QUARTO_PROJECT_OUTPUT_DIR");
   if (!outputDir) {
     throw new Error("Quarto no ha indicado el directorio de salida.");

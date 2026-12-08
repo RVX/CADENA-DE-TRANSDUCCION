@@ -13,30 +13,21 @@ Construido con **[Quarto](https://quarto.org/)**.
 
 ---
 
-# GENERAR WEB DE TÉSIS
+## Trabajo diario: una página cada vez
 
-Ejecutar «Generar web de tesis» -->  Abre el proyecto en VS Code --> Pulsa Ctrl + Shift + P
+Abre el `.qmd` que estés redactando. Pulsa **Ctrl + Shift + P → Tareas: Ejecutar tarea** y selecciona:
 
-Busca Tasks: Run Task o Tareas: Ejecutar tarea --> Selecciona Generar web de tesis
+- **Previsualizar página actual:** lectura web con actualización al guardar.
+- **Generar HTML de página actual:** comprobación puntual, sin servidor ni PDF.
+- **Generar web de tesis:** comprobación global del HTML, no del contenido de los PDF.
+- **Generar ediciones completas:** ambos PDF y la web, solo para preparar la publicación.
 
-Tras preparar el entorno Python descrito en «Requisitos»:
-
-```powershell
-$env:QUARTO_PYTHON = (Resolve-Path .\.venv\Scripts\python.exe).Path
-quarto render --profile print --to pdf
-if ($LASTEXITCODE -ne 0) { throw "Falló el PDF de la tesis." }
-quarto render laboratorio-plataforma.qmd --profile laboratorio --to pdf
-if ($LASTEXITCODE -ne 0) { throw "Falló el PDF del laboratorio." }
-quarto render --to html
-if ($LASTEXITCODE -ne 0) { throw "Falló el renderizado web." }
-```
-
-Espera a que termine: primero genera el PDF de la tesis, después la maqueta independiente del laboratorio y finalmente la web. Las dependencias y el intérprete Python ya están configurados en `tasks.json`.
+Las dependencias y el intérprete Python están configurados en `.vscode/tasks.json`. Prepara el entorno descrito en «Requisitos» antes de utilizar páginas con código Python.
 
 Después abre la portada local actualizada en tu navegador. Si ya estaba abierta, pulsa Ctrl + F5 para recargarla sin caché. Si ambas ventanas muestran exactamente la misma dirección, comprueba también que tengan el mismo zoom (Ctrl + 0), anchura y modo claro/oscuro: el diseño se adapta al espacio disponible.
 
 ## 📖 Subir y publicar online
-Primero ejecuta Generar web de tesis y comprueba el resultado. Después, en la terminal:
+Primero ejecuta **Generar ediciones completas** y comprueba el resultado. Después, en la terminal:
 git status
 
 git diff --stat
@@ -52,14 +43,9 @@ git push
 ---
 
 ## WEB PREVIEW
-En la terminal de VS Code, dentro del proyecto, ejecuta:
+Ejecuta **Previsualizar página actual**. Para hacerlo desde PowerShell, consulta [Previsualizar el sitio en local](#-previsualizar-el-sitio-en-local).
 
-```powershell
-$env:QUARTO_PYTHON = (Resolve-Path .\.venv\Scripts\python.exe).Path
-quarto preview
-```
-
-Cuando aparezca una dirección como http://localhost:XXXX/: http://localhost:5500/docs/
+Utiliza la dirección local que indique Quarto, no una dirección o puerto supuesto.
 
 Pulsa Ctrl + Shift + P --> Busca Simple Browser: Show. -->  Pega la dirección que aparece en la terminal y pulsa Enter --> Para detener la previsualización, pulsa Ctrl + C en la terminal.
 
@@ -78,7 +64,8 @@ _quarto.yml              # Configuración del sitio y la navegación
 _quarto-print.yml        # Perfil independiente para la maqueta PDF
 index.qmd                # Portada bilingüe de la tesis
 indice.qmd               # Índice general
-introduccion.qmd         # Planteamiento y estructura de la investigación
+sintesis.qmd             # Síntesis y Proposición
+introduccion.qmd         # Introducción y motivación
 conclusiones.qmd         # Síntesis final pendiente de desarrollo
 referencias.qmd          # Fuentes citadas, pendientes de integración
 bibliografia.qmd         # Bibliografía complementaria
@@ -128,7 +115,9 @@ scripts/publish-pdf.ts   # Copia el PDF a la web generada
 
 Guarda las imágenes en `assets/img/`, el audio en `assets/audio/` y los vídeos en `assets/video/`, dentro de la carpeta de su capítulo o sección. Los tres tipos de material comparten la organización: `c01`–`c05`, `introduccion`, `conclusiones` y `criterios-editoriales`. Utiliza nombres en minúsculas, sin espacios ni tildes, por ejemplo `c02-res-tarima.jpg`. Los archivos `.gitkeep` permiten conservar estas carpetas en Git aunque todavía no contengan materiales.
 
-El orden de lectura de *Auditory Bodies / Cuerpos Auditivos* es: portada, índice, introducción, capítulos C01–C05, conclusiones, referencias, bibliografía complementaria, figuras y otros materiales, y glosario. La edición actual sigue siendo un sitio Quarto de tipo `website`, no una edición `book` con numeración global.
+El [índice general](./indice.qmd) recoge el orden previsto: Síntesis y Proposición, introducción y motivación, hipótesis y objetivos, metodología, marco teórico, desarrollo práctico-experimental (capítulos C01–C05), conclusiones finales, referencias y glosario. También enlaza a la bibliografía complementaria y al registro de materiales. Los apartados pendientes se indican en el índice sin crear páginas vacías. La edición actual sigue siendo un sitio Quarto de tipo `website`, no una edición `book` con numeración global.
+
+El nombre del sitio enlaza a la portada, sin duplicar una entrada «Portada» en el menú. La barra superior muestra **Síntesis**; el índice y el PDF usan **Síntesis y Proposición**. La fuente es [sintesis.qmd](./sintesis.qmd) y Quarto redirige la antigua URL `abstract.html` a `sintesis.html`.
 
 ### Componentes de la plataforma
 
@@ -158,7 +147,7 @@ Los reproductores HTML no se reproducen dentro del PDF. En los capítulos, envu�
 
 La maqueta independiente se configura en [_quarto-laboratorio.yml](./_quarto-laboratorio.yml). Se genera en `build/laboratorio-pdf/laboratorio-plataforma.pdf` y se publica como `docs/downloads/laboratorio-plataforma.pdf`, accesible desde el laboratorio, sin incorporarse al libro de la tesis.
 
-La tarea **Generar laboratorio** actualiza solo esta maqueta y su página HTML; requiere que el PDF de la tesis ya exista. Para publicar cambios generales, utiliza **Generar web de tesis**.
+La tarea **Generar laboratorio** actualiza solo esta maqueta y su página HTML; requiere que el PDF de la tesis ya exista. Para publicar cambios generales con las descargas actualizadas, utiliza **Generar ediciones completas**.
 
 El esquema de muestra dispone de una versión SVG para la web y una PDF vectorial del mismo nombre para la impresión. Este perfil utiliza la PDF existente sin depender de `rsvg-convert`. Si sustituyes un SVG, actualiza también su PDF; alternativamente, utiliza imágenes PNG o JPEG compatibles con ambas ediciones.
 
@@ -271,26 +260,56 @@ where.exe quarto
 
 ## 🚀 Previsualizar el sitio en local
 
-Desde la raíz del repositorio:
+Para redactar, abre **un archivo `.qmd`** en VS Code y ejecuta **Previsualizar página actual** desde *Terminal → Ejecutar tarea*. Guarda los cambios para actualizar esa página. Detén la tarea al terminar o antes de abrir otra previsualización. No ejecutes dos renderizados simultáneos sobre el proyecto.
+
+También puedes hacerlo desde la raíz del repositorio:
 
 ```powershell
 $env:QUARTO_PYTHON = (Resolve-Path .\.venv\Scripts\python.exe).Path
-quarto render --profile print --to pdf
-if ($LASTEXITCODE -ne 0) { throw "No se pudo generar el PDF." }
-quarto render laboratorio-plataforma.qmd --profile laboratorio --to pdf
-if ($LASTEXITCODE -ne 0) { throw "No se pudo generar el PDF del laboratorio." }
-quarto preview
+$env:TESIS_SOLO_HTML = "1"
+try {
+    quarto preview introduccion.qmd --to html
+} finally {
+    Remove-Item Env:\TESIS_SOLO_HTML
+}
 ```
 
-Esto levanta un servidor local con recarga en vivo: cada cambio guardado en un `.qmd` se refleja automáticamente en el navegador. Ciérralo con `Ctrl+C`.
+Esto levanta un servidor local con recarga en vivo para el documento seleccionado. Ciérralo con `Ctrl+C`. Para otro nodo, sustituye `introduccion.qmd` por su ruta, por ejemplo `c02/umb-01.qmd`.
 
-Ambos PDF deben existir antes de generar la web. La previsualización actualiza el HTML, no recompila los PDF: vuelve a generarlos antes de publicar cambios de contenido.
+**Generar HTML de página actual** permite revisar una página sin dejar un servidor abierto. Estas dos tareas activan `TESIS_SOLO_HTML=1`: no necesitan PDF previos ni actualizan sus descargas. Los PDF que ya existan pueden corresponder a una revisión anterior.
+
+**Generar web de tesis** genera el HTML del sitio completo y copia los PDF existentes, sin recompilarlos. Úsala para comprobar navegación o cambios globales; no como rutina de redacción. **Generar ediciones completas** recompila ambos PDF y después toda la web: se reserva para preparar una publicación coherente.
+
+Quarto puede leer la configuración y los recursos del proyecto incluso al renderizar una sola página. La previsualización de un archivo reduce el alcance del renderizado, pero no garantiza un tiempo de arranque concreto. Un cambio global de menú, estilos, perfiles o filtros requiere una comprobación conjunta.
 
 ---
 
 ## ✍️ Cómo editar contenido
 
 Para las citas, referencias, figuras y materiales de investigación sigo los [criterios editoriales](criterios-editoriales.qmd). El [glosario](glosario.qmd) recoge definiciones de trabajo; la bibliografía APA 7 todavía requiere fuentes verificadas y configuración de CSL.
+
+### Marco de redacción: web primero, PDF por hitos
+
+La fuente única es el `.qmd`: la web es el espacio principal de lectura y revisión; el PDF se compone a partir de esos mismos contenidos con el perfil de impresión. No se mantienen dos manuscritos ni se copia texto del HTML al PDF.
+
+| Momento | Trabajo | Comprobación |
+|---|---|---|
+| Incorporar | Recibir un bloque del ensayo y localizarlo en su sección | Texto fuente; sin render |
+| Articular | Identificar su función, ordenar el argumento y resolver repeticiones | Lectura del bloque y sus transiciones; sin render |
+| Revisar | Corregir lengua y terminología; distinguir evidencia, interpretación y dudas | Fuentes y criterios editoriales; sin render |
+| Integrar | Incorporar Markdown, citas verificadas, notas y materiales | HTML de la página afectada, cuando sea necesario |
+| Cerrar un hito | Revisar un apartado o capítulo completo y sus conexiones | Web; PDF solo si se revisa composición |
+| Publicar | Generar las ediciones coherentes y revisar sus descargas | Render completo, una vez al preparar la publicación |
+
+**Unidad de trabajo: un apartado argumental**, no toda la introducción ni todo un capítulo. Para ensayos de alrededor de 127 867 caracteres sin espacios, primero se acuerda el mapa de secciones y luego se incorporan bloques con contexto anterior y posterior. No se divide el texto por una cuota arbitraria ni se resume para hacerlo encajar en la plataforma.
+
+Para cada bloque se entrega: ubicación, texto integrado, cambios relevantes y dudas que necesitan confirmación. Los asuntos bibliográficos o científicos no resueltos se señalan en la revisión, sin inventar citas ni presentar el bloque como validado. Los registros de proceso y los resultados de la práctica conservan su diferencia respecto de las interpretaciones.
+
+El orden práctico es **estructura → argumento → lengua y fuentes → Markdown → lectura web**. Los materiales audiovisuales y el código se incorporan cuando ayudan al argumento, no como requisitos de cada apartado. Se conserva la organización UMB, PRO, DER, RES e IND sin obligar a todos los bloques a repetir la misma fórmula.
+
+Un documento largo puede seguir siendo un único `.qmd` con secciones `##` y subsecciones `###`, anclas estables y párrafos legibles. Si su manejo resulta incómodo, se podrán separar sus secciones en fragmentos incluidos desde el documento principal, después de acordar el mapa; no se crean páginas nuevas ni se modifica la numeración por el mero tamaño del texto.
+
+**Acuerdo operativo:** una corrección textual no desencadena una compilación completa. Se revisa el HTML al cerrar un bloque o cuando cambie su presentación; el PDF se revisa por hitos de maquetación y antes de publicar. Una página larga sigue requiriendo renderizar esa página completa, no solo el párrafo editado.
 
 La impresión del sitio dispone de estilos específicos de consulta en A4. No constituye una edición doctoral unificada: los criterios editoriales recogen lo pendiente sobre notas al pie, paginación continua, índices y formato de entrega.
 
@@ -343,10 +362,11 @@ Flujo recomendado para cada actualización:
    ```powershell
    git pull
    ```
-2. **Edita** el o los archivos `.qmd` necesarios y revísalos con `quarto preview`.
+2. **Edita** los archivos `.qmd` por apartados y revísalos con **Previsualizar página actual**, sin generar el PDF en cada cambio.
 3. **Genera el libro, la maqueta del laboratorio y el sitio completo**, para que las descargas correspondan al contenido actualizado:
    ```powershell
    $env:QUARTO_PYTHON = (Resolve-Path .\.venv\Scripts\python.exe).Path
+   Remove-Item Env:\TESIS_SOLO_HTML -ErrorAction SilentlyContinue
    quarto render --profile print --to pdf
    if ($LASTEXITCODE -ne 0) {
        throw "El PDF falló; no se publicará la web."
@@ -369,7 +389,7 @@ Flujo recomendado para cada actualización:
    $contenido = [regex]::Replace($contenido, $patron, "Fecha de preparación: $fecha")
    [System.IO.File]::WriteAllText($readme, $contenido, [System.Text.UTF8Encoding]::new($false))
    ```
-   Esto actualiza el HTML y las descargas de `docs/` según lo definido en `project: output-dir: docs` de [_quarto.yml](./_quarto.yml). La tarea **Generar web de tesis** de VS Code ejecuta los tres renderizados en ese orden.
+   Esto actualiza el HTML y las descargas de `docs/` según lo definido en `project: output-dir: docs` de [_quarto.yml](./_quarto.yml). La tarea **Generar ediciones completas** de VS Code ejecuta los tres renderizados en ese orden. Antes de publicar, comprueba que `TESIS_SOLO_HTML` no está activo.
    La fecha del README corresponde al día en que se prepara la publicación en este equipo; no se actualiza al consultar el documento ni confirma que el envío a GitHub haya terminado.
 4. **Revisa los cambios generados** antes de subirlos:
    ```powershell
@@ -418,7 +438,7 @@ Flujo recomendado para cada actualización:
 
 © 2026, **Víctor Mazón Gardoqui**.
 
-Fecha de preparación: pendiente de registrar.
+Fecha de preparación: 2026-12-08
 
 Todo el contenido de este repositorio (textos, imágenes, audio y demás materiales de la tesis "Cadena de Transducción" / proyecto *I N F R A*) se publica bajo licencia **Creative Commons Atribución-CompartirIgual 4.0 Internacional (CC BY-SA 4.0)**.
 

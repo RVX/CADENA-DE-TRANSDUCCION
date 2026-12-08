@@ -1,5 +1,5 @@
 ---
-title: "Introducción"
+title: "Introducción y motivación"
 subtitle: "Una organología crítica de la transducción en la investigación artística practice-led"
 ---
 
@@ -41,11 +41,11 @@ Esta tabla es un esquema de trabajo, no una secuencia física universal. La capt
 
 ### Regímenes y capítulos
 
-* **C01 · < 20 Hz:** Lo telúrico y lo abisal (infrasonidos)
-* **C02 · Conducción ósea y táctil:** Lo somático (escucha no coclear)
-* **C03 · 3 kHz–30 kHz:** El espectro electromagnético cercano (VLF)
-* **C04 · > 18 kHz:** Infraestructuras silenciosas (ultrasonidos y dispositivos móviles)
-* **C05 · Síntesis espectral:** La ecología de lo imperceptible
+* **C01 · Geogenia:** lo telúrico y lo abisal.
+* **C02 · Conducción ósea:** lo somático.
+* **C03 · Radio natural (3 kHz–30 kHz):** el espectro electromagnético.
+* **C04 · *Human Made Radio* (MHz–GHz):** infraestructuras silenciosas.
+* **C05 · Síntesis espectral:** la ecología de lo imperceptible.
 
 ### Secuencia interna de cada capítulo
 
@@ -61,11 +61,11 @@ Cada capítulo se organiza en cinco nodos secuenciales:
 
 El recorrido va de los límites perceptivos y los fenómenos materiales hacia los instrumentos, las situaciones de encuentro, las obras y su dimensión compartida. Mantener los cinco nodos permite comparar capítulos sin reducir sus diferencias a un único protocolo.
 
-Los capítulos no representan bandas de una misma escala: combinan regímenes acústicos, vías corporales y fenómenos electromagnéticos. C01 aborda lo telúrico y abisal; C02 desplaza la atención hacia el contacto y la experiencia somática; C03 examina la captación electromagnética; C04 interroga emisiones de alta frecuencia e infraestructuras cotidianas; C05 reunirá las relaciones y tensiones entre esos recorridos. En C04 distinguiré las frecuencias superiores a 18 kHz del ultrasonido, cuyo límite convencional se sitúa por encima de 20 kHz.
+Los capítulos no representan bandas de una misma escala: combinan regímenes acústicos, vías corporales y fenómenos electromagnéticos. C01 aborda lo telúrico y lo abisal; C02 desplaza la atención hacia el contacto y la experiencia somática; C03 examina la captación de señales de radio natural; C04 se dedica a las emisiones de radio de origen humano y a sus infraestructuras; C05 reunirá las relaciones y tensiones entre esos recorridos.
 
 ### Orden del documento
 
-La [portada](index.qmd) identifica el trabajo y su adscripción doctoral. El [índice](indice.qmd) ofrece el mapa de lectura; esta introducción presenta el planteamiento y la organización. A continuación se desarrollan los cinco capítulos y las [conclusiones](conclusiones.qmd).
+La [portada](index.qmd) identifica el trabajo y su adscripción doctoral. El [índice](indice.qmd) ofrece el mapa de lectura. La [Síntesis y Proposición](sintesis.qmd) reúne el resumen, el abstract, las palabras clave, la proposición de tesis, las preguntas y las premisas de investigación. Tras la introducción, la estructura prevista distingue las hipótesis y los objetivos, la metodología y el marco teórico. El desarrollo práctico-experimental reúne cinco capítulos y da paso a las [conclusiones](conclusiones.qmd).
 
 La parte final reúne las [referencias citadas](referencias.qmd), la [bibliografía complementaria](bibliografia.qmd) y el [registro de figuras y otros materiales](registro-materiales.qmd). El [glosario](glosario.qmd) cierra el documento como herramienta de consulta. La guía de criterios editoriales es un recurso de preparación, no un capítulo de resultados.
 

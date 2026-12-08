@@ -27,10 +27,10 @@ website:
     foreground: "#242424"
     border: true
     left:
-      - href: index.qmd
-        text: "Portada"
       - href: indice.qmd
         text: "Índice"
+      - href: sintesis.qmd
+        text: "Síntesis"
       - href: introduccion.qmd
         text: "Introducción"
       - text: "C01 · Telúrico"

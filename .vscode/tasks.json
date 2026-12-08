@@ -72,7 +72,67 @@
 			"group": "build"
 		},
 		{
+			"label": "Previsualizar página actual",
+			"type": "shell",
+			"command": "quarto",
+			"args": [
+				"preview",
+				"${file}",
+				"--to",
+				"html"
+			],
+			"options": {
+				"cwd": "${workspaceFolder}",
+				"env": {
+					"QUARTO_PYTHON": "${workspaceFolder}\\.venv\\Scripts\\python.exe",
+					"TESIS_SOLO_HTML": "1"
+				}
+			},
+			"isBackground": true,
+			"problemMatcher": []
+		},
+		{
+			"label": "Generar HTML de página actual",
+			"type": "shell",
+			"command": "quarto",
+			"args": [
+				"render",
+				"${file}",
+				"--to",
+				"html"
+			],
+			"options": {
+				"cwd": "${workspaceFolder}",
+				"env": {
+					"QUARTO_PYTHON": "${workspaceFolder}\\.venv\\Scripts\\python.exe",
+					"TESIS_SOLO_HTML": "1"
+				}
+			},
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
 			"label": "Generar web de tesis",
+			"type": "shell",
+			"command": "quarto",
+			"args": [
+				"render",
+				"--to",
+				"html"
+			],
+			"options": {
+				"env": {
+					"QUARTO_PYTHON": "${workspaceFolder}\\.venv\\Scripts\\python.exe",
+					"TESIS_SOLO_HTML": "0"
+				}
+			},
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Generar ediciones completas",
 			"dependsOn": [
 				"Generar PDF de tesis",
 				"Generar PDF del laboratorio"
@@ -87,7 +147,8 @@
 			],
 			"options": {
 				"env": {
-					"QUARTO_PYTHON": "${workspaceFolder}\\.venv\\Scripts\\python.exe"
+					"QUARTO_PYTHON": "${workspaceFolder}\\.venv\\Scripts\\python.exe",
+					"TESIS_SOLO_HTML": "0"
 				}
 			},
 			"isBackground": false,

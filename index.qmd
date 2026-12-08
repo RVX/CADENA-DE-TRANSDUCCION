@@ -38,7 +38,7 @@ Estrategias de investigación artística basadas en la práctica para sentir el 
 
 Un recorrido por el texto, sus preguntas y sus nodos.
 
-[Comenzar por la introducción](introduccion.qmd)
+[Comenzar por la síntesis](sintesis.qmd)
 :::
 
 ::: {.recorrido-lectura}
