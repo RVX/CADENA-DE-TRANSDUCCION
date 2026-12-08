@@ -3,288 +3,225 @@ title: "Glosario"
 subtitle: "Conceptos técnicos y operativos de la investigación"
 ---
 
-Este glosario reúne los términos especializados que aparecen en los capítulos escritos y en el índice de la tesis. Distingo las definiciones físicas y técnicas de los usos metodológicos que propongo en la investigación artística. No sustituye la argumentación ni las fuentes de cada capítulo.
+Este glosario reúne, en orden alfabético, los términos especializados que aparecen en los capítulos escritos y en el índice de la tesis. Distingo las definiciones físicas y técnicas de los usos metodológicos que propongo en la investigación artística. No sustituye la argumentación ni las fuentes de cada capítulo.
 
 **Estado editorial:** los términos de los capítulos 1–3 están contrastados con las fuentes citadas en las [referencias](referencias.qmd). Los de los capítulos todavía no desarrollados tienen carácter provisional.
 
-## Acústica y vibración
+::: {.content-visible when-format="html"}
+En la edición web, cada aparición de un término en el ensayo enlaza con esta página y muestra su definición al pasar el puntero.
+:::
 
-### Absorción acústica
+<!--
+MANTENIMIENTO (no se publica)
+- Cada término es una entrada de lista de definiciones: [Término]{#g-id formas="forma 1|forma 2"} seguido de ":   definición".
+- «formas» enumera, separadas por «|», las expresiones exactas (sin distinguir mayúsculas) que el filtro assets/glosario-enlaces.lua enlaza en el ensayo web. Se omiten formas ambiguas («índice», «registros» sueltos).
+- Mantener el orden alfabético al añadir entradas.
+-->
 
-Conversión de parte de la energía sonora incidente en otras formas de energía, principalmente calor. Depende de la frecuencia, del material y de las condiciones de montaje. No equivale al aislamiento acústico.
+::: {.glosario}
 
-### Acoplamiento
+[Absorción acústica]{#g-absorcion-acustica formas="absorción acústica"}
+:   Conversión de parte de la energía sonora incidente en otras formas de energía, principalmente calor. Depende de la frecuencia, del material y de las condiciones de montaje. No equivale al aislamiento acústico.
 
-Interacción que permite transferir energía entre sistemas, por ejemplo, entre un altavoz, una tarima y un cuerpo. En el plano metodológico empleo también el término para estudiar sus relaciones, sin asumir que una relación social sea equivalente a un mecanismo físico.
+[Acoplamiento]{#g-acoplamiento formas="acoplamiento|acoplamientos"}
+:   Interacción que permite transferir energía entre sistemas, por ejemplo, entre un altavoz, una tarima y un cuerpo. En el plano metodológico empleo también el término para estudiar sus relaciones, sin asumir que una relación social sea equivalente a un mecanismo físico.
 
-### Amplitud
+[Amplificación y ganancia]{#g-amplificacion-y-ganancia formas="amplificación|ganancia"}
+:   La amplificación modifica la magnitud de una señal mediante un sistema alimentado energéticamente. La ganancia expresa la relación entre salida y entrada; debe indicarse qué magnitud se compara y bajo qué condiciones.
 
-Magnitud de la variación de una señal respecto a un valor de referencia. Debo especificar si describo presión, desplazamiento, velocidad, aceleración o tensión eléctrica, así como su unidad y medida —pico o valor eficaz, por ejemplo—.
+[Amplitud]{#g-amplitud formas="amplitud|amplitudes"}
+:   Magnitud de la variación de una señal respecto a un valor de referencia. Debo especificar si describo presión, desplazamiento, velocidad, aceleración o tensión eléctrica, así como su unidad y medida —pico o valor eficaz, por ejemplo—.
 
-### Conducción ósea
+[Apilamiento de enfoque (*focus stacking*)]{#g-apilamiento-de-enfoque formas="apilamiento de enfoque|focus stacking"}
+:   Combinación de imágenes con distintos planos de enfoque para ampliar la profundidad de campo aparente. Debo conservar los originales y declarar el procedimiento; la imagen compuesta no equivale a una única toma.
 
-Transmisión de vibraciones mecánicas a través de estructuras del cráneo que puede estimular el sistema auditivo. No es sinónimo de percepción táctil ni prueba, por sí sola, de una escucha independiente de la cóclea.
+[Aumento y resolución]{#g-aumento-y-resolucion formas="aumentos"}
+:   El aumento expresa una relación de tamaños y la resolución la capacidad para distinguir detalles. Una indicación como «400 aumentos» necesita condiciones de visualización y calibración; una barra de escala permite interpretar mejor las dimensiones.
 
-### Decibelio (dB)
+[Bioacústica]{#g-bioacustica formas="bioacústica"}
+:   Estudio de los sonidos producidos o utilizados por organismos y de sus relaciones con el medio. Una interpretación biológica requiere contexto y métodos de identificación, no solo una representación espectral.
 
-Unidad logarítmica que expresa una relación entre magnitudes. Un valor en dB necesita su referencia: dB SPL, por ejemplo, expresa un nivel de presión sonora relativo a una presión de referencia. No debo comparar valores con referencias o ponderaciones distintas como si fueran equivalentes.
+[Cadena de señal]{#g-cadena-de-senal formas="cadena de señal"}
+:   Secuencia de captación, conversión, procesamiento y reproducción por la que pasa una señal. Cada etapa introduce límites, ruido, filtrado o transformaciones que deben documentarse.
 
-### Frecuencia y hercio (Hz)
+[Cadena de transducción]{#g-cadena-de-transduccion formas="cadena de transducción|cadenas de transducción"}
+:   Modelo operativo de la tesis que describe cada dispositivo en cinco fases: excitación física, voltaje, flujo de datos, reemisión y cognición. No es una secuencia física universal; las excepciones de cada fase se detallan en la [Metodología](metodologia.qmd#modelo-operativo).
 
-La frecuencia indica cuántos ciclos de un fenómeno periódico ocurren por unidad de tiempo; un hercio equivale a un ciclo por segundo. El kilohercio (kHz) equivale a mil hercios.
+[Caja negra tecnológica]{#g-caja-negra-tecnologica formas="caja negra|cajas negras"}
+:   Dispositivo cuyo éxito hace invisible su funcionamiento interno, de modo que solo se atiende a sus entradas y salidas (Latour, 1999). No implica necesariamente secreto deliberado ni equivale a una categoría de licencia.
 
-### Frecuencia fundamental
+[Campo electromagnético]{#g-campo-electromagnetico formas="campo electromagnético|campos electromagnéticos"}
+:   Descripción de los campos eléctricos y magnéticos y sus interacciones. No es una onda acústica: para escucharlo mediante un dispositivo es necesaria una cadena de captación y conversión.
 
-Frecuencia base de una señal periódica cuya serie armónica está formada por múltiplos enteros de ella. No necesariamente coincide con el componente de mayor amplitud.
+[Cóclea y membrana basilar]{#g-coclea-y-membrana-basilar formas="cóclea|membrana basilar"}
+:   La cóclea es una estructura del oído interno implicada en la audición. La vibración de su membrana basilar participa en la respuesta mecánica que permite la transducción sensorial auditiva.
 
-### Infrasonido
+[Compresión temporal]{#g-compresion-temporal formas="compresión temporal"}
+:   Reducción de la duración de un registro. Si se acelera su reproducción sin compensación, también aumentan sus frecuencias; otros procedimientos pueden modificar el tiempo conservando aproximadamente la altura tonal. Debo declarar el método y el factor aplicado.
 
-Sonido situado convencionalmente por debajo de 20 Hz. Ese límite no establece una separación absoluta entre lo perceptible y lo imperceptible: la detección depende también del nivel, la duración y las condiciones de exposición.
+[Conceptos viajeros]{#g-conceptos-viajeros formas="conceptos viajeros|concepto viajero"}
+:   Nociones que se desplazan entre disciplinas y adquieren precisión en cada uso, en lugar de funcionar como definiciones cerradas (Bal, 2002). La tesis emplea así los tres cuerpos de escucha.
 
-### Modos propios y resonancia
+[Conducción ósea]{#g-conduccion-osea formas="conducción ósea"}
+:   Transmisión de vibraciones mecánicas a través de estructuras del cráneo que puede estimular el sistema auditivo. No es sinónimo de percepción táctil ni prueba, por sí sola, de una escucha independiente de la cóclea.
 
-Los modos propios son patrones de vibración característicos de un sistema. La resonancia es el aumento de respuesta que puede producirse al excitarlo cerca de sus frecuencias naturales; depende también del amortiguamiento y del acoplamiento.
+[Cuerpos de escucha]{#g-cuerpos-de-escucha formas="cuerpos de escucha"}
+:   Los tres ámbitos entre los que la tesis articula la escucha: **humano** (vías coclear, vibrotáctil y propioceptiva), **arquitectónico** (resonancia de estructuras, salas y suelos) y **tecnológico** (sensores, antenas, circuitos y algoritmos). La apertura y la memoria de los instrumentos no se tratan como un cuarto cuerpo, sino como condición del protocolo documental.
 
-### Onda mecánica longitudinal
+[Decibelio (dB)]{#g-decibelio formas="decibelio|decibelios"}
+:   Unidad logarítmica que expresa una relación entre magnitudes. Un valor en dB necesita su referencia: dB SPL, por ejemplo, expresa un nivel de presión sonora relativo a una presión de referencia. No debo comparar valores con referencias o ponderaciones distintas como si fueran equivalentes.
 
-Perturbación que se propaga en un medio material con oscilaciones paralelas a la dirección de propagación. El sonido en el aire se describe habitualmente mediante este modelo.
+[Deriva y escucha situada]{#g-deriva-y-escucha-situada formas="escucha situada|deriva de escucha|derivas de escucha"}
+:   Denomino deriva al recorrido exploratorio que atiende a encuentros y cambios del entorno; escucha situada, a la atención a sus condiciones materiales, espaciales y sociales. En cada caso debo explicitar el protocolo y la posición de quien investiga.
 
-### Presión acústica
+[Ecologías de la escucha]{#g-ecologias-de-la-escucha formas="ecologías de la escucha|ecología de la escucha"}
+:   Marco de trabajo para estudiar relaciones entre cuerpos, tecnologías, espacios y prácticas de escucha. No presupone un equilibrio natural ni sustituye el análisis de esas relaciones.
 
-Variación de presión respecto a la presión estática del medio causada por una perturbación sonora. Se mide en pascales (Pa); no equivale a la presión atmosférica total ni describe por sí sola la experiencia corporal.
+[ELF (*extremely low frequency*)]{#g-elf formas="ELF"}
+:   Banda radioeléctrica de 3 a 30 Hz según la nomenclatura de la UIT. En la literatura geofísica el término se emplea a menudo de forma más amplia; debo indicar el rango exacto cuando lo use.
 
-### Subgraves
+[Envolvente]{#g-envolvente formas="envolvente de amplitud|envolventes de amplitud"}
+:   Representación de la evolución temporal de una característica de la señal, habitualmente su amplitud. Su cálculo depende del método de extracción y de la escala temporal elegida.
 
-Denominación de uso técnico para la región más baja del espectro reproducido por un sistema de sonido. Su extensión depende del contexto y del equipo; no es equivalente a infrasonido.
+[Escucha no coclear]{#g-escucha-no-coclear formas="escucha no coclear"}
+:   Expresión con un sentido doble. En sentido fisiológico, designa vías de recepción distintas de la cóclea, como la percepción vibrotáctil; la conducción ósea no lo es en sentido estricto, porque estimula la cóclea. En sentido estético, siguiendo a Kim-Cohen (2009), designa una escucha que no se agota en la sensación auditiva. No es un diagnóstico ni permite deducir mecanismos fisiológicos.
 
-### Tarima flotante
+[Escucha profunda (*deep listening*)]{#g-escucha-profunda formas="escucha profunda|deep listening"}
+:   Práctica de atención ampliada a la experiencia sonora y corporal. Su uso como tradición o metodología concreta requiere atribución y contextualización bibliográfica, no solo una traducción del término.
 
-Plataforma apoyada mediante elementos que modifican su conexión mecánica con el suelo. Su comportamiento vibratorio depende de masa, rigidez, amortiguamiento y apoyos; el nombre no garantiza aislamiento.
+[Espectro]{#g-espectro formas="espectro"}
+:   Descripción de cómo se distribuye una magnitud de una señal en frecuencia. Es necesario especificar si se representa amplitud, potencia u otra magnitud y con qué normalización.
 
-### Ultrasonido
+[Espectro electromagnético antropogénico y radio natural]{#g-espectro-electromagnetico-antropogenico-y-radio-natural formas="espectro electromagnético|radio natural"}
+:   Distingo las señales asociadas a actividad técnica humana de las emisiones electromagnéticas originadas por procesos naturales. Esa distinción necesita datos sobre captación y procedencia; no se establece solo por la apariencia sonora del registro.
 
-Sonido situado convencionalmente por encima de 20 kHz. Una señal superior a 18 kHz puede ser de muy alta frecuencia audible para algunas personas, pero no se clasifica automáticamente como ultrasónica.
+[Espectrograma]{#g-espectrograma formas="espectrograma|espectrogramas"}
+:   Representación tiempo-frecuencia obtenida habitualmente mediante análisis sucesivos de ventanas de una señal. El color representa una magnitud definida —por ejemplo, potencia en escala logarítmica—. Tamaño de ventana, solapamiento y escala condicionan su interpretación.
 
-### Vibración
+[Estar a la mano y estar-ahí]{#g-estar-a-la-mano-y-estar-ahi formas="a la mano|estar-ahí"}
+:   Distinción de Heidegger (1927/2003, § 16), en la traducción de Rivera: lo que está *a la mano* (*Zuhandenheit*) funciona sin ser advertido; cuando el útil se avería o falta, se muestra como mero *estar-ahí* (*Vorhandenheit*). La tesis lee la apertura de la caja negra como una interrupción deliberada y metódica de ese funcionamiento.
 
-Variación mecánica de posición o deformación alrededor de un estado de referencia. Puede describirse mediante desplazamiento, velocidad o aceleración; su percepción y transmisión dependen de la frecuencia, la amplitud y el contacto.
+[Fenomenología]{#g-fenomenologia formas="fenomenología"}
+:   Enfoque filosófico que atiende a cómo se presenta la experiencia. En la tesis debo precisar la tradición y el procedimiento adoptados; una descripción vivencial no demuestra por sí sola un mecanismo físico.
 
-## Instrumentación y tratamiento de señales
+[FFT (transformada rápida de Fourier)]{#g-fft formas="FFT|transformada rápida de Fourier"}
+:   Familia de algoritmos para calcular eficientemente la transformada discreta de Fourier. No es un tipo de sensor ni un espectrograma por sí misma. Su resolución e interpretación dependen del muestreo y del procedimiento de análisis.
 
-### Amplificación y ganancia
+[Filtrado]{#g-filtrado formas="filtrado"}
+:   Modificación selectiva de componentes de una señal, habitualmente según su frecuencia. Debo registrar tipo de filtro, frecuencias de corte, orden y fase cuando sean relevantes.
 
-La amplificación modifica la magnitud de una señal mediante un sistema alimentado energéticamente. La ganancia expresa la relación entre salida y entrada; debe indicarse qué magnitud se compara y bajo qué condiciones.
+[Frecuencia fundamental]{#g-frecuencia-fundamental formas="frecuencia fundamental"}
+:   Frecuencia base de una señal periódica cuya serie armónica está formada por múltiplos enteros de ella. No necesariamente coincide con el componente de mayor amplitud.
 
-### Cadena de señal
+[Frecuencia y hercio (Hz)]{#g-frecuencia-y-hercio formas="hercio|hercios|frecuencia|frecuencias"}
+:   La frecuencia indica cuántos ciclos de un fenómeno periódico ocurren por unidad de tiempo; un hercio equivale a un ciclo por segundo. El kilohercio (kHz) equivale a mil hercios.
 
-Secuencia de captación, conversión, procesamiento y reproducción por la que pasa una señal. Cada etapa introduce límites, ruido, filtrado o transformaciones que deben documentarse.
+[Generador de onda o ruido]{#g-generador-de-onda-o-ruido formas="generador de onda|generadores de onda|generador de ruido|generadores de ruido"}
+:   Dispositivo o programa que produce señales periódicas o estocásticas. La forma de onda y la distribución espectral del ruido afectan a la excitación del sistema; «ruido» no significa necesariamente un error de captación.
 
-### Cadena de transducción
+[Geófono]{#g-geofono formas="geófono|geófonos"}
+:   Transductor empleado para registrar movimiento del terreno. Muchos modelos ofrecen una salida relacionada con la velocidad dentro de una banda de funcionamiento; debo consultar la respuesta y calibración del modelo concreto.
 
-Modelo operativo de la tesis que describe cada dispositivo en cinco fases: excitación física, voltaje, flujo de datos, reemisión y cognición. No es una secuencia física universal; las excepciones de cada fase se detallan en la [Metodología](metodologia.qmd#modelo-operativo).
+[Gran Aceleración]{#g-gran-aceleracion formas="Gran Aceleración"}
+:   Crecimiento simultáneo, desde mediados del siglo XX, de los indicadores socioeconómicos y de sus huellas en el sistema terrestre (Steffen et al., 2015).
 
-### Compresión temporal
+[Háptico, táctil y somático]{#g-haptico-tactil-y-somatico formas="háptico|háptica|somático|somática|somáticos|somáticas"}
+:   «Táctil» se refiere al tacto; «háptico» puede incluir exploración activa y componentes propioceptivos; «somático» alude más ampliamente al cuerpo. No los empleo como términos intercambiables.
 
-Reducción de la duración de un registro. Si se acelera su reproducción sin compensación, también aumentan sus frecuencias; otros procedimientos pueden modificar el tiempo conservando aproximadamente la altura tonal. Debo declarar el método y el factor aplicado.
+[Hardware y software libres]{#g-hardware-y-software-libres formas="hardware libre|software libre|hardware abierto|FLOSSH"}
+:   Dispositivos y programas cuyos términos de licencia permiten determinadas formas de estudio, modificación y redistribución. El acceso a un archivo no basta para considerarlo libre: debo comprobar licencia y documentación disponible. En la tesis, FLOSSH (*Free/Libre and Open Source Software and Hardware*) designa la publicación conjunta de software y hardware bajo esas condiciones, con las definiciones de la Open Source Hardware Association (OSHWA) como referencia.
 
-### Envolvente
+[Hidrófono]{#g-hidrofono formas="hidrófono|hidrófonos"}
+:   Transductor destinado a captar sonido en un medio acuático. Su sensibilidad, directividad, ruido propio y banda útil condicionan el registro.
 
-Representación de la evolución temporal de una característica de la señal, habitualmente su amplitud. Su cálculo depende del método de extracción y de la escala temporal elegida.
+[Hiperobjeto]{#g-hiperobjeto formas="hiperobjeto|hiperobjetos"}
+:   Entidad distribuida en el tiempo y el espacio de tal modo que nunca se presenta entera a la percepción; Morton la describe como viscosa, fundida, no local, desfasada e interobjetiva (Morton, 2013). Morton aplica el concepto al «océano de ondas electromagnéticas» que nos rodea (Morton, 2016, p. 274).
 
-### Espectro
+[Índice]{#g-indice formas="huella indicial"}
+:   Signo producido por una conexión física con su causa, como una huella (Krauss, 1977). Toda transducción genera una huella indicial de un fenómeno que no se percibe directamente.
 
-Descripción de cómo se distribuye una magnitud de una señal en frecuencia. Es necesario especificar si se representa amplitud, potencia u otra magnitud y con qué normalización.
+[Infrasonido]{#g-infrasonido formas="infrasonido|infrasonidos"}
+:   Sonido situado convencionalmente por debajo de 20 Hz. Ese límite no establece una separación absoluta entre lo perceptible y lo imperceptible: la detección depende también del nivel, la duración y las condiciones de exposición.
 
-### Espectrograma
+[Instrumento epistémico]{#g-instrumento-epistemico formas="instrumento epistémico|instrumentos epistémicos"}
+:   Instrumento que participa en la producción de conocimiento al hacer observables o manipulables determinados fenómenos. Su diseño y sus límites forman parte del argumento, no son un soporte neutral.
 
-Representación tiempo-frecuencia obtenida habitualmente mediante análisis sucesivos de ventanas de una señal. El color representa una magnitud definida —por ejemplo, potencia en escala logarítmica—. Tamaño de ventana, solapamiento y escala condicionan su interpretación.
+[Interoperabilidad]{#g-interoperabilidad formas="interoperabilidad"}
+:   Capacidad de sistemas para intercambiar y utilizar información mediante interfaces y formatos compatibles. Debe demostrarse con condiciones y versiones concretas.
 
-### FFT (transformada rápida de Fourier)
+[Investigación guiada por la práctica (*practice-led*)]{#g-investigacion-guiada-por-la-practica formas="practice-led|investigación guiada por la práctica"}
+:   Orientación en la que la práctica contribuye a formular preguntas y generar conocimiento sobre ella. Debo justificar su relación concreta con la documentación, el análisis y los criterios de validación.
 
-Familia de algoritmos para calcular eficientemente la transformada discreta de Fourier. No es un tipo de sensor ni un espectrograma por sí misma. Su resolución e interpretación dependen del muestreo y del procedimiento de análisis.
+[Mediación y cocreación]{#g-mediacion-y-cocreacion formas="mediación|cocreación"}
+:   La mediación articula relaciones de interpretación y participación; la cocreación implica intervención compartida en decisiones creativas. La participación no equivale automáticamente a coautoría: ambas deben acordarse y reconocerse.
 
-### Filtrado
+[Memoria de núcleos de ferrita y RAM]{#g-memoria-de-nucleos-de-ferrita-y-ram formas="núcleos de ferrita"}
+:   La memoria de núcleos de ferrita almacena información mediante estados magnéticos. RAM designa memoria de acceso aleatorio, no una tecnología material única. Las capacidades y cronologías de equipos históricos deben verificarse con documentación específica.
 
-Modificación selectiva de componentes de una señal, habitualmente según su frecuencia. Debo registrar tipo de filtro, frecuencias de corte, orden y fase cuando sean relevantes.
+[Metodología recursiva y retroalimentación]{#g-metodologia-recursiva-y-retroalimentacion formas="retroalimentación recursiva|metodología recursiva|recursive feedback"}
+:   Proceso en el que los resultados de una fase modifican preguntas o decisiones posteriores. Debo registrar qué cambió y por qué para distinguir una iteración documentada de una reconstrucción retrospectiva.
 
-### Generador de onda o ruido
+[Mezcla binaural]{#g-mezcla-binaural formas="mezcla binaural|binaural"}
+:   Representación sonora destinada a proporcionar señales espaciales diferenciadas a ambos oídos, habitualmente mediante auriculares. No reproduce por sí misma las vibraciones del suelo ni las condiciones corporales de una instalación.
 
-Dispositivo o programa que produce señales periódicas o estocásticas. La forma de onda y la distribución espectral del ruido afectan a la excitación del sistema; «ruido» no significa necesariamente un error de captación.
+[Modos propios y resonancia]{#g-modos-propios-y-resonancia formas="modos propios|resonancia|resonancias"}
+:   Los modos propios son patrones de vibración característicos de un sistema. La resonancia es el aumento de respuesta que puede producirse al excitarlo cerca de sus frecuencias naturales; depende también del amortiguamiento y del acoplamiento.
 
-### Geófono
+[Muestreo]{#g-muestreo formas="muestreo"}
+:   Obtención de valores discretos de una señal. La frecuencia de muestreo, el filtrado antialias y la resolución de cuantificación limitan qué información puede registrarse y analizarse.
 
-Transductor empleado para registrar movimiento del terreno. Muchos modelos ofrecen una salida relacionada con la velocidad dentro de una banda de funcionamiento; debo consultar la respuesta y calibración del modelo concreto.
+[Nodos (UMB, PRO, DER, RES, IND)]{#g-nodos formas="cinco nodos|nodos"}
+:   Rejilla constante de cinco apartados que estructura cada caso C01–C05: umbral de inaudibilidad (UMB), órgano protésico (PRO), acoplamiento y deriva (DER), resonancia espacial (RES) e inducción (IND). Cada nodo corresponde a un objetivo específico; cada apartado se cita con un código `C0X-NOD-NN`.
 
-### Hidrófono
+[Onda mecánica longitudinal]{#g-onda-mecanica-longitudinal formas="onda mecánica longitudinal|ondas mecánicas"}
+:   Perturbación que se propaga en un medio material con oscilaciones paralelas a la dirección de propagación. El sonido en el aire se describe habitualmente mediante este modelo.
 
-Transductor destinado a captar sonido en un medio acuático. Su sensibilidad, directividad, ruido propio y banda útil condicionan el registro.
+[Organología crítica de la transducción]{#g-organologia-critica-de-la-transduccion formas="organología crítica de la transducción|organología crítica"}
+:   Estudio de los instrumentos de escucha como órganos —biológicos, técnicos y arquitectónicos— que configuran lo que puede percibirse, atendiendo a sus condiciones técnicas, perceptivas, sociales y políticas. *Crítica* indica que esos órganos no se consideran neutrales: se construyen, se documentan y se abren para examinar sus efectos.
 
-### Muestreo
+[Preamplificación]{#g-preamplificacion formas="preamplificación"}
+:   Etapa que adapta una señal de bajo nivel antes de su procesamiento o conversión. Importan la impedancia de entrada, la ganancia, el ruido y el margen antes de la saturación.
 
-Obtención de valores discretos de una señal. La frecuencia de muestreo, el filtrado antialias y la resolución de cuantificación limitan qué información puede registrarse y analizarse.
+[Presión acústica]{#g-presion-acustica formas="presión acústica|presión sonora"}
+:   Variación de presión respecto a la presión estática del medio causada por una perturbación sonora. Se mide en pascales (Pa); no equivale a la presión atmosférica total ni describe por sí sola la experiencia corporal.
 
-### Preamplificación
+[Prototipado]{#g-prototipado formas="prototipado|prototipo|prototipos"}
+:   Construcción de versiones de prueba para contrastar decisiones técnicas o artísticas. Registro versiones, materiales, fallos y criterios de evaluación para que el prototipo pueda analizarse como parte de la investigación.
 
-Etapa que adapta una señal de bajo nivel antes de su procesamiento o conversión. Importan la impedancia de entrada, la ganancia, el ruido y el margen antes de la saturación.
+[Radionoosfera]{#g-radionoosfera formas="radionoosfera"}
+:   Término propuesto por el autor a partir de la *noosfera* de Vernadsky y Teilhard de Chardin: estado de la hertziosfera electromagnética que almacena los restos culturales y naturales de las transmisiones refractadas y reflejadas en la ionosfera terrestre (Mazón Gardoqui, 2023).
 
-### Ruido propio
+[Registros (medición, bitácora, experiencia y crítica)]{#g-registros formas="demarcación de registros|cuatro registros"}
+:   Los cuatro tipos de material de la investigación, cada uno con un valor probatorio distinto. Cada afirmación de la tesis indica de qué registro procede (véase la [Metodología](metodologia.qmd#epistemologia)).
 
-Fluctuación no deseada generada por el propio sistema de medida. La expresión «ruido ultrabajo» requiere una especificación cuantitativa con banda, condiciones y unidad de medida.
+[Ruido propio]{#g-ruido-propio formas="ruido propio"}
+:   Fluctuación no deseada generada por el propio sistema de medida. La expresión «ruido ultrabajo» requiere una especificación cuantitativa con banda, condiciones y unidad de medida.
 
-### Sonificación
+[Sistema experimental]{#g-sistema-experimental formas="sistema experimental|sistemas experimentales"}
+:   Dispositivo de investigación que no confirma respuestas previstas, sino que genera preguntas que no podían formularse antes de construirlo (Rheinberger, 1997). Fundamenta el ciclo de retroalimentación recursiva de la tesis.
 
-Representación de datos mediante sonido siguiendo reglas explícitas. No equivale siempre a reproducir una grabación; debo explicar qué variables se traducen a frecuencia, amplitud, posición u otros parámetros.
+[Sonificación]{#g-sonificacion formas="sonificación|sonificaciones"}
+:   Representación de datos mediante sonido siguiendo reglas explícitas. No equivale siempre a reproducir una grabación; debo explicar qué variables se traducen a frecuencia, amplitud, posición u otros parámetros.
 
-### Transducción
+[Subgraves]{#g-subgraves formas="subgraves"}
+:   Denominación de uso técnico para la región más baja del espectro reproducido por un sistema de sonido. Su extensión depende del contexto y del equipo; no es equivalente a infrasonido.
 
-Conversión entre formas de energía o entre una magnitud física y una señal que permite medirla o actuar sobre ella. En la tesis también funciona como concepto crítico de mediación: ese uso debe distinguirse de su definición instrumental.
+[Tarima flotante]{#g-tarima-flotante formas="tarima flotante|tarimas flotantes"}
+:   Plataforma apoyada mediante elementos que modifican su conexión mecánica con el suelo. Su comportamiento vibratorio depende de masa, rigidez, amortiguamiento y apoyos; el nombre no garantiza aislamiento.
 
-## Electromagnetismo y percepción
+[Transducción]{#g-transduccion formas="transducción|transducciones"}
+:   Conversión entre formas de energía o entre una magnitud física y una señal que permite medirla o actuar sobre ella. En la tesis también funciona como concepto crítico de mediación: ese uso debe distinguirse de su definición instrumental.
 
-### Campo electromagnético
+[Ultrasonido]{#g-ultrasonido formas="ultrasonido|ultrasonidos"}
+:   Sonido situado convencionalmente por encima de 20 kHz. Una señal superior a 18 kHz puede ser de muy alta frecuencia audible para algunas personas, pero no se clasifica automáticamente como ultrasónica.
 
-Descripción de los campos eléctricos y magnéticos y sus interacciones. No es una onda acústica: para escucharlo mediante un dispositivo es necesaria una cadena de captación y conversión.
+[Umbral perceptual]{#g-umbral-perceptual formas="umbral perceptual|umbral perceptivo|umbral auditivo|umbral coclear"}
+:   Criterio de detección o discriminación bajo condiciones definidas. No es una frontera universal: depende del estímulo, el procedimiento, el entorno y la persona.
 
-### Cóclea y membrana basilar
+[Vibración]{#g-vibracion formas="vibración|vibraciones"}
+:   Variación mecánica de posición o deformación alrededor de un estado de referencia. Puede describirse mediante desplazamiento, velocidad o aceleración; su percepción y transmisión dependen de la frecuencia, la amplitud y el contacto.
 
-La cóclea es una estructura del oído interno implicada en la audición. La vibración de su membrana basilar participa en la respuesta mecánica que permite la transducción sensorial auditiva.
+[VLF (*very low frequency*)]{#g-vlf formas="VLF"}
+:   Banda radioeléctrica de 3 a 30 kHz. Aunque comparte unidades de frecuencia con el sonido, describe fenómenos electromagnéticos, no una banda acústica.
 
-### ELF (*extremely low frequency*)
-
-Banda radioeléctrica de 3 a 30 Hz según la nomenclatura de la UIT. En la literatura geofísica el término se emplea a menudo de forma más amplia; debo indicar el rango exacto cuando lo use.
-
-### Escucha no coclear
-
-Expresión con un sentido doble. En sentido fisiológico, designa vías de recepción distintas de la cóclea, como la percepción vibrotáctil; la conducción ósea no lo es en sentido estricto, porque estimula la cóclea. En sentido estético, siguiendo a Kim-Cohen (2009), designa una escucha que no se agota en la sensación auditiva. No es un diagnóstico ni permite deducir mecanismos fisiológicos.
-
-### Espectro electromagnético antropogénico y radio natural
-
-Distingo las señales asociadas a actividad técnica humana de las emisiones electromagnéticas originadas por procesos naturales. Esa distinción necesita datos sobre captación y procedencia; no se establece solo por la apariencia sonora del registro.
-
-### Háptico, táctil y somático
-
-«Táctil» se refiere al tacto; «háptico» puede incluir exploración activa y componentes propioceptivos; «somático» alude más ampliamente al cuerpo. No los empleo como términos intercambiables.
-
-### Mezcla binaural
-
-Representación sonora destinada a proporcionar señales espaciales diferenciadas a ambos oídos, habitualmente mediante auriculares. No reproduce por sí misma las vibraciones del suelo ni las condiciones corporales de una instalación.
-
-### Umbral perceptual
-
-Criterio de detección o discriminación bajo condiciones definidas. No es una frontera universal: depende del estímulo, el procedimiento, el entorno y la persona.
-
-### VLF (*very low frequency*)
-
-Banda radioeléctrica de 3 a 30 kHz. Aunque comparte unidades de frecuencia con el sonido, describe fenómenos electromagnéticos, no una banda acústica.
-
-## Imagen y sistemas digitales
-
-### Apilamiento de enfoque (*focus stacking*)
-
-Combinación de imágenes con distintos planos de enfoque para ampliar la profundidad de campo aparente. Debo conservar los originales y declarar el procedimiento; la imagen compuesta no equivale a una única toma.
-
-### Aumento y resolución
-
-El aumento expresa una relación de tamaños y la resolución la capacidad para distinguir detalles. Una indicación como «400 aumentos» necesita condiciones de visualización y calibración; una barra de escala permite interpretar mejor las dimensiones.
-
-### Memoria de núcleos de ferrita y RAM
-
-La memoria de núcleos de ferrita almacena información mediante estados magnéticos. RAM designa memoria de acceso aleatorio, no una tecnología material única. Las capacidades y cronologías de equipos históricos deben verificarse con documentación específica.
-
-### Hardware y software libres
-
-Dispositivos y programas cuyos términos de licencia permiten determinadas formas de estudio, modificación y redistribución. El acceso a un archivo no basta para considerarlo libre: debo comprobar licencia y documentación disponible. En la tesis, FLOSSH (*Free/Libre and Open Source Software and Hardware*) designa la publicación conjunta de software y hardware bajo esas condiciones, con las definiciones de la Open Source Hardware Association (OSHWA) como referencia.
-
-### Interoperabilidad
-
-Capacidad de sistemas para intercambiar y utilizar información mediante interfaces y formatos compatibles. Debe demostrarse con condiciones y versiones concretas.
-
-## Investigación artística y mediación
-
-### Bioacústica
-
-Estudio de los sonidos producidos o utilizados por organismos y de sus relaciones con el medio. Una interpretación biológica requiere contexto y métodos de identificación, no solo una representación espectral.
-
-### Caja negra tecnológica
-
-Dispositivo cuyo éxito hace invisible su funcionamiento interno, de modo que solo se atiende a sus entradas y salidas (Latour, 1999). No implica necesariamente secreto deliberado ni equivale a una categoría de licencia.
-
-### Conceptos viajeros
-
-Nociones que se desplazan entre disciplinas y adquieren precisión en cada uso, en lugar de funcionar como definiciones cerradas (Bal, 2002). La tesis emplea así los tres cuerpos de escucha.
-
-### Cuerpos de escucha
-
-Los tres ámbitos entre los que la tesis articula la escucha: **humano** (vías coclear, vibrotáctil y propioceptiva), **arquitectónico** (resonancia de estructuras, salas y suelos) y **tecnológico** (sensores, antenas, circuitos y algoritmos). La apertura y la memoria de los instrumentos no se tratan como un cuarto cuerpo, sino como condición del protocolo documental.
-
-### Deriva y escucha situada
-
-Denomino deriva al recorrido exploratorio que atiende a encuentros y cambios del entorno; escucha situada, a la atención a sus condiciones materiales, espaciales y sociales. En cada caso debo explicitar el protocolo y la posición de quien investiga.
-
-### Ecologías de la escucha
-
-Marco de trabajo para estudiar relaciones entre cuerpos, tecnologías, espacios y prácticas de escucha. No presupone un equilibrio natural ni sustituye el análisis de esas relaciones.
-
-### Escucha profunda (*deep listening*)
-
-Práctica de atención ampliada a la experiencia sonora y corporal. Su uso como tradición o metodología concreta requiere atribución y contextualización bibliográfica, no solo una traducción del término.
-
-### Estar a la mano y estar-ahí
-
-Distinción de Heidegger (1927/2003, § 16), en la traducción de Rivera: lo que está *a la mano* (*Zuhandenheit*) funciona sin ser advertido; cuando el útil se avería o falta, se muestra como mero *estar-ahí* (*Vorhandenheit*). La tesis lee la apertura de la caja negra como una interrupción deliberada y metódica de ese funcionamiento.
-
-### Fenomenología
-
-Enfoque filosófico que atiende a cómo se presenta la experiencia. En la tesis debo precisar la tradición y el procedimiento adoptados; una descripción vivencial no demuestra por sí sola un mecanismo físico.
-
-### Gran Aceleración
-
-Crecimiento simultáneo, desde mediados del siglo XX, de los indicadores socioeconómicos y de sus huellas en el sistema terrestre (Steffen et al., 2015).
-
-### Hiperobjeto
-
-Entidad distribuida en el tiempo y el espacio de tal modo que nunca se presenta entera a la percepción; Morton la describe como viscosa, fundida, no local, desfasada e interobjetiva (Morton, 2013). Morton aplica el concepto al «océano de ondas electromagnéticas» que nos rodea (Morton, 2016, p. 274).
-
-### Índice
-
-Signo producido por una conexión física con su causa, como una huella (Krauss, 1977). Toda transducción genera una huella indicial de un fenómeno que no se percibe directamente.
-
-### Instrumento epistémico
-
-Instrumento que participa en la producción de conocimiento al hacer observables o manipulables determinados fenómenos. Su diseño y sus límites forman parte del argumento, no son un soporte neutral.
-
-### Investigación guiada por la práctica (*practice-led*)
-
-Orientación en la que la práctica contribuye a formular preguntas y generar conocimiento sobre ella. Debo justificar su relación concreta con la documentación, el análisis y los criterios de validación.
-
-### Mediación y cocreación
-
-La mediación articula relaciones de interpretación y participación; la cocreación implica intervención compartida en decisiones creativas. La participación no equivale automáticamente a coautoría: ambas deben acordarse y reconocerse.
-
-### Metodología recursiva y retroalimentación
-
-Proceso en el que los resultados de una fase modifican preguntas o decisiones posteriores. Debo registrar qué cambió y por qué para distinguir una iteración documentada de una reconstrucción retrospectiva.
-
-### Nodos (UMB, PRO, DER, RES, IND)
-
-Rejilla constante de cinco apartados que estructura cada caso C01–C05: umbral de inaudibilidad (UMB), órgano protésico (PRO), acoplamiento y deriva (DER), resonancia espacial (RES) e inducción (IND). Cada nodo corresponde a un objetivo específico; cada apartado se cita con un código `C0X-NOD-NN`.
-
-### Organología crítica de la transducción
-
-Estudio de los instrumentos de escucha como órganos —biológicos, técnicos y arquitectónicos— que configuran lo que puede percibirse, atendiendo a sus condiciones técnicas, perceptivas, sociales y políticas. *Crítica* indica que esos órganos no se consideran neutrales: se construyen, se documentan y se abren para examinar sus efectos.
-
-### Prototipado
-
-Construcción de versiones de prueba para contrastar decisiones técnicas o artísticas. Registro versiones, materiales, fallos y criterios de evaluación para que el prototipo pueda analizarse como parte de la investigación.
-
-### Radionoosfera
-
-Término propuesto por el autor a partir de la *noosfera* de Vernadsky y Teilhard de Chardin: estado de la hertziosfera electromagnética que almacena los restos culturales y naturales de las transmisiones refractadas y reflejadas en la ionosfera terrestre (Mazón Gardoqui, 2023).
-
-### Registros (medición, bitácora, experiencia y crítica)
-
-Los cuatro tipos de material de la investigación, cada uno con un valor probatorio distinto. Cada afirmación de la tesis indica de qué registro procede (véase la [Metodología](metodologia.qmd#epistemologia)).
-
-### Sistema experimental
-
-Dispositivo de investigación que no confirma respuestas previstas, sino que genera preguntas que no podían formularse antes de construirlo (Rheinberger, 1997). Fundamenta el ciclo de retroalimentación recursiva de la tesis.
+:::

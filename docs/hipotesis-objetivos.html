@@ -186,6 +186,70 @@ document.addEventListener("DOMContentLoaded", function () {
 
 </script>
 
+<script>
+
+// Definición emergente de los términos enlazados al glosario.
+
+document.addEventListener("DOMContentLoaded", function () {
+
+  var enlaces = document.querySelectorAll("a.termino-glosario[data-definicion]");
+
+  enlaces.forEach(function (a) {
+
+    var termino = a.getAttribute("data-termino") || a.textContent;
+
+    var definicion = a.getAttribute("data-definicion");
+
+    a.setAttribute("aria-description", termino + ": " + definicion);
+
+    if (typeof window.tippy !== "function") {
+
+      a.title = definicion;
+
+      return;
+
+    }
+
+    var caja = document.createElement("div");
+
+    var titulo = document.createElement("strong");
+
+    titulo.textContent = termino;
+
+    var texto = document.createElement("p");
+
+    texto.textContent = definicion;
+
+    var pie = document.createElement("span");
+
+    pie.className = "glosario-pie";
+
+    pie.textContent = "Glosario";
+
+    caja.append(titulo, texto, pie);
+
+    window.tippy(a, {
+
+      content: caja,
+
+      theme: "glosario",
+
+      maxWidth: 360,
+
+      delay: [150, 0],
+
+      placement: "bottom-start",
+
+      appendTo: function () { return document.body; },
+
+    });
+
+  });
+
+});
+
+</script>
+
 
 <link rel="stylesheet" href="assets/css/tesis.css">
 </head>
@@ -252,7 +316,7 @@ document.addEventListener("DOMContentLoaded", function () {
   </li>  
         <li>
     <a class="dropdown-item" href="./c01/res-01.html">
- <span class="dropdown-text">C01-RES-01 · Resonancia</span></a>
+ <span class="dropdown-text">C01-RES-01 · <a href="./glosario.html#g-modos-propios-y-resonancia" class="termino-glosario" data-definicion="Los modos propios son patrones de vibración característicos de un sistema. La resonancia es el aumento de respuesta que puede producirse al excitarlo cerca de sus frecuencias naturales; depende también del amortiguamiento y del acoplamiento." data-termino="Modos propios y resonancia">Resonancia</a></span></a>
   </li>  
         <li>
     <a class="dropdown-item" href="./c01/ind-01.html">
@@ -283,7 +347,7 @@ document.addEventListener("DOMContentLoaded", function () {
   </li>  
         <li>
     <a class="dropdown-item" href="./c02/res-01.html">
- <span class="dropdown-text">C02-RES-01 · Resonancia</span></a>
+ <span class="dropdown-text">C02-RES-01 · <a href="./glosario.html#g-modos-propios-y-resonancia" class="termino-glosario" data-definicion="Los modos propios son patrones de vibración característicos de un sistema. La resonancia es el aumento de respuesta que puede producirse al excitarlo cerca de sus frecuencias naturales; depende también del amortiguamiento y del acoplamiento." data-termino="Modos propios y resonancia">Resonancia</a></span></a>
   </li>  
         <li>
     <a class="dropdown-item" href="./c02/ind-01.html">
@@ -389,16 +453,16 @@ NOTA EDITORIAL (no se publica)
 <!-- EPÍGRAFE PENDIENTE: el borrador incluía una cita de Heidegger (1971, p. 48; edición inglesa en Poetry, Language, Thought). Se reincorporará literalmente desde una edición castellana verificada de «El origen de la obra de arte», con su paginación. -->
 <section id="hipotesis" class="level2">
 <h2 class="anchored" data-anchor-id="hipotesis">2.1 Hipótesis epistemológica y organológica</h2>
-<p>Las hipótesis se formulan como proposiciones que la práctica puede apoyar, matizar o refutar. No se presentan como resultados. Cada una indica qué observaciones la sostendrían y cuáles la debilitarían, de acuerdo con la demarcación de registros establecida en la <a href="./metodologia.html#epistemologia">Metodología</a>.</p>
+<p>Las hipótesis se formulan como proposiciones que la práctica puede apoyar, matizar o refutar. No se presentan como resultados. Cada una indica qué observaciones la sostendrían y cuáles la debilitarían, de acuerdo con la <a href="./glosario.html#g-registros" class="termino-glosario" data-definicion="Los cuatro tipos de material de la investigación, cada uno con un valor probatorio distinto. Cada afirmación de la tesis indica de qué registro procede (véase la Metodología)." data-termino="Registros (medición, bitácora, experiencia y crítica)">demarcación de registros</a> establecida en la <a href="./metodologia.html#epistemologia">Metodología</a>.</p>
 <div class="hipotesis">
-<p><strong>H1 · Hipótesis epistemológica.</strong> Cuando un fenómeno vibratorio o electromagnético situado fuera del umbral coclear se transduce mediante una cadena documentada y abierta, la experiencia resultante produce un conocimiento del fenómeno que no se reduce a su medición ni a su representación sonora. Esta condición se cumple siempre que se mantenga la trazabilidad entre la señal de origen, las transformaciones aplicadas y la experiencia.</p>
+<p><strong>H1 · Hipótesis epistemológica.</strong> Cuando un fenómeno vibratorio o electromagnético situado fuera del <a href="./glosario.html#g-umbral-perceptual" class="termino-glosario" data-definicion="Criterio de detección o discriminación bajo condiciones definidas. No es una frontera universal: depende del estímulo, el procedimiento, el entorno y la persona." data-termino="Umbral perceptual">umbral coclear</a> se transduce mediante una cadena documentada y abierta, la experiencia resultante produce un conocimiento del fenómeno que no se reduce a su medición ni a su representación sonora. Esta condición se cumple siempre que se mantenga la trazabilidad entre la señal de origen, las transformaciones aplicadas y la experiencia.</p>
 </div>
 <ul>
 <li><strong>Apoyarían H1:</strong> la posibilidad de reconstruir, para cada obra o dispositivo, qué conversiones intervienen y qué artefactos introducen. También la aparición en la experiencia de rasgos del fenómeno (ritmos, escalas, variaciones) que coincidan con lo medido, y testimonios o bitácoras que registren comprensiones no derivables solo de la medición.</li>
 <li><strong>Debilitarían H1:</strong> que la experiencia dependa sobre todo de decisiones expresivas ajenas al fenómeno, que los rasgos percibidos sean artefactos de la cadena o que la trazabilidad no pueda mantenerse en la práctica.</li>
 </ul>
 <div class="hipotesis">
-<p><strong>H2 · Hipótesis organológica.</strong> La configuración técnica de una cadena de transducción determina qué aspectos de un fenómeno inaudible se vuelven perceptibles para los cuerpos humano, arquitectónico y tecnológico. Esa configuración comprende el sensor, la escala temporal o frecuencial, el procesamiento y el medio de reemisión. Los instrumentos propios y abiertos permiten examinar, modificar y discutir esa determinación, algo que los dispositivos cerrados impiden.</p>
+<p><strong>H2 · Hipótesis organológica.</strong> La configuración técnica de una <a href="./glosario.html#g-cadena-de-transduccion" class="termino-glosario" data-definicion="Modelo operativo de la tesis que describe cada dispositivo en cinco fases: excitación física, voltaje, flujo de datos, reemisión y cognición. No es una secuencia física universal; las excepciones de cada fase se detallan en la Metodología." data-termino="Cadena de transducción">cadena de transducción</a> determina qué aspectos de un fenómeno inaudible se vuelven perceptibles para los cuerpos humano, arquitectónico y tecnológico. Esa configuración comprende el sensor, la escala temporal o frecuencial, el procesamiento y el medio de reemisión. Los instrumentos propios y abiertos permiten examinar, modificar y discutir esa determinación, algo que los dispositivos cerrados impiden.</p>
 </div>
 <ul>
 <li><strong>Apoyarían H2:</strong> diferencias documentadas en la experiencia y en los registros al variar un solo elemento de la cadena entre versiones de un dispositivo (iteraciones A/B/C). También que terceros reproduzcan o modifiquen los instrumentos a partir de la documentación publicada.</li>
@@ -407,24 +471,18 @@ NOTA EDITORIAL (no se publica)
 </section>
 <section id="objetivo-general" class="level2">
 <h2 class="anchored" data-anchor-id="objetivo-general">2.2 Objetivo general</h2>
-<p>Desarrollar, documentar y analizar una organología crítica de la transducción. Esta se compone de instrumentos, procesos de campo, obras y situaciones de mediación que hacen perceptibles fenómenos vibratorios y electromagnéticos situados fuera del umbral coclear, con el fin de contrastar H1 y H2 en cinco casos de estudio (C01–C05).</p>
+<p>Desarrollar, documentar y analizar una <a href="./glosario.html#g-organologia-critica-de-la-transduccion" class="termino-glosario" data-definicion="Estudio de los instrumentos de escucha como órganos —biológicos, técnicos y arquitectónicos— que configuran lo que puede percibirse, atendiendo a sus condiciones técnicas, perceptivas, sociales y políticas. Crítica indica que esos órganos no se consideran neutrales: se construyen, se documentan y se abren para examinar sus efectos." data-termino="Organología crítica de la transducción">organología crítica de la transducción</a>. Esta se compone de instrumentos, procesos de campo, obras y situaciones de <a href="./glosario.html#g-mediacion-y-cocreacion" class="termino-glosario" data-definicion="La mediación articula relaciones de interpretación y participación; la cocreación implica intervención compartida en decisiones creativas. La participación no equivale automáticamente a coautoría: ambas deben acordarse y reconocerse." data-termino="Mediación y cocreación">mediación</a> que hacen perceptibles fenómenos vibratorios y electromagnéticos situados fuera del <a href="./glosario.html#g-umbral-perceptual" class="termino-glosario" data-definicion="Criterio de detección o discriminación bajo condiciones definidas. No es una frontera universal: depende del estímulo, el procedimiento, el entorno y la persona." data-termino="Umbral perceptual">umbral coclear</a>, con el fin de contrastar H1 y H2 en cinco casos de estudio (C01–C05).</p>
 </section>
 <section id="objetivos-especificos" class="level2 page-columns page-full">
 <h2 class="anchored" data-anchor-id="objetivos-especificos">2.3 Objetivos específicos</h2>
-<p>Cada objetivo específico corresponde a uno de los cinco nodos que estructuran todos los capítulos del desarrollo práctico-experimental. Así, el cumplimiento de los objetivos puede comprobarse caso por caso.</p>
+<p>Cada objetivo específico corresponde a uno de los <a href="./glosario.html#g-nodos" class="termino-glosario" data-definicion="Rejilla constante de cinco apartados que estructura cada caso C01–C05: umbral de inaudibilidad (UMB), órgano protésico (PRO), acoplamiento y deriva (DER), resonancia espacial (RES) e inducción (IND). Cada nodo corresponde a un objetivo específico; cada apartado se cita con un código C0X-NOD-NN." data-termino="Nodos (UMB, PRO, DER, RES, IND)">cinco nodos</a> que estructuran todos los capítulos del desarrollo práctico-experimental. Así, el cumplimiento de los objetivos puede comprobarse caso por caso.</p>
 <div id="tbl-objetivos" class="column-page-right quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-tbl figure">
 <figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-objetivos-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Tabla&nbsp;1: Correspondencia entre objetivos específicos, nodos, hipótesis y resultados.
+Tabla&nbsp;1: Correspondencia entre objetivos específicos, <a href="./glosario.html#g-nodos" class="termino-glosario" data-definicion="Rejilla constante de cinco apartados que estructura cada caso C01–C05: umbral de inaudibilidad (UMB), órgano protésico (PRO), acoplamiento y deriva (DER), resonancia espacial (RES) e inducción (IND). Cada nodo corresponde a un objetivo específico; cada apartado se cita con un código C0X-NOD-NN." data-termino="Nodos (UMB, PRO, DER, RES, IND)">nodos</a>, hipótesis y resultados.
 </figcaption>
 <div aria-describedby="tbl-objetivos-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
-<colgroup>
-<col style="width: 25%">
-<col style="width: 25%">
-<col style="width: 25%">
-<col style="width: 25%">
-</colgroup>
 <thead>
 <tr class="header">
 <th style="text-align: left;">Objetivo</th>
@@ -435,7 +493,7 @@ Tabla&nbsp;1: Correspondencia entre objetivos específicos, nodos, hipótesis y 
 </thead>
 <tbody>
 <tr class="odd">
-<td style="text-align: left;"><strong>OE1.</strong> Caracterizar en cada caso el fenómeno, su rango y el umbral perceptivo que lo vuelve inaudible.</td>
+<td style="text-align: left;"><strong>OE1.</strong> Caracterizar en cada caso el fenómeno, su rango y el <a href="./glosario.html#g-umbral-perceptual" class="termino-glosario" data-definicion="Criterio de detección o discriminación bajo condiciones definidas. No es una frontera universal: depende del estímulo, el procedimiento, el entorno y la persona." data-termino="Umbral perceptual">umbral perceptivo</a> que lo vuelve inaudible.</td>
 <td style="text-align: left;">UMB</td>
 <td style="text-align: left;">H1</td>
 <td style="text-align: left;">Ficha de fenómeno con rango, fuentes y límites perceptivos documentados.</td>
@@ -453,13 +511,13 @@ Tabla&nbsp;1: Correspondencia entre objetivos específicos, nodos, hipótesis y 
 <td style="text-align: left;">Bitácoras fechadas, registros brutos y procesados, notas de colaboración.</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;"><strong>OE4.</strong> Materializar las señales en obras o instalaciones y analizar la experiencia de los tres cuerpos de escucha.</td>
+<td style="text-align: left;"><strong>OE4.</strong> Materializar las señales en obras o instalaciones y analizar la experiencia de los tres <a href="./glosario.html#g-cuerpos-de-escucha" class="termino-glosario" data-definicion="Los tres ámbitos entre los que la tesis articula la escucha: humano (vías coclear, vibrotáctil y propioceptiva), arquitectónico (resonancia de estructuras, salas y suelos) y tecnológico (sensores, antenas, circuitos y algoritmos). La apertura y la memoria de los instrumentos no se tratan como un cuarto cuerpo, sino como condición del protocolo documental." data-termino="Cuerpos de escucha">cuerpos de escucha</a>.</td>
 <td style="text-align: left;">RES</td>
 <td style="text-align: left;">H1</td>
 <td style="text-align: left;">Documentación de obra, configuración espacial y testimonios recogidos.</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;"><strong>OE5.</strong> Transferir los instrumentos y el método mediante mediación, talleres y publicación abierta (FLOSSH).</td>
+<td style="text-align: left;"><strong>OE5.</strong> Transferir los instrumentos y el método mediante <a href="./glosario.html#g-mediacion-y-cocreacion" class="termino-glosario" data-definicion="La mediación articula relaciones de interpretación y participación; la cocreación implica intervención compartida en decisiones creativas. La participación no equivale automáticamente a coautoría: ambas deben acordarse y reconocerse." data-termino="Mediación y cocreación">mediación</a>, talleres y publicación abierta (<a href="./glosario.html#g-hardware-y-software-libres" class="termino-glosario" data-definicion="Dispositivos y programas cuyos términos de licencia permiten determinadas formas de estudio, modificación y redistribución. El acceso a un archivo no basta para considerarlo libre: debo comprobar licencia y documentación disponible. En la tesis, FLOSSH (Free/Libre and Open Source Software and Hardware) designa la publicación conjunta de software y hardware bajo esas condiciones, con las definiciones de la Open Source Hardware Association (OSHWA) como referencia." data-termino="Hardware y software libres">FLOSSH</a>).</td>
 <td style="text-align: left;">IND</td>
 <td style="text-align: left;">H2</td>
 <td style="text-align: left;">Materiales de taller, repositorios públicos y evidencias de reutilización.</td>
@@ -469,7 +527,7 @@ Tabla&nbsp;1: Correspondencia entre objetivos específicos, nodos, hipótesis y 
 </div>
 </figure>
 </div>
-<p>FLOSSH (<em>Free/Libre and Open Source Software and Hardware</em>) designa aquí la publicación conjunta del software y del hardware bajo licencias que permiten estudiarlos, modificarlos y redistribuirlos. Las definiciones de referencia son las de la Open Source Hardware Association (OSHWA). <span class="por-verificar">Sobre los modelos de desarrollo colaborativo del software libre, véase la revisión de Crowston et al.&nbsp;(2012).</span> Los textos y materiales de la tesis se publican bajo licencia CC BY-SA 4.0.</p>
+<p><a href="./glosario.html#g-hardware-y-software-libres" class="termino-glosario" data-definicion="Dispositivos y programas cuyos términos de licencia permiten determinadas formas de estudio, modificación y redistribución. El acceso a un archivo no basta para considerarlo libre: debo comprobar licencia y documentación disponible. En la tesis, FLOSSH (Free/Libre and Open Source Software and Hardware) designa la publicación conjunta de software y hardware bajo esas condiciones, con las definiciones de la Open Source Hardware Association (OSHWA) como referencia." data-termino="Hardware y software libres">FLOSSH</a> (<em>Free/Libre and Open Source Software and Hardware</em>) designa aquí la publicación conjunta del software y del hardware bajo licencias que permiten estudiarlos, modificarlos y redistribuirlos. Las definiciones de referencia son las de la Open Source Hardware Association (OSHWA). <span class="por-verificar">Sobre los modelos de desarrollo colaborativo del <a href="./glosario.html#g-hardware-y-software-libres" class="termino-glosario" data-definicion="Dispositivos y programas cuyos términos de licencia permiten determinadas formas de estudio, modificación y redistribución. El acceso a un archivo no basta para considerarlo libre: debo comprobar licencia y documentación disponible. En la tesis, FLOSSH (Free/Libre and Open Source Software and Hardware) designa la publicación conjunta de software y hardware bajo esas condiciones, con las definiciones de la Open Source Hardware Association (OSHWA) como referencia." data-termino="Hardware y software libres">software libre</a>, véase la revisión de Crowston et al.&nbsp;(2012).</span> Los textos y materiales de la tesis se publican bajo licencia CC BY-SA 4.0.</p>
 <!-- Crowston et al. (2012): referencia verificada en Crossref (DOI 10.1145/2089125.2089127). En verde solo la correspondencia con la nota 9 del borrador. -->
 </section>
 <section id="alcance" class="level2">

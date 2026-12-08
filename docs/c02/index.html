@@ -186,6 +186,70 @@ document.addEventListener("DOMContentLoaded", function () {
 
 </script>
 
+<script>
+
+// Definición emergente de los términos enlazados al glosario.
+
+document.addEventListener("DOMContentLoaded", function () {
+
+  var enlaces = document.querySelectorAll("a.termino-glosario[data-definicion]");
+
+  enlaces.forEach(function (a) {
+
+    var termino = a.getAttribute("data-termino") || a.textContent;
+
+    var definicion = a.getAttribute("data-definicion");
+
+    a.setAttribute("aria-description", termino + ": " + definicion);
+
+    if (typeof window.tippy !== "function") {
+
+      a.title = definicion;
+
+      return;
+
+    }
+
+    var caja = document.createElement("div");
+
+    var titulo = document.createElement("strong");
+
+    titulo.textContent = termino;
+
+    var texto = document.createElement("p");
+
+    texto.textContent = definicion;
+
+    var pie = document.createElement("span");
+
+    pie.className = "glosario-pie";
+
+    pie.textContent = "Glosario";
+
+    caja.append(titulo, texto, pie);
+
+    window.tippy(a, {
+
+      content: caja,
+
+      theme: "glosario",
+
+      maxWidth: 360,
+
+      delay: [150, 0],
+
+      placement: "bottom-start",
+
+      appendTo: function () { return document.body; },
+
+    });
+
+  });
+
+});
+
+</script>
+
 
 <link rel="stylesheet" href="../assets/css/tesis.css">
 </head>
@@ -252,7 +316,7 @@ document.addEventListener("DOMContentLoaded", function () {
   </li>  
         <li>
     <a class="dropdown-item" href="../c01/res-01.html">
- <span class="dropdown-text">C01-RES-01 · Resonancia</span></a>
+ <span class="dropdown-text">C01-RES-01 · <a href="../glosario.html#g-modos-propios-y-resonancia" class="termino-glosario" data-termino="Modos propios y resonancia" data-definicion="Los modos propios son patrones de vibración característicos de un sistema. La resonancia es el aumento de respuesta que puede producirse al excitarlo cerca de sus frecuencias naturales; depende también del amortiguamiento y del acoplamiento.">Resonancia</a></span></a>
   </li>  
         <li>
     <a class="dropdown-item" href="../c01/ind-01.html">
@@ -283,7 +347,7 @@ document.addEventListener("DOMContentLoaded", function () {
   </li>  
         <li>
     <a class="dropdown-item" href="../c02/res-01.html">
- <span class="dropdown-text">C02-RES-01 · Resonancia</span></a>
+ <span class="dropdown-text">C02-RES-01 · <a href="../glosario.html#g-modos-propios-y-resonancia" class="termino-glosario" data-termino="Modos propios y resonancia" data-definicion="Los modos propios son patrones de vibración característicos de un sistema. La resonancia es el aumento de respuesta que puede producirse al excitarlo cerca de sus frecuencias naturales; depende también del amortiguamiento y del acoplamiento.">Resonancia</a></span></a>
   </li>  
         <li>
     <a class="dropdown-item" href="../c02/ind-01.html">
@@ -371,17 +435,11 @@ document.addEventListener("DOMContentLoaded", function () {
 
 
 <div class="ficha-nodo">
-<p><strong>CAPÍTULO:</strong> C02 | Conducción ósea y táctil: Lo somático (escucha no coclear)<br> <strong>PROYECTO:</strong> I N F R A — Variaciones para Cuerpo, Espacio y Sistema de amplificación<br> <strong>BANDA:</strong> Infrasonido (&lt; 20 Hz), presión acústica y conducción ósea/somática<br> <strong>NODOS:</strong> C02-UMB-01 · C02-PRO-01 · C02-DER-01 · C02-RES-01 · C02-IND-01<br> <strong>SERVER:</strong> <code>/tesis/c02/</code> · <code>http://infra.soy</code> (<code>/dispositivos/</code> · <code>/mediadores/</code>)</p>
+<p><strong>CAPÍTULO:</strong> C02 | <a href="../glosario.html#g-conduccion-osea" class="termino-glosario" data-termino="Conducción ósea" data-definicion="Transmisión de vibraciones mecánicas a través de estructuras del cráneo que puede estimular el sistema auditivo. No es sinónimo de percepción táctil ni prueba, por sí sola, de una escucha independiente de la cóclea.">Conducción ósea</a> y táctil: Lo <a href="../glosario.html#g-haptico-tactil-y-somatico" class="termino-glosario" data-termino="Háptico, táctil y somático" data-definicion="«Táctil» se refiere al tacto; «háptico» puede incluir exploración activa y componentes propioceptivos; «somático» alude más ampliamente al cuerpo. No los empleo como términos intercambiables.">somático</a> (<a href="../glosario.html#g-escucha-no-coclear" class="termino-glosario" data-termino="Escucha no coclear" data-definicion="Expresión con un sentido doble. En sentido fisiológico, designa vías de recepción distintas de la cóclea, como la percepción vibrotáctil; la conducción ósea no lo es en sentido estricto, porque estimula la cóclea. En sentido estético, siguiendo a Kim-Cohen (2009), designa una escucha que no se agota en la sensación auditiva. No es un diagnóstico ni permite deducir mecanismos fisiológicos.">escucha no coclear</a>)<br> <strong>PROYECTO:</strong> I N F R A — Variaciones para Cuerpo, Espacio y Sistema de <a href="../glosario.html#g-amplificacion-y-ganancia" class="termino-glosario" data-termino="Amplificación y ganancia" data-definicion="La amplificación modifica la magnitud de una señal mediante un sistema alimentado energéticamente. La ganancia expresa la relación entre salida y entrada; debe indicarse qué magnitud se compara y bajo qué condiciones.">amplificación</a><br> <strong>BANDA:</strong> <a href="../glosario.html#g-infrasonido" class="termino-glosario" data-termino="Infrasonido" data-definicion="Sonido situado convencionalmente por debajo de 20 Hz. Ese límite no establece una separación absoluta entre lo perceptible y lo imperceptible: la detección depende también del nivel, la duración y las condiciones de exposición.">Infrasonido</a> (&lt; 20 Hz), <a href="../glosario.html#g-presion-acustica" class="termino-glosario" data-termino="Presión acústica" data-definicion="Variación de presión respecto a la presión estática del medio causada por una perturbación sonora. Se mide en pascales (Pa); no equivale a la presión atmosférica total ni describe por sí sola la experiencia corporal.">presión acústica</a> y conducción ósea/somática<br> <strong><a href="../glosario.html#g-nodos" class="termino-glosario" data-termino="Nodos (UMB, PRO, DER, RES, IND)" data-definicion="Rejilla constante de cinco apartados que estructura cada caso C01–C05: umbral de inaudibilidad (UMB), órgano protésico (PRO), acoplamiento y deriva (DER), resonancia espacial (RES) e inducción (IND). Cada nodo corresponde a un objetivo específico; cada apartado se cita con un código C0X-NOD-NN.">NODOS</a>:</strong> C02-UMB-01 · C02-PRO-01 · C02-DER-01 · C02-RES-01 · C02-IND-01<br> <strong>SERVER:</strong> <code>/tesis/c02/</code> · <code>http://infra.soy</code> (<code>/dispositivos/</code> · <code>/mediadores/</code>)</p>
 </div>
-<p>El capítulo 2 examina los regímenes de vibración mecánica, presión acústica y conducción ósea que operan más allá del umbral coclear convencional o en estrecha continuidad con él, tomando como eje el proyecto <em>I N F R A: Variaciones para Cuerpo, Espacio y Sistema de amplificación</em>. El dispositivo técnico, el cuerpo perceptivo y el entorno arquitectónico configuran un circuito en el que el instrumento opera como agente epistémico y la vibración se vuelve materia de escucha compartida.</p>
+<p>El capítulo 2 examina los regímenes de <a href="../glosario.html#g-vibracion" class="termino-glosario" data-termino="Vibración" data-definicion="Variación mecánica de posición o deformación alrededor de un estado de referencia. Puede describirse mediante desplazamiento, velocidad o aceleración; su percepción y transmisión dependen de la frecuencia, la amplitud y el contacto.">vibración</a> mecánica, <a href="../glosario.html#g-presion-acustica" class="termino-glosario" data-termino="Presión acústica" data-definicion="Variación de presión respecto a la presión estática del medio causada por una perturbación sonora. Se mide en pascales (Pa); no equivale a la presión atmosférica total ni describe por sí sola la experiencia corporal.">presión acústica</a> y <a href="../glosario.html#g-conduccion-osea" class="termino-glosario" data-termino="Conducción ósea" data-definicion="Transmisión de vibraciones mecánicas a través de estructuras del cráneo que puede estimular el sistema auditivo. No es sinónimo de percepción táctil ni prueba, por sí sola, de una escucha independiente de la cóclea.">conducción ósea</a> que operan más allá del <a href="../glosario.html#g-umbral-perceptual" class="termino-glosario" data-termino="Umbral perceptual" data-definicion="Criterio de detección o discriminación bajo condiciones definidas. No es una frontera universal: depende del estímulo, el procedimiento, el entorno y la persona.">umbral coclear</a> convencional o en estrecha continuidad con él, tomando como eje el proyecto <em>I N F R A: Variaciones para Cuerpo, Espacio y Sistema de <a href="../glosario.html#g-amplificacion-y-ganancia" class="termino-glosario" data-termino="Amplificación y ganancia" data-definicion="La amplificación modifica la magnitud de una señal mediante un sistema alimentado energéticamente. La ganancia expresa la relación entre salida y entrada; debe indicarse qué magnitud se compara y bajo qué condiciones.">amplificación</a></em>. El dispositivo técnico, el cuerpo perceptivo y el entorno arquitectónico configuran un circuito en el que el instrumento opera como agente epistémico y la <a href="../glosario.html#g-vibracion" class="termino-glosario" data-termino="Vibración" data-definicion="Variación mecánica de posición o deformación alrededor de un estado de referencia. Puede describirse mediante desplazamiento, velocidad o aceleración; su percepción y transmisión dependen de la frecuencia, la amplitud y el contacto.">vibración</a> se vuelve materia de escucha compartida.</p>
 <div class="column-page-right">
 <table class="caption-top table">
-<colgroup>
-<col style="width: 25%">
-<col style="width: 25%">
-<col style="width: 25%">
-<col style="width: 25%">
-</colgroup>
 <thead>
 <tr class="header">
 <th style="text-align: left;">Código</th>
@@ -394,31 +452,31 @@ document.addEventListener("DOMContentLoaded", function () {
 <tr class="odd">
 <td style="text-align: left;"><strong>C02-UMB-01</strong></td>
 <td style="text-align: left;">2.1 Umbral</td>
-<td style="text-align: left;">Límites de la percepción coclear, conducción ósea y fisicalidad vibratoria</td>
+<td style="text-align: left;">Límites de la percepción coclear, <a href="../glosario.html#g-conduccion-osea" class="termino-glosario" data-termino="Conducción ósea" data-definicion="Transmisión de vibraciones mecánicas a través de estructuras del cráneo que puede estimular el sistema auditivo. No es sinónimo de percepción táctil ni prueba, por sí sola, de una escucha independiente de la cóclea.">conducción ósea</a> y fisicalidad vibratoria</td>
 <td style="text-align: left;"><code>/tesis/c02/umb-01</code></td>
 </tr>
 <tr class="even">
 <td style="text-align: left;"><strong>C02-PRO-01</strong></td>
 <td style="text-align: left;">2.2 Prótesis</td>
-<td style="text-align: left;">Módulos generadores de onda/ruido, amplificación de bajas frecuencias y señales</td>
+<td style="text-align: left;">Módulos generadores de onda/ruido, <a href="../glosario.html#g-amplificacion-y-ganancia" class="termino-glosario" data-termino="Amplificación y ganancia" data-definicion="La amplificación modifica la magnitud de una señal mediante un sistema alimentado energéticamente. La ganancia expresa la relación entre salida y entrada; debe indicarse qué magnitud se compara y bajo qué condiciones.">amplificación</a> de bajas <a href="../glosario.html#g-frecuencia-y-hercio" class="termino-glosario" data-termino="Frecuencia y hercio (Hz)" data-definicion="La frecuencia indica cuántos ciclos de un fenómeno periódico ocurren por unidad de tiempo; un hercio equivale a un ciclo por segundo. El kilohercio (kHz) equivale a mil hercios.">frecuencias</a> y señales</td>
 <td style="text-align: left;"><code>/tesis/c02/pro-01</code></td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;"><strong>C02-DER-01</strong></td>
-<td style="text-align: left;">2.3 Acoplamiento y deriva</td>
-<td style="text-align: left;">Metodología recursiva, tarima resonante, Sonandes / A.S.O.R.C.O y El Alto</td>
+<td style="text-align: left;">2.3 <a href="../glosario.html#g-acoplamiento" class="termino-glosario" data-termino="Acoplamiento" data-definicion="Interacción que permite transferir energía entre sistemas, por ejemplo, entre un altavoz, una tarima y un cuerpo. En el plano metodológico empleo también el término para estudiar sus relaciones, sin asumir que una relación social sea equivalente a un mecanismo físico.">Acoplamiento</a> y deriva</td>
+<td style="text-align: left;"><a href="../glosario.html#g-metodologia-recursiva-y-retroalimentacion" class="termino-glosario" data-termino="Metodología recursiva y retroalimentación" data-definicion="Proceso en el que los resultados de una fase modifican preguntas o decisiones posteriores. Debo registrar qué cambió y por qué para distinguir una iteración documentada de una reconstrucción retrospectiva.">Metodología recursiva</a>, tarima resonante, Sonandes / A.S.O.R.C.O y El Alto</td>
 <td style="text-align: left;"><code>/tesis/c02/der-01</code></td>
 </tr>
 <tr class="even">
 <td style="text-align: left;"><strong>C02-RES-01</strong></td>
-<td style="text-align: left;">2.4 Resonancia</td>
-<td style="text-align: left;"><em>I N F R A — Variaciones para Cuerpo, Espacio y Sistema de amplificación</em></td>
+<td style="text-align: left;">2.4 <a href="../glosario.html#g-modos-propios-y-resonancia" class="termino-glosario" data-termino="Modos propios y resonancia" data-definicion="Los modos propios son patrones de vibración característicos de un sistema. La resonancia es el aumento de respuesta que puede producirse al excitarlo cerca de sus frecuencias naturales; depende también del amortiguamiento y del acoplamiento.">Resonancia</a></td>
+<td style="text-align: left;"><em>I N F R A — Variaciones para Cuerpo, Espacio y Sistema de <a href="../glosario.html#g-amplificacion-y-ganancia" class="termino-glosario" data-termino="Amplificación y ganancia" data-definicion="La amplificación modifica la magnitud de una señal mediante un sistema alimentado energéticamente. La ganancia expresa la relación entre salida y entrada; debe indicarse qué magnitud se compara y bajo qué condiciones.">amplificación</a></em></td>
 <td style="text-align: left;"><code>/tesis/c02/res-01</code></td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;"><strong>C02-IND-01</strong></td>
 <td style="text-align: left;">2.5 Inducción</td>
-<td style="text-align: left;">Mediación con comunidades sordas, laboratorios abiertos y banco de herramientas</td>
+<td style="text-align: left;"><a href="../glosario.html#g-mediacion-y-cocreacion" class="termino-glosario" data-termino="Mediación y cocreación" data-definicion="La mediación articula relaciones de interpretación y participación; la cocreación implica intervención compartida en decisiones creativas. La participación no equivale automáticamente a coautoría: ambas deben acordarse y reconocerse.">Mediación</a> con comunidades sordas, laboratorios abiertos y banco de herramientas</td>
 <td style="text-align: left;"><code>/tesis/c02/ind-01</code></td>
 </tr>
 </tbody>

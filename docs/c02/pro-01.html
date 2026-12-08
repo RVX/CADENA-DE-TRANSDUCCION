@@ -186,6 +186,70 @@ document.addEventListener("DOMContentLoaded", function () {
 
 </script>
 
+<script>
+
+// Definición emergente de los términos enlazados al glosario.
+
+document.addEventListener("DOMContentLoaded", function () {
+
+  var enlaces = document.querySelectorAll("a.termino-glosario[data-definicion]");
+
+  enlaces.forEach(function (a) {
+
+    var termino = a.getAttribute("data-termino") || a.textContent;
+
+    var definicion = a.getAttribute("data-definicion");
+
+    a.setAttribute("aria-description", termino + ": " + definicion);
+
+    if (typeof window.tippy !== "function") {
+
+      a.title = definicion;
+
+      return;
+
+    }
+
+    var caja = document.createElement("div");
+
+    var titulo = document.createElement("strong");
+
+    titulo.textContent = termino;
+
+    var texto = document.createElement("p");
+
+    texto.textContent = definicion;
+
+    var pie = document.createElement("span");
+
+    pie.className = "glosario-pie";
+
+    pie.textContent = "Glosario";
+
+    caja.append(titulo, texto, pie);
+
+    window.tippy(a, {
+
+      content: caja,
+
+      theme: "glosario",
+
+      maxWidth: 360,
+
+      delay: [150, 0],
+
+      placement: "bottom-start",
+
+      appendTo: function () { return document.body; },
+
+    });
+
+  });
+
+});
+
+</script>
+
 
 <link rel="stylesheet" href="../assets/css/tesis.css">
 </head>
@@ -252,7 +316,7 @@ document.addEventListener("DOMContentLoaded", function () {
   </li>  
         <li>
     <a class="dropdown-item" href="../c01/res-01.html">
- <span class="dropdown-text">C01-RES-01 · Resonancia</span></a>
+ <span class="dropdown-text">C01-RES-01 · <a href="../glosario.html#g-modos-propios-y-resonancia" class="termino-glosario" data-definicion="Los modos propios son patrones de vibración característicos de un sistema. La resonancia es el aumento de respuesta que puede producirse al excitarlo cerca de sus frecuencias naturales; depende también del amortiguamiento y del acoplamiento." data-termino="Modos propios y resonancia">Resonancia</a></span></a>
   </li>  
         <li>
     <a class="dropdown-item" href="../c01/ind-01.html">
@@ -283,7 +347,7 @@ document.addEventListener("DOMContentLoaded", function () {
   </li>  
         <li>
     <a class="dropdown-item" href="../c02/res-01.html">
- <span class="dropdown-text">C02-RES-01 · Resonancia</span></a>
+ <span class="dropdown-text">C02-RES-01 · <a href="../glosario.html#g-modos-propios-y-resonancia" class="termino-glosario" data-definicion="Los modos propios son patrones de vibración característicos de un sistema. La resonancia es el aumento de respuesta que puede producirse al excitarlo cerca de sus frecuencias naturales; depende también del amortiguamiento y del acoplamiento." data-termino="Modos propios y resonancia">Resonancia</a></span></a>
   </li>  
         <li>
     <a class="dropdown-item" href="../c02/ind-01.html">
@@ -371,12 +435,12 @@ document.addEventListener("DOMContentLoaded", function () {
 
 
 <div class="ficha-nodo">
-<p><strong>NODO:</strong> C02-PRO-01 | 2.2 Prótesis: Módulos de onda/ruido, amplificación y señales<br>
-<strong>PROYECTO:</strong> I N F R A — Variaciones para Cuerpo, Espacio y Sistema de amplificación<br>
-<strong>BANDA:</strong> Infrasonido (&lt; 20 Hz), presión acústica y conducción ósea/somática<br>
+<p><strong>NODO:</strong> C02-PRO-01 | 2.2 Prótesis: Módulos de onda/ruido, <a href="../glosario.html#g-amplificacion-y-ganancia" class="termino-glosario" data-definicion="La amplificación modifica la magnitud de una señal mediante un sistema alimentado energéticamente. La ganancia expresa la relación entre salida y entrada; debe indicarse qué magnitud se compara y bajo qué condiciones." data-termino="Amplificación y ganancia">amplificación</a> y señales<br>
+<strong>PROYECTO:</strong> I N F R A — Variaciones para Cuerpo, Espacio y Sistema de <a href="../glosario.html#g-amplificacion-y-ganancia" class="termino-glosario" data-definicion="La amplificación modifica la magnitud de una señal mediante un sistema alimentado energéticamente. La ganancia expresa la relación entre salida y entrada; debe indicarse qué magnitud se compara y bajo qué condiciones." data-termino="Amplificación y ganancia">amplificación</a><br>
+<strong>BANDA:</strong> <a href="../glosario.html#g-infrasonido" class="termino-glosario" data-definicion="Sonido situado convencionalmente por debajo de 20 Hz. Ese límite no establece una separación absoluta entre lo perceptible y lo imperceptible: la detección depende también del nivel, la duración y las condiciones de exposición." data-termino="Infrasonido">Infrasonido</a> (&lt; 20 Hz), <a href="../glosario.html#g-presion-acustica" class="termino-glosario" data-definicion="Variación de presión respecto a la presión estática del medio causada por una perturbación sonora. Se mide en pascales (Pa); no equivale a la presión atmosférica total ni describe por sí sola la experiencia corporal." data-termino="Presión acústica">presión acústica</a> y conducción ósea/somática<br>
 <strong>SERVER:</strong> <code>/tesis/c02/pro-01</code> · <code>https://infra.soy/dispositivos/</code></p>
 </div>
-<p>Desde una perspectiva de organología crítica en la investigación artística, diseñar y ensamblar dispositivos propios —apoyándose en prototipado rápido y recursos abiertos— evita depender de soluciones cerradas que ocultan sus criterios de filtrado, escalado y ganancia. En <em>I N F R A</em>, el dispositivo funciona como <strong>instrumento epistémico</strong>: cada etapa de la cadena de señal condiciona qué oscilaciones o intensidades se vuelven accesibles y qué transformaciones sufren al pasar de un dominio físico a otro.</p>
+<p>Desde una perspectiva de <a href="../glosario.html#g-organologia-critica-de-la-transduccion" class="termino-glosario" data-definicion="Estudio de los instrumentos de escucha como órganos —biológicos, técnicos y arquitectónicos— que configuran lo que puede percibirse, atendiendo a sus condiciones técnicas, perceptivas, sociales y políticas. Crítica indica que esos órganos no se consideran neutrales: se construyen, se documentan y se abren para examinar sus efectos." data-termino="Organología crítica de la transducción">organología crítica</a> en la investigación artística, diseñar y ensamblar dispositivos propios —apoyándose en <a href="../glosario.html#g-prototipado" class="termino-glosario" data-definicion="Construcción de versiones de prueba para contrastar decisiones técnicas o artísticas. Registro versiones, materiales, fallos y criterios de evaluación para que el prototipo pueda analizarse como parte de la investigación." data-termino="Prototipado">prototipado</a> rápido y recursos abiertos— evita depender de soluciones cerradas que ocultan sus criterios de <a href="../glosario.html#g-filtrado" class="termino-glosario" data-definicion="Modificación selectiva de componentes de una señal, habitualmente según su frecuencia. Debo registrar tipo de filtro, frecuencias de corte, orden y fase cuando sean relevantes." data-termino="Filtrado">filtrado</a>, escalado y <a href="../glosario.html#g-amplificacion-y-ganancia" class="termino-glosario" data-definicion="La amplificación modifica la magnitud de una señal mediante un sistema alimentado energéticamente. La ganancia expresa la relación entre salida y entrada; debe indicarse qué magnitud se compara y bajo qué condiciones." data-termino="Amplificación y ganancia">ganancia</a>. En <em>I N F R A</em>, el dispositivo funciona como <strong><a href="../glosario.html#g-instrumento-epistemico" class="termino-glosario" data-definicion="Instrumento que participa en la producción de conocimiento al hacer observables o manipulables determinados fenómenos. Su diseño y sus límites forman parte del argumento, no son un soporte neutral." data-termino="Instrumento epistémico">instrumento epistémico</a></strong>: cada etapa de la <a href="../glosario.html#g-cadena-de-senal" class="termino-glosario" data-definicion="Secuencia de captación, conversión, procesamiento y reproducción por la que pasa una señal. Cada etapa introduce límites, ruido, filtrado o transformaciones que deben documentarse." data-termino="Cadena de señal">cadena de señal</a> condiciona qué oscilaciones o intensidades se vuelven accesibles y qué transformaciones sufren al pasar de un dominio físico a otro.</p>
 <div class="navegacion-nodos" role="navigation" aria-label="Navegación entre nodos">
 <p><a href="../c02/umb-01.html">← Anterior: Umbral</a></p>
 <p><a href="../c02/der-01.html">Siguiente: Acoplamiento y deriva →</a></p>

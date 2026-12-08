@@ -186,6 +186,70 @@ document.addEventListener("DOMContentLoaded", function () {
 
 </script>
 
+<script>
+
+// Definición emergente de los términos enlazados al glosario.
+
+document.addEventListener("DOMContentLoaded", function () {
+
+  var enlaces = document.querySelectorAll("a.termino-glosario[data-definicion]");
+
+  enlaces.forEach(function (a) {
+
+    var termino = a.getAttribute("data-termino") || a.textContent;
+
+    var definicion = a.getAttribute("data-definicion");
+
+    a.setAttribute("aria-description", termino + ": " + definicion);
+
+    if (typeof window.tippy !== "function") {
+
+      a.title = definicion;
+
+      return;
+
+    }
+
+    var caja = document.createElement("div");
+
+    var titulo = document.createElement("strong");
+
+    titulo.textContent = termino;
+
+    var texto = document.createElement("p");
+
+    texto.textContent = definicion;
+
+    var pie = document.createElement("span");
+
+    pie.className = "glosario-pie";
+
+    pie.textContent = "Glosario";
+
+    caja.append(titulo, texto, pie);
+
+    window.tippy(a, {
+
+      content: caja,
+
+      theme: "glosario",
+
+      maxWidth: 360,
+
+      delay: [150, 0],
+
+      placement: "bottom-start",
+
+      appendTo: function () { return document.body; },
+
+    });
+
+  });
+
+});
+
+</script>
+
 
 <link rel="stylesheet" href="../assets/css/tesis.css">
 </head>
@@ -252,7 +316,7 @@ document.addEventListener("DOMContentLoaded", function () {
   </li>  
         <li>
     <a class="dropdown-item" href="../c01/res-01.html">
- <span class="dropdown-text">C01-RES-01 · Resonancia</span></a>
+ <span class="dropdown-text">C01-RES-01 · <a href="../glosario.html#g-modos-propios-y-resonancia" class="termino-glosario" data-termino="Modos propios y resonancia" data-definicion="Los modos propios son patrones de vibración característicos de un sistema. La resonancia es el aumento de respuesta que puede producirse al excitarlo cerca de sus frecuencias naturales; depende también del amortiguamiento y del acoplamiento.">Resonancia</a></span></a>
   </li>  
         <li>
     <a class="dropdown-item" href="../c01/ind-01.html">
@@ -283,7 +347,7 @@ document.addEventListener("DOMContentLoaded", function () {
   </li>  
         <li>
     <a class="dropdown-item" href="../c02/res-01.html">
- <span class="dropdown-text">C02-RES-01 · Resonancia</span></a>
+ <span class="dropdown-text">C02-RES-01 · <a href="../glosario.html#g-modos-propios-y-resonancia" class="termino-glosario" data-termino="Modos propios y resonancia" data-definicion="Los modos propios son patrones de vibración característicos de un sistema. La resonancia es el aumento de respuesta que puede producirse al excitarlo cerca de sus frecuencias naturales; depende también del amortiguamiento y del acoplamiento.">Resonancia</a></span></a>
   </li>  
         <li>
     <a class="dropdown-item" href="../c02/ind-01.html">

@@ -91,6 +91,8 @@ format:
     theme: cosmo
     css: assets/css/tesis.css
     include-in-header: assets/head-theme.html
+    filters:
+      - assets/glosario-enlaces.lua
     toc: true
     toc-location: left
     toc-title: "Contenido"
