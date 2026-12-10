@@ -17,14 +17,12 @@ Construido con **[Quarto](https://quarto.org/)**.
 
 Abre el `.qmd` que estés redactando. Pulsa **Ctrl + Shift + P → Tareas: Ejecutar tarea** y selecciona:
 
-- **Previsualizar página actual:** lectura web con actualización al guardar.
-- **Generar HTML de página actual:** comprobación puntual, sin servidor ni PDF.
+- **Generar HTML de página actual:** renderiza el `.qmd` activo para verlo en Go Live, sin regenerar el PDF.
+- **Previsualizar página actual:** usa el servidor de Quarto y renderiza al guardar.
 - **Generar web de tesis:** comprobación global del HTML, no del contenido de los PDF.
 - **Generar ediciones completas:** ambos PDF y la web, solo para preparar la publicación.
 
-Las dependencias y el intérprete Python están configurados en `.vscode/tasks.json`. Prepara el entorno descrito en «Requisitos» antes de utilizar páginas con código Python.
-
-Después abre la portada local actualizada en tu navegador. Si ya estaba abierta, pulsa Ctrl + F5 para recargarla sin caché. Si ambas ventanas muestran exactamente la misma dirección, comprueba también que tengan el mismo zoom (Ctrl + 0), anchura y modo claro/oscuro: el diseño se adapta al espacio disponible.
+Las dependencias y el intérprete Python están configurados en [.vscode/tasks.json](./.vscode/tasks.json). Prepara el entorno descrito en «Requisitos» antes de utilizar páginas con código Python. Para revisar cada ajuste en el navegador, sigue los [pasos de previsualización](#previsualizacion-qmd).
 
 ## 📖 Subir y publicar online
 Primero ejecuta **Generar ediciones completas** y comprueba el resultado. Después, en la terminal:
@@ -41,13 +39,6 @@ git commit -m "Nuevo índice y diseño unificado"
 git push
 
 ---
-
-## WEB PREVIEW
-Ejecuta **Previsualizar página actual**. Para hacerlo desde PowerShell, consulta [Previsualizar el sitio en local](#-previsualizar-el-sitio-en-local).
-
-Utiliza la dirección local que indique Quarto, no una dirección o puerto supuesto.
-
-Pulsa Ctrl + Shift + P --> Busca Simple Browser: Show. -->  Pega la dirección que aparece en la terminal y pulsa Enter --> Para detener la previsualización, pulsa Ctrl + C en la terminal.
 
 ## 📖 Sobre el proyecto
 
@@ -228,6 +219,10 @@ El entorno `.venv` no se publica. Las tareas de VS Code usan su intérprete; «I
 $env:QUARTO_PYTHON = (Resolve-Path .\.venv\Scripts\python.exe).Path
 ```
 
+VS Code tiene configurado el intérprete predeterminado del proyecto en [.vscode/settings.json](./.vscode/settings.json): `${workspaceFolder}\.venv\Scripts\python.exe`. Si ya había otro seleccionado, usa **Python: Select Interpreter** y elige este entorno; cambiar el valor predeterminado no sustituye una selección existente.
+
+Si aparece **Default interpreter path … could not be resolved**, revisa también la configuración de usuario de VS Code: no debe apuntar a una carpeta versionada de Scoop, como `scoop\apps\python\3.14.2`. Para el Python general de Scoop, usa su ruta estable `scoop\apps\python\current\python.exe`; para esta tesis, conserva el entorno local. Después de actualizar Python, comprueba que el entorno siga funcionando con `.\.venv\Scripts\python.exe --version`. La ruta estable evita referencias obsoletas, pero no garantiza la compatibilidad de un entorno virtual con futuras versiones de Python.
+
 ### Instalación y actualización de Quarto con Scoop (Windows)
 
 En esta máquina (Windows 11), Quarto se instala y actualiza mediante el gestor de paquetes **[Scoop](https://scoop.sh/)**, en lugar del instalador `.msi` manual.
@@ -258,25 +253,49 @@ where.exe quarto
 
 ---
 
-## 🚀 Previsualizar el sitio en local
+<a name="previsualizacion-qmd"></a>
 
-Para redactar, abre **un archivo `.qmd`** en VS Code y ejecuta **Previsualizar página actual** desde *Terminal → Ejecutar tarea*. Guarda los cambios para actualizar esa página. Detén la tarea al terminar o antes de abrir otra previsualización. No ejecutes dos renderizados simultáneos sobre el proyecto.
+## Previsualización QMD --to html
 
-También puedes hacerlo desde la raíz del repositorio:
+**Quarto convierte el `.qmd` en HTML; Go Live muestra ese HTML.** Guardar el `.qmd` por sí solo no actualiza lo que ves en Go Live.
+
+### Con Go Live (puerto 5500)
+
+1. **Una sola vez al empezar:** abre el repositorio en VS Code e inicia **Go Live** si aún no está activo. Si ya está en el puerto `5500`, déjalo abierto mientras editas.
+2. **Tras cada ajuste:** guarda con **Ctrl + S** y, con el `.qmd` que acabas de editar como archivo activo, ejecuta **Terminal → Ejecutar tarea → Generar HTML de página actual**.
+3. **Espera a que termine el renderizado.** Quarto escribe la página en `docs/` y conserva la ruta relativa del archivo. Si Go Live sirve desde la raíz del repositorio:
+
+   | Archivo editado | Página en Go Live |
+   |---|---|
+   | [`indice.qmd`](./indice.qmd) | [Índice](http://localhost:5500/docs/indice.html) |
+   | [`introduccion.qmd`](./introduccion.qmd) | [Introducción](http://localhost:5500/docs/introduccion.html) |
+   | [`c02/umb-01.qmd`](./c02/umb-01.qmd) | [C02 · Umbral](http://localhost:5500/docs/c02/umb-01.html) |
+
+   Si Live Server ya sirve directamente desde `docs/`, quita `/docs` de esas direcciones.
+4. **Revisa el resultado.** Si la pestaña no se recarga sola, pulsa **Ctrl + F5**. Para ver el código y la página lado a lado en VS Code, abre **Ctrl + Shift + P → Simple Browser: Show**, pega la dirección y mueve la pestaña del navegador al grupo de la derecha.
+5. **Al cambiar de archivo**, deja Go Live abierto y repite desde el paso 2 con el nuevo `.qmd` activo. Abre su URL cuando termine el renderizado; el navegador no cambia de página por sí solo.
+
+### Desde PowerShell
+
+Desde la raíz del repositorio, la tarea de generación puntual equivale a:
 
 ```powershell
 $env:QUARTO_PYTHON = (Resolve-Path .\.venv\Scripts\python.exe).Path
 $env:TESIS_SOLO_HTML = "1"
 try {
-    quarto preview introduccion.qmd --to html
+    quarto render indice.qmd --to html
 } finally {
     Remove-Item Env:\TESIS_SOLO_HTML
 }
 ```
 
-Esto levanta un servidor local con recarga en vivo para el documento seleccionado. Ciérralo con `Ctrl+C`. Para otro nodo, sustituye `introduccion.qmd` por su ruta, por ejemplo `c02/umb-01.qmd`.
+Sustituye `indice.qmd` por la ruta del archivo que estés editando, por ejemplo `.\c02\umb-01.qmd`.
 
-**Generar HTML de página actual** permite revisar una página sin dejar un servidor abierto. Estas dos tareas activan `TESIS_SOLO_HTML=1`: no necesitan PDF previos ni actualizan sus descargas. Los PDF que ya existan pueden corresponder a una revisión anterior.
+### Alternativa: Quarto con recarga al guardar
+
+Si prefieres que Quarto vuelva a renderizar automáticamente al guardar, ejecuta **Previsualizar página actual** con el `.qmd` activo y abre la dirección que indique Quarto en la terminal, no la del puerto `5500`. Desde PowerShell, usa `quarto preview indice.qmd --to html` en lugar de `quarto render` en el bloque anterior. Detén la tarea con **Ctrl + C** en su terminal antes de previsualizar otro archivo o iniciar otro renderizado.
+
+Estas dos tareas activan `TESIS_SOLO_HTML=1`: no necesitan PDF previos ni actualizan sus descargas. Los cambios se ven en local; no se publican. Los PDF que ya existan pueden corresponder a una revisión anterior.
 
 **Generar web de tesis** genera el HTML del sitio completo y copia los PDF existentes, sin recompilarlos. Úsala para comprobar navegación o cambios globales; no como rutina de redacción. **Generar ediciones completas** recompila ambos PDF y después toda la web: se reserva para preparar una publicación coherente.
 
@@ -287,6 +306,10 @@ Quarto puede leer la configuración y los recursos del proyecto incluso al rende
 ## ✍️ Cómo editar contenido
 
 Para las citas, referencias, figuras y materiales de investigación sigo los [criterios editoriales](criterios-editoriales.qmd). El [glosario](glosario.qmd) recoge definiciones de trabajo; la bibliografía APA 7 todavía requiere fuentes verificadas y configuración de CSL.
+
+### Editor visual y corrector ortográfico
+
+Con la [extensión oficial de Quarto](https://marketplace.visualstudio.com/items?itemName=quarto.quarto), haz clic derecho en un `.qmd` y selecciona **Abrir con… → Quarto Visual Editor**. El proyecto activa el corrector ortográfico del editor visual con el diccionario **Español (España)** (`es_ES`) en [.vscode/settings.json](./.vscode/settings.json). Si el archivo ya estaba abierto en modo visual, ciérralo y vuelve a abrirlo. El corrector comprueba la ortografía, no la gramática, y puede marcar palabras del *abstract* en inglés.
 
 ### Marco de redacción: web primero, PDF por hitos
 
@@ -362,7 +385,7 @@ Flujo recomendado para cada actualización:
    ```powershell
    git pull
    ```
-2. **Edita** los archivos `.qmd` por apartados y revísalos con **Previsualizar página actual**, sin generar el PDF en cada cambio.
+2. **Edita** los archivos `.qmd` por apartados y sigue los [pasos de previsualización](#previsualizacion-qmd), sin generar el PDF en cada cambio.
 3. **Genera el libro, la maqueta del laboratorio y el sitio completo**, para que las descargas correspondan al contenido actualizado:
    ```powershell
    $env:QUARTO_PYTHON = (Resolve-Path .\.venv\Scripts\python.exe).Path

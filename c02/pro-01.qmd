@@ -1,12 +1,12 @@
 ---
-title: "C02-PRO-01 · 2.2 Prótesis"
+title: "C02-PRO-01 · Órgano protésico"
 subtitle: "Módulos generadores de onda/ruido, amplificación de bajas frecuencias y transducción de campos/señales"
 ---
 
 ::: {.ficha-nodo}
-**NODO:** C02-PRO-01 | 2.2 Prótesis: Módulos de onda/ruido, amplificación y señales  
+**NODO:** C02-PRO-01 | Órgano protésico: Módulos de onda/ruido, amplificación y señales  
 **PROYECTO:** I N F R A — Variaciones para Cuerpo, Espacio y Sistema de amplificación  
-**BANDA:** Infrasonido (< 20 Hz), presión acústica y conducción ósea/somática  
+**ÁMBITO:** Vibración mecánica, presión acústica, graves y subgraves, conducción ósea y percepción vibrotáctil  
 **SERVER:** `/tesis/c02/pro-01` · `https://infra.soy/dispositivos/`
 :::
 

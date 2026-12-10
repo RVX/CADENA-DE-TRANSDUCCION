@@ -1,12 +1,12 @@
 ---
-title: "C02-UMB-01 · 2.1 Umbral"
+title: "C02-UMB-01 · Umbral"
 subtitle: "Límites de la percepción coclear, conducción ósea y fisicalidad vibratoria"
 ---
 
 ::: {.ficha-nodo}
-**NODO:** C02-UMB-01 | 2.1 Umbral: Límites de la percepción coclear, conducción ósea y vibración  
+**NODO:** C02-UMB-01 | Umbral: Límites de la percepción coclear, conducción ósea y vibración  
 **PROYECTO:** I N F R A — Variaciones para Cuerpo, Espacio y Sistema de amplificación  
-**BANDA:** Infrasonido (< 20 Hz), presión acústica y conducción ósea/somática  
+**ÁMBITO:** Vibración mecánica, presión acústica, conducción ósea y percepción vibrotáctil  
 **SERVER:** `/tesis/c02/umb-01` · `http://infra.soy/`
 :::
 

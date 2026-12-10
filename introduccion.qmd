@@ -94,7 +94,7 @@ Estos antecedentes motivan la investigación, pero no la sustituyen. La tesis no
 
 ## 1.6 Estructura de la tesis {#estructura-tesis}
 
-Tras esta introducción, el capítulo de [Hipótesis y objetivos](hipotesis-objetivos.qmd) formula las proposiciones que la investigación somete a contraste. La [Metodología](metodologia.qmd) establece su estatuto probatorio, el modelo operativo de la cadena de transducción, el diseño de los cinco casos y el protocolo documental. El marco teórico desarrolla la organología crítica de lo inaudible. Los cinco capítulos del desarrollo práctico-experimental (C01–C05) aplican un mismo esquema de cinco nodos. Las [conclusiones](conclusiones.qmd) contrastan los resultados con las hipótesis. El [índice](indice.qmd) ofrece el mapa completo de lectura.
+Tras esta introducción, el capítulo de [Hipótesis y objetivos](hipotesis-objetivos.qmd) formula las proposiciones que la investigación somete a contraste. La [Metodología](metodologia.qmd) establece su estatuto probatorio, el modelo operativo de la cadena de transducción, el diseño de los cinco casos y el protocolo documental. El marco teórico desarrolla la organología crítica de la transducción y su relación con las ecologías de lo inaudible. Los cinco capítulos del desarrollo práctico-experimental (C01–C05) aplican un mismo esquema de cinco nodos. Las [conclusiones](conclusiones.qmd) contrastan los resultados con las hipótesis. El [índice](indice.qmd) ofrece el mapa completo de lectura.
 
 ## Referencias del capítulo
 

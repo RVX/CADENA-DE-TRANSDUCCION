@@ -3,22 +3,7 @@ title: "Índice"
 subtitle: "Auditory Bodies · Cuerpos Auditivos"
 ---
 
-[Portada](index.qmd)
-
-::: {.content-visible when-format="html"}
-
-Los enlaces llevan a los apartados disponibles. Los códigos sin enlace identifican nodos pendientes de incorporación.
-
-:::
-
-::: {.content-visible when-format="pdf"}
-
-Este mapa recoge la estructura prevista de la investigación. En esta maqueta parcial, los enlaces llevan a los apartados incluidos en el libro. Los códigos sin enlace identifican nodos pendientes de incorporación.
-
-:::
-
 ::: {.indice-tesis .column-page-right}
-
 ## Síntesis y Proposición
 
 - [Resumen](sintesis.qmd#resumen)
@@ -51,7 +36,7 @@ Este mapa recoge la estructura prevista de la investigación. En esta maqueta pa
 - [3.3 Diseño experimental](metodologia.qmd#diseno-experimental) · cinco casos y cinco nodos
 - [3.4 Protocolo documental](metodologia.qmd#protocolo-documental) · texto, archivo y corpus
 
-## 4. Marco teórico: hacia una organología crítica de lo inaudible
+## 4. Marco teórico: organología crítica de la transducción y ecologías de lo inaudible
 
 Apartado pendiente de incorporación.
 
@@ -67,14 +52,14 @@ Los cinco capítulos se organizan en nodos de umbral, prótesis, acoplamiento y 
 - `C01-RES-01` · Resonancia: instalación multicanal y arquitectura vibracional
 - `C01-IND-01` · Inducción: seminarios y transferencia metodológica
 
-### 5.2 (C02) · Conducción ósea: lo somático
+### 5.2 (C02) · Conducción ósea y táctil: lo somático y la escucha expandida
 
 [Presentación del capítulo C02](c02/index.qmd).
 
 - [C02-UMB-01](c02/umb-01.qmd) · Umbral: límites de la percepción coclear, conducción ósea y fisicalidad vibratoria
-- [C02-PRO-01](c02/pro-01.qmd) · Prótesis: módulos generadores de onda y ruido, amplificación de bajas frecuencias y transducción de campos y señales
-- [C02-DER-01](c02/der-01.qmd) · Acoplamiento y deriva: metodología recursiva, deriva entre cuerpos, arquitectura y espectro
-- [C02-RES-01](c02/res-01.qmd) · Resonancia: *I N F R A — Variaciones para Cuerpo, Espacio y Sistema de amplificación*
+- [C02-PRO-01](c02/pro-01.qmd) · Órgano protésico: módulos generadores de onda/ruido, amplificación de bajas frecuencias y señales
+- [C02-DER-01](c02/der-01.qmd) · Acoplamiento y deriva: metodología recursiva, tarima resonante, Sonandes / A.S.O.R.C.O y El Alto
+- [C02-RES-01](c02/res-01.qmd) · Resonancia espacial: *I N F R A — Variaciones para Cuerpo, Espacio y Sistema de amplificación*
 - [C02-IND-01](c02/ind-01.qmd) · Inducción: mediación con comunidades sordas, laboratorios abiertos y banco de herramientas
 
 ### 5.3 (C03) · Radio natural (3 kHz–30 kHz): el espectro electromagnético
@@ -89,6 +74,7 @@ Los cinco capítulos se organizan en nodos de umbral, prótesis, acoplamiento y 
 
 Capítulo pendiente de incorporación. El contenido y los nodos se definirán para el ámbito de la radio de origen humano.
 
+```{=html}
 <!-- Esquema anterior sobre ultrasonidos, conservado hasta decidir su ubicación:
 - `C04-UMB-01` · 4.1 Umbral: Frecuencias ultrasónicas, atenuación coclear y emisiones silenciosas de dispositivos
 - `C04-PRO-01` · 4.2 Prótesis: Sensores, captación de alta frecuencia y procesamiento en Python
@@ -96,6 +82,7 @@ Capítulo pendiente de incorporación. El contenido y los nodos se definirán pa
 - `C04-RES-01` · 4.4 Resonancia: Arquitectura acústica y espacialización de alta frecuencia
 - `C04-IND-01` · 4.5 Inducción: Mediación pedagógica, laboratorios y publicaciones
 -->
+```
 
 ### 5.5 (C05) · Síntesis espectral: la ecología de lo imperceptible
 
@@ -107,12 +94,21 @@ Capítulo pendiente de incorporación. El contenido y los nodos se definirán pa
 
 ## 6. Conclusiones finales: el cuerpo como transductor
 
-[Conclusiones](conclusiones.qmd): aportaciones, limitaciones y líneas de continuidad.
+[Conclusiones](conclusiones.qmd)
+
+[Aportaciones](conclusiones.qmd)
+
+[Limitaciones](conclusiones.qmd)
+
+[Líneas de continuidad](conclusiones.qmd)
 
 ## Referencias y glosario
 
-[Referencias citadas](referencias.qmd), [bibliografía complementaria](bibliografia.qmd) y [glosario de conceptos técnicos y metodológicos](glosario.qmd).
+[Referencias citadas](referencias.qmd)
+
+[Bibliografía complementaria](bibliografia.qmd)
+
+[Glosario de conceptos técnicos y metodológicos](glosario.qmd).
 
 Consulta también el [registro de figuras y otros materiales](registro-materiales.qmd).
-
 :::
