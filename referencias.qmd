@@ -7,6 +7,8 @@ Esta sección reúne exclusivamente las fuentes citadas en el texto, con formato
 
 ::: {.referencias-capitulo}
 
+Artishock. (2021, 29 de enero). *«El hacinamiento le dio otra dinámica a la escucha». Colectivo Sur Aural entrevista a Sonandes*. <https://artishockrevista.com/2021/01/29/sur-aural-entrevista-a-sonandes/>
+
 [Bacon, F. (1620). *Novum organum*. Apud Joannem Billium. (Falta la edición española consultada).]{.por-verificar}
 
 Bal, M. (2002). *Travelling concepts in the humanities: A rough guide*. University of Toronto Press.
@@ -14,6 +16,8 @@ Bal, M. (2002). *Travelling concepts in the humanities: A rough guide*. Universi
 Beck, K., Beedle, M., van Bennekum, A., Cockburn, A., Cunningham, W., Fowler, M., … Thomas, D. (2001). *Manifesto for Agile Software Development*. <https://agilemanifesto.org/>
 
 [Chion, M. (1998). *El sonido: Música, cine, literatura…* Paidós.]{.por-verificar}
+
+*¿Cómo perciben los sonidos las personas sordas?* (2019, 30 de octubre). Radiónica. <https://www.radionica.rocks/musica/artistas-colombianos/como-perciben-los-sonidos-las-personas-sordas>
 
 Crowston, K., Wei, K., Howison, J., y Wiggins, A. (2012). Free/Libre open-source software development: What we know and what we do not know. *ACM Computing Surveys*, *44*(2), 1–35. <https://doi.org/10.1145/2089125.2089127>
 
@@ -28,6 +32,10 @@ Heidegger, M. (1995). La pregunta por la técnica. En *Conferencias y artículos
 Heidegger, M. (2003). *Ser y tiempo* (J. E. Rivera, Trad.). Trotta. (Obra original publicada en 1927).
 
 Heidegger, M. (2010). El origen de la obra de arte. En *Caminos de bosque* (H. Cortés y A. Leyte, Trads.). Alianza Editorial.
+
+I N F R A. (s. f.-a). [Página de información del proyecto]. <https://infra.soy/info/>
+
+I N F R A. (s. f.-b). [Página del equipo de mediación]. <https://infra.soy/mediadores/>
 
 Kahn, D. (2013). *Earth sound earth signal: Energies and earth magnitude in the arts*. University of California Press.
 
@@ -51,10 +59,14 @@ Rheinberger, H.-J. (1997). *Toward a history of epistemic things: Synthesizing p
 
 Steffen, W., Broadgate, W., Deutsch, L., Gaffney, O., y Ludwig, C. (2015). The trajectory of the Anthropocene: The Great Acceleration. *The Anthropocene Review*, *2*(1), 81–98.
 
+Tsonami Arte Sonoro. (2022, 14 de noviembre). *Lanzamiento: XVI Festival Tsonami, del 3 al 10 de diciembre de 2022*. <https://tsonami.cl/2022/11/lanzamiento-xvi-festival-tsonami-del-3-al-10-de-diciembre-2022/>
+
+Tsonami Arte Sonoro [\@tsonamiartesonoro]. (2022, 17 de noviembre). *XVI Festival Tsonami: Sonandes* [Publicación de Instagram]. Instagram. <https://www.instagram.com/p/ClE6hPHuJTa/>
+
 Zielinski, S. (2006). *Deep time of the media: Toward an archaeology of hearing and seeing by technical means*. MIT Press.
 
 :::
 
-<!-- MANTENIMIENTO: al añadir una cita en un capítulo, incorporarla también aquí. Fuentes de los capítulos C01–C05 pendientes de integración cuando se redacten. -->
+<!-- MANTENIMIENTO: al añadir una cita en un capítulo, incorporarla también aquí. Las referencias de los nodos se irán completando conforme avance la redacción y se identifiquen las fuentes pendientes. -->
 
 El procedimiento de verificación y generación se detalla en los [criterios editoriales](criterios-editoriales.qmd). Las lecturas no citadas se distinguen en la [bibliografía complementaria](bibliografia.qmd).

@@ -24,7 +24,7 @@ Una investigación que combina instrumentos, obras y experiencias debe distingui
 | Tipo de evidencia | Qué es | Qué puede sostener | Qué no puede sostener |
 | :--- | :--- | :--- | :--- |
 | **Mediciones instrumentales** | Parámetros físicos o eléctricos obtenidos con un instrumento descrito, con su rango, resolución y ruido propio, bajo condiciones declaradas | La presencia, magnitud y evolución de una señal dentro de los límites del instrumento | El sentido de la experiencia; efectos fisiológicos no medidos |
-| **Observaciones de proceso** | Bitácoras fechadas, versiones, montajes, cambios, fallos y decisiones de diseño | La trazabilidad del proceso y la secuencia de iteraciones | La validez general de una decisión |
+| **Observaciones de proceso** | Bitácoras fechadas o sin fecha con procedencia declarada, versiones, montajes, cambios, fallos y decisiones de diseño | La trazabilidad del proceso y, cuando se puede documentar, la secuencia de cambios | La validez general de una decisión |
 | **Experiencias relatadas** | Descripciones perceptivas, somáticas o de mediación, en primera persona o de participantes, recogidas con consentimiento en campo, ensayo, obra o taller | Cómo se vive una configuración situada | Mecanismos causales o resultados generalizables |
 | **Interpretaciones críticas** | Lecturas conceptuales, estéticas, organológicas o fenomenológicas apoyadas en fuentes identificables | El alcance conceptual, histórico y estético de los resultados | Hechos empíricos no documentados |
 
@@ -41,7 +41,7 @@ Una investigación que combina instrumentos, obras y experiencias debe distingui
 El proceso se organiza en ciclos de cuatro momentos: **registro**, **análisis**, **reflexión** y **transformación**. Cada ciclo produce una nueva versión del dispositivo, del montaje o de la situación de mediación, identificada como iteración A, B, C… Una iteración solo se considera tal si la bitácora documenta qué se cambió, por qué y con qué efecto. Así, las versiones pueden compararse y H2 puede contrastarse (véase [Hipótesis y objetivos](hipotesis-objetivos.qmd)).
 
 ::: {.propuesta title="Texto propuesto: pendiente de aprobación del autor"}
-**Propuesta.** Cuando no existan bitácoras fechadas —como en los casos cuyo proceso es anterior a la adopción de este protocolo—, la iteración puede reconstruirse a partir de las versiones sucesivas de la obra y de los materiales publicados (documentación, programas, grabaciones, código). En ese caso se declara como *reconstrucción retrospectiva*, se indica la fuente de cada versión y se asume una limitación: sin una comparación controlada entre versiones, H2 puede quedar como *no evaluable* en ese caso.
+**Propuesta.** Cuando no existan bitácoras fechadas —como en los casos cuyo proceso es anterior a la adopción de este protocolo—, la secuencia de cambios puede reconstruirse a partir de las bitácoras sin fecha que se conserven, de las versiones de la obra y de los materiales publicados (documentación, programas, grabaciones, código). En ese caso se declara como *reconstrucción retrospectiva* y se indica, para cada fase, qué fuente documenta el cambio y cuál sustenta su fecha. Una secuencia de fases no equivale por sí sola a una serie de iteraciones comparables: sin una comparación controlada entre versiones, el criterio de variación técnica de H2 puede quedar como *no evaluable*. El criterio de reutilización por terceros se examina por separado.
 :::
 
 | Momento | Operación | Material producido |
@@ -75,7 +75,7 @@ La tabla funciona como plantilla de descripción. En cada nodo PRO se indicará 
 
 ### Por qué cinco casos heterogéneos
 
-La tesis compara cinco casos (C01–C05) que no son bandas sucesivas de una misma escala. Cada uno representa un régimen distinto de lo inaudible y una ruta de transducción diferente. La heterogeneidad es deliberada: si H1 y H2 se sostienen en dominios físicos distintos, su alcance es mayor que si se ensayaran en un solo dominio.
+La tesis compara cuatro casos experimentales (C01–C04) y reúne su comparación en un quinto caso de síntesis (C05). Los cuatro primeros no son bandas sucesivas de una misma escala: cada uno representa un régimen distinto de lo inaudible y una ruta de transducción diferente. La heterogeneidad es deliberada: si H1 y H2 se sostienen en dominios físicos distintos, su alcance es mayor que si se ensayaran en un solo dominio.
 
 | Caso | Régimen | Dominio físico | Transducción característica | Cuerpo predominante |
 | :--- | :--- | :--- | :--- | :--- |
@@ -83,7 +83,7 @@ La tesis compara cinco casos (C01–C05) que no son bandas sucesivas de una mism
 | **C02** · Conducción ósea | Lo somático | Vibración por contacto; graves y subgraves | Actuadores de contacto, amplificación de baja frecuencia | Humano y arquitectónico |
 | **C03** · Radio natural | El espectro electromagnético | Emisiones electromagnéticas naturales VLF (3–30 kHz) | Antenas de cuadro y de campo eléctrico; conversión directa a sonido | Tecnológico |
 | **C04** · *Human Made Radio* | Infraestructuras silenciosas | Radiofrecuencias de origen humano (MHz–GHz) | Receptores SDR; demodulación y detección de envolvente | Tecnológico y arquitectónico |
-| **C05** · Síntesis espectral | La ecología de lo imperceptible | Transversal | Integración y comparación de las cadenas anteriores | Los tres cuerpos |
+| **C05** · Síntesis espectral | Ecologías de la escucha | Transversal | Integración y comparación de las cadenas anteriores | Los tres cuerpos |
 
 : Casos de estudio, dominios físicos y rutas de transducción. {#tbl-casos .column-page-right}
 
@@ -92,7 +92,7 @@ Se han seleccionado según cuatro criterios:
 - **Diversidad física:** cubren los casos mecánico, de contacto, electromagnético natural y electromagnético antropogénico.
 - **Diversidad de rutas:** cada uno exige operaciones distintas en las fases 2 a 4.
 - **Práctica propia:** en todos existe o se desarrolla obra e instrumentación del autor.
-- **Relación con los tres cuerpos:** cada caso pone en primer plano un cuerpo de escucha distinto.
+- **Relación con los tres cuerpos:** cada caso pone en primer plano uno o varios cuerpos de escucha sin excluir los demás.
 
 C05 no introduce un régimen nuevo: es el caso de síntesis donde se comparan los resultados de los cuatro anteriores.
 
@@ -145,7 +145,7 @@ Un registro de audio o de vídeo de una obra vibratoria es documentación, no re
 | **Material bruto** | Evidencia de la señal captada | Código, fecha, lugar, dispositivo y versión, fases de la cadena, frecuencia de muestreo |
 | **Material procesado** | Evidencia transformada | Lo anterior más los procesos aplicados (filtros, factor de escala, demodulación) |
 | **Documentación de obra** | Testimonio de una situación | Código, fecha, espacio, configuración, autoría de la captación |
-| **Material de proceso** | Trazabilidad | Fecha, iteración (A/B/C) y decisión asociada |
+| **Material de proceso** | Trazabilidad | Fecha documentada, reconstruida con indicación de su fuente o no consignada; iteración (A/B/C), si consta, y decisión asociada |
 | **Código y esquemas** | Instrumento reproducible | Versión, repositorio, licencia |
 
 : Materiales de archivo, estatuto y metadatos. {#tbl-tipos-registro .column-page-right}
@@ -156,7 +156,11 @@ El borrador describía un cuarto cuerpo de escucha, *sin memoria* o *abierto*. E
 
 ### Delimitación del corpus
 
-El corpus de la investigación está formado por los dispositivos, materiales de archivo, obras y situaciones de mediación producidos durante el periodo doctoral dentro de los casos C01–C05. Las obras anteriores ([2010–2019]{.por-verificar}), citadas en la [motivación](introduccion.qmd), son antecedentes: explican la orientación del trabajo, pero no se utilizan como evidencia para contrastar las hipótesis.
+::: {.propuesta title="Redacción para delimitar el corpus: pendiente de aprobación"}
+Inicié el doctorado en [octubre de 2016]{.por-verificar title="Fecha de inicio indicada por el autor; cotejar con la fecha de matrícula"}. El corpus está formado por los dispositivos, materiales de archivo, obras y situaciones de mediación que se inscriben en los casos C01–C05 y se produjeron durante el periodo doctoral. En la [motivación](introduccion.qmd#motivacion) presento proyectos de la trayectoria artística que sirven de antecedentes para explicar la orientación del trabajo. Que un proyecto coincida con el periodo doctoral no lo incorpora automáticamente al corpus; tampoco se descarta un caso por emplear instrumentos desarrollados con anterioridad.
+
+El caso [C02](c02/index.qmd) incluye *I N F R A* desde la residencia de *Puertos* y la tercera Bienal de Arte Sonoro Sonandes en 2018, así como la gira de 2019 y la continuidad en Valparaíso en 2022. Estas etapas se sitúan en el periodo doctoral. En su reconstrucción distingo la fecha de la actividad de la fecha de los documentos que permiten situarla y del momento en que los analizo.
+:::
 
 ### Ética y conservación
 

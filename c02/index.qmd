@@ -19,25 +19,36 @@ El caso C02 examina los regímenes de vibración mecánica, presión acústica, 
 | :--- | :--- | :--- | :--- |
 | **C02-UMB-01** | Umbral | Límites de la percepción coclear, conducción ósea y fisicalidad vibratoria | `/tesis/c02/umb-01` |
 | **C02-PRO-01** | Órgano protésico | Módulos generadores de onda/ruido, amplificación de bajas frecuencias y señales | `/tesis/c02/pro-01` |
-| **C02-DER-01** | Acoplamiento y deriva | Metodología recursiva, tarima resonante, Sonandes / A.S.O.R.C.O y El Alto | `/tesis/c02/der-01` |
+| **C02-DER-01** | Acoplamiento y deriva | Metodología recursiva, tarima resonante, Puertos, Sonandes, ASORCO y El Alto | `/tesis/c02/der-01` |
 | **C02-RES-01** | Resonancia espacial | *I N F R A — Variaciones para Cuerpo, Espacio y Sistema de amplificación* | `/tesis/c02/res-01` |
-| **C02-IND-01** | Inducción | Mediación con comunidades sordas, laboratorios abiertos y banco de herramientas | `/tesis/c02/ind-01` |
+| **C02-IND-01** | Inducción | Mediación con comunidades sordas, laboratorios abiertos, banco de herramientas, gira de 2019 y residencia de 2022 | `/tesis/c02/ind-01` |
 
 :::
 
 ### Ciclo recursivo del caso {#c02-ciclo}
 
 ::: {.propuesta title="Texto propuesto: pendiente de aprobación del autor"}
-**Propuesta.** El proceso de *I N F R A* no dispone de bitácoras fechadas ni de mediciones de la sala o de la tarima. Por ello, el ciclo *registro → análisis → reflexión → transformación* se reconstruye retrospectivamente a partir de los materiales que ya recoge el capítulo, como prevé la [Metodología](../metodologia.qmd#epistemologia):
+**Propuesta.** Reconstruyo retrospectivamente el ciclo *registro → análisis → reflexión → transformación* de *I N F R A*, como prevé la [Metodología](../metodologia.qmd#epistemologia). Las bitácoras existen, pero no están fechadas. Las utilizo como observaciones de proceso y distingo lo que consta en ellas de las fechas que proceden de otras fuentes. En los materiales citados no constan mediciones de la sala o de la tarima.
 
-| Momento | Materiales del caso | Tipo de evidencia | Nodo |
+| Momento | Materiales y operaciones del caso | Tipo y alcance de la evidencia | Nodo |
 | :--- | :--- | :--- | :--- |
-| **1. Registro** | Imágenes de *focus stacking*, grabaciones con teléfono móvil y lente de aumento, documentación de las funciones | Material bruto y documentación de obra | UMB, RES |
-| **2. Análisis** | Envolvente lineal, escala en decibelios y espectrograma FFT; propiedades de la tarima flotante y resonancias del recinto | Mediciones instrumentales (pendientes de declarar sus condiciones) | UMB, DER |
-| **3. Reflexión** | Testimonios del laboratorio con A.S.O.R.C.O., intérpretes y público; lectura con las fuentes y con H1 y H2 | Experiencias relatadas e interpretaciones críticas | DER, RES |
-| **4. Transformación** | De pieza audiovisual a obra escénica; el sistema de amplificación pasa a la tarima; propuesta del contenedor en El Alto; cuaderno de trabajo, banco de herramientas y documental | Observaciones de proceso | DER, IND |
+| **1. Registro** | Bitácoras y documentación de las funciones. Como materiales exploratorios de UMB: imágenes de *focus stacking* y grabaciones con teléfono móvil y lente de aumento | Observaciones de proceso cuando se puede identificar el montaje o la decisión documentada. [Vinculación de los materiales exploratorios con la obra]{.por-verificar title="Identificar la procedencia de las imágenes y grabaciones y su relación con I N F R A"} | UMB, DER, RES |
+| **2. Análisis** | Envolvente lineal, escala en decibelios y espectrograma FFT de los materiales exploratorios; descripción de la tarima flotante y preguntas sobre las resonancias del recinto | Análisis de materiales de archivo y observaciones de proceso. Los gráficos no constituyen mediciones de la tarima o de la sala | UMB, DER, RES |
+| **3. Reflexión** | Testimonios del laboratorio con ASORCO, intérpretes y público; lectura con las fuentes y con H1 y H2 | Experiencias relatadas e interpretaciones críticas; identificar la procedencia de cada testimonio | DER, RES, IND |
+| **4. Transformación** | De pieza audiovisual a obra escénica; desplazamiento del sistema de amplificación sobre la tarima; montaje del contenedor en El Alto; reconfiguración del grupo de mediación, cuaderno de trabajo, banco de herramientas y documental | Observaciones de proceso; relacionar cada cambio con las decisiones que lo originaron cuando haya documentación | DER, IND |
 
 : Reconstrucción del ciclo recursivo en C02. {#tbl-c02-ciclo}
 
-Al no existir una comparación controlada entre versiones, H2 se considerará en este caso *no evaluable* o *matizada*, y H1 se contrastará solo con la trazabilidad que permitan los materiales publicados.
+Las letras A–D identifican fases de trabajo, no iteraciones técnicas realizadas bajo condiciones equivalentes. Las fases B y C corresponden a formatos distintos desarrollados en paralelo: la instalación no se presenta como una versión posterior de la pieza escénica.
+
+| Fase | Momento y lugar | Formato o cambio documentado | Procedencia |
+| :--- | :--- | :--- | :--- |
+| **A** | 2018 · Cochabamba | Residencia de *Puertos* y laboratorio colectivo con ASORCO, La Lupa y DLP Electronics | [Acoplamiento y deriva](der-01.qmd) |
+| **B** | 2018 · Cochabamba; presentación posterior en La Paz | Pieza escénica de escucha inmersiva que inauguró la tercera edición de Sonandes | [Acoplamiento y deriva](der-01.qmd); [Resonancia espacial](res-01.qmd) |
+| **C** | 2018 · El Alto, en el marco de Sonandes | Instalación homónima montada en un contenedor marítimo y exploración del contraste entre radio natural y emisiones de origen humano | [Acoplamiento y deriva](der-01.qmd) |
+| **D** | [Septiembre–diciembre de 2019]{.por-verificar title="Intervalo indicado por el autor; quedan por cotejar las fechas extremas de la gira"} · La Paz, Medellín, Buenos Aires y Montevideo | Gira de laboratorios con comunidades sordas y con el grupo de mediación reconfigurado | [Inducción](ind-01.qmd) |
+
+: Fases A–D de *I N F R A*: cronología de trabajo propuesta. {#tbl-c02-fases}
+
+La [residencia de Valparaíso de 2022](ind-01.qmd) da continuidad al proyecto después de la gira y no forma parte de la fase D. La secuencia permite reconstruir el proceso, pero no prueba H2. Con la documentación identificada no se puede evaluar el criterio de variar un único elemento en condiciones comparables; el criterio de reutilización por terceros requiere evidencia propia. H1 se contrastará solo en la medida en que pueda reconstruirse la cadena de transducción del caso.
 :::

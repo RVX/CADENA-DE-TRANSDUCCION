@@ -27,7 +27,7 @@ Se responderá por separado a las tres preguntas formuladas en la [Síntesis y P
 | **H1** | Apoyo: cadena de transducción reconstruible | Descripción de cada nodo PRO según la plantilla de la cadena | Pendiente |
 | **H1** | Apoyo: rasgos del fenómeno presentes en la experiencia y en la medición | Mediciones instrumentales (UMB, DER) frente a experiencias relatadas (RES) | Pendiente |
 | **H1** | Refutación: rasgos percibidos que son artefactos de la cadena, o trazabilidad imposible | Análisis de artefactos en cada nodo PRO | Pendiente |
-| **H2** | Apoyo: diferencias documentadas al variar un elemento entre iteraciones A/B/C | Observaciones de proceso y mediciones de las versiones | Pendiente (en C02, previsiblemente *no evaluable*) |
+| **H2** | Apoyo: diferencias documentadas al variar un elemento entre iteraciones A/B/C | Observaciones de proceso y mediciones de las versiones | En [C02](c02/index.qmd#c02-ciclo), criterio no evaluable con la documentación identificada: las fases A–D no son iteraciones comparables |
 | **H2** | Apoyo: terceros reproducen o modifican los instrumentos | Evidencias de reutilización en los nodos IND (OE5) | Pendiente |
 | **H2** | Refutación: los cambios no producen diferencias, o la apertura no amplía la capacidad de examen | Comparación de versiones; testimonios de talleres | Pendiente |
 

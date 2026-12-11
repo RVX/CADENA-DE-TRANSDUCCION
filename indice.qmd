@@ -37,7 +37,7 @@ subtitle: "Auditory Bodies · Cuerpos Auditivos"
 - [3.3 Diseño experimental](metodologia.qmd#diseno-experimental) · cinco casos y cinco nodos
 - [3.4 Protocolo documental](metodologia.qmd#protocolo-documental) · texto, archivo y corpus
 
-## 4. Marco teórico: organología crítica de la transducción y ecologías de lo inaudible
+## 4. Marco teórico: organología crítica de la transducción y ecologías de la escucha
 
 Apartado pendiente de incorporación.
 
@@ -59,9 +59,9 @@ Los cinco capítulos se organizan en nodos de umbral, prótesis, acoplamiento y 
 
 - [C02-UMB-01](c02/umb-01.qmd) · Umbral: límites de la percepción coclear, conducción ósea y fisicalidad vibratoria
 - [C02-PRO-01](c02/pro-01.qmd) · Órgano protésico: módulos generadores de onda/ruido, amplificación de bajas frecuencias y señales
-- [C02-DER-01](c02/der-01.qmd) · Acoplamiento y deriva: metodología recursiva, tarima resonante, Sonandes / A.S.O.R.C.O y El Alto
+- [C02-DER-01](c02/der-01.qmd) · Acoplamiento y deriva: metodología recursiva, tarima resonante, Puertos, Sonandes, ASORCO y El Alto
 - [C02-RES-01](c02/res-01.qmd) · Resonancia espacial: *I N F R A — Variaciones para Cuerpo, Espacio y Sistema de amplificación*
-- [C02-IND-01](c02/ind-01.qmd) · Inducción: mediación con comunidades sordas, laboratorios abiertos y banco de herramientas
+- [C02-IND-01](c02/ind-01.qmd) · Inducción: mediación con comunidades sordas, laboratorios abiertos, banco de herramientas, gira de 2019 y residencia de 2022
 
 ### 5.3 (C03) · Radio natural (3 kHz–30 kHz): el espectro electromagnético
 
@@ -85,9 +85,9 @@ Capítulo pendiente de incorporación. El contenido y los nodos se definirán pa
 -->
 ```
 
-### 5.5 (C05) · Síntesis espectral: la ecología de lo imperceptible
+### 5.5 (C05) · Síntesis espectral: ecologías de la escucha
 
-- `C05-UMB-01` · Umbral: continuidad entre bandas perceptuales y ecología de lo inaudible
+- `C05-UMB-01` · Umbral: continuidad entre bandas perceptuales y ecologías de la escucha
 - `C05-PRO-01` · Prótesis: interoperabilidad instrumental y arquitectura de sistemas abiertos
 - `C05-DER-01` · Acoplamiento: cruces disciplinarios entre arte, ciencia y prácticas situadas
 - `C05-RES-01` · Resonancia: dispositivos integradores y espacialidad expandida

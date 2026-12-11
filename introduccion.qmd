@@ -45,7 +45,7 @@ La investigación articula la escucha entre tres cuerpos. Se emplean como *conce
 
 | Cuerpo | Formulación en el borrador | Vías de recepción y transducción | Casos donde predomina |
 | :--- | :--- | :--- | :--- |
-| **Humano** | Cuerpo sin oídos | Vía aérea timpánica y modos no cocleares: conducción ósea, percepción vibrotáctil, háptica y propioceptiva | C01, C02 |
+| **Humano** | Cuerpo sin oídos | Vía aérea timpánica y modos no cocleares: conducción ósea, percepción vibrotáctil, háptica y propioceptiva | C01, C02, C05 |
 | **Arquitectónico** | Cuerpo sin cercha | Resonancia de estructuras, salas y suelos; acoplamiento con el terreno | C01, C02, [C04]{.por-revisar title="La metodología asigna también el cuerpo arquitectónico a C04; confirmar cuando se suba el capítulo."}, C05 |
 | **Tecnológico** | Cuerpo sin energía | Hardware y software de captación y de archivo: sensores, antenas, circuitos y algoritmos, junto con el código y los datos versionados que los documentan | C03, C04, C05 |
 
@@ -94,7 +94,7 @@ Estos antecedentes motivan la investigación, pero no la sustituyen. La tesis no
 
 ## 1.6 Estructura de la tesis {#estructura-tesis}
 
-Tras esta introducción, el capítulo de [Hipótesis y objetivos](hipotesis-objetivos.qmd) formula las proposiciones que la investigación somete a contraste. La [Metodología](metodologia.qmd) establece su estatuto probatorio, el modelo operativo de la cadena de transducción, el diseño de los cinco casos y el protocolo documental. El marco teórico desarrolla la organología crítica de la transducción y su relación con las ecologías de lo inaudible. Los cinco capítulos del desarrollo práctico-experimental (C01–C05) aplican un mismo esquema de cinco nodos. Las [Conclusiones](conclusiones.qmd) contrastan los resultados con las hipótesis. El [índice](indice.qmd) ofrece el mapa completo de lectura.
+Tras esta introducción, el capítulo de [Hipótesis y objetivos](hipotesis-objetivos.qmd) formula las proposiciones que la investigación somete a contraste. La [Metodología](metodologia.qmd) establece su estatuto probatorio, el modelo operativo de la cadena de transducción, el diseño de los cinco casos y el protocolo documental. El marco teórico desarrollará la organología crítica de la transducción y su relación con las ecologías de la escucha. Los cinco capítulos del desarrollo práctico-experimental (C01–C05) aplican un mismo esquema de cinco nodos. Las [Conclusiones](conclusiones.qmd) contrastarán los resultados con las hipótesis. El [índice](indice.qmd) ofrece el mapa completo de lectura.
 
 ## Referencias del capítulo
 
