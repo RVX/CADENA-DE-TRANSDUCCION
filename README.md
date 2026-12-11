@@ -305,11 +305,36 @@ Quarto puede leer la configuración y los recursos del proyecto incluso al rende
 
 ## ✍️ Cómo editar contenido
 
-Para las citas, referencias, figuras y materiales de investigación sigo los [criterios editoriales](criterios-editoriales.qmd). El [glosario](glosario.qmd) recoge definiciones de trabajo; la bibliografía APA 7 todavía requiere fuentes verificadas y configuración de CSL.
+Para las citas, referencias, figuras y materiales de investigación sigo los [criterios editoriales](criterios-editoriales.qmd). El [glosario](glosario.qmd) recoge definiciones de trabajo; el procesamiento APA 7 está configurado (`referencias.bib` + `apa.csl`), pero la base bibliográfica espera la exportación de las fuentes verificadas desde Zotero con Better BibTeX.
 
 ### Editor visual y corrector ortográfico
 
 Con la [extensión oficial de Quarto](https://marketplace.visualstudio.com/items?itemName=quarto.quarto), haz clic derecho en un `.qmd` y selecciona **Abrir con… → Quarto Visual Editor**. El proyecto activa el corrector ortográfico del editor visual con el diccionario **Español (España)** (`es_ES`) en [.vscode/settings.json](./.vscode/settings.json). Si el archivo ya estaba abierto en modo visual, ciérralo y vuelve a abrirlo. El corrector comprueba la ortografía, no la gramática, y puede marcar palabras del *abstract* en inglés.
+
+### Agentes de revisión y edición
+
+En el chat de Copilot, elige un agente en el selector de agentes:
+
+- **Director/Revisor** ([director-revisor.agent.md](.github/agents/director-revisor.agent.md)):
+  - audita la coherencia argumental y conceptual, la secuencia nodal UMB → IND, los tipos de evidencia, los tres cuerpos de escucha y las citas;
+  - entrega un informe y **no modifica archivos**;
+  - con el botón **Aplicar cambios aprobados** pasa el trabajo al Editor.
+- **Editor Quarto** ([editor-quarto.agent.md](.github/agents/editor-quarto.agent.md)):
+  - aplica en los `.qmd` los cambios aprobados;
+  - conserva el YAML, las anclas, los bloques `:::`, las notas y las citas;
+  - genera solo la página modificada;
+  - con **Revisar los cambios** devuelve el trabajo al Director.
+
+Acota cada petición a un archivo, un nodo o un capítulo para que el análisis sea rápido.
+
+### Citas con Zotero y Better BibTeX
+
+1. Instala en Zotero el complemento [Better BibTeX](https://retorque.re/zotero-better-bibtex/).
+2. En Zotero, haz clic derecho sobre la colección de la tesis y elige **Exportar colección…**.
+3. Elige el formato **Better BibTeX**, marca **Mantener actualizado** y guarda sobre `referencias.bib`, en la raíz del repositorio.
+4. Cita en el `.qmd` con `[@clave]`, `[@clave, p. 23]` o `@clave`. En el editor visual, **Insertar → Cita** busca en tu biblioteca local de Zotero.
+
+El formato APA 7 lo aplica [apa.csl](apa.csl), copia del estilo oficial con licencia CC BY-SA 3.0. Una clave que no exista en `referencias.bib` aparece con un signo de interrogación y genera un aviso al generar la página.
 
 ### Marco de redacción: web primero, PDF por hitos
 
