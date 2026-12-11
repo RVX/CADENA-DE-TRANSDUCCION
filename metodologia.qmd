@@ -13,32 +13,40 @@ NOTA EDITORIAL (no se publica)
 - Bibliografía metodológica de contexto (Smith y Dean, 2009; Borgdorff, 2012; Yin, 2018): incorporada a la bibliografía complementaria; pasará a referencias si se cita.
 -->
 
-La investigación es *practice-led*: la práctica artística no ilustra una teoría previa, sino que formula problemas, produce los materiales de análisis y orienta las decisiones. Para que ese recorrido sea evaluable, la metodología establece cuatro cosas: qué valor probatorio tiene cada tipo de registro (3.1), qué transformaciones de energía intervienen en cada dispositivo (3.2), por qué se comparan cinco casos con una misma estructura (3.3) y cómo se relaciona el texto con el archivo audible y visible (3.4).
+La investigación es *practice-led*: la práctica artística no ilustra una teoría previa, sino que formula problemas, produce los materiales de análisis y orienta las decisiones. Para que ese recorrido sea evaluable, la metodología establece cuatro cosas: qué valor probatorio tiene cada tipo de evidencia (3.1), qué transformaciones de energía intervienen en cada dispositivo (3.2), por qué se comparan cinco casos con una misma estructura (3.3) y cómo se relaciona el texto con el archivo audible y visible (3.4).
 
-## 3.1 Epistemología: demarcación de registros y *recursive feedback* {#epistemologia}
+## 3.1 Epistemología: demarcación de las evidencias y *recursive feedback* {#epistemologia}
 
-### Cuatro registros, cuatro estatutos
+### Cuatro tipos de evidencia, cuatro estatutos
 
-Una investigación que combina instrumentos, obras y experiencias debe distinguir qué puede sostener cada tipo de material. Una experiencia perceptiva no demuestra por sí sola un mecanismo fisiológico, del mismo modo que una medida no agota el sentido de una obra. Por ello, cada afirmación de la tesis indicará de qué registro procede.
+Una investigación que combina instrumentos, obras y experiencias debe distinguir qué puede sostener cada tipo de material. Una experiencia perceptiva no demuestra por sí sola un mecanismo fisiológico, del mismo modo que una medida no agota el sentido de una obra. Por ello, cada afirmación de la tesis indicará de qué tipo de evidencia procede.
 
-| Registro | Qué es | Qué puede sostener | Qué no puede sostener |
+| Tipo de evidencia | Qué es | Qué puede sostener | Qué no puede sostener |
 | :--- | :--- | :--- | :--- |
-| **Medición** | Datos obtenidos con un instrumento descrito, con su rango, resolución y ruido propio | La presencia, magnitud y evolución de una señal dentro de los límites del instrumento | El sentido de la experiencia; efectos fisiológicos no medidos |
-| **Bitácora** | Registro fechado de montajes, cambios, fallos y decisiones | La trazabilidad del proceso y la secuencia de iteraciones | La validez general de una decisión |
-| **Experiencia** | Testimonio en primera persona o de participantes, recogido con consentimiento | Cómo se vive una configuración situada | Mecanismos causales o resultados generalizables |
-| **Crítica** | Interpretación apoyada en fuentes identificables | El alcance conceptual, histórico y estético de los resultados | Hechos empíricos no registrados |
+| **Mediciones instrumentales** | Parámetros físicos o eléctricos obtenidos con un instrumento descrito, con su rango, resolución y ruido propio, bajo condiciones declaradas | La presencia, magnitud y evolución de una señal dentro de los límites del instrumento | El sentido de la experiencia; efectos fisiológicos no medidos |
+| **Observaciones de proceso** | Bitácoras fechadas, versiones, montajes, cambios, fallos y decisiones de diseño | La trazabilidad del proceso y la secuencia de iteraciones | La validez general de una decisión |
+| **Experiencias relatadas** | Descripciones perceptivas, somáticas o de mediación, en primera persona o de participantes, recogidas con consentimiento en campo, ensayo, obra o taller | Cómo se vive una configuración situada | Mecanismos causales o resultados generalizables |
+| **Interpretaciones críticas** | Lecturas conceptuales, estéticas, organológicas o fenomenológicas apoyadas en fuentes identificables | El alcance conceptual, histórico y estético de los resultados | Hechos empíricos no documentados |
 
-: Demarcación de los registros de la investigación. {#tbl-registros .column-page-right}
+: Demarcación de los tipos de evidencia de la investigación. {#tbl-registros .column-page-right}
 
-[El registro de experiencia no aspira a describir objetos sonoros cerrados, sino lo que Michel Chion denomina «grumos de sensación» (Chion, 1998).]{.por-verificar}
+::: {.callout-note appearance="minimal"}
+**Nota terminológica.** Para evitar ambigüedades, la palabra *registro* se reserva en esta tesis para el primer momento del ciclo recursivo (captar y documentar). Los cuatro estatutos de la tabla anterior se denominan *tipos de evidencia*, y los archivos que se conservan y publican (véase 3.4), *materiales de archivo*.
+:::
+
+[Las experiencias relatadas no aspiran a describir objetos sonoros cerrados, sino lo que Michel Chion denomina «grumos de sensación» (Chion, 1998).]{.por-verificar}
 
 ### Retroalimentación recursiva (*recursive feedback*)
 
 El proceso se organiza en ciclos de cuatro momentos: **registro**, **análisis**, **reflexión** y **transformación**. Cada ciclo produce una nueva versión del dispositivo, del montaje o de la situación de mediación, identificada como iteración A, B, C… Una iteración solo se considera tal si la bitácora documenta qué se cambió, por qué y con qué efecto. Así, las versiones pueden compararse y H2 puede contrastarse (véase [Hipótesis y objetivos](hipotesis-objetivos.qmd)).
 
+::: {.propuesta title="Texto propuesto: pendiente de aprobación del autor"}
+**Propuesta.** Cuando no existan bitácoras fechadas —como en los casos cuyo proceso es anterior a la adopción de este protocolo—, la iteración puede reconstruirse a partir de las versiones sucesivas de la obra y de los materiales publicados (documentación, programas, grabaciones, código). En ese caso se declara como *reconstrucción retrospectiva*, se indica la fuente de cada versión y se asume una limitación: sin una comparación controlada entre versiones, H2 puede quedar como *no evaluable* en ese caso.
+:::
+
 | Momento | Operación | Material producido |
 | :--- | :--- | :--- |
-| **1. Registro** | Captar la señal y documentar la configuración y el contexto | Archivos brutos, metadatos y bitácora |
+| **1. Registro** | Captar la señal y documentar la configuración y el contexto | Material bruto, metadatos y observaciones de proceso |
 | **2. Análisis** | Examinar la señal y los artefactos de la cadena | Espectrogramas, mediciones y notas técnicas |
 | **3. Reflexión** | Contrastar con la experiencia, las fuentes y las hipótesis | Notas críticas y testimonios |
 | **4. Transformación** | Modificar un elemento de la cadena o del montaje | Nueva iteración (A → B → C) |
@@ -72,7 +80,7 @@ La tesis compara cinco casos (C01–C05) que no son bandas sucesivas de una mism
 | Caso | Régimen | Dominio físico | Transducción característica | Cuerpo predominante |
 | :--- | :--- | :--- | :--- | :--- |
 | **C01** · Geogenia | Lo telúrico y lo abisal | Ondas elásticas en sólidos y fluidos; infrasonido (< 20 Hz) | Geófonos, hidrófonos; compresión temporal | Arquitectónico y humano |
-| **C02** · Conducción ósea | Lo somático | Vibración por contacto; graves y subgraves | Actuadores de contacto, amplificación de baja frecuencia | Humano |
+| **C02** · Conducción ósea | Lo somático | Vibración por contacto; graves y subgraves | Actuadores de contacto, amplificación de baja frecuencia | Humano y arquitectónico |
 | **C03** · Radio natural | El espectro electromagnético | Emisiones electromagnéticas naturales VLF (3–30 kHz) | Antenas de cuadro y de campo eléctrico; conversión directa a sonido | Tecnológico |
 | **C04** · *Human Made Radio* | Infraestructuras silenciosas | Radiofrecuencias de origen humano (MHz–GHz) | Receptores SDR; demodulación y detección de envolvente | Tecnológico y arquitectónico |
 | **C05** · Síntesis espectral | La ecología de lo imperceptible | Transversal | Integración y comparación de las cadenas anteriores | Los tres cuerpos |
@@ -81,14 +89,14 @@ La tesis compara cinco casos (C01–C05) que no son bandas sucesivas de una mism
 
 Se han seleccionado según cuatro criterios:
 
-- **Diversidad física:** cubren los casos mecánico, de contacto, electromagnético natural y electromagnético antrópico.
+- **Diversidad física:** cubren los casos mecánico, de contacto, electromagnético natural y electromagnético antropogénico.
 - **Diversidad de rutas:** cada uno exige operaciones distintas en las fases 2 a 4.
 - **Práctica propia:** en todos existe o se desarrolla obra e instrumentación del autor.
 - **Relación con los tres cuerpos:** cada caso pone en primer plano un cuerpo de escucha distinto.
 
 C05 no introduce un régimen nuevo: es el caso de síntesis donde se comparan los resultados de los cuatro anteriores.
 
-<!-- PENDIENTE: la Síntesis menciona los ultrasonidos. Tras redefinir C04 como radio de origen humano, decidir si los ultrasonidos se tratan en C05, en un apartado de C04 o se retiran del resumen. -->
+<!-- Ultrasonidos: se mantienen en la Síntesis; se desarrollarán en los capítulos cuando se suban sus contenidos (decisión del autor). -->
 
 ### Por qué cinco nodos constantes
 
@@ -106,52 +114,76 @@ Todos los casos siguen la misma secuencia de cinco nodos. Esta rejilla constante
 
 Cada apartado se identifica con un código `C0X-NOD-NN` (por ejemplo, `C02-PRO-01`). El código permite citar con precisión desde el texto, desde el archivo multimedia y desde las conclusiones.
 
+### El nodo IND: tres sentidos de la inducción {#induccion}
+
+::: {.propuesta title="Texto propuesto: pendiente de aprobación del autor"}
+**Propuesta.** El nodo IND se denomina *Inducción* en un triple sentido, que le da un fundamento metodológico y no solo un nombre:
+
+1. **Inducción epistémica.** Francis Bacon propuso en el *Novum organum* un método que asciende gradualmente de los casos particulares a los axiomas generales, frente a la deducción silogística (Bacon, 1620). La tesis no adopta ese programa, sino que lo desplaza: el *Novum Organum Artium* designa una inducción estética y experiencial, en la que el conocimiento se construye a partir de casos situados (C01–C05) y de lo que en ellos se registra, se analiza, se reflexiona y se transforma. El nodo IND es el lugar donde cada caso declara qué puede generalizarse y qué no.
+2. **Inducción física.** En electromagnetismo, un campo magnético variable induce una corriente en un conductor (ley de Faraday). Es la operación con la que las antenas de C03 y C04 convierten el campo en señal; el término enlaza así el método con la materia de los casos.
+3. **Inducción como transferencia.** Inducir es también provocar en otros un proceso: talleres, mediación, publicación de código y esquemas FLOSSH que permiten replicar los dispositivos. Es el sentido que se evalúa con OE5.
+
+La inducción nunca es completa. Lo que el dispositivo revela es parcial, porque el hiperobjeto —la radionoosfera, el *océano electromagnético*— nunca se da entero en una sola manifestación (Morton, 2013). Esta reserva se piensa con la *aletheia* de Heidegger: la técnica es un modo de desocultar (Heidegger, 1995), y en la obra el desocultamiento se produce siempre junto con un ocultamiento (Heidegger, 2010); además, el útil que falla hace visible lo que en su uso pasaba inadvertido (Heidegger, 2003, § 16). La tesis denomina [*conocimiento artístico fallido*]{.por-verificar title="Concepto propio del autor: confirmar si tiene una fuente previa"} al saber que se obtiene precisamente en el límite, el error o la insuficiencia del dispositivo, y lo declara en cada nodo IND como límite explícito de la inducción.
+
+Con este marco, H1 y H2 siguen siendo contrastables: el *Novum Organum Artium* no sustituye sus criterios de apoyo y refutación, sino que explica por qué sus resultados se generalizan con cautela.
+:::
+
 ## 3.4 Protocolo documental: texto, archivo y corpus {#protocolo-documental}
 
 ### Relación entre el texto y el archivo audible y visible
 
-La tesis se presenta en formato híbrido. El **texto escrito sostiene el argumento**: toda afirmación debe poder leerse y evaluarse en él. El **archivo web** (audio, vídeo, imágenes, código, esquemas y datos) aporta evidencia y da acceso a la dimensión sensible de los resultados, pero no sustituye a la argumentación. Cuando una afirmación se apoya en un registro, el texto remite a su código.
+La tesis se presenta en formato híbrido. El **texto escrito sostiene el argumento**: toda afirmación debe poder leerse y evaluarse en él. El **archivo web** (audio, vídeo, imágenes, código, esquemas y datos) aporta evidencia y da acceso a la dimensión sensible de los resultados, pero no sustituye a la argumentación. Cuando una afirmación se apoya en un material de archivo, el texto remite a su código.
 
 La edición web es la de consulta; la edición PDF, la de depósito. En el PDF, cada material multimedia se representa mediante una imagen o un fotograma, un pie, un enlace y un código QR que lleva a la versión en línea. Las figuras (diagramas, gráficos y esquemas) y las imágenes (fotografías y dibujos) siguen series de numeración independientes, conforme a los [criterios editoriales](criterios-editoriales.qmd).
 
-### Estatuto de los registros
+### Estatuto de los materiales de archivo
 
-Un registro de audio o de vídeo de una obra vibratoria es documentación, no reproducción. Los infrasonidos, la vibración por contacto y la escala espacial de una instalación no se transmiten a través de unos auriculares o de una pantalla. Por ello, cada registro se clasifica y se describe con metadatos mínimos.
+Un registro de audio o de vídeo de una obra vibratoria es documentación, no reproducción. Los infrasonidos, la vibración por contacto y la escala espacial de una instalación no se transmiten a través de unos auriculares o de una pantalla. Por ello, cada material de archivo se clasifica y se describe con metadatos mínimos.
 
-| Tipo | Estatuto | Metadatos mínimos |
+| Material | Estatuto | Metadatos mínimos |
 | :--- | :--- | :--- |
-| **Registro bruto** | Evidencia de la señal captada | Código, fecha, lugar, dispositivo y versión, fases de la cadena, frecuencia de muestreo |
-| **Registro procesado** | Evidencia transformada | Lo anterior más los procesos aplicados (filtros, factor de escala, demodulación) |
+| **Material bruto** | Evidencia de la señal captada | Código, fecha, lugar, dispositivo y versión, fases de la cadena, frecuencia de muestreo |
+| **Material procesado** | Evidencia transformada | Lo anterior más los procesos aplicados (filtros, factor de escala, demodulación) |
 | **Documentación de obra** | Testimonio de una situación | Código, fecha, espacio, configuración, autoría de la captación |
 | **Material de proceso** | Trazabilidad | Fecha, iteración (A/B/C) y decisión asociada |
 | **Código y esquemas** | Instrumento reproducible | Versión, repositorio, licencia |
 
-: Tipos de registro, estatuto y metadatos. {#tbl-tipos-registro .column-page-right}
+: Materiales de archivo, estatuto y metadatos. {#tbl-tipos-registro .column-page-right}
 
 ### Apertura y memoria de los instrumentos
 
-El borrador describía un cuarto cuerpo de escucha, *sin memoria* o *abierto*. En esta redacción se integra como condición del protocolo: un instrumento abierto es aquel cuya configuración queda registrada, publicada y disponible para ser reconstruida. La memoria del instrumento —código versionado, esquemas, bitácoras— es lo que permite que los cuerpos tecnológicos de la tesis sean examinables y no cajas negras.
+El borrador describía un cuarto cuerpo de escucha, *sin memoria* o *abierto*. En esta redacción se integra en el cuerpo tecnológico, que comprende tanto el hardware y el software de captación como los de archivo: un instrumento abierto es aquel cuya configuración queda registrada, publicada y disponible para ser reconstruida. La memoria del instrumento —código versionado, esquemas, bitácoras— es lo que permite que el cuerpo tecnológico sea examinable y no una caja negra.
 
 ### Delimitación del corpus
 
-El corpus de la investigación está formado por los dispositivos, registros, obras y situaciones de mediación producidos durante el periodo doctoral dentro de los casos C01–C05. Las obras anteriores ([2010–2019]{.por-verificar}), citadas en la [motivación](introduccion.qmd), son antecedentes: explican la orientación del trabajo, pero no se utilizan como evidencia para contrastar las hipótesis.
+El corpus de la investigación está formado por los dispositivos, materiales de archivo, obras y situaciones de mediación producidos durante el periodo doctoral dentro de los casos C01–C05. Las obras anteriores ([2010–2019]{.por-verificar}), citadas en la [motivación](introduccion.qmd), son antecedentes: explican la orientación del trabajo, pero no se utilizan como evidencia para contrastar las hipótesis.
 
 ### Ética y conservación
 
-Los testimonios de participantes, en especial en los procesos de mediación con comunidades sordas, se recogen con consentimiento informado y se anonimizan salvo autorización expresa. Los procedimientos con participantes se ajustarán a la normativa ética de la universidad. La tesis se inscribe en el [Programa de Doctorado en Investigación en Arte Contemporáneo](https://www.ehu.eus/es/web/doktoregoa/doctorado-en-investigacion-en-arte-contemporaneo) de la Universidad del País Vasco / Euskal Herriko Unibertsitatea (UPV/EHU) y se depositará en el repositorio institucional de la universidad. El repositorio y sus archivos multimedia se conservan, además, en una copia local y con identificador persistente, para que los enlaces de la edición PDF sigan siendo válidos tras la defensa.
+Los testimonios de participantes, en especial en los procesos de mediación con comunidades sordas, se recogen con consentimiento informado y se anonimizan salvo autorización expresa. Los procedimientos con participantes se ajustarán a la normativa ética de la universidad. La tesis se inscribe en el [Programa de Doctorado en Investigación en Arte Contemporáneo](https://www.ehu.eus/es/web/doktoregoa/doctorado-en-investigacion-en-arte-contemporaneo) de la Universidad del País Vasco / Euskal Herriko Unibertsitatea (UPV/EHU) y se depositará en el repositorio institucional de la universidad. El repositorio y sus archivos multimedia se conservan, además, en una copia local y [con identificador persistente]{.por-verificar}, para que los enlaces de la edición PDF sigan siendo válidos tras la defensa.
 
 ### Guía de lectura
 
 - **Lectura secuencial o nodal:** cada capítulo puede leerse completo, de `UMB` a `IND`, o consultarse por códigos concretos (`C02-PRO-01`, `C02-DER-01`, etc.).
-- **Escucha y documentación:** los registros se consultan como documentación analítica. No es necesario reproducir las condiciones vibratorias de las obras para evaluar la tesis.
+- **Escucha y documentación:** los materiales de archivo se consultan como documentación analítica. No es necesario reproducir las condiciones vibratorias de las obras para evaluar la tesis.
 
 ## Referencias del capítulo
 
 ::: {.referencias-capitulo}
 
-Beck, K., Beedle, M., van Bennekum, A., Cockburn, A., Cunningham, W., Fowler, M., … Thomas, D. (2001). *Manifesto for Agile Software Development*. <https://agilemanifesto.org/>
+[Bacon, F. (1620). *Novum organum*. Apud Joannem Billium. (Falta la edición española consultada).]{.por-verificar}
+
+Beck, K., Beedle, M., van Bennekum, A., Cockburn, A., Cunningham, W., Fowler, M., … Thomas, D. (2001). *Manifesto for agile software development*. <https://agilemanifesto.org/>
 
 [Chion, M. (1998). *El sonido: Música, cine, literatura…* Paidós.]{.por-verificar}
+
+Heidegger, M. (1995). La pregunta por la técnica. En *Conferencias y artículos* ([E. Barjau, Trad.]{.por-verificar}). Ediciones del Serbal. (Obra original publicada en 1954)
+
+Heidegger, M. (2003). *Ser y tiempo* (J. E. Rivera, Trad.). Trotta.
+
+Heidegger, M. (2010). El origen de la obra de arte. En *Caminos de bosque* (H. Cortés y A. Leyte, Trads.). Alianza Editorial.
+
+Morton, T. (2013). *Hyperobjects: Philosophy and ecology after the end of the world*. University of Minnesota Press.
 
 Rheinberger, H.-J. (1997). *Toward a history of epistemic things: Synthesizing proteins in the test tube*. Stanford University Press.
 

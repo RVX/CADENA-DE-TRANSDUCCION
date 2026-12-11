@@ -9,6 +9,19 @@ Adopto APA 7 para las citas y referencias, sujeto a las normas específicas del 
 
 Esta página establece el procedimiento de trabajo. **El procesamiento APA 7 todavía no está activado**: faltan una base bibliográfica validada y el archivo de estilo CSL. Los marcadores existentes como `[cite: 10]` no son citas válidas de Quarto ni identifican por sí mismos una fuente verificable. No los convertiré por conjetura ni los eliminaré para aparentar una revisión concluida.
 
+### Marcas de revisión
+
+Durante la redacción, el texto pendiente se señala con cuatro marcas visibles en la web y en el PDF. Al pasar el puntero, una nota explica el motivo de cada una. Todas deben desaparecer antes del depósito.
+
+| Marca | Color | Uso |
+| :--- | :--- | :--- |
+| [Por verificar]{.por-verificar} | Verde | Dato, fecha, valor o referencia pendiente de cotejo |
+| [Por citar]{.por-citar} | Ámbar | Marcas `[cite: N]` del borrador; experiencias relatadas o interpretaciones críticas sin fuente identificable |
+| [Por revisar]{.por-revisar} | Azul | Incoherencia conceptual o estructural que debe decidir el autor |
+| Propuesta | Violeta (bloque) | Texto redactado durante la revisión, pendiente de aprobación del autor |
+
+: Marcas de revisión del manuscrito. {#tbl-marcas-revision}
+
 ### Revisión lingüística y terminológica
 
 Antes de publicar revisaré ortografía, tildes, concordancia, puntuación y coherencia terminológica con el rigor exigible a una tesis doctoral. Emplearé mayúscula inicial en títulos y epígrafes, sin trasladar al español la capitalización de títulos inglesa; respetaré los nombres propios y las denominaciones originales de obras e instituciones. Escribiré los prefijos unidos a la base cuando corresponda —«cocreación», «microrrelieve», «reemisión»— y mantendré coherentes los símbolos, las unidades y la notación numérica.

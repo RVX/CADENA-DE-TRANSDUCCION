@@ -8,7 +8,7 @@ Este glosario reúne, en orden alfabético, los términos especializados que apa
 **Estado editorial:** los términos de los capítulos 1–3 están contrastados con las fuentes citadas en las [referencias](referencias.qmd). Los de los capítulos todavía no desarrollados tienen carácter provisional.
 
 ::: {.content-visible when-format="html"}
-En la edición web, cada aparición de un término en los capítulos del ensayo enlaza con esta página y muestra su definición al pasar el puntero. La Síntesis y Proposición se mantiene sin enlaces para facilitar su lectura.
+En la edición web, la primera aparición de cada término en cada capítulo del ensayo enlaza con esta página y muestra su definición al pasar el puntero. La Síntesis y Proposición se mantiene sin enlaces para facilitar su lectura.
 :::
 
 <!--
@@ -25,6 +25,9 @@ MANTENIMIENTO (no se publica)
 
 [Acoplamiento]{#g-acoplamiento formas="acoplamiento|acoplamientos"}
 :   Interacción que permite transferir energía entre sistemas, por ejemplo, entre un altavoz, una tarima y un cuerpo. En el plano metodológico empleo también el término para estudiar sus relaciones, sin asumir que una relación social sea equivalente a un mecanismo físico.
+
+[Aletheia (desocultamiento)]{#g-aletheia formas="aletheia|desocultamiento"}
+:   Término griego que Heidegger interpreta como desocultamiento (*Entbergung*): la verdad como salida de lo oculto, que conserva siempre una reserva de lo no desocultado (Heidegger, 2010). En «La pregunta por la técnica», la técnica moderna es también un modo de desocultar (Heidegger, 1995). En la tesis nombra lo que el dispositivo hace perceptible sin agotar el fenómeno; véase [Novum Organum Artium](#g-novum-organum-artium).
 
 [Amplificación y ganancia]{#g-amplificacion-y-ganancia formas="amplificación|ganancia"}
 :   La amplificación modifica la magnitud de una señal mediante un sistema alimentado energéticamente. La ganancia expresa la relación entre salida y entrada; debe indicarse qué magnitud se compara y bajo qué condiciones.
@@ -63,10 +66,13 @@ MANTENIMIENTO (no se publica)
 :   Nociones que se desplazan entre disciplinas y adquieren precisión en cada uso, en lugar de funcionar como definiciones cerradas (Bal, 2002). La tesis emplea así los tres cuerpos de escucha.
 
 [Conducción ósea]{#g-conduccion-osea formas="conducción ósea"}
-:   Transmisión de vibraciones mecánicas a través de estructuras del cráneo que puede estimular el sistema auditivo. No es sinónimo de percepción táctil ni prueba, por sí sola, de una escucha independiente de la cóclea.
+:   Transmisión de vibraciones mecánicas a través de estructuras del cráneo que estimula la cóclea sin pasar por el oído externo y medio. En la tesis se considera un modo de [escucha no coclear](#g-escucha-no-coclear), porque desborda la vía aérea timpánica. No es sinónimo de percepción táctil.
+
+[Conocimiento artístico fallido]{#g-conocimiento-artistico-fallido formas="conocimiento artístico fallido|conocimiento fallido"}
+:   [Concepto propuesto por el autor]{.por-verificar}: saber que se obtiene en el límite, el error o la insuficiencia del dispositivo, cuando este no consigue hacer perceptible la totalidad del fenómeno. Se apoya en el útil averiado que se hace visible (Heidegger, 2003, § 16) y en la parcialidad del [hiperobjeto](#g-hiperobjeto). Cada nodo IND lo declara como límite explícito de la inducción.
 
 [Cuerpos de escucha]{#g-cuerpos-de-escucha formas="cuerpos de escucha"}
-:   Los tres ámbitos entre los que la tesis articula la escucha: **humano** (vías coclear, vibrotáctil y propioceptiva), **arquitectónico** (resonancia de estructuras, salas y suelos) y **tecnológico** (sensores, antenas, circuitos y algoritmos). La apertura y la memoria de los instrumentos no se tratan como un cuarto cuerpo, sino como condición del protocolo documental.
+:   Los tres ámbitos entre los que la tesis articula la escucha: **humano** (vía aérea timpánica y modos no cocleares: óseos, vibrotáctiles, hápticos y propioceptivos), **arquitectónico** (resonancia de estructuras, salas y suelos) y **tecnológico** (hardware y software de captación y de archivo: sensores, antenas, circuitos, algoritmos, código y datos versionados). La apertura y la memoria de los instrumentos no forman un cuarto cuerpo: se integran en el cuerpo tecnológico.
 
 [Decibelio (dB)]{#g-decibelio formas="decibelio|decibelios"}
 :   Unidad logarítmica que expresa una relación entre magnitudes. Un valor en dB necesita su referencia: dB SPL, por ejemplo, expresa un nivel de presión sonora relativo a una presión de referencia. No debo comparar valores con referencias o ponderaciones distintas como si fueran equivalentes.
@@ -87,7 +93,7 @@ MANTENIMIENTO (no se publica)
 :   Representación de la evolución temporal de una característica de la señal, habitualmente su amplitud. Su cálculo depende del método de extracción y de la escala temporal elegida.
 
 [Escucha no coclear]{#g-escucha-no-coclear formas="escucha no coclear"}
-:   Expresión con un sentido doble. En sentido fisiológico, designa vías de recepción distintas de la cóclea, como la percepción vibrotáctil; la conducción ósea no lo es en sentido estricto, porque estimula la cóclea. En sentido estético, siguiendo a Kim-Cohen (2009), designa una escucha que no se agota en la sensación auditiva. No es un diagnóstico ni permite deducir mecanismos fisiológicos.
+:   Modos perceptivos hápticos, óseos, propioceptivos, somáticos e indiciales que desbordan la vía aérea timpánica y el oído como receptor único. El criterio no es si la vibración llega a la cóclea: la [conducción ósea](#g-conduccion-osea) la estimula y, sin embargo, se incluye. En sentido estético, siguiendo a Kim-Cohen (2009), designa también una escucha que no se agota en la sensación auditiva. No es un diagnóstico ni permite deducir mecanismos fisiológicos. Debe distinguirse de la escucha de fenómenos infra- o ultraumbral ([infrasonido](#g-infrasonido), [ultrasonido](#g-ultrasonido), emisiones electromagnéticas): estos se sitúan fuera del rango aéreo audible o del espectro perceptible y requieren un escalado técnico para hacerse perceptibles.
 
 [Escucha profunda (*deep listening*)]{#g-escucha-profunda formas="escucha profunda|deep listening"}
 :   Práctica de atención ampliada a la experiencia sonora y corporal. Su uso como tradición o metodología concreta requiere atribución y contextualización bibliográfica, no solo una traducción del término.
@@ -132,7 +138,7 @@ MANTENIMIENTO (no se publica)
 :   «Táctil» se refiere al tacto; «háptico» puede incluir exploración activa y componentes propioceptivos; «somático» alude más ampliamente al cuerpo. No los empleo como términos intercambiables.
 
 [Hardware y software libres]{#g-hardware-y-software-libres formas="hardware libre|software libre|hardware abierto|FLOSSH"}
-:   Dispositivos y programas cuyos términos de licencia permiten determinadas formas de estudio, modificación y redistribución. El acceso a un archivo no basta para considerarlo libre: debo comprobar licencia y documentación disponible. En la tesis, FLOSSH (*Free/Libre and Open Source Software and Hardware*) designa la publicación conjunta de software y hardware bajo esas condiciones, con las definiciones de la Open Source Hardware Association (OSHWA) como referencia.
+:   Dispositivos y programas cuyos términos de licencia permiten determinadas formas de estudio, modificación y redistribución. El acceso a un archivo no basta para considerarlo libre: debo comprobar licencia y documentación disponible. En la tesis, FLOSSH (*Free/Libre and Open Source Software and Hardware*) designa la publicación conjunta de software y hardware bajo esas condiciones, con las definiciones de la Open Source Hardware Association (OSHWA) como referencia. Su finalidad es que los instrumentos de la tesis sean auditables y replicables por terceros.
 
 [Hidrófono]{#g-hidrofono formas="hidrófono|hidrófonos"}
 :   Transductor destinado a captar sonido en un medio acuático. Su sensibilidad, directividad, ruido propio y banda útil condicionan el registro.
@@ -142,6 +148,9 @@ MANTENIMIENTO (no se publica)
 
 [Índice]{#g-indice formas="huella indicial"}
 :   Signo producido por una conexión física con su causa, como una huella (Krauss, 1977). Toda transducción genera una huella indicial de un fenómeno que no se percibe directamente.
+
+[Inducción]{#g-induccion formas="inducción epistémica|inducción estética|inducción electromagnética|inducción física"}
+:   Nombre del quinto nodo (IND), empleado en tres sentidos: *epistémico*, como ascenso de los casos particulares a lo general (Bacon, 1620), desplazado hacia una inducción estética y experiencial ([Novum Organum Artium](#g-novum-organum-artium)); *físico*, como generación de corriente en un conductor por un campo magnético variable (ley de Faraday); y de *transferencia*, como apertura del proceso a otras personas mediante mediación, talleres y publicación FLOSSH. Véase la [Metodología](metodologia.qmd#induccion).
 
 [Infrasonido]{#g-infrasonido formas="infrasonido|infrasonidos"}
 :   Sonido situado convencionalmente por debajo de 20 Hz. Ese límite no establece una separación absoluta entre lo perceptible y lo imperceptible: la detección depende también del nivel, la duración y las condiciones de exposición.
@@ -176,6 +185,9 @@ MANTENIMIENTO (no se publica)
 [Nodos (UMB, PRO, DER, RES, IND)]{#g-nodos formas="cinco nodos|nodos"}
 :   Rejilla constante de cinco apartados que estructura cada caso C01–C05: umbral de inaudibilidad (UMB), órgano protésico (PRO), acoplamiento y deriva (DER), resonancia espacial (RES) e inducción (IND). Cada nodo corresponde a un objetivo específico; cada apartado se cita con un código `C0X-NOD-NN`.
 
+[Novum Organum Artium]{#g-novum-organum-artium formas="Novum Organum Artium"}
+:   Marco de fondo de la tesis, propuesto por el autor a partir del *Novum organum* de Bacon (1620): una inducción estética y experiencial en la que instrumentos y obras funcionan como órganos de conocimiento de casos situados. El dispositivo desvela ([aletheia](#g-aletheia)) sin agotar la totalidad del [hiperobjeto](#g-hiperobjeto); de ahí la atención al [conocimiento artístico fallido](#g-conocimiento-artistico-fallido). No sustituye los criterios de contraste de H1 y H2 (véase [Hipótesis y objetivos](hipotesis-objetivos.qmd#novum-organum-artium)).
+
 [Onda mecánica longitudinal]{#g-onda-mecanica-longitudinal formas="onda mecánica longitudinal|ondas mecánicas"}
 :   Perturbación que se propaga en un medio material con oscilaciones paralelas a la dirección de propagación. El sonido en el aire se describe habitualmente mediante este modelo.
 
@@ -192,10 +204,7 @@ MANTENIMIENTO (no se publica)
 :   Construcción de versiones de prueba para contrastar decisiones técnicas o artísticas. Registro versiones, materiales, fallos y criterios de evaluación para que el prototipo pueda analizarse como parte de la investigación.
 
 [Radionoosfera]{#g-radionoosfera formas="radionoosfera"}
-:   Término propuesto por el autor a partir de la *noosfera* de Vernadsky y Teilhard de Chardin: estado de la hertziosfera electromagnética que almacena los restos culturales y naturales de las transmisiones refractadas y reflejadas en la ionosfera terrestre (Mazón Gardoqui, 2023).
-
-[Registros (medición, bitácora, experiencia y crítica)]{#g-registros formas="demarcación de registros|cuatro registros"}
-:   Los cuatro tipos de material de la investigación, cada uno con un valor probatorio distinto. Cada afirmación de la tesis indica de qué registro procede (véase la [Metodología](metodologia.qmd#epistemologia)).
+:   Término propuesto por el autor a partir de la *noosfera* de Vernadsky y Teilhard de Chardin: estado de la hertziosfera electromagnética que almacena los restos culturales y naturales de las transmisiones refractadas y reflejadas en la ionosfera terrestre (Mazón Gardoqui, 2023). En la tesis designa la envolvente electromagnética terrestre donde convergen emisiones geogénicas e ionosféricas y transmisiones humanas, en diálogo con el «océano de ondas electromagnéticas» que Morton describe como [hiperobjeto](#g-hiperobjeto) (Morton, 2016, p. 274).
 
 [Ruido propio]{#g-ruido-propio formas="ruido propio"}
 :   Fluctuación no deseada generada por el propio sistema de medida. La expresión «ruido ultrabajo» requiere una especificación cuantitativa con banda, condiciones y unidad de medida.
@@ -215,8 +224,11 @@ MANTENIMIENTO (no se publica)
 [Tarima flotante]{#g-tarima-flotante formas="tarima flotante|tarimas flotantes"}
 :   Plataforma apoyada mediante elementos que modifican su conexión mecánica con el suelo. Su comportamiento vibratorio depende de masa, rigidez, amortiguamiento y apoyos; el nombre no garantiza aislamiento.
 
+[Tipos de evidencia (mediciones instrumentales, observaciones de proceso, experiencias relatadas e interpretaciones críticas)]{#g-tipos-de-evidencia formas="tipos de evidencia|tipo de evidencia|demarcación de las evidencias"}
+:   Los cuatro estatutos de los materiales de la investigación, cada uno con un valor probatorio distinto: *mediciones instrumentales* (parámetros físicos o eléctricos bajo condiciones declaradas), *observaciones de proceso* (bitácoras fechadas, versiones, montajes y decisiones de diseño), *experiencias relatadas* (descripciones perceptivas, somáticas o de mediación) e *interpretaciones críticas* (lecturas con fuentes identificables). Cada afirmación indica de qué tipo procede (véase la [Metodología](metodologia.qmd#epistemologia)). No deben confundirse con el *registro*, primer momento del ciclo recursivo, ni con los *materiales de archivo*.
+
 [Transducción]{#g-transduccion formas="transducción|transducciones"}
-:   Conversión entre formas de energía o entre una magnitud física y una señal que permite medirla o actuar sobre ella. En la tesis también funciona como concepto crítico de mediación: ese uso debe distinguirse de su definición instrumental.
+:   Conversión entre formas de energía o entre una magnitud física y una señal que permite medirla o actuar sobre ella. En la tesis también funciona como concepto crítico de mediación: ese uso debe distinguirse de su definición instrumental. En ese sentido crítico, designa la transformación continua de energía entre dominios físicos, somáticos, cognitivos, eléctricos y algorítmicos, y el acoplamiento e individuación perceptiva en clave simondoniana: para Simondon, la transducción es una operación por la que una actividad se propaga paso a paso dentro de un dominio, de modo que cada región estructurada sirve de principio de estructuración a la siguiente (Simondon, [2009]{.por-verificar title="Confirmar el año de la edición de Cactus y añadir la página"}).
 
 [Ultrasonido]{#g-ultrasonido formas="ultrasonido|ultrasonidos"}
 :   Sonido situado convencionalmente por encima de 20 kHz. Una señal superior a 18 kHz puede ser de muy alta frecuencia audible para algunas personas, pero no se clasifica automáticamente como ultrasónica.

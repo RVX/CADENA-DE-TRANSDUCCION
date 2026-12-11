@@ -11,7 +11,7 @@ subtitle: "I N F R A — Variaciones para Cuerpo, Espacio y Sistema de amplifica
 **SERVER:** `/tesis/c02/` · `http://infra.soy` (`/dispositivos/` · `/mediadores/`)
 :::
 
-El caso C02 examina los regímenes de vibración mecánica, presión acústica, graves y subgraves, conducción ósea y percepción vibrotáctil, tomando como eje el proyecto *I N F R A: Variaciones para Cuerpo, Espacio y Sistema de amplificación*. La conducción ósea estimula la cóclea; por tanto, aquí «escucha expandida» nombra el conjunto de vías cocleares, vibrotáctiles y propioceptivas, sin clasificar la conducción ósea como fisiológicamente no coclear. El dispositivo técnico, el cuerpo humano y el entorno arquitectónico configuran un circuito en el que el instrumento opera como agente epistémico y la vibración se vuelve materia de escucha compartida.
+El caso C02 examina los regímenes de vibración mecánica, presión acústica, graves y subgraves, conducción ósea y percepción vibrotáctil, tomando como eje el proyecto *I N F R A — Variaciones para Cuerpo, Espacio y Sistema de amplificación*. Aquí «escucha expandida» nombra el conjunto de la vía aérea timpánica y de los modos no cocleares —óseos, vibrotáctiles y propioceptivos—; la conducción ósea se incluye entre estos últimos aunque estimule la cóclea, porque desborda la vía aérea. El dispositivo técnico, el cuerpo humano y el entorno arquitectónico configuran un circuito en el que [el instrumento opera como agente epistémico y la vibración se vuelve materia de escucha compartida]{.por-citar title="Interpretación crítica sin fuente: ¿Rheinberger (1997) u otra referencia?"}.
 
 ::: {.column-page-right}
 
@@ -23,4 +23,21 @@ El caso C02 examina los regímenes de vibración mecánica, presión acústica, 
 | **C02-RES-01** | Resonancia espacial | *I N F R A — Variaciones para Cuerpo, Espacio y Sistema de amplificación* | `/tesis/c02/res-01` |
 | **C02-IND-01** | Inducción | Mediación con comunidades sordas, laboratorios abiertos y banco de herramientas | `/tesis/c02/ind-01` |
 
+:::
+
+### Ciclo recursivo del caso {#c02-ciclo}
+
+::: {.propuesta title="Texto propuesto: pendiente de aprobación del autor"}
+**Propuesta.** El proceso de *I N F R A* no dispone de bitácoras fechadas ni de mediciones de la sala o de la tarima. Por ello, el ciclo *registro → análisis → reflexión → transformación* se reconstruye retrospectivamente a partir de los materiales que ya recoge el capítulo, como prevé la [Metodología](../metodologia.qmd#epistemologia):
+
+| Momento | Materiales del caso | Tipo de evidencia | Nodo |
+| :--- | :--- | :--- | :--- |
+| **1. Registro** | Imágenes de *focus stacking*, grabaciones con teléfono móvil y lente de aumento, documentación de las funciones | Material bruto y documentación de obra | UMB, RES |
+| **2. Análisis** | Envolvente lineal, escala en decibelios y espectrograma FFT; propiedades de la tarima flotante y resonancias del recinto | Mediciones instrumentales (pendientes de declarar sus condiciones) | UMB, DER |
+| **3. Reflexión** | Testimonios del laboratorio con A.S.O.R.C.O., intérpretes y público; lectura con las fuentes y con H1 y H2 | Experiencias relatadas e interpretaciones críticas | DER, RES |
+| **4. Transformación** | De pieza audiovisual a obra escénica; el sistema de amplificación pasa a la tarima; propuesta del contenedor en El Alto; cuaderno de trabajo, banco de herramientas y documental | Observaciones de proceso | DER, IND |
+
+: Reconstrucción del ciclo recursivo en C02. {#tbl-c02-ciclo}
+
+Al no existir una comparación controlada entre versiones, H2 se considerará en este caso *no evaluable* o *matizada*, y H1 se contrastará solo con la trazabilidad que permitan los materiales publicados.
 :::

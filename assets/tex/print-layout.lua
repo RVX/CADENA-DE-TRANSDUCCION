@@ -98,9 +98,30 @@ local function print_index(div)
   return blocks
 end
 
+local BLOQUES_REVISION = {
+  ["propuesta"] = "7E22CE",
+  ["por-revisar"] = "1D4ED8",
+}
+
+-- Coloured rules instead of a box: longtable cannot live inside tcolorbox.
+local function revision_block(div, color)
+  local rule = "\\par\\noindent{\\color[HTML]{" .. color .. "}\\rule{\\linewidth}{0.8pt}}\\par"
+  local content = pandoc.List({pandoc.RawBlock("latex", rule)})
+  content:extend(div.content)
+  content:insert(pandoc.RawBlock("latex", rule))
+  return content
+end
+
 function Div(div)
   if FORMAT:match("latex") and div.classes:includes("indice-tesis") then
     return print_index(div)
+  end
+  if FORMAT:match("latex") then
+    for clase, color in pairs(BLOQUES_REVISION) do
+      if div.classes:includes(clase) then
+        return revision_block(div, color)
+      end
+    end
   end
   if not FORMAT:match("latex") or not div.classes:includes("column-page-right")
     or #div.content ~= 1 or div.content[1].t ~= "Table" then
@@ -134,11 +155,26 @@ function CodeBlock(block)
     "{\\lightfont\\fontsize{14}{20}\\selectfont " .. subtitle .. "\\par}")
 end
 
+local COLORES_REVISION = {
+  ["por-verificar"] = "1B7A3E",
+  ["por-citar"] = "A15C07",
+  ["por-revisar"] = "1D4ED8",
+}
+
 function Span(span)
-  if not FORMAT:match("latex") or not span.classes:includes("por-verificar") then
+  if not FORMAT:match("latex") then
     return
   end
-  local content = pandoc.List({pandoc.RawInline("latex", "\\textcolor[HTML]{1B7A3E}{")})
+  local color
+  for clase, valor in pairs(COLORES_REVISION) do
+    if span.classes:includes(clase) then
+      color = valor
+    end
+  end
+  if not color then
+    return
+  end
+  local content = pandoc.List({pandoc.RawInline("latex", "\\textcolor[HTML]{" .. color .. "}{")})
   content:extend(span.content)
   content:insert(pandoc.RawInline("latex", "}"))
   return content

@@ -45,15 +45,15 @@ La investigación articula la escucha entre tres cuerpos. Se emplean como *conce
 
 | Cuerpo | Formulación en el borrador | Vías de recepción y transducción | Casos donde predomina |
 | :--- | :--- | :--- | :--- |
-| **Humano** | Cuerpo sin oídos | Vía coclear (aérea y ósea), vibrotáctil y propioceptiva | C02, C01 |
-| **Arquitectónico** | Cuerpo sin cercha | Resonancia de estructuras, salas y suelos; acoplamiento con el terreno | C01, C02, C05 |
-| **Tecnológico** | Cuerpo sin energía | Sensores, antenas, circuitos y algoritmos como órganos de captación y reemisión | C03, C04, C05 |
+| **Humano** | Cuerpo sin oídos | Vía aérea timpánica y modos no cocleares: conducción ósea, percepción vibrotáctil, háptica y propioceptiva | C01, C02 |
+| **Arquitectónico** | Cuerpo sin cercha | Resonancia de estructuras, salas y suelos; acoplamiento con el terreno | C01, C02, [C04]{.por-revisar title="La metodología asigna también el cuerpo arquitectónico a C04; confirmar cuando se suba el capítulo."}, C05 |
+| **Tecnológico** | Cuerpo sin energía | Hardware y software de captación y de archivo: sensores, antenas, circuitos y algoritmos, junto con el código y los datos versionados que los documentan | C03, C04, C05 |
 
 : Tres cuerpos de escucha y su papel en los casos de estudio. {#tbl-tres-cuerpos .column-page-right}
 
-El borrador de trabajo contemplaba un cuarto cuerpo, *sin memoria* o *abierto*, asociado al código y al archivo. En esta redacción no se trata como un cuerpo receptor, sino como una condición transversal de los otros tres: la apertura y la memoria de los instrumentos. Se desarrolla en el [protocolo documental](metodologia.qmd#protocolo-documental). Esta decisión mantiene la coherencia con la [Síntesis y Proposición](sintesis.qmd).
+El borrador de trabajo contemplaba un cuarto cuerpo, *sin memoria* o *abierto*, asociado al código y al archivo. En esta redacción no se trata como un cuerpo independiente, sino que se integra en el cuerpo tecnológico: el hardware capta y el software procesa, versiona y archiva, de modo que la apertura y la memoria de los instrumentos forman parte de ese mismo cuerpo. Sus condiciones se desarrollan en el [protocolo documental](metodologia.qmd#protocolo-documental). Esta decisión mantiene la coherencia con la [Síntesis y Proposición](sintesis.qmd).
 
-Es necesaria una precisión fisiológica. La conducción ósea no es, en sentido estricto, una escucha no coclear: la vibración del cráneo estimula la cóclea sin pasar por el oído externo y medio. Son extracocleares, en cambio, las percepciones vibrotáctiles mediadas por mecanorreceptores de la piel y de los tejidos profundos. En esta tesis, *no coclear* tiene un sentido doble. En sentido fisiológico designa las vías de recepción distintas de la cóclea; en sentido estético, siguiendo a Kim-Cohen, una escucha que no se agota en la sensación auditiva. Cada capítulo indicará cuál de los dos sentidos emplea.
+Es necesaria una precisión sobre el término *no coclear*. En esta tesis no depende de que la vibración llegue o no a la cóclea, sino de que la percepción desborde la vía aérea timpánica y el oído como receptor único. Por ello, la conducción ósea se incluye entre los modos no cocleares, aunque la vibración del cráneo estimule la cóclea sin pasar por el oído externo y medio; junto a ella se sitúan las percepciones vibrotáctiles mediadas por mecanorreceptores de la piel y de los tejidos profundos, y las hápticas, propioceptivas, somáticas e indiciales. El término conserva además el sentido estético que le da Kim-Cohen (2009): una escucha que no se agota en la sensación auditiva. Debe distinguirse de la escucha de fenómenos infra- o ultraumbral, que quedan fuera del rango aéreo audible o del espectro perceptible y requieren un escalado técnico.
 
 ## 1.5 Motivación: una trayectoria entre la imagen, la radio y el hardware abierto {#motivacion}
 
@@ -70,8 +70,8 @@ La tercera es la **construcción de instrumentos abiertos**. Una serie de proyec
 - [*O*]{.por-verificar} ([2013]{.por-verificar});
 - el mapeo de la red eléctrica de la [costa este de Estados Unidos]{.por-verificar} ([2013]{.por-verificar});
 - el trabajo con parques eólicos en [Alemania]{.por-verificar} ([2014]{.por-verificar});
-- [*LIMENIA*]{.por-verificar} ([2014]{.por-verificar}), con Mario de Vega en el marco de ://R;
-- [*SIGNUM*]{.por-verificar} ([2015]{.por-verificar}), un conjunto de receptores de hardware abierto para ocho rangos de frecuencia;
+- [*LIMENIA*]{.por-verificar} ([2014]{.por-verificar}), con Mario de Vega [en el marco de ://R]{.por-verificar};
+- [*SIGNUM*]{.por-verificar} ([2015]{.por-verificar}), un conjunto de receptores de hardware abierto para [ocho rangos de frecuencia]{.por-verificar};
 - *LIMEN: Ecologies of Transmission* (2016), publicación editada con Mario de Vega y Daniela Silvestrin (de Vega et al., 2016);
 - la instalación de una antena ELF-VLF en la Estación Alemana de Recepción Antártica [GARS O'Higgins](https://es.wikipedia.org/wiki/Estaci%C3%B3n_Alemana_de_Recepci%C3%B3n_Ant%C3%A1rtica), en la península Antártica ([2019]{.por-verificar}).
 
@@ -94,7 +94,7 @@ Estos antecedentes motivan la investigación, pero no la sustituyen. La tesis no
 
 ## 1.6 Estructura de la tesis {#estructura-tesis}
 
-Tras esta introducción, el capítulo de [Hipótesis y objetivos](hipotesis-objetivos.qmd) formula las proposiciones que la investigación somete a contraste. La [Metodología](metodologia.qmd) establece su estatuto probatorio, el modelo operativo de la cadena de transducción, el diseño de los cinco casos y el protocolo documental. El marco teórico desarrolla la organología crítica de la transducción y su relación con las ecologías de lo inaudible. Los cinco capítulos del desarrollo práctico-experimental (C01–C05) aplican un mismo esquema de cinco nodos. Las [conclusiones](conclusiones.qmd) contrastan los resultados con las hipótesis. El [índice](indice.qmd) ofrece el mapa completo de lectura.
+Tras esta introducción, el capítulo de [Hipótesis y objetivos](hipotesis-objetivos.qmd) formula las proposiciones que la investigación somete a contraste. La [Metodología](metodologia.qmd) establece su estatuto probatorio, el modelo operativo de la cadena de transducción, el diseño de los cinco casos y el protocolo documental. El marco teórico desarrolla la organología crítica de la transducción y su relación con las ecologías de lo inaudible. Los cinco capítulos del desarrollo práctico-experimental (C01–C05) aplican un mismo esquema de cinco nodos. Las [Conclusiones](conclusiones.qmd) contrastan los resultados con las hipótesis. El [índice](indice.qmd) ofrece el mapa completo de lectura.
 
 ## Referencias del capítulo
 

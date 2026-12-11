@@ -14,6 +14,12 @@
   --index-link-bg: #f6f6f6;
   --verificar-bg: #dcf2e3;
   --verificar-ink: #14532d;
+  --citar-bg: #fdecc8;
+  --citar-ink: #713f12;
+  --revisar-bg: #dbeafe;
+  --revisar-ink: #1e3a8a;
+  --propuesta-bg: #f3e8ff;
+  --propuesta-borde: #9333ea;
   --font-sans: "Segoe UI", system-ui, -apple-system, sans-serif;
   --font-serif: "Georgia", "Times New Roman", serif;
   --font-mono: "JetBrains Mono", Consolas, monospace;
@@ -438,18 +444,65 @@ body.modo-oscuro {
   --index-link-bg: #272727;
   --verificar-bg: #163d25;
   --verificar-ink: #9be7b4;
+  --citar-bg: #4a3410;
+  --citar-ink: #fcd98b;
+  --revisar-bg: #1c2f57;
+  --revisar-ink: #bfd6fe;
+  --propuesta-bg: #2e1d42;
+  --propuesta-borde: #c084fc;
   background-color: var(--bg-page);
   color: var(--ink-main);
 }
 
-/* Datos pendientes de verificación por el autor. */
-.por-verificar {
-  background-color: var(--verificar-bg);
-  color: var(--verificar-ink);
+/* Marcas de revisión del autor:
+   verde = dato pendiente de verificación; ámbar = cita o fuente pendiente
+   ([cite: N], experiencias e interpretaciones sin fuente); azul = coherencia
+   conceptual por revisar; violeta = texto propuesto pendiente de aprobación. */
+.por-verificar,
+.por-citar,
+span.por-revisar {
   border-radius: 0.2em;
   padding: 0 0.2em;
   box-decoration-break: clone;
   -webkit-box-decoration-break: clone;
+}
+
+.por-verificar {
+  background-color: var(--verificar-bg);
+  color: var(--verificar-ink);
+}
+
+.por-citar {
+  background-color: var(--citar-bg);
+  color: var(--citar-ink);
+}
+
+.por-revisar {
+  background-color: var(--revisar-bg);
+  color: var(--revisar-ink);
+}
+
+span.por-citar[title],
+span.por-revisar[title] {
+  cursor: help;
+}
+
+div.por-revisar,
+div.propuesta {
+  border-left: 4px solid var(--revisar-ink);
+  border-radius: 0.3em;
+  margin: 1.2rem 0;
+  padding: 0.7rem 1rem;
+}
+
+div.propuesta {
+  background-color: var(--propuesta-bg);
+  border-left-color: var(--propuesta-borde);
+}
+
+div.por-revisar > :last-child,
+div.propuesta > :last-child {
+  margin-bottom: 0;
 }
 
 /* Términos enlazados al glosario y su definición emergente. */

@@ -4,13 +4,17 @@ subtitle: "Módulos generadores de onda/ruido, amplificación de bajas frecuenci
 ---
 
 ::: {.ficha-nodo}
-**NODO:** C02-PRO-01 | Órgano protésico: Módulos de onda/ruido, amplificación y señales  
+**NODO:** C02-PRO-01 | Órgano protésico: módulos de onda/ruido, amplificación y señales  
 **PROYECTO:** I N F R A — Variaciones para Cuerpo, Espacio y Sistema de amplificación  
 **ÁMBITO:** Vibración mecánica, presión acústica, graves y subgraves, conducción ósea y percepción vibrotáctil  
 **SERVER:** `/tesis/c02/pro-01` · `https://infra.soy/dispositivos/`
 :::
 
-Desde una perspectiva de organología crítica en la investigación artística, diseñar y ensamblar dispositivos propios —apoyándose en prototipado rápido y recursos abiertos— evita depender de soluciones cerradas que ocultan sus criterios de filtrado, escalado y ganancia. En *I N F R A*, el dispositivo funciona como **instrumento epistémico**: cada etapa de la cadena de señal condiciona qué oscilaciones o intensidades se vuelven accesibles y qué transformaciones sufren al pasar de un dominio físico a otro.
+Desde una perspectiva de organología crítica en la investigación artística, diseñar y ensamblar dispositivos propios —apoyándose en prototipado rápido y recursos abiertos— evita depender de soluciones cerradas que ocultan sus criterios de filtrado, escalado y ganancia. En *I N F R A*, el dispositivo funciona como [**instrumento epistémico**]{.por-citar title="Interpretación crítica sin fuente: ¿Rheinberger (1997)?"}: cada etapa de la cadena de señal condiciona qué oscilaciones o intensidades se vuelven accesibles y qué transformaciones sufren al pasar de un dominio físico a otro.
+
+::: {.por-revisar title="Nodo incompleto"}
+**Por revisar: este nodo es todavía un esqueleto.** Falta describir la cadena de transducción de *I N F R A* según la plantilla de la [Metodología](../metodologia.qmd#modelo-operativo): qué fases intervienen (excitación, voltaje, flujo de datos, reemisión y cognición), con qué componentes (módulos generadores de onda y ruido, amplificación, cajas de subgraves, tarima) y con qué parámetros (bandas de frecuencia, potencia, ganancia, frecuencia de muestreo si la hay). Sin esa descripción no puede sostenerse la trazabilidad que exige H1 ni el objetivo OE2.
+:::
 
 :::: {.content-visible when-format="html"}
 ::: {.navegacion-nodos role="navigation" aria-label="Navegación entre nodos"}

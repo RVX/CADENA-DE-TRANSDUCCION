@@ -25,13 +25,14 @@ subtitle: "Auditory Bodies · Cuerpos Auditivos"
 ## 2. Hipótesis y objetivos
 
 - [2.1 Hipótesis epistemológica y organológica](hipotesis-objetivos.qmd#hipotesis)
-- [2.2 Objetivo general](hipotesis-objetivos.qmd#objetivo-general)
-- [2.3 Objetivos específicos](hipotesis-objetivos.qmd#objetivos-especificos)
-- [2.4 Alcance y límites](hipotesis-objetivos.qmd#alcance)
+- [2.2 Marco de fondo: *Novum Organum Artium*](hipotesis-objetivos.qmd#novum-organum-artium)
+- [2.3 Objetivo general](hipotesis-objetivos.qmd#objetivo-general)
+- [2.4 Objetivos específicos](hipotesis-objetivos.qmd#objetivos-especificos)
+- [2.5 Alcance y límites](hipotesis-objetivos.qmd#alcance)
 
 ## 3. Metodología: investigación *practice-led*, cadena de transducción y retroalimentación recursiva
 
-- [3.1 Epistemología](metodologia.qmd#epistemologia) · demarcación de registros y *recursive feedback*
+- [3.1 Epistemología](metodologia.qmd#epistemologia) · demarcación de las evidencias y *recursive feedback*
 - [3.2 Modelo operativo](metodologia.qmd#modelo-operativo) · las cinco fases de la cadena de transducción
 - [3.3 Diseño experimental](metodologia.qmd#diseno-experimental) · cinco casos y cinco nodos
 - [3.4 Protocolo documental](metodologia.qmd#protocolo-documental) · texto, archivo y corpus

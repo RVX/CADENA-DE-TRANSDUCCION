@@ -1,6 +1,11 @@
 --[[
-Enlaza en la web todas las apariciones de cada término del glosario en el
-ensayo. Los términos, sus anclas y las formas que se buscan se leen
+Enlaza en la web la primera aparición de cada término del glosario en cada
+capítulo del ensayo; las siguientes quedan como texto para no saturar la lectura.
+Un capítulo es una carpeta (c01/, c02/…) o, fuera de ellas, una página suelta.
+Como cada página se renderiza por separado, antes de procesarla se recorren las
+páginas anteriores del mismo capítulo (en el orden del menú de _quarto.yml) y se
+dan por enlazados los términos que ya aparecieron en ellas.
+Los términos, sus anclas y las formas que se buscan se leen
 de glosario.qmd (atributo «formas» de cada entrada), de modo que el glosario es
 la única fuente. El enlace lleva la definición en data-definicion; el script de
 assets/head-theme.html la muestra al pasar el puntero.
@@ -25,6 +30,7 @@ local PUNTUACION = {
 
 local terminos = {}
 local destino = "glosario.qmd"
+local ya_enlazados = {}
 
 local function solo_puntuacion(s)
   for _, signo in ipairs(PUNTUACION) do
@@ -119,6 +125,12 @@ local CONTENEDORES = {
   SmallCaps = true, Strikeout = true, Superscript = true, Subscript = true,
 }
 
+-- Texto del menú y la navegación que Quarto pasa por los filtros; no se enlaza.
+local function es_navegacion(el)
+  return el.classes and (el.classes:includes("quarto-markdown-envelope-contents")
+    or el.classes:includes("quarto-navigation-envelope"))
+end
+
 local function enlazar(elementos)
   local salida = pandoc.Inlines({})
   local cambiado = false
@@ -129,7 +141,18 @@ local function enlazar(elementos)
     if el.t == "Str" then
       for _, t in ipairs(terminos) do
         local fin, antes, despues, contenido = coincide(elementos, i, t.palabras)
+        -- Una forma ya enlazada en el capítulo se consume igualmente, para que
+        -- una forma más corta («espectro») no se enlace dentro de ella.
+        if fin and ya_enlazados[t.entrada.id] then
+          for k = i, fin do
+            salida:insert(elementos[k])
+          end
+          i = fin + 1
+          enlazado = true
+          break
+        end
         if fin then
+          ya_enlazados[t.entrada.id] = true
           if antes ~= "" then
             salida:insert(pandoc.Str(antes))
           end
@@ -148,7 +171,7 @@ local function enlazar(elementos)
     end
     if not enlazado then
       -- Se entra en cursivas, negritas, etc. en el acto para respetar el orden de lectura.
-      if CONTENEDORES[el.t] then
+      if CONTENEDORES[el.t] and not es_navegacion(el) then
         local interior = enlazar(el.content)
         if interior then
           el.content = interior
@@ -176,12 +199,58 @@ local recorrido = {
   Code = no_descender,
   CodeBlock = no_descender,
   Div = function(div)
-    if div.classes:includes("referencias-capitulo") then
+    if div.classes:includes("referencias-capitulo") or es_navegacion(div) then
       return div, false
+    end
+  end,
+  Span = function(span)
+    if es_navegacion(span) then
+      return span, false
     end
   end,
   Inlines = enlazar,
 }
+
+-- Páginas del mismo capítulo (misma carpeta) que preceden a la actual en el menú.
+local function paginas_anteriores(proyecto, relativa)
+  local carpeta = relativa:match("^(.*)/[^/]+$")
+  if not carpeta then
+    return {}
+  end
+  local fichero = io.open(pandoc.path.join({ proyecto, "_quarto.yml" }), "r")
+  if not fichero then
+    return {}
+  end
+  local anteriores = {}
+  for linea in fichero:lines() do
+    local ruta = linea:match("href:%s*([^%s#]+%.qmd)")
+    if ruta then
+      if ruta == relativa then
+        break
+      end
+      if ruta:match("^(.*)/[^/]+$") == carpeta and not EXCLUIDAS[ruta] then
+        table.insert(anteriores, ruta)
+      end
+    end
+  end
+  fichero:close()
+  return anteriores
+end
+
+local function marcar_anteriores(proyecto, relativa)
+  for _, ruta in ipairs(paginas_anteriores(proyecto, relativa)) do
+    local fichero = io.open(pandoc.path.join({ proyecto, ruta }), "r")
+    if fichero then
+      local texto = fichero:read("a")
+      fichero:close()
+      local ok, previo = pcall(pandoc.read, texto, "markdown")
+      if ok and previo.meta["glosario-enlaces"] ~= false then
+        -- Solo se actualiza ya_enlazados; el resultado se descarta.
+        previo.blocks:walk(recorrido)
+      end
+    end
+  end
+end
 
 function Pandoc(doc)
   if not quarto.doc.is_format("html") or doc.meta["glosario-enlaces"] == false then
@@ -203,6 +272,8 @@ function Pandoc(doc)
   if #terminos == 0 then
     return doc
   end
+  ya_enlazados = {}
+  marcar_anteriores(proyecto, relativa)
   doc.blocks = doc.blocks:walk(recorrido)
   return doc
 end

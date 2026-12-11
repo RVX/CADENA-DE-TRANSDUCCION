@@ -5,9 +5,38 @@ subtitle: "El cuerpo como transductor"
 
 Esta sección se completará a partir del análisis conjunto de los capítulos. No presenta todavía conclusiones generales ni resultados verificados.
 
-## Respuesta a la pregunta de investigación
+::: {.propuesta title="Estructura propuesta: pendiente de aprobación del autor"}
+**Propuesta de estructura.** Las conclusiones responden a las tres preguntas de investigación, contrastan H1 y H2 con sus propios criterios y comprueban el cumplimiento de los cinco objetivos específicos. Cada afirmación remite al caso y al nodo de los que procede (por ejemplo, `C02-RES-01`) y al tipo de evidencia que la sostiene.
+:::
 
-Se pondrán en relación los objetivos de la introducción con las evidencias y los límites documentados en cada capítulo.
+## Respuesta a las preguntas de investigación {#respuesta-preguntas}
+
+Se responderá por separado a las tres preguntas formuladas en la [Síntesis y Proposición](sintesis.qmd#preguntas-premisas):
+
+1. **Umbral y régimen no coclear.** Qué fenómenos se han caracterizado en los nodos UMB y qué han revelado los modos no cocleares sobre los límites de la percepción.
+2. **Transducción y conocimiento situado.** Qué conocimiento material y relacional han producido las prótesis propias (PRO) y el acoplamiento entre los cuerpos humano, arquitectónico y tecnológico (DER, RES).
+3. **Desvelamiento y estética crítica.** Qué ha aportado abrir las cajas negras técnicas a la práctica artística, la mediación y la estética (IND), y qué ha permanecido sin revelar ([*conocimiento artístico fallido*](hipotesis-objetivos.qmd#novum-organum-artium)).
+
+## Contraste de las hipótesis {#contraste-hipotesis}
+
+::: {.propuesta title="Método de contraste propuesto: pendiente de aprobación del autor"}
+**Propuesta.** Cada hipótesis se contrasta caso por caso con los criterios de apoyo y de refutación formulados en [Hipótesis y objetivos](hipotesis-objetivos.qmd#hipotesis). El dictamen adopta uno de cuatro valores: *apoyada* (se cumplen los criterios de apoyo y ninguno de refutación), *matizada* (se cumplen en parte o con condiciones), *debilitada* (se cumple algún criterio de refutación) o *no evaluable* (faltan los materiales necesarios).
+
+| Hipótesis | Criterio | Evidencia (caso · nodo · tipo de evidencia) | Dictamen |
+| :--- | :--- | :--- | :--- |
+| **H1** | Apoyo: cadena de transducción reconstruible | Descripción de cada nodo PRO según la plantilla de la cadena | Pendiente |
+| **H1** | Apoyo: rasgos del fenómeno presentes en la experiencia y en la medición | Mediciones instrumentales (UMB, DER) frente a experiencias relatadas (RES) | Pendiente |
+| **H1** | Refutación: rasgos percibidos que son artefactos de la cadena, o trazabilidad imposible | Análisis de artefactos en cada nodo PRO | Pendiente |
+| **H2** | Apoyo: diferencias documentadas al variar un elemento entre iteraciones A/B/C | Observaciones de proceso y mediciones de las versiones | Pendiente (en C02, previsiblemente *no evaluable*) |
+| **H2** | Apoyo: terceros reproducen o modifican los instrumentos | Evidencias de reutilización en los nodos IND (OE5) | Pendiente |
+| **H2** | Refutación: los cambios no producen diferencias, o la apertura no amplía la capacidad de examen | Comparación de versiones; testimonios de talleres | Pendiente |
+
+: Plantilla de contraste de H1 y H2 por criterio y evidencia. {#tbl-contraste-hipotesis .column-page-right}
+:::
+
+## Cumplimiento de los objetivos {#cumplimiento-objetivos}
+
+Se pondrán en relación [los objetivos específicos OE1–OE5 del capítulo 2](hipotesis-objetivos.qmd#objetivos-especificos){.por-revisar title="Corregido: el borrador remitía a «los objetivos de la introducción», pero los objetivos están en el capítulo 2, Hipótesis y objetivos"} con las evidencias y los límites documentados en cada capítulo, nodo por nodo (UMB–OE1, PRO–OE2, DER–OE3, RES–OE4, IND–OE5).
 
 ## Aportaciones
 

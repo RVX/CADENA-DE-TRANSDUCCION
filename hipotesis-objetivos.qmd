@@ -6,7 +6,7 @@ subtitle: "Proposiciones contrastables y alcance de la investigación"
 <!--
 NOTA EDITORIAL (no se publica)
 - El borrador reunía en una sola hipótesis el hiperobjeto, los cuerpos auditivos, la aletheia, los cuasiobjetos de Serres y el Novum Organum. Era una tesis de fondo, no una proposición contrastable. Se divide en H1 (epistemológica) y H2 (organológica), cada una con criterios de apoyo y de refutación.
-- Se suprime la digresión sobre Bacon del borrador. Contenía errores fácticos: situaba a Bacon «al comienzo de la Ilustración», le atribuía «experimentos con el microscopio» y generalizaba sobre los griegos. La referencia al Novum Organum se conserva solo como genealogía del término «organología».
+- Se suprime la digresión sobre Bacon del borrador. Contenía errores fácticos: situaba a Bacon «al comienzo de la Ilustración», le atribuía «experimentos con el microscopio» y generalizaba sobre los griegos. Por decisión del autor, el Novum Organum Artium, la aletheia y el conocimiento artístico fallido se reintroducen como marco de fondo (2.2) y como fundamento del nodo IND (Metodología, 3.3), con fuentes verificadas y sin aquellos errores.
 - Se corrige «Entbergen» por «Entbergung» (desocultamiento) y se elimina la afirmación de que el conocimiento fallido sea «la única herramienta».
 -->
 
@@ -14,7 +14,7 @@ NOTA EDITORIAL (no se publica)
 
 ## 2.1 Hipótesis epistemológica y organológica {#hipotesis}
 
-Las hipótesis se formulan como proposiciones que la práctica puede apoyar, matizar o refutar. No se presentan como resultados. Cada una indica qué observaciones la sostendrían y cuáles la debilitarían, de acuerdo con la demarcación de registros establecida en la [Metodología](metodologia.qmd#epistemologia).
+Las hipótesis se formulan como proposiciones que la práctica puede apoyar, matizar o refutar. No se presentan como resultados. Cada una indica qué observaciones la sostendrían y cuáles la debilitarían, de acuerdo con la demarcación de las evidencias establecida en la [Metodología](metodologia.qmd#epistemologia).
 
 ::: {.hipotesis}
 
@@ -31,14 +31,24 @@ Las hipótesis se formulan como proposiciones que la práctica puede apoyar, mat
 
 :::
 
-- **Apoyarían H2:** diferencias documentadas en la experiencia y en los registros al variar un solo elemento de la cadena entre versiones de un dispositivo (iteraciones A/B/C). También que terceros reproduzcan o modifiquen los instrumentos a partir de la documentación publicada.
+- **Apoyarían H2:** diferencias documentadas en las experiencias relatadas y en las mediciones al variar un solo elemento de la cadena entre versiones de un dispositivo (iteraciones A/B/C). También que terceros reproduzcan o modifiquen los instrumentos a partir de la documentación publicada.
 - **Debilitarían H2:** que los cambios de configuración no produzcan diferencias perceptibles o documentables, o que la apertura del instrumento no amplíe en la práctica la capacidad de examen de otras personas.
 
-## 2.2 Objetivo general {#objetivo-general}
+## 2.2 Marco de fondo: *Novum Organum Artium* {#novum-organum-artium}
+
+::: {.propuesta title="Texto propuesto: pendiente de aprobación del autor"}
+**Propuesta.** H1 y H2 se inscriben en una tesis de fondo que no se contrasta directamente, sino que orienta la lectura de los resultados: el ***Novum Organum Artium***. El nombre desplaza el *Novum organum* de Francis Bacon, que proponía ascender de los casos particulares a los principios generales (Bacon, 1620), hacia una inducción estética y experiencial: los instrumentos y las obras de la tesis funcionan como órganos que producen conocimiento a partir de casos situados.
+
+Ese conocimiento es siempre parcial. La radionoosfera y el *océano electromagnético* son hiperobjetos que nunca se dan enteros en una sola manifestación (Morton, 2013). Lo que el dispositivo hace perceptible se piensa como *aletheia* o desocultamiento, en el sentido de Heidegger: la técnica es un modo de desocultar (Heidegger, 1995), y todo desocultamiento conserva una reserva de lo no desocultado (Heidegger, 2010). Por eso la tesis presta atención al [*conocimiento artístico fallido*]{.por-verificar title="Concepto propio del autor: confirmar si tiene una fuente previa"}: lo que se aprende cuando el dispositivo falla, satura o resulta insuficiente, a la manera del útil que, al averiarse, hace visible lo que su uso ocultaba (Heidegger, 2003, § 16).
+
+Este marco se concreta metodológicamente en el [nodo IND](metodologia.qmd#induccion) y se relaciona con la tercera pregunta de investigación (*Desvelamiento y estética crítica*, véase la [Síntesis](sintesis.qmd#preguntas-premisas)). No sustituye los criterios de apoyo y de refutación de H1 y H2.
+:::
+
+## 2.3 Objetivo general {#objetivo-general}
 
 Desarrollar, documentar y analizar una organología crítica de la transducción. Esta se compone de instrumentos, procesos de campo, obras y situaciones de mediación que hacen perceptibles fenómenos vibratorios y electromagnéticos situados fuera del umbral coclear, con el fin de contrastar H1 y H2 en cinco casos de estudio (C01–C05).
 
-## 2.3 Objetivos específicos {#objetivos-especificos}
+## 2.4 Objetivos específicos {#objetivos-especificos}
 
 Cada objetivo específico corresponde a uno de los cinco nodos que estructuran todos los capítulos del desarrollo práctico-experimental. Así, el cumplimiento de los objetivos puede comprobarse caso por caso.
 
@@ -46,7 +56,7 @@ Cada objetivo específico corresponde a uno de los cinco nodos que estructuran t
 | :--- | :--- | :--- | :--- |
 | **OE1.** Caracterizar en cada caso el fenómeno, su rango y el umbral perceptivo que lo vuelve inaudible. | UMB | H1 | Ficha de fenómeno con rango, fuentes y límites perceptivos documentados. |
 | **OE2.** Diseñar, construir y versionar instrumentos propios de captación, escalado y reemisión. | PRO | H2 | Esquemas, código y registros de versiones bajo licencias abiertas. |
-| **OE3.** Ensayar los instrumentos en campo y en colaboración, y registrar las fricciones entre dispositivo, entorno y cuerpos. | DER | H1, H2 | Bitácoras fechadas, registros brutos y procesados, notas de colaboración. |
+| **OE3.** Ensayar los instrumentos en campo y en colaboración, y registrar las fricciones entre dispositivo, entorno y cuerpos. | DER | H1, H2 | Bitácoras fechadas, material bruto y procesado, notas de colaboración. |
 | **OE4.** Materializar las señales en obras o instalaciones y analizar la experiencia de los tres cuerpos de escucha. | RES | H1 | Documentación de obra, configuración espacial y testimonios recogidos. |
 | **OE5.** Transferir los instrumentos y el método mediante mediación, talleres y publicación abierta (FLOSSH). | IND | H2 | Materiales de taller, repositorios públicos y evidencias de reutilización. |
 
@@ -56,7 +66,7 @@ FLOSSH (*Free/Libre and Open Source Software and Hardware*) designa aquí la pub
 
 <!-- Crowston et al. (2012): referencia verificada en Crossref (DOI 10.1145/2089125.2089127). En verde solo la correspondencia con la nota 9 del borrador. -->
 
-## 2.4 Alcance y límites {#alcance}
+## 2.5 Alcance y límites {#alcance}
 
 La investigación no pretende demostrar mecanismos fisiológicos ni efectos sobre la salud. Tampoco busca establecer mediciones con valor metrológico certificado. Cuando una afirmación dependa de esos ámbitos, se apoyará en literatura científica identificable. Los instrumentos propios se describen con su precisión y sus límites, y las experiencias relatadas se presentan como testimonios situados, no como pruebas generalizables. El alcance de las conclusiones se limita a los cinco casos y a sus condiciones documentadas.
 
@@ -64,6 +74,16 @@ La investigación no pretende demostrar mecanismos fisiológicos ni efectos sobr
 
 ::: {.referencias-capitulo}
 
+[Bacon, F. (1620). *Novum organum*. Apud Joannem Billium. (Falta la edición española consultada).]{.por-verificar}
+
 Crowston, K., Wei, K., Howison, J., y Wiggins, A. (2012). Free/Libre open-source software development: What we know and what we do not know. *ACM Computing Surveys*, *44*(2), 1–35. <https://doi.org/10.1145/2089125.2089127>
+
+Heidegger, M. (1995). La pregunta por la técnica. En *Conferencias y artículos* ([E. Barjau, Trad.]{.por-verificar}). Ediciones del Serbal. (Obra original publicada en 1954)
+
+Heidegger, M. (2003). *Ser y tiempo* (J. E. Rivera, Trad.). Trotta.
+
+Heidegger, M. (2010). El origen de la obra de arte. En *Caminos de bosque* (H. Cortés y A. Leyte, Trads.). Alianza Editorial.
+
+Morton, T. (2013). *Hyperobjects: Philosophy and ecology after the end of the world*. University of Minnesota Press.
 
 :::

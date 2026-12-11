@@ -1,5 +1,6 @@
 {
 	"python.defaultInterpreterPath": "${workspaceFolder}\\.venv\\Scripts\\python.exe",
 	"quarto.visualEditor.spelling": true,
-	"quarto.visualEditor.spellingDictionary": "es_ES"
+	"quarto.visualEditor.spellingDictionary": "es_ES",
+	"python-envs.defaultEnvManager": "ms-python.python:venv"
 }

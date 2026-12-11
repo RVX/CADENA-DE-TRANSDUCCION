@@ -7,6 +7,8 @@ Esta sección reúne exclusivamente las fuentes citadas en el texto, con formato
 
 ::: {.referencias-capitulo}
 
+[Bacon, F. (1620). *Novum organum*. Apud Joannem Billium. (Falta la edición española consultada).]{.por-verificar}
+
 Bal, M. (2002). *Travelling concepts in the humanities: A rough guide*. University of Toronto Press.
 
 Beck, K., Beedle, M., van Bennekum, A., Cockburn, A., Cunningham, W., Fowler, M., … Thomas, D. (2001). *Manifesto for Agile Software Development*. <https://agilemanifesto.org/>
@@ -21,7 +23,11 @@ de Vega, M., Mazón Gardoqui, V., y Silvestrin, D. (Eds.). (2016). *LIMEN: Ecolo
 
 Gallagher, M., Kanngieser, A., y Prior, J. (2017). Listening geographies: Landscape, affect and geotechnologies. *Progress in Human Geography*, *41*(5), 618–637.
 
+Heidegger, M. (1995). La pregunta por la técnica. En *Conferencias y artículos* ([E. Barjau, Trad.]{.por-verificar}). Ediciones del Serbal. (Obra original publicada en 1954).
+
 Heidegger, M. (2003). *Ser y tiempo* (J. E. Rivera, Trad.). Trotta. (Obra original publicada en 1927).
+
+Heidegger, M. (2010). El origen de la obra de arte. En *Caminos de bosque* (H. Cortés y A. Leyte, Trads.). Alianza Editorial.
 
 Kahn, D. (2013). *Earth sound earth signal: Energies and earth magnitude in the arts*. University of California Press.
 
@@ -40,6 +46,8 @@ Morton, T. (2016). Cómo derrotar a dioses invisibles. En M. de Vega, V. Mazón 
 [Organización Mundial de la Salud. (1998). *Título pendiente de cotejo* (WHO/EHG/98.13). OMS.]{.por-verificar}
 
 Rheinberger, H.-J. (1997). *Toward a history of epistemic things: Synthesizing proteins in the test tube*. Stanford University Press.
+
+[Simondon, G. (2009). *La individuación a la luz de las nociones de forma y de información* (P. Ires, Trad.). Cactus; La Cebra. (Obra original publicada en 1964). Confirmar año y traductor.]{.por-verificar}
 
 Steffen, W., Broadgate, W., Deutsch, L., Gaffney, O., y Ludwig, C. (2015). The trajectory of the Anthropocene: The Great Acceleration. *The Anthropocene Review*, *2*(1), 81–98.
 
