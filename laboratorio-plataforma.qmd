@@ -61,7 +61,7 @@ Dibujo sintético de muestra sobre tres momentos de documentación. Elaboración
 
 :::
 
-**Figura con número, pie y referencia.** La serie `fig-` se reserva aquí para figuras analíticas, como esquemas o gráficos. El texto remite a @fig-muestra-plataforma. Se repite el mismo archivo únicamente para comparar ambas presentaciones; los materiales reales se clasificarán una sola vez según su función.
+**Figura con número, pie y referencia.** La serie `fig-` se reserva aquí para figuras analíticas, como esquemas o gráficos.[^lectura-material] El texto remite a @fig-muestra-plataforma. Se repite el mismo archivo únicamente para comparar ambas presentaciones; los materiales reales se clasificarán una sola vez según su función.
 
 ![Esquema ilustrativo de tres momentos de documentación. Muestra gráfica creada para probar la plataforma; no describe una cadena física universal.](assets/img/muestras/diagrama.svg){#fig-muestra-plataforma fig-pos="H" fig-alt="Un círculo, un bloque y un conjunto de líneas representan captación, transformación y documentación."}
 
@@ -69,11 +69,7 @@ Dibujo sintético de muestra sobre tres momentos de documentación. Elaboración
 Pulsa cualquiera de las imágenes para ampliarla y utiliza **Esc** para regresar.
 ::::
 
-::: {.column-margin}
-
-**Lectura del material.** En las figuras reales, este espacio puede explicar una decisión de montaje, una escala o un detalle que no debe interrumpir el argumento principal.
-
-:::
+[^lectura-material]: **Lectura del material.** En las figuras reales, este espacio puede explicar una decisión de montaje, una escala o un detalle que no debe interrumpir el argumento principal.
 
 ## Audio con contexto {#audio-muestra}
 

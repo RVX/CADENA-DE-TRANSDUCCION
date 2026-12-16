@@ -1,8 +1,11 @@
 local chapter_targets = {}
 
-local function collect_targets(doc)
+local function prepare_chapters(doc)
+  local blocks = pandoc.Blocks({})
+  local note_chapter
   local file
   for _, block in ipairs(doc.blocks) do
+    blocks:insert(block)
     if block.t == "RawBlock" then
       local encoded = block.text:match("<!%-%- quarto%-file%-metadata: (.-) %-%->")
       if encoded then
@@ -13,10 +16,18 @@ local function collect_targets(doc)
       end
     elseif block.t == "Header" and block.level == 1 and file then
       chapter_targets[file] = "#" .. block.identifier
+      -- Los nodos se maquetan por separado, pero comparten capítulo de tesis.
+      local chapter = file:match("^(c%d%d)[/\\]") or file
+      if chapter ~= note_chapter then
+        blocks:insert(pandoc.RawBlock("latex", "\\setcounter{sidenote}{1}"))
+        note_chapter = chapter
+      end
       file = nil
     end
   end
   chapter_targets["index.qmd"] = "#portada-pdf"
+  doc.blocks = blocks
+  return doc
 end
 
 function Header(header)
@@ -200,7 +211,7 @@ local function wide_float(float)
 end
 
 return {
-  {Pandoc = collect_targets},
+  {Pandoc = prepare_chapters},
   {Header = Header, Link = Link, Div = Div, CodeBlock = CodeBlock, Span = Span,
    FloatRefTarget = wide_float}
 }

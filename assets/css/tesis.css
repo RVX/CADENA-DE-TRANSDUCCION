@@ -841,6 +841,49 @@ body.modo-oscuro #quarto-document-content .indice-tesis ul li a:focus-visible {
   outline-offset: 3px;
 }
 
+@media screen {
+  #quarto-content.page-layout-article {
+    --tesis-ancho-toc: 0px;
+    --tesis-ancho-texto: 100%;
+    --tesis-ancho-notas: 0px;
+    --tesis-separacion: 0px;
+  }
+
+  #quarto-content.page-layout-article,
+  #quarto-content.page-layout-article .page-columns {
+    /* Los nombres de Quarto conservan la extensión de las tablas y notas. */
+    grid-template-columns:
+      [screen-start] var(--tesis-separacion)
+      [screen-start-inset page-start] calc(0.2 * var(--tesis-ancho-toc))
+      [page-start-inset] calc(0.6 * var(--tesis-ancho-toc))
+      [body-start-outset] calc(0.2 * var(--tesis-ancho-toc))
+      [body-start] var(--tesis-separacion)
+      [body-content-start] minmax(0, var(--tesis-ancho-texto))
+      [body-content-end] var(--tesis-separacion)
+      [body-end] calc(0.2 * var(--tesis-ancho-notas))
+      [body-end-outset] calc(0.6 * var(--tesis-ancho-notas))
+      [page-end-inset] calc(0.2 * var(--tesis-ancho-notas))
+      [page-end] minmax(0, 1fr)
+      [screen-end-inset] var(--tesis-separacion)
+      [screen-end];
+  }
+}
+
+@media screen and (min-width: 768px) {
+  #quarto-content.page-layout-article {
+    --tesis-ancho-texto: 776px;
+    --tesis-ancho-notas: clamp(180px, calc(50vw - 375px), 275px);
+    --tesis-separacion: 1rem;
+  }
+}
+
+@media screen and (min-width: 992px) {
+  #quarto-content.page-layout-article {
+    --tesis-ancho-toc: 225px;
+    --tesis-separacion: 2rem;
+  }
+}
+
 @media (max-width: 767.98px) {
   .recorridos-lectura {
     grid-template-columns: 1fr;

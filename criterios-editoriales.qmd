@@ -197,7 +197,7 @@ El registro documenta una fase del proceso.[^condiciones-registro]
 [^condiciones-registro]: Aquí se precisan las condiciones y los límites del registro.
 ```
 
-En HTML, el sitio configura las notas en el margen cuando hay anchura suficiente; no son notas físicamente situadas al pie de cada hoja impresa. Su adaptación a pantallas estrechas depende de Quarto. La maqueta PDF también utiliza notas marginales. Las notas no deben contener argumentos imprescindibles para comprender el cuerpo del texto ni ocultar limitaciones metodológicas.
+En HTML, el sitio configura las notas en el margen cuando hay anchura suficiente y las numera desde 1 en cada página web. Su adaptación a pantallas estrechas depende de Quarto. En el PDF, las notas marginales empiezan en 1 en cada capítulo y mantienen la secuencia entre los nodos de un mismo capítulo experimental. Las notas no deben contener argumentos imprescindibles para comprender el cuerpo del texto ni ocultar limitaciones metodológicas.
 
 Para localizar una fuente utilizaré su propia paginación, no el número de página de mi tesis. Si carece de páginas, elegiré un localizador verificable. En la web enlazaré secciones o identificadores estables; evitaré escribir «véase la página 42» cuando esa página dependa de la maquetación.
 
@@ -211,15 +211,7 @@ El perfil incluye un índice del recorrido previsto, la introducción, las hipó
 
 La web comparte la identidad visual de la maqueta y ofrece el libro mediante el enlace PDF del menú superior, que se abre en una nueva pestaña. La descarga corresponde al conjunto de material disponible, no únicamente a la página web abierta. Antes de publicar, generaré primero el PDF y después el HTML, que copia el libro a su carpeta pública de descargas. La adaptación web y la paginación impresa impiden garantizar saltos de línea o de página idénticos.
 
-Para añadir una nota explicativa al margen en un pasaje concreto, Quarto admite esta sintaxis:
-
-```markdown
-::: {.column-margin}
-Nota lateral breve, vinculada al pasaje que la necesita.
-:::
-```
-
-Las notas al pie escritas con la sintaxis `[^id]` y las citas Quarto verificadas pueden situarse en el margen mediante el perfil. La introducción incluye dos notas explicativas para probar la composición; no sustituyen fuentes bibliográficas. Reservaré los márgenes para aclaraciones, referencias o figuras que ayuden a la lectura; si la nota es extensa o imprescindible para seguir el argumento, la integraré en el cuerpo. Comprobaré cada caso en PDF: no todos los elementos de maquetación se comportan igual en HTML y LaTeX.
+Para añadir una aclaración vinculada a un pasaje, usaré la sintaxis `[^id]` del apartado anterior, no un bloque `.column-margin`. Reservaré ese bloque para materiales marginales sin llamada de nota, como los códigos QR que acompañan a una ficha. La introducción incluye dos notas explicativas numeradas; no sustituyen fuentes bibliográficas. Si una aclaración es extensa o imprescindible para seguir el argumento, la integraré en el cuerpo. Comprobaré cada caso en PDF: no todos los elementos de maquetación se comportan igual en HTML y LaTeX.
 
 La hoja de estilos web conserva una presentación de impresión por página, con papel A4, márgenes de 25 mm y cuerpo de 11 puntos como **valores provisionales de consulta**, no como una declaración de cumplimiento de las normas del programa.
 
