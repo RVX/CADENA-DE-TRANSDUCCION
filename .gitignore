@@ -6,3 +6,11 @@
 **/__pycache__/
 
 /.luarc.json
+
+# Claude Code and Codex workspace files
+.claude/
+.codex/
+CLAUDE.md
+CLAUDE.local.md
+AGENTS.md
+AGENTS.override.md

@@ -55,7 +55,7 @@ document.addEventListener("DOMContentLoaded", function () {
 });
 </script>
 <script>
-// Definición emergente de los términos enlazados al glosario.
+// Definición emergente de los términos enlazados al glosario y de las fichas de autores.
 document.addEventListener("DOMContentLoaded", function () {
   var enlaces = document.querySelectorAll("a.termino-glosario[data-definicion]");
   enlaces.forEach(function (a) {
@@ -73,7 +73,7 @@ document.addEventListener("DOMContentLoaded", function () {
     texto.textContent = definicion;
     var pie = document.createElement("span");
     pie.className = "glosario-pie";
-    pie.textContent = "Glosario";
+    pie.textContent = a.getAttribute("data-fuente") || "Glosario";
     caja.append(titulo, texto, pie);
     window.tippy(a, {
       content: caja,

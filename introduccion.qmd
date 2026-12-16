@@ -3,41 +3,48 @@ title: "1. Introducción y motivación"
 subtitle: "Límites cocleares, organología crítica y tres cuerpos de escucha"
 ---
 
-<!--
-NOTA EDITORIAL (no se publica)
-- Las citas aparecen en formato autor-fecha provisional. Hasta disponer de un archivo .bib validado no se convierten en citas Quarto.
-- Las marcas «[verificar: …]» de los comentarios señalan datos bibliográficos o fácticos pendientes de comprobar con la fuente original.
-- La «Guía de lectura» y el «Orden del documento» de la versión anterior se han trasladado a 3.4 (protocolo documental) y al índice.
--->
 
 ## 1.1 El objeto: un entorno vibratorio más amplio que lo audible {#limites-cocleares}
 
 La audición coclear humana responde, de forma nominal, a variaciones de presión comprendidas entre unos 20 Hz y 20 kHz, con una sensibilidad que depende de la frecuencia, de la intensidad y de la edad. Fuera de esa franja, el entorno no queda en silencio: la Tierra vibra en el rango infrasónico, la atmósfera y la magnetosfera emiten señales electromagnéticas de muy baja frecuencia, y las infraestructuras técnicas saturan el espacio de radiofrecuencias que ningún órgano humano percibe directamente. Lo inaudible no equivale a lo inexistente; designa una relación entre un fenómeno y un cuerpo receptor.
 
-Douglas Kahn ha mostrado cómo las artes del siglo XX se ocuparon de estas energías de la Tierra, y cómo las señales electromagnéticas naturales se escucharon en las líneas telefónicas antes de la invención de la radio (Kahn, 2013). Timothy Morton propone el concepto de *hiperobjeto* para nombrar entidades distribuidas en el tiempo y el espacio de tal modo que nunca se presentan enteras a la percepción. Las describe como viscosas, fundidas, no locales, desfasadas e interobjetivas (Morton, 2013). El propio Morton aplica el concepto al entorno técnico: «el gigantesco océano de ondas electromagnéticas que ahora nos baña es exactamente ejemplo de un hiperobjeto» (Morton, 2016, p. 274). Ese *océano electromagnético* está en todas partes, condiciona la vida cotidiana y solo se manifiesta por sus efectos o mediante instrumentos.
+Douglas Kahn ha estudiado cómo en las artes del siglo XX un reducido numero de artistas se han ocupado de las energías que emanan de la Tierra, y cómo las señales electromagnéticas naturales se escucharon en las líneas telefónicas antes de la invención de la radio (Kahn, 2013, p. 3): [la tecnología telefónica de 1876 funcionó como un receptor ambiental no intencional antes de ser codificada comercialmente]{.por-verificar title="Cotejar en Kahn (2013) la página que trata la escucha de señales naturales en las primeras líneas telefónicas; la p. 3 corresponde a la cita de la nota al margen"}. Esta tesis lee ese hallazgo como fundamento de la ontología del **flujo sónico material**, según la cual el planeta emite de forma continua ondas electromagnéticas preexistentes a cualquier acto de composición humana, lo que descentra la visión antropocéntrica del sonido y muestra que el aparato tecnológico es, ante todo, una prótesis sensorial extendida. Timothy Morton propone el concepto de *hiperobjeto* para nombrar entidades distribuidas en el tiempo y el espacio de tal modo que nunca se presentan enteras a la percepción. Las describe como viscosas, fundidas, no locales, desfasadas e interobjetivas (Morton, 2013a). El propio Morton aplica el concepto al entorno técnico: «el gigantesco océano de ondas electromagnéticas que ahora nos baña es exactamente ejemplo de un hiperobjeto» (Morton, 2016a, p. 274). Ese *océano electromagnético* está en todas partes, condiciona la vida cotidiana y solo se manifiesta por sus efectos o mediante instrumentos.
 
-Esta condición tiene una historia material. La llamada *Gran Aceleración* describe el crecimiento simultáneo, desde mediados del siglo XX, de los indicadores socioeconómicos y de sus huellas en el sistema terrestre (Steffen et al., 2015). La densificación del espectro radioeléctrico forma parte de ese proceso. Desde la geografía cultural se ha propuesto atender a la escucha como práctica de conocimiento del territorio, capaz de registrar relaciones que la representación visual no capta (Gallagher et al., 2017). Esta tesis parte de esa doble constatación: el entorno vibratorio es más amplio que lo audible, y su porción inaudible está cada vez más modelada por la actividad humana.
+::: {.column-margin}
+«Radio was heard before it was invented, and radio, before it was heard, was» (Kahn, 2013, p. 3). Fundamentndo la ontología del **flujo sónico material**: el planeta emite de forma continua ondas electromagnéticas preexistentes a cualquier acto de composición humana, descentrando la visión antropocéntrica del sonido. Distingue entre la transducción eólica (mecánica-a-mecánica) y la **aelectrosonora** (electromagnética-a-acústica / *transduction-in-kind*), proporcionando el marco físico para analizar obras basadas en inducción magnética o señales de muy baja frecuencia.
 
-[La Organización Mundial de la Salud ha descrito la exposición creciente a campos electromagnéticos de origen técnico, desde las frecuencias extremadamente bajas de la red eléctrica (50/60 Hz) hasta las radiofrecuencias de la telefonía móvil y las redes inalámbricas, en torno a 850 MHz–5 GHz (OMS, 1998).]{.por-verificar}
 
-<!-- RESUELTO: Morton, «Cómo derrotar a dioses invisibles», en LIMEN (2016), p. 274, cotejado con el facsímil aportado por el autor. Gallagher et al.: se cita el número impreso (2017, 41[5], 618–637). Frase OMS reintroducida en verde con la banda corregida; cotejar con WHO/EHG/98.13. -->
+En su ensayo «Cómo derrotar a dioses invisibles», incluido en el libro *LIMEN: Ecologies of Transmission* (Morton, 2016a), Morton aborda la radiación electromagnética que nos baña como un **hiperobjeto** (*hyperobject*): una entidad masivamente distribuida en tiempo y espacio que no podemos ver o tocar directamente, pero que es plenamente real y genera un impacto directo en la biosfera. Además, Morton introduce el concepto clave de [**subscendencia** (*subscendence*)], proponiendo un holismo deflacionario donde el todo es ontológicamente *menor* que la suma de sus partes. Esto refuerza el principio del **retiro** (*withdrawal*) de las entidades frente a su captura sensorial o discursiva.
 
-## 1.2 El problema: la escucha como representación y la opacidad de los instrumentos {#opacidad-instrumentos}
+:::
 
-Dos reducciones dificultan el acceso crítico a ese entorno. La primera identifica el fenómeno acústico con su representación sonora: aquello que no se convierte en sonido audible queda fuera de la experiencia estética y del análisis. La segunda delega la mediación en instrumentos comerciales cuyo funcionamiento queda oculto. En términos de Bruno Latour, un dispositivo se convierte en *caja negra* cuando su éxito hace invisible su funcionamiento interno y solo atendemos a sus entradas y salidas (Latour, 1999).
+Esta condición posee una historia y una infraestructura material documentadas. La llamada *Gran Aceleración* describe el crecimiento exponencial y simultáneo, desde mediados del siglo XX, de los indicadores socioeconómicos globales y de sus consecuentes huellas en el sistema terrestre (Steffen et al., 2015). En el plano electromagnético, esta aceleración se traduce en una atmósfera técnica sin precedentes. La Organización Mundial de la Salud y la Comisión Internacional de Protección contra la Radiación No Ionizante (ICNIRP) han establecido, a finales de los años noventa, el marco de referencia para la exposición a campos electromagnéticos de origen antrópico, desde las frecuencias extremadamente bajas de la red eléctrica (50/60 Hz) hasta las radiofrecuencias de 300 GHz (ICNIRP, 1998; OMS, 1998). Dentro de ese intervalo se sitúan hoy las infraestructuras de microondas de la telefonía móvil y de las redes inalámbricas, en torno a 850 MHz–5 GHz ([Silvestrin, 2016]{.por-verificar title="Indicar la página del ensayo de Silvestrin donde trata estas bandas. Las directrices de 1998 son anteriores a la telefonía 4G y 5G y al wifi de 5 GHz: estas bandas no pueden atribuirse a la OMS ni a la ICNIRP (1998)"}).
+
+Lejos de constituir un mero trasfondo inerte, esta saturación antropogénica —[cuyo nivel de emisión supera hasta en un billón (10^12^) de veces la radiación electromagnética natural del planeta]{.por-verificar title="Cotejar la cifra, la banda de frecuencias a la que se refiere y la página en Silvestrin (2016); la paginación de la edición española (pp. 342–358) está pendiente, porque la fuente que la aporta sitúa otro texto en la p. 274, donde la tesis ya cotejó la cita de Morton"} (Silvestrin, 2016)— reconfigura la ontología misma del espacio habitado. Como advierte Douglas Kahn, [el zumbido de la red eléctrica a 50/60 Hz oscila directamente dentro del espectro de audibilidad humana (Kahn, 2013, p. 236)]{.por-verificar title="Cotejar la página 236 de Kahn (2013)"}, lo que [ahoga la escucha de los fenómenos telúricos y convierte las ciudades en densas mallas aelectrosonóricas]{.por-revisar title="Interpretación de la tesis a partir de Kahn: decidir si se atribuye a Kahn o se presenta como lectura propia"}. Visto a través de la ecología teórica de Timothy Morton (2013a, 2016a), este océano de frecuencias funciona como un *hiperobjeto*: una entidad invisible pero físicamente activa [cuyas oscilaciones convierten el cuerpo biológico en un aparato receptor y transductor involuntario]{.por-revisar title="Formular como lectura estética o fenomenológica, no como afirmación fisiológica, para no deducir mecanismos corporales sin medición"}. Es en este umbral donde obras como *Music for Solo Performer* (1965) de Alvin Lucier, pionera en el uso de ondas cerebrales alfa —señales eléctricas de muy baja frecuencia— para activar instrumentos de percusión (Lucier, 1965), o los dispositivos de ingeniería inversa presentados en *LIMEN* (de Vega et al., 2016) adquieren su relevancia epistemológica, al audibilizar y visibilizar la naturaleza eléctrica y sociopolítica que envuelve a la modernidad tardía.
+
+Desde la geografía cultural se ha propuesto atender a la escucha como práctica de conocimiento del territorio, capaz de registrar relaciones que la representación visual no capta (Gallagher et al., 2017). Esta tesis parte de esa doble constatación: el entorno vibratorio es más amplio que lo audible, y su porción inaudible está cada vez más modelada por la actividad humana.
+
+
+## 1.2 El problema: la escucha como representación y la opacidad de la instrumentación {#opacidad-instrumentacion}
+
+Dos reducciones dificultan el acceso crítico a ese entorno. La primera identifica el fenómeno acústico con su representación sonora: aquello que no se convierte en sonido audible queda fuera de la experiencia estética y del análisis. La segunda delega la mediación en la instrumentación comercial cuyo funcionamiento queda oculto y responde en una mayor medida a o que nuestros sentidos captan. En términos de Bruno Latour, un dispositivo se convierte en *caja negra* cuando su éxito hace invisible su funcionamiento interno y solo atendemos a sus entradas y salidas (Latour, 1999).
 
 La tradición artística ofrece herramientas para la primera crítica. Marcel Duchamp opuso a la pintura «retiniana» una práctica dirigida al pensamiento, y Thierry de Duve analizó las consecuencias de ese desplazamiento para la definición misma de arte (de Duve, 1996). Seth Kim-Cohen trasladó el argumento al sonido y propuso un arte sonoro *no coclear*, atento a las condiciones conceptuales, sociales y técnicas de la escucha y no solo a la sensación (Kim-Cohen, 2009). Rosalind Krauss caracterizó como *índice* la huella física que una causa deja en un soporte (Krauss, 1977). La categoría resulta útil aquí porque toda transducción produce una huella indicial de un fenómeno que no se percibe directamente.
 
 Para la segunda crítica, la arqueología de los medios de Siegfried Zielinski propone leer los aparatos técnicos en el tiempo profundo de sus variantes y desvíos, no como una línea de progreso (Zielinski, 2006). Martin Heidegger distingue entre lo que está *a la mano* (*Zuhandenheit*), que funciona sin ser advertido, y lo que se muestra como mero *estar-ahí* (*Vorhandenheit*) cuando el útil se avería o falta (Heidegger, 1927/2003, § 16). Abrir la caja negra equivale a provocar esa interrupción de forma deliberada y con método.
 
-<!-- RESUELTO: Latour se parafrasea sin número de página (definición de *blackboxing* del glosario de Pandora's Hope, 1999). Si se cita literalmente, añadir la página cotejada en la edición usada. -->
-<!-- ELIMINADO: la cita atribuida como «adaptado de Kim-Cohen» del borrador. No es una cita textual verificable y no debe presentarse entre comillas. -->
 
 ## 1.3 La propuesta: una organología crítica de la transducción {#organologia-critica}
 
 La *transducción* designa la conversión de energía de un dominio físico a otro: presión en voltaje, campo electromagnético en corriente, datos en vibración. Todo instrumento de escucha es una cadena de transducciones, y cada conversión selecciona, escala y transforma el fenómeno de partida. Una **organología crítica de la transducción** estudia estos instrumentos como órganos técnicos que configuran lo que puede percibirse. El interés no reside solo en su función, sino en las decisiones materiales y epistémicas que incorporan.
 
 El término *organología* se toma aquí en un sentido amplio: no remite únicamente a la clasificación de instrumentos musicales, sino al estudio de los órganos —biológicos, técnicos y arquitectónicos— mediante los cuales un cuerpo se relaciona con su entorno. El calificativo *crítica* indica que esos órganos no se consideran neutrales: se construyen, se documentan y se abren para que sus efectos puedan examinarse. Por ello, la investigación desarrolla hardware y software propios, y no recurre a dispositivos cerrados.
+
+::: {.propuesta}
+
+Esta ampliación tiene una genealogía identificable. La organología musicológica clasificó los instrumentos según su principio acústico de producción del sonido (Hornbostel y Sachs, 1914). Bernard Stiegler propuso una *organología general* que estudia la coevolución de los órganos fisiológicos, los órganos técnicos y las organizaciones sociales ([Stiegler, 2004]{.por-verificar title="Localizar la obra y la página en que Stiegler formula la organología general"}), en diálogo con la teoría de los objetos técnicos y de la individuación de Gilbert Simondon (Simondon, 1958/2007). La tesis añade a esa tríada los órganos arquitectónicos, en correspondencia con los [tres cuerpos de escucha](#tres-cuerpos). El calificativo *crítica* la vincula, además, con la arqueología de los medios (Zielinski, 2006; Ernst, 2013) y con la práctica del hardware y el software libres.
+
+:::
 
 ## 1.4 Tres cuerpos de escucha {#tres-cuerpos}
 
@@ -57,77 +64,55 @@ Es necesaria una precisión sobre el término *no coclear*. En esta tesis no dep
 
 ## 1.5 Motivación: una trayectoria entre la imagen, la radio y el hardware abierto {#motivacion}
 
-Esta investigación se apoya en una práctica artística desarrollada desde [2010]{.por-verificar}, que aquí se presenta como antecedente y no como prueba. Tres experiencias formativas explican su orientación.
+La exploración de lo invisible y, más tarde, de lo inaudible acompaña mi práctica artística desde los primeros años de enseñanza secundaria. Desde finales de los noventa he trabajado con técnicas de recepción, transmisión, amplificación y transcodificación de señales que no se ofrecen directamente a los sentidos. Presento aquí esa trayectoria como experiencia situada y antecedente de la investigación, no como prueba de sus hipótesis.
 
-La primera es la **imagen técnica**. El revelado fotográfico doméstico y, más tarde, los estudios de grabado en la [Universidad del País Vasco (Leioa)]{.por-verificar} familiarizaron al autor con procesos en los que la huella material depende de una cadena química o mecánica que puede intervenirse. El interés por el error, la pareidolia y el *glitch* procede de esa práctica: el artefacto del proceso también informa sobre el proceso.
+El primer aprendizaje vino de la **fotografía y el revelado doméstico**. Revelar en casa junto a mi padre me permitió experimentar cómo la luz y la memoria podían fijarse en un soporte mediante procesos químicos. Después, la escucha y el montaje de receptores de radio de onda corta y onda larga, en amplitud modulada, abrieron otro campo: sintonizar señales distantes y encontrar voces en lenguas que no entendía —ruso, japonés, alemán—. Eran emisiones reconocibles como voces, pero cuyo contenido me resultaba opaco; las percibía como oralidades abstractas, atravesadas por ruido, interferencia y distancia. De esa escucha surgieron imágenes mentales y huellas sonoras que no pertenecían a la visión retiniana.
 
-La segunda es la **radio**. La escucha de receptores de onda corta y onda larga, el montaje de receptores VLF del proyecto educativo [INSPIRE](https://theinspireproject.org/) (*Interactive NASA Space Physics Ionosphere Radio Experiments*), vinculado a la NASA, y, después, la construcción de transmisores propios plantearon preguntas que reaparecen en esta tesis. ¿Qué significa emitir en una frecuencia? ¿Quién ocupa el espectro y con qué derecho? ¿Qué parte del entorno radioeléctrico queda fuera de toda escucha? A partir de la *noosfera* de Vernadsky y Teilhard de Chardin, el autor ha propuesto el término *radionoosfera* para designar el estado de la hertziosfera electromagnética que almacena los restos culturales y naturales de las transmisiones refractadas y reflejadas en la ionosfera terrestre (Mazón Gardoqui, 2023).
+Ese interés por la huella material me llevó a los estudios superiores de técnicas gráficas y grabado en la [Universidad del País Vasco, en Leioa]{.por-verificar title="Cotejar el nombre institucional correspondiente al centro y a la época"}. Trabajé con planchas de cobre, procesos de abrasión, marcado y fricción, y herramientas que construía o adaptaba, como gubias; también con pigmentos orgánicos y la grasa de la piel. El primer entintado y las marcas que quedaban en la plancha orientaban la impresión: las formas y los contenidos aparecían durante el proceso, no siempre como resultado de un diseño previo. En esa experiencia, aprender a mirar implicaba atender a las huellas y deducir qué acciones las habían producido. Algunas marcas sugerían figuras o sentidos que no había previsto; esa lectura puede relacionarse con la pareidolia, aunque no la presento como una explicación científica del proceso perceptivo [sin una fuente específica]{.por-citar}.
 
-La tercera es la **construcción de instrumentos abiertos**. Una serie de proyectos desarrollados entre [2010 y 2019]{.por-verificar} hizo perceptibles infraestructuras y fenómenos invisibles:
+La práctica gráfica me enseñó también que cada medio deja una firma. Un soporte no se limita a transportar un contenido: sus materiales y procedimientos intervienen en lo que puede aparecer. Más tarde reconocí algo afín en los medios digitales, que a veces se hacen perceptibles cuando fallan, se interrumpen o producen un *glitch*, antes de volver a integrarse en el uso cotidiano. Las voces recibidas por radio, el ruido y las cualidades de los propios aparatos fueron formando una librería personal de sonidos y afectos que alimentó performances, conciertos, acciones de escucha y composiciones desde finales de los noventa.
 
-- [*IEEE 802.11X Direct Sequence*]{.por-verificar} ([2010]{.por-verificar}), sobre las redes inalámbricas;
-- [*Orbitando satélites*]{.por-verificar} ([2011]{.por-verificar});
-- [*O*]{.por-verificar} ([2013]{.por-verificar});
-- el mapeo de la red eléctrica de la [costa este de Estados Unidos]{.por-verificar} ([2013]{.por-verificar});
-- el trabajo con parques eólicos en [Alemania]{.por-verificar} ([2014]{.por-verificar});
-- [*LIMENIA*]{.por-verificar} ([2014]{.por-verificar}), con Mario de Vega [en el marco de ://R]{.por-verificar};
-- [*SIGNUM*]{.por-verificar} ([2015]{.por-verificar}), un conjunto de receptores de hardware abierto para [ocho rangos de frecuencia]{.por-verificar};
-- *LIMEN: Ecologies of Transmission* (2016), publicación editada con Mario de Vega y Daniela Silvestrin (de Vega et al., 2016);
-- la instalación de una antena ELF-VLF en la Estación Alemana de Recepción Antártica [GARS O'Higgins](https://es.wikipedia.org/wiki/Estaci%C3%B3n_Alemana_de_Recepci%C3%B3n_Ant%C3%A1rtica), en la península Antártica ([2019]{.por-verificar}).
+La escucha de receptores me llevó a construir transmisores y a experimentar con la comunicación inalámbrica. En esos montajes me sorprendió que generar una señal de emisión pudiera parecer más directo que recibirla: emitir una portadora y modularla con un contenido no planteaba las mismas preguntas que separar una señal débil del ruido, filtrarla y amplificarla hasta hacerla legible. Esta es una observación nacida de mi práctica y de sus dispositivos concretos, no una regla general sobre la dificultad de diseñar transmisores y receptores.
 
-Los datos resaltados en verde están pendientes de verificación documental.
+De esa experiencia surgieron algunas de las preguntas que siguen orientando la tesis:
 
-La experiencia de [dispositivos inhibidores de frecuencia (*jammers*) en vehículos blindados en Bilbao]{.por-verificar} añadió una dimensión política: el espectro también es un territorio de control.
+> ¿Qué sucede con el ruido que se descarta?
+>
+> ¿Cómo suena la radionoosfera de señales portadoras que distribuyen contenidos por el planeta y se propagan hacia el cosmos?
+>
+> ¿Es posible escuchar y amplificar esas ondas y discriminar sus contenidos?
+>
+> ¿Cómo suena el medio de la radio sin su mensaje?
 
-Estos antecedentes motivan la investigación, pero no la sustituyen. La tesis no reconstruye una trayectoria. Formula un problema —cómo puede la práctica artística producir conocimiento sobre lo inaudible sin reducirlo a sonido ni delegarlo en cajas negras— y lo somete a un diseño metodológico explícito (véase la [Metodología](metodologia.qmd)).
+Estas preguntas me llevaron a diseñar herramientas para escuchar aspectos del entorno radioeléctrico que los dispositivos electrónicos de consumo no están concebidos para hacer perceptibles. A partir de los conceptos de noosfera de Vladímir Vernadski y Pierre Teilhard de Chardin propuse *radionoosfera* para nombrar una dimensión electromagnética donde convergen emisiones naturales y humanas, y donde las transmisiones dejan rastros al refractarse y reflejarse en la ionosfera (Mazón Gardoqui, 2023). En la tesis, el término no designa un archivo literalmente completo, sino un entorno de señales y restos que solo se conoce de forma parcial, mediante dispositivos y escalados técnicos.
 
-<!--
-[verificar] Datos del apartado 1.5 que deben contrastarse antes del depósito:
-- Fechas, títulos exactos y lugares de cada obra; título de O. Las fechas se marcan con la clase .por-verificar (verde) hasta su comprobación.
-- RESUELTO: base antártica = GARS O'Higgins (Estación Alemana de Recepción Antártica). Año 2019 según el autor, en verde hasta documentarlo.
-- RESUELTO: «Ispirer» = programa INSPIRE de la NASA.
-- RESUELTO: LIMEN (2016), ISBN 978-607-96131-6-7, verificado con la página de créditos.
-- RESUELTO: «radionoosfera» procede de Mazón Gardoqui, «Radio)))noosphere», Terra Ignota, 9-IX-2023, texto original en inglés que acredita al autor (versión española «Radio)))noosfera», 7-VI-2024, donde se escribe «radionoesfera»).
-- «Ispirer» (NASA): probablemente el proyecto educativo INSPIRE de recepción VLF; confirmar antes de citarlo.
-- Cita OMS WHO/EHG/98.13: el borrador asociaba la banda 850 MHz–5 GHz a la «transmisión y uso de energía eléctrica». Es un error técnico: esa banda corresponde a comunicaciones por radiofrecuencia (telefonía móvil, wifi); la red eléctrica opera a 50/60 Hz. Revisar el documento y la frase antes de reintroducirla.
--->
+El interés por la radio se extendió desde las emisiones humanas hacia la **radio natural**. Monté receptores de muy baja frecuencia vinculados al proyecto educativo [INSPIRE](https://theinspireproject.org/), relacionado con experimentos de física espacial e ionosfera; la identificación exacta del equipo y de su relación institucional con la NASA queda [pendiente de cotejo]{.por-verificar title="Comprobar el nombre del receptor, el proyecto y la relación institucional con NASA"}. Esa práctica me permitió atender a señales asociadas a perturbaciones electromagnéticas y fenómenos atmosféricos y espaciales, y a preguntarme cómo convertirlas en indicios perceptibles sin confundir la señal registrada con una representación exhaustiva de su origen.
+
+Al trasladarme a Bilbao encontré un paisaje de señales distinto. La topografía del valle y la concentración de infraestructuras radioeléctricas configuraban un nuevo entorno de escucha. En ese contexto me llamaron la atención los inhibidores de frecuencia que, según mi experiencia de entonces, se utilizaban en vehículos blindados para el traslado de representantes políticos. La presencia de estos dispositivos hizo visible para mí la dimensión política del espectro: una emisión puede ocupar una banda y afectar a las comunicaciones de otros dispositivos. De ahí nacieron preguntas sobre el ruido radioeléctrico y sus usos, no una investigación sobre la construcción o el empleo de inhibidores: ¿cómo se percibe un dispositivo que emite para impedir la recepción de otras señales?, ¿cómo suena un *jammer*? La identificación de los vehículos, los dispositivos y el contexto histórico queda [por documentar]{.por-verificar title="Experiencia autobiográfica; buscar documentación de época si se mantiene la identificación específica"}.
+
+La exploración se desplazó también hacia las bandas de radiofrecuencia asociadas a tecnologías de uso cotidiano, como GSM, Wi-Fi, Bluetooth y GPS. En el manuscrito inicial relacioné esta inquietud con documentos de la Organización Mundial de la Salud, entre ellos WHO/EHG/98.13. La referencia sirve como parte de la historia de mi investigación, pero no como fuente para atribuir a la OMS de 1998 la banda actual de 850 MHz–5 GHz: esa atribución sería anacrónica y requiere fuentes específicas sobre cada tecnología. Mi pregunta artística era cómo trasladar señales de origen humano a un rango perceptible y atender a sus diferencias con las señales de origen natural.
+
+Con el tiempo, esas experiencias se articularon en obras, investigaciones de campo y herramientas. Entre ellas se encuentran [*IEEE 802.11X Direct Sequence* (2010)]{.por-verificar title="Cotejar título, fecha y documentación de la obra"}, un sistema sensorial relacionado con redes inalámbricas; [*Orbitando satélites* (2011)]{.por-verificar title="Cotejar fecha y descripción del proyecto colaborativo"}, proyecto colaborativo que desarrolló y lanzó un satélite de órbita baja para recibir y transmitir fenómenos naturales; [*O* (2013)]{.por-verificar title="Cotejar fecha, título y ficha técnica"}, instalación de lámparas de descarga de argón y neón cuya activación relacioné con la interacción entre el alumbrado urbano y las radiofrecuencias; el mapeo de una red eléctrica en la [costa este de Estados Unidos (2013)]{.por-verificar title="Cotejar recorrido, fechas y alcance geográfico"}; y el registro de la captación de energía en parques eólicos del centro de Alemania (2014). No presento estas obras como demostraciones intercambiables: cada una implicó un montaje, un medio de registro y unas condiciones de escucha particulares.
+
+En colaboración con Mario de Vega y dentro del colectivo ://R desarrollé [*LIMENIA* (2014)]{.por-verificar title="Cotejar título y fecha"}. El proyecto empleaba la actividad electromagnética de dispositivos inalámbricos contemporáneos —ordenadores portátiles, teléfonos y sistemas de geolocalización— como material para intervenciones y performances audiovisuales, objetos, publicaciones y actividades pedagógicas. Esa investigación desembocó en *LIMEN: Ecologies of Transmission*, libro editado por Víctor Mazón Gardoqui, Mario de Vega y Daniela Silvestrin y publicado el 18 de diciembre de 2015 por 17, Instituto de Estudios Críticos (Mazón Gardoqui et al., 2015). La publicación forma parte de un proyecto híbrido de largo recorrido que reúne publicaciones, transmisiones inalámbricas, interrupción y recepción de información, dispositivos electrónicos a medida basados en ingeniería inversa, seminarios, material impreso, intervenciones en espacios públicos y una plataforma en línea. Una edición limitada incorpora un dispositivo en la cubierta, capaz de recibir la actividad radioeléctrica de aparatos inalámbricos —como teléfonos, sistemas GPS, Wi-Fi y Bluetooth— y traducirla a una señal de audio perceptible. El libro aborda la proliferación de esas señales y sus implicaciones sociales, emocionales, ecológicas y biopolíticas; incluye el ensayo de Timothy Morton «Cómo derrotar a dioses invisibles», donde describe el océano de ondas electromagnéticas como hiperobjeto (Morton, 2015a, p. 274).
+
+Paralelamente desarrollé herramientas para investigar y hacer perceptibles señales fuera del alcance ordinario de la escucha. [*SIGNUM* (2015)]{.por-verificar title="Cotejar ficha técnica y documentación de la versión citada"} es un dispositivo portátil de hardware abierto que traduce a sonido ocho rangos de frecuencia, según la documentación del proyecto. Su diseño condensa años de experimentación con la recepción y amplificación de señales electromagnéticas y ha sido una de las herramientas empleadas en esta tesis. En 2019 instalé una antena receptora ELF-VLF en la estación GARS O'Higgins, en la península Antártica, durante un viaje de más de treinta días desde Punta Arenas que incluyó nueve bases científicas; las fechas, el itinerario y el alcance de la instalación quedan [pendientes de documentación]{.por-verificar title="Aportar bitácora, fotografías, ficha de instalación o documentación de la estación"}.
+
+Esta trayectoria personal explica por qué la tesis reúne investigación teórica y producción artística, pero no sustituye la evaluación de sus resultados. El desarrollo de receptores, las escuchas, las obras y el trabajo de campo son antecedentes que permiten formular el problema de investigación: cómo producir conocimiento artístico sobre lo inaudible sin reducirlo a una representación sonora ni delegar su mediación en cajas negras. La tesis somete esa pregunta a un diseño metodológico explícito (véase la [Metodología](metodologia.qmd)), distingue las experiencias relatadas de las mediciones y observaciones de proceso, y examina qué hace perceptible cada dispositivo y qué deja fuera.
+
 
 ## 1.6 Estructura de la tesis {#estructura-tesis}
 
-Tras esta introducción, el capítulo de [Hipótesis y objetivos](hipotesis-objetivos.qmd) formula las proposiciones que la investigación somete a contraste. La [Metodología](metodologia.qmd) establece su estatuto probatorio, el modelo operativo de la cadena de transducción, el diseño de los cinco casos y el protocolo documental. El marco teórico desarrollará la organología crítica de la transducción y su relación con las ecologías de la escucha. Los cinco capítulos del desarrollo práctico-experimental (C01–C05) aplican un mismo esquema de cinco nodos. Las [Conclusiones](conclusiones.qmd) contrastarán los resultados con las hipótesis. El [índice](indice.qmd) ofrece el mapa completo de lectura.
+La tesis se organiza en una secuencia que articula la investigación teórica, el desarrollo organológico de hardware y software, y la práctica experimental:
 
-## Referencias del capítulo
-
-::: {.referencias-capitulo}
-
-Bal, M. (2002). *Travelling concepts in the humanities: A rough guide*. University of Toronto Press.
-
-de Duve, T. (1996). *Kant after Duchamp*. MIT Press.
-
-de Vega, M., Mazón Gardoqui, V., y Silvestrin, D. (Eds.). (2016). *LIMEN: Ecologies of transmission*. 17, Consultoría. ISBN 978-607-96131-6-7. <http://r-aw.cc/limen>
-
-Gallagher, M., Kanngieser, A., y Prior, J. (2017). Listening geographies: Landscape, affect and geotechnologies. *Progress in Human Geography*, *41*(5), 618–637.
-
-Heidegger, M. (2003). *Ser y tiempo* (J. E. Rivera, Trad.). Trotta. (Obra original publicada en 1927).
-
-Kahn, D. (2013). *Earth sound earth signal: Energies and earth magnitude in the arts*. University of California Press.
-
-Kim-Cohen, S. (2009). *In the blink of an ear: Toward a non-cochlear sonic art*. Continuum.
-
-Krauss, R. (1977). Notes on the index: Seventies art in America. *October*, *3*, 68–81. Segunda parte en *October*, *4*, 58–67.
-
-Latour, B. (1999). *Pandora's hope: Essays on the reality of science studies*. Harvard University Press.
-
-Mazón Gardoqui, V. (2023, 9 de septiembre). *Radio)))noosphere*. Terra Ignota. <https://terra-ignota.net/2023/09/09/radionoosphere/>. Versión en español: *Radio)))noosfera* (2024, 7 de junio), <https://terra-ignota.net/es/2024/06/07/radionoosfera/>.
-
-Morton, T. (2013). *Hyperobjects: Philosophy and ecology after the end of the world*. University of Minnesota Press.
-
-Morton, T. (2016). Cómo derrotar a dioses invisibles. En M. de Vega, V. Mazón Gardoqui y D. Silvestrin (Eds.), *LIMEN: Ecologies of transmission* (p. 274). 17, Consultoría. ISBN 978-607-96131-6-7.
-
-[Organización Mundial de la Salud. (1998). *Título pendiente de cotejo* (WHO/EHG/98.13). OMS.]{.por-verificar}
-
-Steffen, W., Broadgate, W., Deutsch, L., Gaffney, O., y Ludwig, C. (2015). The trajectory of the Anthropocene: The Great Acceleration. *The Anthropocene Review*, *2*(1), 81–98.
-
-Zielinski, S. (2006). *Deep time of the media: Toward an archaeology of hearing and seeing by technical means*. MIT Press.
-
-:::
+- **[Hipótesis y objetivos](hipotesis-objetivos.qmd):** formula las proposiciones centrales y los objetivos específicos que la investigación somete a contraste, y delimita el alcance de su aportación al arte y la ciencia y a las tecnologías de la escucha.
+- **[Metodología](metodologia.qmd):** establece el estatuto probatorio de la investigación basada en la práctica (*practice-led research*), el modelo operativo de la cadena de transducción, los tres cuerpos de escucha —humano, arquitectónico y tecnológico—, el diseño de los cinco casos y el [protocolo documental](metodologia.qmd#protocolo-documental), que organiza la trazabilidad de los materiales y evidencias.
+- **Marco teórico:** desarrollará la organología crítica de la transducción en diálogo con la historia de los medios, la ontología de los hiperobjetos y las ecologías de la escucha. Este apartado está pendiente de incorporación, como se indica en el [índice general](indice.qmd).
+- **Desarrollo práctico-experimental (C01–C05):** constituye el núcleo de investigación y producción. Los casos se articulan mediante la secuencia nodal común: **UMB**, Umbral de inaudibilidad; **PRO**, El órgano protésico; **DER**, Acoplamiento y deriva; **RES**, Resonancia espacial; e **IND**, Inducción. En cada nodo, el ciclo de registro, análisis, reflexión y transformación permite documentar el proceso y examinar sus resultados. Los casos previstos son:
+  - **C01 · Geogenia:** lo telúrico y lo abisal.
+  - **C02 · Conducción ósea y táctil:** lo somático y la escucha expandida.
+  - **C03 · Radio natural (3 kHz–30 kHz):** el espectro electromagnético.
+  - **C04 · *Human Made Radio* (MHz–GHz):** infraestructuras silenciosas; capítulo pendiente de incorporación.
+  - **C05 · Síntesis espectral:** ecologías de la escucha.
+- **[Conclusiones](conclusiones.qmd):** contrastarán los hallazgos de los casos con las hipótesis, expondrán las aportaciones y limitaciones de la investigación y señalarán posibles líneas de continuidad.
+- **Materiales de consulta:** el [índice general](indice.qmd) ofrece el mapa de lectura; las [referencias](referencias.qmd), la [bibliografía complementaria](bibliografia.qmd), el [registro de figuras y otros materiales](registro-materiales.qmd), los [perfiles de autores](autores.qmd) y el [glosario](glosario.qmd) reúnen fuentes y recursos para seguir el desarrollo de la tesis.

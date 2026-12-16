@@ -188,7 +188,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
 <script>
 
-// Definición emergente de los términos enlazados al glosario.
+// Definición emergente de los términos enlazados al glosario y de las fichas de autores.
 
 document.addEventListener("DOMContentLoaded", function () {
 
@@ -224,7 +224,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
     pie.className = "glosario-pie";
 
-    pie.textContent = "Glosario";
+    pie.textContent = a.getAttribute("data-fuente") || "Glosario";
 
     caja.append(titulo, texto, pie);
 
@@ -380,6 +380,10 @@ document.addEventListener("DOMContentLoaded", function () {
     <a class="dropdown-item" href="../registro-materiales.html">
  <span class="dropdown-text">Figuras y otros materiales</span></a>
   </li>  
+        <li>
+    <a class="dropdown-item" href="../autores.html">
+ <span class="dropdown-text">Autores</span></a>
+  </li>  
     </ul>
   </li>
   <li class="nav-item">
@@ -449,7 +453,7 @@ document.addEventListener("DOMContentLoaded", function () {
 <p>Tras aquel primer laboratorio reconfiguramos el grupo de mediación. La <a href="https://infra.soy/info/">documentación del proyecto</a> enumera los reconocimientos y apoyos que permitieron continuar el trabajo: <span class="por-verificar" title="Cotejar el destinatario, la modalidad y el año de cada reconocimiento con las entidades concedentes"><em>Next Generation</em> del Prince Claus Fund (2019), Iberescena (2018–2019), el Premio Eduardo Abaroa (2018) y el Programa Intervenciones Urbanas (2019)</span>, así como el Centro de la Revolución Cultural (Bolivia), el Parque Explora y RTVC (Colombia), la Universidad de la República y el Festival MONTEAUDIO (Uruguay) y Espacio Belgrado (Argentina).</p>
 <p>Entre <span class="por-verificar" title="Intervalo indicado por el autor; cotejar las fechas de apertura y cierre de la gira con los programas de cada ciudad">septiembre y diciembre de 2019</span> realizamos una gira por La Paz, Medellín, Buenos Aires y Montevideo. En cada ciudad desarrollamos laboratorios con comunidades sordas y mediadores de distintos perfiles. Una <a href="https://www.radionica.rocks/musica/artistas-colombianos/como-perciben-los-sonidos-las-personas-sordas">nota de Radiónica publicada en octubre de 2019</a> documenta el laboratorio de Medellín. Para mí, la mediación no fue solo una forma de divulgar la obra: las aportaciones de participantes y mediadores influyeron en la investigación y devolvieron al equipo preguntas con las que volver a contrastar métodos y revisar supuestos perceptuales <span class="por-citar" title="Identificar las decisiones de transformación y los testimonios o materiales que las documentan">[cite: 10]</span>.</p>
 <p>En 2022, ya fuera de esa gira, el proyecto tuvo una continuidad en Valparaíso (Chile): Sonandes realizó una residencia artística en torno a <em>I N F R A</em> en el marco del XVI Festival de Arte Sonoro Tsonami. El <a href="https://www.instagram.com/p/ClE6hPHuJTa/">anuncio de la residencia</a> identifica el proyecto, y el <a href="https://tsonami.cl/2022/11/lanzamiento-xvi-festival-tsonami-del-3-al-10-de-diciembre-2022/">anuncio oficial del festival</a> sitúa la edición del 3 al 10 de diciembre de 2022. Esas fechas corresponden al festival; <span class="por-verificar" title="Cotejar el inicio y el fin de la residencia con la documentación de Sonandes o de Tsonami">las fechas exactas de la residencia</span> quedan por documentar.</p>
-<p>En mi análisis, las personas participantes en los laboratorios, los intérpretes y la audiencia forman el cuerpo humano; la tarima flotante, la sala y el contenedor de El Alto, el cuerpo arquitectónico; y los dispositivos de captación y amplificación, junto con el software de procesamiento y su archivo de código y datos, el cuerpo tecnológico. Los tres son <a href="../glosario.html#g-cuerpos-de-escucha" class="termino-glosario" data-definicion="Los tres ámbitos entre los que la tesis articula la escucha: humano (vía aérea timpánica y modos no cocleares: óseos, vibrotáctiles, hápticos y propioceptivos), arquitectónico (resonancia de estructuras, salas y suelos) y tecnológico (hardware y software de captación y de archivo: sensores, antenas, circuitos, algoritmos, código y datos versionados). La apertura y la memoria de los instrumentos no forman un cuarto cuerpo: se integran en el cuerpo tecnológico." data-termino="Cuerpos de escucha">cuerpos de escucha</a>, no dimensiones accesorias de la situación. Su identificación no demuestra por sí sola el alcance de la colaboración ni de las interacciones; para examinarlas recurro a las bitácoras sin fecha y a los testimonios disponibles <span class="por-citar" title="Cita numerada del borrador: falta identificar la fuente">[cite: 10]</span>. En el servidor (<code>/tesis/c02/ind-01</code>) y en el archivo del proyecto se reúnen los materiales de mediación, el banco de herramientas, el cuaderno de trabajo y el archivo de procesos compartidos <span class="por-citar" title="Cita numerada del borrador: falta identificar la fuente">[cite: 10]</span>.</p>
+<p>En mi análisis, las personas participantes en los laboratorios, los intérpretes y la audiencia forman el cuerpo humano; la tarima flotante, la sala y el contenedor de El Alto, el cuerpo arquitectónico; y los dispositivos de captación y amplificación, junto con el software de procesamiento y su archivo de código y datos, el cuerpo tecnológico. Los tres son <a href="../glosario.html#g-cuerpos-de-escucha" class="termino-glosario" data-fuente="Glosario" data-termino="Cuerpos de escucha" data-definicion="Los tres ámbitos entre los que la tesis articula la escucha: humano (vía aérea timpánica y modos no cocleares: óseos, vibrotáctiles, hápticos y propioceptivos), arquitectónico (resonancia de estructuras, salas y suelos) y tecnológico (hardware y software de captación y de archivo: sensores, antenas, circuitos, algoritmos, código y datos versionados). La apertura y la memoria de los instrumentos no forman un cuarto cuerpo: se integran en el cuerpo tecnológico.">cuerpos de escucha</a>, no dimensiones accesorias de la situación. Su identificación no demuestra por sí sola el alcance de la colaboración ni de las interacciones; para examinarlas recurro a las bitácoras sin fecha y a los testimonios disponibles <span class="por-citar" title="Cita numerada del borrador: falta identificar la fuente">[cite: 10]</span>. En el servidor (<code>/tesis/c02/ind-01</code>) y en el archivo del proyecto se reúnen los materiales de mediación, el banco de herramientas, el cuaderno de trabajo y el archivo de procesos compartidos <span class="por-citar" title="Cita numerada del borrador: falta identificar la fuente">[cite: 10]</span>.</p>
 </div>
 <hr>
 <section id="síntesis-provisional-del-caso-c02" class="level2">

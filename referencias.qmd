@@ -3,7 +3,7 @@ title: "Referencias"
 subtitle: "Fuentes citadas en la tesis"
 ---
 
-Esta sección reúne exclusivamente las fuentes citadas en el texto, con formato APA 7 y orden alfabético por autoría. Cada capítulo incluye además sus propias referencias al final. Las entradas resaltadas en verde están pendientes de cotejo con la fuente original.
+Esta sección reúne, al final de la tesis, las fuentes citadas en todos los capítulos, con formato APA 7 y orden alfabético por autoría. La [bibliografía complementaria](bibliografia.qmd) recoge por separado las obras consultadas que no se citan en el texto. Las entradas resaltadas en verde están pendientes de cotejo con la fuente original.
 
 ::: {.referencias-capitulo}
 
@@ -17,15 +17,25 @@ Beck, K., Beedle, M., van Bennekum, A., Cockburn, A., Cunningham, W., Fowler, M.
 
 [Chion, M. (1998). *El sonido: Música, cine, literatura…* Paidós.]{.por-verificar}
 
+[Berger, J. (2022). *Disability art and disability aesthetics: Contextualizing disabled embodiment in contemporary art*. Routledge.]{.por-verificar title="Ficha aportada por la fuente externa: cotejar con el ejemplar"}
+
 *¿Cómo perciben los sonidos las personas sordas?* (2019, 30 de octubre). Radiónica. <https://www.radionica.rocks/musica/artistas-colombianos/como-perciben-los-sonidos-las-personas-sordas>
+
+[Cox, C. (2018). *Sonic flux: Sound, art, and metaphysics*. University of Chicago Press.]{.por-verificar title="Ficha completada por el asistente: cotejar editorial y año con el ejemplar"}
 
 Crowston, K., Wei, K., Howison, J., y Wiggins, A. (2012). Free/Libre open-source software development: What we know and what we do not know. *ACM Computing Surveys*, *44*(2), 1–35. <https://doi.org/10.1145/2089125.2089127>
 
 de Duve, T. (1996). *Kant after Duchamp*. MIT Press.
 
-de Vega, M., Mazón Gardoqui, V., y Silvestrin, D. (Eds.). (2016). *LIMEN: Ecologies of transmission*. 17, Consultoría. ISBN 978-607-96131-6-7. <http://r-aw.cc/limen>
+Ernst, W. (2013). *Digital memory and the archive* (J. Parikka, Ed.). University of Minnesota Press.
+
+[Ernst, W. (2016). *Sonic time machines: Explicit sound, sirenic voices, and implicit sonicity*. Amsterdam University Press.]{.por-verificar title="Ficha completada por el asistente: cotejar editorial y año con el ejemplar"}
 
 Gallagher, M., Kanngieser, A., y Prior, J. (2017). Listening geographies: Landscape, affect and geotechnologies. *Progress in Human Geography*, *41*(5), 618–637.
+
+[Goodman, S. (2010). *Sonic warfare: Sound, affect, and the ecology of fear*. MIT Press.]{.por-verificar title="Ficha completada por el asistente: cotejar editorial y año con el ejemplar"}
+
+Groth, S. K., y Schulze, H. (Eds.). (2020). *The Bloomsbury handbook of sound art*. Bloomsbury Academic.
 
 Heidegger, M. (1995). La pregunta por la técnica. En *Conferencias y artículos* ([E. Barjau, Trad.]{.por-verificar}). Ediciones del Serbal. (Obra original publicada en 1954).
 
@@ -33,9 +43,17 @@ Heidegger, M. (2003). *Ser y tiempo* (J. E. Rivera, Trad.). Trotta. (Obra origin
 
 Heidegger, M. (2010). El origen de la obra de arte. En *Caminos de bosque* (H. Cortés y A. Leyte, Trads.). Alianza Editorial.
 
+[Holmes, T., y Moore, S. (2022). *Sound art: Concepts and practices*. Routledge.]{.por-verificar title="No se ha podido identificar esta obra: cotejar autoría y título"}
+
+[Hornbostel, E. M. von, y Sachs, C. (1914). Systematik der Musikinstrumente: Ein Versuch. *Zeitschrift für Ethnologie*, *46*(4–5), 553–590.]{.por-verificar title="Ficha completada por el asistente: cotejar editorial, traductor y año con el ejemplar"}
+
 I N F R A. (s. f.-a). [Página de información del proyecto]. <https://infra.soy/info/>
 
 I N F R A. (s. f.-b). [Página del equipo de mediación]. <https://infra.soy/mediadores/>
+
+International Commission on Non-Ionizing Radiation Protection. (1998). Guidelines for limiting exposure to time-varying electric, magnetic, and electromagnetic fields (up to 300 GHz). *Health Physics*, *74*(4), 494–522.
+
+[Kahn, D. (1999). *Noise, water, meat: A history of sound in the arts*. MIT Press.]{.por-verificar}
 
 Kahn, D. (2013). *Earth sound earth signal: Energies and earth magnitude in the arts*. University of California Press.
 
@@ -43,25 +61,61 @@ Kim-Cohen, S. (2009). *In the blink of an ear: Toward a non-cochlear sonic art*.
 
 Krauss, R. (1977). Notes on the index: Seventies art in America. *October*, *3*, 68–81. Segunda parte en *October*, *4*, 58–67.
 
+[LaBelle, B. (2006). *Background noise: Perspectives on sound art*. Continuum.]{.por-verificar title="Ficha completada por el asistente: cotejar editorial y año con el ejemplar"}
+
+[LaBelle, B. (2010). *Acoustic territories: Sound culture and everyday life*. Continuum.]{.por-verificar title="Ficha completada por el asistente: cotejar editorial y año con el ejemplar"}
+
+LaBelle, B. (2015). *Background noise: Perspectives on sound art* (2.ª ed.). Bloomsbury Academic.
+
+[LaBelle, B. (2018). *Sonic agency: Sound and emergent forms of resistance*. Goldsmiths Press.]{.por-verificar title="Ficha completada por el asistente: cotejar editorial y año con el ejemplar"}
+
 Latour, B. (1999). *Pandora's hope: Essays on the reality of science studies*. Harvard University Press.
+
+Lucier, A. (1965). *Music for solo performer* [Composición para ondas cerebrales amplificadas e instrumentos de percusión].
 
 Mazón Gardoqui, V. (2023, 9 de septiembre). *Radio)))noosphere*. Terra Ignota. <https://terra-ignota.net/2023/09/09/radionoosphere/>. Versión en español: *Radio)))noosfera* (2024, 7 de junio), <https://terra-ignota.net/es/2024/06/07/radionoosfera/>.
 
-Morton, T. (2013). *Hyperobjects: Philosophy and ecology after the end of the world*. University of Minnesota Press.
+Mazón Gardoqui, V., de Vega, M., y Silvestrin, D. (Eds.). (2015). *LIMEN: Ecologies of transmission*. 17, Instituto de Estudios Críticos. ISBN 978-607-96131-6-7. <http://r-aw.cc/limen>
 
-Morton, T. (2016). Cómo derrotar a dioses invisibles. En M. de Vega, V. Mazón Gardoqui y D. Silvestrin (Eds.), *LIMEN: Ecologies of transmission* (p. 274). 17, Consultoría. ISBN 978-607-96131-6-7.
+Morton, T. (2007). *Ecology without nature: Rethinking environmental aesthetics*. Harvard University Press.
 
-[Organización Mundial de la Salud. (1998). *Título pendiente de cotejo* (WHO/EHG/98.13). OMS.]{.por-verificar}
+Morton, T. (2013a). *Hyperobjects: Philosophy and ecology after the end of the world*. University of Minnesota Press.
+
+Morton, T. (2013b). *Realist magic: Objects, ontology, causality*. Open Humanities Press.
+
+Morton, T. (2015a). Cómo derrotar a dioses invisibles. En V. Mazón Gardoqui, M. de Vega y D. Silvestrin (Eds.), *LIMEN: Ecologies of transmission* (p. 274). 17, Instituto de Estudios Críticos. ISBN 978-607-96131-6-7.
+
+Morton, T. (2015b, 26 de junio). Victor Mazón and Martin Howse. *Ecology Without Nature*. <https://web.archive.org/web/20250125232800/https://ecologywithoutnature.blogspot.com/2015/06/victor-mazon-and-martin-howse.html>
+
+[Morton, T. (2016). *Dark ecology: For a logic of future coexistence*. Columbia University Press.]{.por-verificar title="Cotejar el año de publicación de la edición consultada y completar los datos editoriales"}
+
+Organización Mundial de la Salud. (1998). *Electromagnetic fields and public health: Extremely low frequency (ELF) fields* (Nota descriptiva n.º 205; WHO/EHG/98.13). OMS.
 
 Rheinberger, H.-J. (1997). *Toward a history of epistemic things: Synthesizing proteins in the test tube*. Stanford University Press.
 
+[Simondon, G. (2007). *El modo de existencia de los objetos técnicos* (M. Martínez y P. Rodríguez, Trads.). Prometeo. (Obra original publicada en 1958).]{.por-verificar title="Ficha completada por el asistente: cotejar editorial, traductor y año con el ejemplar"}
+
 [Simondon, G. (2009). *La individuación a la luz de las nociones de forma y de información* (P. Ires, Trad.). Cactus; La Cebra. (Obra original publicada en 1964). Confirmar año y traductor.]{.por-verificar}
 
-Steffen, W., Broadgate, W., Deutsch, L., Gaffney, O., y Ludwig, C. (2015). The trajectory of the Anthropocene: The Great Acceleration. *The Anthropocene Review*, *2*(1), 81–98.
+[Siebers, T. (2005). Disability aesthetics. *Journal for Cultural and Religious Theory*, *6*(2), 542–546.]{.por-verificar title="Ficha aportada por la fuente externa: cotejar con el ejemplar"}
+
+[Silvestrin, D. (2015). La emoción de montar la ola / The thrill of riding the wave. En V. Mazón Gardoqui, M. de Vega y D. Silvestrin (Eds.), *LIMEN: Ecologies of transmission* (pp. 14–18 en inglés; pp. 342–358 en español). 17, Instituto de Estudios Críticos. ISBN 978-607-96131-6-7.]{.por-verificar title="Cotejar la paginación con el índice del libro: la fuente que la aporta sitúa otro texto en la p. 274 de la sección española, donde la tesis ya cotejó la cita de Morton"}
+
+[Solomos, M. (2023). *Exploring the ecologies of music and sound: Environmental, mental and social ecologies in music, sound art and artivisms*. Routledge.]{.por-verificar title="Ficha completada por el asistente: cotejar editorial y año con el ejemplar"}
+
+Sterne, J. (2003). *The audible past: Cultural origins of sound reproduction*. Duke University Press.
+
+[Stiegler, B. (2002). *La técnica y el tiempo 1: El pecado de Epimeteo* (B. Morales Bastos, Trad.). Hiru. (Obra original publicada en 1994).]{.por-verificar title="Ficha completada por el asistente: cotejar editorial, traductor y año con el ejemplar"}
+
+Steffen, W., Broadgate, W., Deutsch, L., Gaffney, O., y Ludwig, C. (2015). The trajectory of the Anthropocene: The Great Acceleration. *The Anthropocene Review*, *2*(1), 81–98. <https://doi.org/10.1177/2053019614564785>
 
 Tsonami Arte Sonoro. (2022, 14 de noviembre). *Lanzamiento: XVI Festival Tsonami, del 3 al 10 de diciembre de 2022*. <https://tsonami.cl/2022/11/lanzamiento-xvi-festival-tsonami-del-3-al-10-de-diciembre-2022/>
 
 Tsonami Arte Sonoro [\@tsonamiartesonoro]. (2022, 17 de noviembre). *XVI Festival Tsonami: Sonandes* [Publicación de Instagram]. Instagram. <https://www.instagram.com/p/ClE6hPHuJTa/>
+
+Vandsø, A. (2020). The sonic aftermath: The Anthropocene and interdisciplinarity after the apocalypse. En S. K. Groth y H. Schulze (Eds.), *The Bloomsbury handbook of sound art* (pp. 21–40). Bloomsbury Academic.
+
+[Voegelin, S. (2010). *Listening to noise and silence: Towards a philosophy of sound art*. Continuum.]{.por-verificar title="Ficha completada por el asistente: cotejar editorial y año con el ejemplar"}
 
 Zielinski, S. (2006). *Deep time of the media: Toward an archaeology of hearing and seeing by technical means*. MIT Press.
 

@@ -7,6 +7,7 @@
   --ink-main: #212529;
   --ink-soft: #525252;
   --ink-muted: #5a6570;
+  --ink-margin: #6e7880;
   --border-subtle: #d9d9d9;
   --accent: #484848;
   --accent-strong: #292929;
@@ -215,9 +216,9 @@ li {
 .column-margin,
 .margin-aside,
 .sidenote {
-  color: var(--ink-muted);
+  color: var(--ink-margin);
   font-family: var(--font-sans);
-  font-size: 0.82rem;
+  font-size: 0.76rem;
   font-weight: 400;
   line-height: 1.5;
 }
@@ -437,6 +438,7 @@ body.modo-oscuro {
   --ink-main: #ebebeb;
   --ink-soft: #c2c2c2;
   --ink-muted: #a0a0a0;
+  --ink-margin: #969696;
   --border-subtle: #404040;
   --accent: #c4c4c4;
   --accent-strong: #e0e0e0;
@@ -858,7 +860,7 @@ body.modo-oscuro #quarto-document-content .indice-tesis ul li a:focus-visible {
   }
 
   .column-margin {
-    font-size: 0.9rem;
+    font-size: 0.84rem;
   }
 }
 
@@ -900,6 +902,7 @@ body.modo-oscuro #quarto-document-content .indice-tesis ul li a:focus-visible {
     --ink-main: #000;
     --ink-soft: #222;
     --ink-muted: #444;
+    --ink-margin: #444;
     --border-subtle: #aaa;
     --accent: #222;
     --accent-strong: #000;

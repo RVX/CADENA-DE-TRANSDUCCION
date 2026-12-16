@@ -327,6 +327,34 @@ En el chat de Copilot, elige un agente en el selector de agentes:
 
 Acota cada petición a un archivo, un nodo o un capítulo para que el análisis sea rápido.
 
+### Copilot, Claude Code y Codex
+
+Las tres extensiones siguen las mismas reglas. La fuente única es [.github/copilot-instructions.md](.github/copilot-instructions.md):
+
+- [CLAUDE.md](CLAUDE.md) la importa en **Claude Code**, que además ofrece los subagentes `director-revisor` y `editor-quarto` ([.claude/agents/](.claude/agents/)).
+- [AGENTS.md](AGENTS.md) remite a ella en **Codex**.
+
+Si cambias una regla, edítala solo en `copilot-instructions.md` o en `.github/agents/`.
+
+| Paso | Herramienta | Qué se hace |
+|---|---|---|
+| 1. Redactar | Autor, en el editor visual de Quarto | Borrador con voz y datos propios. |
+| 2. Ampliar o reordenar | Claude Code | Propuestas en bloques `::: {.propuesta}` que el autor acepta o rechaza. |
+| 3. Revisar | Director/Revisor (Claude Code o Copilot) | Informe sin modificar archivos. |
+| 4. Corregir | Editor Quarto | Aplica solo lo aprobado. |
+| 5. Comprobar | Tarea **Previsualizar página actual** | Solo la página, sin PDF ni web completa. |
+| 6. Guardar | Git | Un *commit* por apartado revisado. |
+| 7. Problemas técnicos | Codex | Render, `_quarto.yml`, filtros Lua, CSS, `referencias.bib`, PDF. |
+| 8. Publicar | Autor | Web y PDF completos y *push*, al cerrar un capítulo. |
+
+Reglas de uso:
+
+- Una herramienta por archivo a la vez.
+- Un *commit* antes de cada sesión con un agente.
+- Revisa el *diff* antes de aceptar.
+- Ningún agente publica por su cuenta.
+- El texto se envía a los servidores de cada proveedor: no incluyas datos personales de participantes.
+
 ### Citas con Zotero y Better BibTeX
 
 1. Instala en Zotero el complemento [Better BibTeX](https://retorque.re/zotero-better-bibtex/).

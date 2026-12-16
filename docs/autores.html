@@ -1,0 +1,1078 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es" xml:lang="es"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Autores – Auditory Bodies · Cuerpos Auditivos</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-63b27ef493cef3f6c692de3fa3d19941.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No se han encontrado resultados",
+    "search-matching-documents-text": "documentos encontrados",
+    "search-copy-link-title": "Copiar el enlace en la búsqueda",
+    "search-hide-matches-text": "Ocultar resultados adicionales",
+    "search-more-match-text": "resultado adicional en este documento",
+    "search-more-matches-text": "resultados adicionales en este documento",
+    "search-clear-button-title": "Borrar",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancelar",
+    "search-submit-button-title": "Enviar",
+    "search-label": "Buscar"
+  }
+}</script>
+<script>
+
+document.addEventListener("DOMContentLoaded", function () {
+
+  var STORAGE_KEY = "cadena-transduccion-theme";
+
+  var body = document.body;
+
+
+
+  var existingLink = document.querySelector('a[href="#toggle-dark"]');
+
+  if (existingLink && existingLink.parentElement) {
+
+    existingLink.parentElement.remove();
+
+  }
+
+
+
+  var btn = document.createElement("button");
+
+  btn.type = "button";
+
+  btn.id = "btn-modo-visual";
+
+  btn.className = "btn-modo-visual";
+
+  btn.setAttribute("aria-label", "Alternar entre modo claro y modo oscuro");
+
+
+
+  function aplicarTema(modo) {
+
+    if (modo === "dark") {
+
+      body.classList.add("modo-oscuro");
+
+      body.classList.remove("modo-claro");
+
+      btn.textContent = "Claro";
+
+      btn.title = "Cambiar a modo claro";
+
+    } else {
+
+      body.classList.remove("modo-oscuro");
+
+      body.classList.add("modo-claro");
+
+      btn.textContent = "Oscuro";
+
+      btn.title = "Cambiar a modo oscuro";
+
+    }
+
+    try {
+
+      localStorage.setItem(STORAGE_KEY, modo);
+
+    } catch (e) {}
+
+  }
+
+
+
+  btn.addEventListener("click", function (ev) {
+
+    ev.preventDefault();
+
+    var esOscuro = body.classList.contains("modo-oscuro");
+
+    aplicarTema(esOscuro ? "light" : "dark");
+
+  });
+
+
+
+  var navbar = document.querySelector(".navbar");
+
+  var searchBox = navbar ? navbar.querySelector("#quarto-search, .aa-Autocomplete, .search") : null;
+
+
+
+  if (navbar && searchBox && searchBox.parentElement) {
+
+    searchBox.parentElement.insertAdjacentElement("afterend", btn);
+
+  } else if (navbar) {
+
+    var rightContainer = navbar.querySelector(".navbar-nav.ms-auto") || navbar;
+
+    rightContainer.appendChild(btn);
+
+  }
+
+
+
+  var guardado = "light";
+
+  try {
+
+    guardado = localStorage.getItem(STORAGE_KEY) || "light";
+
+  } catch (e) {}
+
+  aplicarTema(guardado);
+
+});
+
+</script>
+
+<script>
+
+// Definición emergente de los términos enlazados al glosario y de las fichas de autores.
+
+document.addEventListener("DOMContentLoaded", function () {
+
+  var enlaces = document.querySelectorAll("a.termino-glosario[data-definicion]");
+
+  enlaces.forEach(function (a) {
+
+    var termino = a.getAttribute("data-termino") || a.textContent;
+
+    var definicion = a.getAttribute("data-definicion");
+
+    a.setAttribute("aria-description", termino + ": " + definicion);
+
+    if (typeof window.tippy !== "function") {
+
+      a.title = definicion;
+
+      return;
+
+    }
+
+    var caja = document.createElement("div");
+
+    var titulo = document.createElement("strong");
+
+    titulo.textContent = termino;
+
+    var texto = document.createElement("p");
+
+    texto.textContent = definicion;
+
+    var pie = document.createElement("span");
+
+    pie.className = "glosario-pie";
+
+    pie.textContent = a.getAttribute("data-fuente") || "Glosario";
+
+    caja.append(titulo, texto, pie);
+
+    window.tippy(a, {
+
+      content: caja,
+
+      theme: "glosario",
+
+      maxWidth: 360,
+
+      delay: [150, 0],
+
+      placement: "bottom-start",
+
+      appendTo: function () { return document.body; },
+
+    });
+
+  });
+
+});
+
+</script>
+
+
+<link rel="stylesheet" href="assets/css/tesis.css">
+</head>
+
+<body class="floating nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Saltar al contenido principal</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Sitio web">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="./index.html">
+    <span class="navbar-title">Auditory Bodies · Cuerpos Auditivos</span>
+    </a>
+  </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Navegación de palanca" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./indice.html"> 
+<span class="menu-text">Índice</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./sintesis.html"> 
+<span class="menu-text">Síntesis</span></a>
+  </li>  
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-introducción" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Introducción</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-introducción">    
+        <li>
+    <a class="dropdown-item" href="./introduccion.html">
+ <span class="dropdown-text">1. Introducción y motivación</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./hipotesis-objetivos.html">
+ <span class="dropdown-text">2. Hipótesis y objetivos</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./metodologia.html">
+ <span class="dropdown-text">3. Metodología</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-c01-·-telúrico" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">C01 · Telúrico</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-c01-·-telúrico">    
+        <li>
+    <a class="dropdown-item" href="./c01/umb-01.html">
+ <span class="dropdown-text">C01-UMB-01 · Umbral</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./c01/pro-01.html">
+ <span class="dropdown-text">C01-PRO-01 · Prótesis</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./c01/der-01.html">
+ <span class="dropdown-text">C01-DER-01 · Deriva</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./c01/res-01.html">
+ <span class="dropdown-text">C01-RES-01 · Resonancia</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./c01/ind-01.html">
+ <span class="dropdown-text">C01-IND-01 · Inducción</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-c02-·-no-coclear" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">C02 · No coclear</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-c02-·-no-coclear">    
+        <li>
+    <a class="dropdown-item" href="./c02/index.html">
+ <span class="dropdown-text">Capítulo C02</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./c02/umb-01.html">
+ <span class="dropdown-text">C02-UMB-01 · Umbral</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./c02/pro-01.html">
+ <span class="dropdown-text">C02-PRO-01 · Prótesis</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./c02/der-01.html">
+ <span class="dropdown-text">C02-DER-01 · Deriva</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./c02/res-01.html">
+ <span class="dropdown-text">C02-RES-01 · Resonancia</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./c02/ind-01.html">
+ <span class="dropdown-text">C02-IND-01 · Inducción</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-documentación-final" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Documentación final</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-documentación-final">    
+        <li>
+    <a class="dropdown-item" href="./laboratorio-plataforma.html">
+ <span class="dropdown-text">Laboratorio · muestras de diseño</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./conclusiones.html">
+ <span class="dropdown-text">Conclusiones</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./referencias.html">
+ <span class="dropdown-text">Referencias</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./bibliografia.html">
+ <span class="dropdown-text">Bibliografía complementaria</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./registro-materiales.html">
+ <span class="dropdown-text">Figuras y otros materiales</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./autores.html">
+ <span class="dropdown-text">Autores</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="./glosario.html"> 
+<span class="menu-text">Glosario</span></a>
+  </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./downloads/auditory-bodies.pdf" rel="noopener noreferrer" target="_blank"> <i class="bi bi-file-pdf" role="img">
+</i> 
+<span class="menu-text">PDF · maqueta parcial</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+            <div id="quarto-search" class="" title="Buscar"></div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Sección">
+    <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Contenido</h2>
+   
+  <ul>
+  <li><a href="#eje-sonido" id="toc-eje-sonido" class="nav-link active" data-scroll-target="#eje-sonido">I. Teoría del sonido, aelectrosonórica y ecología aural</a>
+  <ul class="collapse">
+  <li><a href="#kahn" id="toc-kahn" class="nav-link" data-scroll-target="#kahn">Douglas Kahn</a></li>
+  </ul></li>
+  <li><a href="#eje-filosofia" id="toc-eje-filosofia" class="nav-link" data-scroll-target="#eje-filosofia">II. Filosofía, ecología oscura y arqueología de los medios</a>
+  <ul class="collapse">
+  <li><a href="#morton" id="toc-morton" class="nav-link" data-scroll-target="#morton">Timothy Morton</a></li>
+  </ul></li>
+  <li><a href="#eje-arte" id="toc-eje-arte" class="nav-link" data-scroll-target="#eje-arte">III. Historia del arte, semiótica y conceptualismo</a></li>
+  </ul>
+</nav>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Autores</h1>
+<p class="subtitle lead">Perfiles de los autores de referencia de la investigación</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>Esta sección presenta a los autores cuya obra sirve de anclaje teórico a la tesis, organizados en tres ejes. <a href="./glosario.html#g-douglas-kahn" class="termino-glosario" data-definicion="Teórico de medios e historiador de las artes experimentales, autor de Noise, Water, Meat (1999) y Earth Sound Earth Signal (2013). En esta tesis, sus estudios sobre sonido, arte y energías electromagnéticas aportan un marco para pensar el sonido como fuerza material, energética e infraestructural, y la escucha más allá de la representación acústica. Véase su perfil." data-termino="Douglas Kahn" data-fuente="Glosario">Douglas Kahn</a> y <a href="./glosario.html#g-timothy-morton" class="termino-glosario" data-definicion="Filósofo y teórico ecológico vinculado a la ontología orientada a objetos, cuyas obras incluyen Ecology Without Nature (2007), Hyperobjects (2013), Realist Magic (2013) y Dark Ecology (2016). Sus conceptos de hiperobjeto y ecología oscura, y su concepción del arte como fuerza demoníaca (Morton, 2013b, p.&nbsp;22), se emplean en la tesis para pensar fenómenos ecológicos y electromagnéticos que exceden la percepción directa. Véase su perfil." data-termino="Timothy Morton" data-fuente="Glosario">Timothy Morton</a> tienen un perfil desarrollado; el resto, una ficha breve. Las obras mencionadas figuran en las <a href="./referencias.html">referencias</a>.</p>
+<p>En la edición web, la primera aparición del nombre completo de cada autor en cada capítulo enlaza con su ficha y la muestra al pasar el puntero.</p>
+<!--
+MANTENIMIENTO (no se publica)
+- Cada ficha breve es una entrada de lista de definiciones: [Nombre Apellido]{#id formas="Nombre Apellido"} seguido de ":   texto".
+- El filtro assets/glosario-enlaces.lua lee estas fichas igual que las del glosario y usa el primer párrafo como tarjeta emergente.
+- Kahn y Morton tienen su tarjeta en glosario.qmd; no duplicar aquí sus formas.
+-->
+<section id="eje-sonido" class="level2">
+<h2 class="anchored" data-anchor-id="eje-sonido">I. Teoría del sonido, aelectrosonórica y ecología aural</h2>
+<section id="kahn" class="level3">
+<h3 class="anchored" data-anchor-id="kahn">Douglas Kahn</h3>
+<p><strong>Douglas Kahn</strong> es un teórico de medios e historiador pionero en los estudios sobre el sonido y las artes experimentales, reconocido por obras fundamentales como <em>Noise, Water, Meat: A History of Sound in the Arts</em> (1999) y <em>Earth Sound Earth Signal: Energies and Earth Magnitude in the Arts</em> (2013) (Kahn, 1999, 2013). Para esta tesis, centrada en el arte sonoro, los entornos acústicos y las prácticas no cocleares, Kahn es un anclaje ontológico esencial: aborda el sonido no como una construcción puramente lingüística o musical, sino como una <strong>fuerza material, energética e infraestructural autónoma</strong>. Su propuesta teórica de la <strong>aelectrosonórica</strong> (<em>aelectrosonic</em>), término que acuña en <em>Earth Sound Earth Signal</em> (Kahn, 2013, p.&nbsp;7) y desarrolla como <em><a href="./glosario.html#g-transduccion" class="termino-glosario" data-definicion="Conversión entre formas de energía o entre una magnitud física y una señal que permite medirla o actuar sobre ella. En la tesis también funciona como concepto crítico de mediación: ese uso debe distinguirse de su definición instrumental. En ese sentido crítico, designa la transformación continua de energía entre dominios físicos, somáticos, cognitivos, eléctricos y algorítmicos, y el acoplamiento e individuación perceptiva en clave simondoniana: para Simondon, la transducción es una operación por la que una actividad se propaga paso a paso dentro de un dominio, de modo que cada región estructurada sirve de principio de estructuración a la siguiente (Simondon, 2009)." data-termino="Transducción" data-fuente="Glosario">transducción</a> en especie</em> (<em>transduction-in-kind</em>) en el capítulo «The Aelectrosonic» (Kahn, 2013, pp.&nbsp;53–54), descentra la agencia humana al mostrar que los cuerpos tecnológicos y planetarios operaron como transductores de señales físicas —<a href="./glosario.html#g-espectro-electromagnetico-antropogenico-y-radio-natural" class="termino-glosario" data-definicion="Distingo las señales asociadas a actividad técnica humana de las emisiones electromagnéticas originadas por procesos naturales. Esa distinción necesita datos sobre captación y procedencia; no se establece solo por la apariencia sonora del registro." data-termino="Espectro electromagnético antropogénico y radio natural" data-fuente="Glosario">radio natural</a>— décadas antes de la invención formal de los medios de comunicación de masas.</p>
+<ul>
+<li><strong>Cita textual:</strong> «In fact, nature was broadcasting globally before there was a globe. Radio was heard before it was invented, and radio, before it was heard, was» (Kahn, 2013, p.&nbsp;3).</li>
+<li><strong>Ubicación:</strong> Kahn (2013), introducción, p.&nbsp;3.</li>
+<li><strong>Acuñación del término:</strong> «Since there is no good reason, I have coined the term Aelectrosonic. Where the Aeolian operates between nature and music in acoustics, the Aelectrosonic does the same for electricity and electromagnetism» (Kahn, 2013, p.&nbsp;7). El capítulo 4, «The Aelectrosonic», distingue la transducción mecánica eólica de la transducción electromagnética-acústica (Kahn, 2013, pp.&nbsp;53–54).</li>
+<li><strong>Aplicación en la tesis:</strong> fundamenta la ontología del <strong><a href="./glosario.html#g-flujo-sonico-material" class="termino-glosario" data-definicion="Concepto de esta tesis, formulado a partir de Kahn (2013): el planeta emite de forma continua ondas electromagnéticas preexistentes a cualquier acto de composición humana, y los cuerpos tecnológicos y planetarios operan como transductores de esas señales antes de toda intención comunicativa. Descentra la visión antropocéntrica del sonido y entiende el aparato tecnológico como prótesis sensorial extendida. No designa un fenómeno acústico audible por sí mismo: su escucha requiere transducción y escalado técnico. Véase el perfil de Kahn." data-termino="Flujo sónico material" data-fuente="Glosario">flujo sónico material</a></strong>: el planeta emite de forma continua ondas electromagnéticas preexistentes a cualquier acto de composición humana, lo que descentra la visión antropocéntrica del sonido.</li>
+<li><strong>Afiliación:</strong> <span class="por-verificar" title="Dato de la propuesta. Kahn consta también vinculado a la UNSW Sydney (National Institute for Experimental Arts) y a UC Davis; cotejar la afiliación actual">catedrático en la University of Technology Sydney</span>.</li>
+</ul>
+<div class="glosario fichas-autores">
+<dl>
+<dt><span id="labelle" data-formas="Brandon LaBelle">Brandon LaBelle</span></dt>
+<dd>
+Artista, ensayista y docente en la Academia de Arte de la Universidad de Bergen, autor de <em>Background Noise</em> (<span class="por-verificar" title="La propuesta indicaba 2007; la primera edición de Continuum consta como 2006. La tesis cita la 2.ª edición (2015)">2006</span>/2015), <em>Acoustic Territories</em> (2010) y <em>Sonic Agency</em> (2018) (LaBelle, 2006, 2010, 2015, 2018). Su aportación principal a la tesis es la noción de <em><a href="./glosario.html#g-escucha-sucia" class="termino-glosario" data-definicion="Noción propuesta por Brandon LaBelle: escucha contorneada por la fuerza radicalmente heterogénea del sonido, que interrumpe e integra los cuerpos y las impresiones intrusivas del entorno (LaBelle, 2015, pp.&nbsp;297–298). LaBelle la ilustra con la descripción que hace Timothy Morton del croar de las ranas en la noche (Morton, 2013b, pp.&nbsp;110–111). En esta tesis designa una escucha que abandona la ilusión de neutralidad y asume la inmersión contingente del cuerpo en la red material del mundo. Véase el perfil de Morton." data-termino="Escucha sucia (dirty listening)" data-fuente="Glosario">escucha sucia</a></em> (<em>dirty listening</em>) (LaBelle, 2015, pp.&nbsp;297–298): una <a href="./glosario.html#g-fenomenologia" class="termino-glosario" data-definicion="Enfoque filosófico que atiende a cómo se presenta la experiencia. En la tesis debo precisar la tradición y el procedimiento adoptados; una descripción vivencial no demuestra por sí sola un mecanismo físico." data-termino="Fenomenología" data-fuente="Glosario">fenomenología</a> sónica atenta a la irrupción táctil, imprevista e impura de los cuerpos y las interferencias del entorno.
+</dd>
+<dt><span id="kim-cohen" data-formas="Seth Kim-Cohen">Seth Kim-Cohen</span></dt>
+<dd>
+Teórico cultural, artista y docente, autor de <em>In the Blink of an Ear: Toward a Non-Cochlear Sonic Art</em> (Kim-Cohen, 2009). Su contribución es clave para articular la crítica a la reducción meramente audiológica de la escucha: propone un arte sonoro <em>no coclear</em> que desplaza la atención hacia las mediaciones conceptuales, lingüísticas y sociopolíticas del sonido.
+</dd>
+<dt><span id="cox" data-formas="Christoph Cox">Christoph Cox</span></dt>
+<dd>
+Filósofo, ensayista y profesor en Hampshire College, autor de <em>Sonic Flux: Sound, Art, and Metaphysics</em> (Cox, 2018). Aporta a esta tesis una <span class="por-revisar" title="El glosario define el «flujo sónico material» a partir de Kahn, pero la expresión «sonic flux» procede de Cox. Decidir si la entrada del glosario cita a Cox como fuente o distingue ambos usos">ontología materialista del flujo sónico</span>: el sonido como una corriente física ininterrumpida que precede a la subjetividad humana y desborda los marcos de representación tradicionales.
+</dd>
+<dt><span id="voegelin" data-formas="Salomé Voegelin">Salomé Voegelin</span></dt>
+<dd>
+Filósofa y teórica de la escucha, profesora en el London College of Communication y autora de <em>Listening to Noise and Silence</em> (Voegelin, 2010). Su marco fenomenológico fundamenta en la tesis la escucha como un acto inmersivo y relacional, en el que el sujeto no observa el sonido a distancia, sino que habita el fenómeno sónico.
+</dd>
+<dt><span id="goodman" data-formas="Steve Goodman">Steve Goodman</span></dt>
+<dd>
+Teórico de la cultura sónica, músico (Kode9) y fundador del sello Hyperdub, autor de <em>Sonic Warfare: Sound, Affect, and the Ecology of Fear</em> (Goodman, 2010). Su investigación sustenta el análisis de la fuerza vibratoria infrasónica y del uso del sonido como presión táctil, política y neurobiológica sobre el cuerpo.
+</dd>
+<dt><span id="solomos" data-formas="Makis Solomos">Makis Solomos</span></dt>
+<dd>
+Catedrático de Musicología en la Université Paris 8 y autor de <em>Exploring the Ecologies of Music and Sound</em> (Solomos, 2023). Aporta el marco integrador de las tres ecologías —ambiental, mental y social— de la música y el sonido, que conecta la creación sonora con las tensiones ecosóficas del Antropoceno.
+</dd>
+<dt><span id="vandso" data-formas="Anette Vandsø">Anette Vandsø</span></dt>
+<dd>
+Investigadora y profesora asociada de Musicología y Cultura Auditiva en la Universidad de Aarhus, autora del capítulo «The Sonic Aftermath: The Anthropocene and Interdisciplinarity after the Apocalypse» (Vandsø, 2020). En esta tesis, la noción de <em>secuela sónica</em> (<em>sonic aftermath</em>) permite analizar cómo las prácticas sonoras contemporáneas abordan las huellas geofísicas <span class="por-revisar" title="Lectura de la propuesta: confirmar que Vandsø plantea la secuela sónica en estos términos o presentarlo como interpretación propia">y la violencia ambiental</span> posteriores a la <em><a href="./glosario.html#g-gran-aceleracion" class="termino-glosario" data-definicion="Crecimiento simultáneo, desde mediados del siglo XX, de los indicadores socioeconómicos y de sus huellas en el sistema terrestre (Steffen et al., 2015)." data-termino="Gran Aceleración" data-fuente="Glosario">Gran Aceleración</a></em>. Su capítulo aplica además la re-presenciación tecnológica de <a href="./autores.html#ernst" class="termino-glosario" data-definicion="Arqueólogo de los medios y catedrático en la Humboldt-Universität de Berlín, autor de Digital Memory and the Archive (2013) y Sonic Time Machines (2016) (Ernst, 2013, 2016). Su aporte analítico a la tesis radica en el concepto de re-presenciación tecnológica (technological re-presencing), que explica la capacidad del registro técnico para hacer presente la señal física original sin la mediación del relato humano (Ernst, 2013; Vandsø, 2020, p.&nbsp;38)." data-termino="Wolfgang Ernst" data-fuente="Autores">Wolfgang Ernst</a> (Vandsø, 2020, p.&nbsp;38).
+</dd>
+<dt><span id="sterne" data-formas="Jonathan Sterne">Jonathan Sterne</span></dt>
+<dd>
+Historiador de la tecnología y del sonido, catedrático en la Universidad McGill y autor de <em>The Audible Past: Cultural Origins of Sound Reproduction</em> (Sterne, 2003). Su trabajo muestra cómo la otología y la física del siglo XIX abstrajeron y aislaron la «función timpánica» del cuerpo humano para convertir la membrana del tímpano en el modelo de micrófonos y altavoces. En esta tesis, su marco sustenta la crítica al monopolio timpánico en los instrumentos de escucha.
+</dd>
+</dl>
+</div>
+</section>
+</section>
+<section id="eje-filosofia" class="level2">
+<h2 class="anchored" data-anchor-id="eje-filosofia">II. Filosofía, ecología oscura y arqueología de los medios</h2>
+<section id="morton" class="level3">
+<h3 class="anchored" data-anchor-id="morton">Timothy Morton</h3>
+<p><strong>Timothy Morton</strong> es un filósofo y teórico ecológico, profesor en Rice University, y una de las figuras centrales de la <a href="./glosario.html#g-ontologia-orientada-a-objetos" class="termino-glosario" data-definicion="Tradición filosófica asociada, entre otros autores, a Timothy Morton; la caracterización del vínculo y la definición que emplea esta tesis están pendientes de cotejo bibliográfico." data-termino="Ontología orientada a objetos (OOO)" data-fuente="Glosario">ontología orientada a objetos</a> (OOO), reconocido por obras clave como <em>Ecology Without Nature: Rethinking Environmental Aesthetics</em> (2007), <em>Hyperobjects: Philosophy and Ecology after the End of the World</em> (2013a) y <em>Realist Magic: Objects, Ontology, Causality</em> (2013b) (Morton, 2007, 2013a, 2013b). Para esta tesis, centrada en la estética sonora, la ecología aural y la <a href="./glosario.html#g-sonificacion" class="termino-glosario" data-definicion="Representación de datos mediante sonido siguiendo reglas explícitas. No equivale siempre a reproducir una grabación; debo explicar qué variables se traducen a frecuencia, amplitud, posición u otros parámetros." data-termino="Sonificación" data-fuente="Glosario">sonificación</a>, su relevancia radica en la deconstrucción de la noción romántica de «naturaleza» y en la formulación de la <strong><a href="./glosario.html#g-ecologia-oscura" class="termino-glosario" data-definicion="Enfoque de Timothy Morton que cuestiona la idea de una naturaleza exterior, armónica y separada de los seres humanos, y atiende a la implicación de estos en las ecologías que habitan (Morton, 2016). Su aplicación a esta tesis requiere precisar el vínculo con los casos analizados." data-termino="Ecología oscura" data-fuente="Glosario">ecología oscura</a></strong> (<em>dark ecology</em>) (Morton, 2016). Morton sostiene que las manifestaciones estéticas no son meras representaciones contemplativas: concibe el arte como una <strong>fuerza demoníaca</strong> que transporta información desde entidades no humanas.</p>
+<ul>
+<li><strong>Cita textual:</strong> «In an age of ecological awareness we will come again to think of art as a demonic force, carrying information from the beyond, from nonhuman entities such as global warming, wind, water, sunlight and radiation» (Morton, 2013b, p.&nbsp;22), pasaje analizado por Vandsø (2020, p.&nbsp;38).</li>
+<li><strong>Re-presenciación tecnológica:</strong> el concepto no es de Morton, sino del arqueólogo de los medios Wolfgang Ernst (2013). Vandsø (2020, p.&nbsp;38) lo aplica para explicar cómo la grabación y la sonificación de emisiones no humanas no representan la naturaleza, sino que la hacen físicamente presente de nuevo en el aparato sensorial.</li>
+<li><strong>Aplicación en la tesis:</strong> las prácticas sonoras pueden dotar de cuerpo sensorial a fenómenos masivos que superan la percepción biológica humana —los <a href="./glosario.html#g-hiperobjeto" class="termino-glosario" data-definicion="Entidad distribuida en el tiempo y el espacio de tal modo que nunca se presenta entera a la percepción; Morton la describe como viscosa, fundida, no local, desfasada e interobjetiva (Morton, 2013a). Morton aplica el concepto al «océano de ondas electromagnéticas» que nos rodea (Morton, 2015a, p.&nbsp;274)." data-termino="Hiperobjeto" data-fuente="Glosario">hiperobjetos</a>— e insertar al oyente en una red material inagotable (<em>mesh</em>) en la que los objetos permanecen replegados en sus propias sombras ontológicas (Morton, 2013a).</li>
+</ul>
+<p><strong>El fondo perceptivo y la «escucha sucia»</strong></p>
+<ul>
+<li><strong>Concepto (paráfrasis):</strong> la experiencia estética del arte experimental (como <em>4’33”</em> de Cage) sitúa al sujeto ante su propio fondo perceptivo sin anular la distancia del objeto, y transforma la percepción en una relación ética con lo indeterminado (Morton, 2007, p.&nbsp;144; véase también p.&nbsp;185 sobre la dualidad sujeto-objeto; Groth y Schulze, 2020, p.&nbsp;29).</li>
+<li><strong>Autoría de «escucha sucia»:</strong> la noción de <em>dirty listening</em> no es de Morton, sino de <a href="./autores.html#labelle" class="termino-glosario" data-definicion="Artista, ensayista y docente en la Academia de Arte de la Universidad de Bergen, autor de Background Noise (2006/2015), Acoustic Territories (2010) y Sonic Agency (2018) (LaBelle, 2006, 2010, 2015, 2018). Su aportación principal a la tesis es la noción de escucha sucia (dirty listening) (LaBelle, 2015, pp.&nbsp;297–298): una fenomenología sónica atenta a la irrupción táctil, imprevista e impura de los cuerpos y las interferencias del entorno." data-termino="Brandon LaBelle" data-fuente="Autores">Brandon LaBelle</a>, que la propone en el apéndice de <em>Background Noise</em> (LaBelle, 2015, pp.&nbsp;297–298). La define como una escucha contorneada por la fuerza radicalmente heterogénea del sonido, que interrumpe e integra los cuerpos y las impresiones intrusivas del entorno. LaBelle la ilustra con un pasaje de <em>Realist Magic</em> en el que Morton describe el croar de las ranas en la noche (Morton, 2013b, pp.&nbsp;110–111): «Timothy Morton gives a wonderful evocation of dirty listening in his book <em>Realist Magic</em>; as the author sits by an open window writing, he is suddenly caught by the croaking of frogs…» (LaBelle, 2015, p.&nbsp;298).</li>
+<li><strong>Aplicación en la tesis:</strong> la escucha sucia permite abandonar la ilusión de neutralidad de la audición y asumir la inmersión contingente del cuerpo en la red molecular del mundo.</li>
+</ul>
+<div class="propuesta">
+<p><span class="por-citar" title="Experiencia relatada por el autor; conservar como testimonio o vincular a documentación del encuentro">En Sonic Acts trabajamos en el borrador de un ensayo que después se editó junto a <a href="./autores.html#silvestrin" class="termino-glosario" data-definicion="Investigadora independiente y comisaria residente en Berlín, coeditora de LIMEN: Ecologies of Transmission (Mazón Gardoqui et al., 2015). Aporta los datos cuantitativos y el análisis sobre la saturación antropogénica del espectro electromagnético (Silvestrin, 2015) y sus implicaciones estético-jurídicas en el Antropoceno." data-termino="Daniela Silvestrin" data-fuente="Autores">Daniela Silvestrin</a> y Mario de Vega para el libro <em>LIMEN: Ecologies of Transmission</em>.</span> Morton aportó allí un ensayo inédito sobre estos conceptos, «Cómo derrotar a dioses invisibles» (Morton, 2015a), <span class="por-verificar" title="Consta la p. 274; comprobar en el índice de LIMEN las páginas inicial y final del capítulo">cuya paginación completa está pendiente de cotejo</span>. Posteriormente, <span class="por-revisar" title="Aclarar si fue el ensayo, el proyecto o una performance lo que formó parte de OPERA; añadir fecha y programa">esta etapa se vinculó al simposio y festival OPERA en Ciudad de México</span>. Morton publicó una reseña de la performance de Víctor Mazón y Martin Howse realizada en Espacio X, Ciudad de México (Morton, 2015b). La identificación de Espacio X con la Sala X del Centro Cultural de España queda <span class="por-verificar" title="La entrada de blog de Morton confirma Espacio X en Ciudad de México, pero no identifica el espacio con el Centro Cultural de España">pendiente de cotejo</span>.</p>
+</div>
+<div class="glosario fichas-autores">
+<dl>
+<dt><span id="ernst" data-formas="Wolfgang Ernst">Wolfgang Ernst</span></dt>
+<dd>
+Arqueólogo de los medios y catedrático en la Humboldt-Universität de Berlín, autor de <em>Digital Memory and the Archive</em> (2013) y <em>Sonic Time Machines</em> (2016) (Ernst, 2013, 2016). Su aporte analítico a la tesis radica en el concepto de <em>re-presenciación tecnológica</em> (<em>technological re-presencing</em>), que explica la capacidad del registro técnico para hacer presente la señal física original sin la <a href="./glosario.html#g-mediacion-y-cocreacion" class="termino-glosario" data-definicion="La mediación articula relaciones de interpretación y participación; la cocreación implica intervención compartida en decisiones creativas. La participación no equivale automáticamente a coautoría: ambas deben acordarse y reconocerse." data-termino="Mediación y cocreación" data-fuente="Glosario">mediación</a> del relato humano (Ernst, 2013; Vandsø, 2020, p.&nbsp;38).
+</dd>
+<dt><span id="zielinski" data-formas="Siegfried Zielinski">Siegfried Zielinski</span></dt>
+<dd>
+Teórico de medios y profesor de arqueología de los medios, autor de <em>Deep Time of the Media</em> (Zielinski, 2006). La tesis emplea su noción de <em>tiempo profundo</em> para abordar la instrumentación técnica a través de sus variantes, desvíos e historia no lineal, frente a la narrativa del progreso técnico lineal.
+</dd>
+<dt><span id="latour" data-formas="Bruno Latour">Bruno Latour</span></dt>
+<dd>
+Sociólogo, antropólogo de la ciencia y teórico de la teoría del actor-red (ANT), autor de <em>Pandora’s Hope</em> (Latour, 1999). Aporta el concepto metodológico de <em><a href="./glosario.html#g-caja-negra-tecnologica" class="termino-glosario" data-definicion="Dispositivo cuyo éxito hace invisible su funcionamiento interno, de modo que solo se atiende a sus entradas y salidas (Latour, 1999). No implica necesariamente secreto deliberado ni equivale a una categoría de licencia." data-termino="Caja negra tecnológica" data-fuente="Glosario">caja negra</a></em> (<em>blackboxing</em>), con el que la tesis analiza cómo el arte sonoro interrumpe la instrumentación técnica comercial para revelar sus mediaciones internas.
+</dd>
+<dt><span id="heidegger" data-formas="Martin Heidegger">Martin Heidegger</span></dt>
+<dd>
+Filósofo alemán, autor de <em>Ser y tiempo</em> (1927). Su distinción ontológica entre el útil <em><a href="./glosario.html#g-estar-a-la-mano-y-estar-ahi" class="termino-glosario" data-definicion="Distinción de Heidegger (1927/2003, § 16), en la traducción de Rivera: lo que está a la mano (Zuhandenheit) funciona sin ser advertido; cuando el útil se avería o falta, se muestra como mero estar-ahí (Vorhandenheit). La tesis lee la apertura de la caja negra como una interrupción deliberada y metódica de ese funcionamiento." data-termino="Estar a la mano y estar-ahí" data-fuente="Glosario">a la mano</a></em> (<em>Zuhandenheit</em>) y lo que se muestra como mero <em>estar-ahí</em> (<em>Vorhandenheit</em>) sostiene el análisis de la avería y de la interrupción metódica de la tecnología en la práctica artística (Heidegger, 1927/2003, § 16). Su noción de <em><a href="./glosario.html#g-aletheia" class="termino-glosario" data-definicion="Término griego que Heidegger interpreta como desocultamiento (Entbergung): la verdad como salida de lo oculto, que conserva siempre una reserva de lo no desocultado (Heidegger, 2010). En «La pregunta por la técnica», la técnica moderna es también un modo de desocultar (Heidegger, 1995). En la tesis nombra lo que el dispositivo hace perceptible sin agotar el fenómeno; véase Novum Organum Artium." data-termino="Aletheia (desocultamiento)" data-fuente="Glosario">aletheia</a></em> o desocultamiento orienta además la lectura de lo que el dispositivo hace perceptible (Heidegger, 1995, 2010).
+</dd>
+<dt><span id="silvestrin" data-formas="Daniela Silvestrin">Daniela Silvestrin</span></dt>
+<dd>
+Investigadora independiente y comisaria residente en Berlín, coeditora de <em>LIMEN: Ecologies of Transmission</em> (Mazón Gardoqui et al., 2015). Aporta los datos cuantitativos y el análisis sobre la saturación <a href="./glosario.html#g-senales-geogenicas-y-antropogenicas" class="termino-glosario" data-definicion="Las señales geogénicas proceden de procesos físicos de la Tierra y su atmósfera, como la actividad sísmica, el oleaje o las descargas eléctricas atmosféricas. Las antropogénicas proceden de la actividad humana, como el tráfico, la maquinaria, las redes eléctricas o las emisiones de radio. La tesis estudia ambas mediante cadenas de transducción." data-termino="Señales geogénicas y antropogénicas" data-fuente="Glosario">antropogénica</a> del espectro electromagnético (Silvestrin, 2015) y sus implicaciones <span class="por-verificar" title="Cotejar en el ensayo de Silvestrin si trata implicaciones jurídicas">estético-jurídicas</span> en el Antropoceno.
+</dd>
+<dt><span id="stiegler" data-formas="Bernard Stiegler">Bernard Stiegler</span></dt>
+<dd>
+Filósofo francés de la técnica, cuya tesis doctoral dirigió Jacques Derrida, y autor de <em>La técnica y el tiempo</em> (1994–2001) (Stiegler, 1994/2002). Formula la <em>organología general</em> como estudio de las relaciones dinámicas entre los órganos fisiológicos y psíquicos del cuerpo, los órganos técnicos —herramientas, artefactos e instrumentos— y las organizaciones sociales (<span class="por-verificar" title="Localizar la obra y la página en que Stiegler formula la organología general; no figura como tal en el primer tomo de La técnica y el tiempo">Stiegler, 2004</span>). Su marco permite a esta tesis pensar el instrumento de escucha como una prótesis técnica que condiciona y extiende la percepción. Los órganos arquitectónicos que la tesis añade a esa tríada son una ampliación propia.
+</dd>
+<dt><span id="simondon" data-formas="Gilbert Simondon">Gilbert Simondon</span></dt>
+<dd>
+Filósofo francés de la técnica, autor de <em>El modo de existencia de los objetos técnicos</em> (Simondon, 1958/2007) y de <em>La individuación a la luz de las nociones de forma y de información</em> (Simondon, 2009). Cuestiona la visión instrumentalista que reduce el aparato a un medio para un fin humano y entiende el objeto técnico como una realidad con su propia génesis, su régimen de causalidad y su margen de indeterminación. Su teoría de la individuación fundamenta el estudio de la transducción como un proceso ontológico activo.
+</dd>
+</dl>
+</div>
+</section>
+</section>
+<section id="eje-arte" class="level2">
+<h2 class="anchored" data-anchor-id="eje-arte">III. Historia del arte, semiótica y conceptualismo</h2>
+<div class="glosario fichas-autores">
+<dl>
+<dt><span id="krauss" data-formas="Rosalind Krauss">Rosalind Krauss</span></dt>
+<dd>
+Historiadora y crítica de arte estadounidense, cofundadora de la revista <em>October</em> y autora de «Notes on the Index» (Krauss, 1977). La tesis emplea su categoría semiótica de <em>índice</em> —la huella física que una causa deja en un soporte— para pensar la transducción como <a href="./glosario.html#g-indice" class="termino-glosario" data-definicion="Signo producido por una conexión física con su causa, como una huella (Krauss, 1977). Toda transducción genera una huella indicial de un fenómeno que no se percibe directamente." data-termino="Índice" data-fuente="Glosario">huella indicial</a> de un fenómeno que no se percibe directamente.
+</dd>
+<dt><span id="de-duve" data-formas="Thierry de Duve">Thierry de Duve</span></dt>
+<dd>
+Teórico e historiador del arte, autor de <em>Kant after Duchamp</em> (de Duve, 1996). Proporciona a la investigación la lectura crítico-filosófica del desplazamiento duchampiano y de sus consecuencias para la definición misma del arte y la ontología del objeto artístico.
+</dd>
+<dt><span id="duchamp" data-formas="Marcel Duchamp">Marcel Duchamp</span></dt>
+<dd>
+Artista y figura seminal de las vanguardias del siglo XX. Su oposición a la pintura «retiniana» y su exploración del sonido oculto en <em>With Hidden Noise</em> (<em>À bruit secret</em>, 1916) constituyen el antecedente histórico principal del arte sonoro no coclear.
+</dd>
+<dt><span id="siebers" data-formas="Tobin Siebers">Tobin Siebers</span></dt>
+<dd>
+Teórico crítico y profesor en la Universidad de Michigan, autor de <em>Disability Aesthetics</em> (<span class="por-verificar" title="Cotejar el artículo de 2005 y el libro de 2010 (University of Michigan Press)">2005/2010</span>). Formula la estética de la discapacidad como un marco crítico que cuestiona los presupuestos sobre la perfección sensorial y la belleza corporal. En esta investigación, su perspectiva fundamenta las prácticas no cocleares y la conducción <a href="./glosario.html#g-haptico-tactil-y-somatico" class="termino-glosario" data-definicion="«Táctil» se refiere al tacto; «háptico» puede incluir exploración activa y componentes propioceptivos; «somático» alude más ampliamente al cuerpo. No los empleo como términos intercambiables." data-termino="Háptico, táctil y somático" data-fuente="Glosario">somática</a> en diálogo con la diversidad sensorial de los cuerpos.
+</dd>
+<dt><span id="anderson" data-formas="Laurie Anderson">Laurie Anderson</span></dt>
+<dd>
+Artista interdisciplinar pionera en la experimentación sónica y tecnológica. Su obra <em>Handphone Table</em> (1978) es un referente histórico de la transducción ósea en el arte sonoro: al apoyar los codos en una mesa de madera con transductores ocultos y cubrirse los oídos con las manos, el sonido se transmite por los huesos del brazo hasta el cráneo.
+</dd>
+</dl>
+</div>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copiado");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copiado");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/rvx\.github\.io\/CADENA-DE-TRANSDUCCION\/");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Código desplazable","output":"Salida desplazable"};
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

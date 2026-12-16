@@ -188,7 +188,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
 <script>
 
-// Definición emergente de los términos enlazados al glosario.
+// Definición emergente de los términos enlazados al glosario y de las fichas de autores.
 
 document.addEventListener("DOMContentLoaded", function () {
 
@@ -224,7 +224,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
     pie.className = "glosario-pie";
 
-    pie.textContent = "Glosario";
+    pie.textContent = a.getAttribute("data-fuente") || "Glosario";
 
     caja.append(titulo, texto, pie);
 
@@ -379,6 +379,10 @@ document.addEventListener("DOMContentLoaded", function () {
         <li>
     <a class="dropdown-item" href="../registro-materiales.html">
  <span class="dropdown-text">Figuras y otros materiales</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../autores.html">
+ <span class="dropdown-text">Autores</span></a>
   </li>  
     </ul>
   </li>

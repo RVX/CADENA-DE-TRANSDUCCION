@@ -7,7 +7,8 @@ páginas anteriores del mismo capítulo (en el orden del menú de _quarto.yml) y
 dan por enlazados los términos que ya aparecieron en ellas.
 Los términos, sus anclas y las formas que se buscan se leen
 de glosario.qmd (atributo «formas» de cada entrada), de modo que el glosario es
-la única fuente. El enlace lleva la definición en data-definicion; el script de
+la única fuente. Las fichas de autores se leen igual de autores.qmd y enlazan
+con esa página. El enlace lleva la definición en data-definicion; el script de
 assets/head-theme.html la muestra al pasar el puntero.
 ]]
 
@@ -28,8 +29,13 @@ local PUNTUACION = {
   "“", "”", "‘", "’", "\"", "'", "—", "–", "…",
 }
 
+local FUENTES = {
+  { pagina = "glosario.qmd", pie = "Glosario" },
+  { pagina = "autores.qmd", pie = "Autores" },
+}
+
 local terminos = {}
-local destino = "glosario.qmd"
+local prefijo = ""
 local ya_enlazados = {}
 
 local function solo_puntuacion(s)
@@ -39,8 +45,8 @@ local function solo_puntuacion(s)
   return s == ""
 end
 
-local function cargar_glosario(directorio)
-  local fichero = io.open(pandoc.path.join({ directorio, "glosario.qmd" }), "r")
+local function cargar_fuente(directorio, fuente)
+  local fichero = io.open(pandoc.path.join({ directorio, fuente.pagina }), "r")
   if not fichero then
     return
   end
@@ -57,6 +63,8 @@ local function cargar_glosario(directorio)
               id = il.identifier,
               nombre = pandoc.utils.stringify(il.content),
               definicion = pandoc.utils.stringify(definiciones[1]),
+              pagina = fuente.pagina,
+              pie = fuente.pie,
             }
             for forma in il.attributes.formas:gmatch("[^|]+") do
               local palabras = {}
@@ -72,6 +80,12 @@ local function cargar_glosario(directorio)
       end
     end,
   })
+end
+
+local function cargar_glosario(directorio)
+  for _, fuente in ipairs(FUENTES) do
+    cargar_fuente(directorio, fuente)
+  end
 
   -- Las formas más largas tienen prioridad («espectro electromagnético» antes que «espectro»).
   table.sort(terminos, function(a, b)
@@ -156,9 +170,10 @@ local function enlazar(elementos)
           if antes ~= "" then
             salida:insert(pandoc.Str(antes))
           end
-          salida:insert(pandoc.Link(contenido, destino .. "#" .. t.entrada.id, "", pandoc.Attr("", { "termino-glosario" }, {
+          salida:insert(pandoc.Link(contenido, prefijo .. t.entrada.pagina .. "#" .. t.entrada.id, "", pandoc.Attr("", { "termino-glosario" }, {
             ["data-termino"] = t.entrada.nombre,
             ["data-definicion"] = t.entrada.definicion,
+            ["data-fuente"] = t.entrada.pie,
           })))
           if despues ~= "" then
             salida:insert(pandoc.Str(despues))
@@ -171,7 +186,7 @@ local function enlazar(elementos)
     end
     if not enlazado then
       -- Se entra en cursivas, negritas, etc. en el acto para respetar el orden de lectura.
-      if CONTENEDORES[el.t] and not es_navegacion(el) then
+      if CONTENEDORES[el.t] and not es_navegacion(el) and not (el.t == "Span" and el.attributes.formas) then
         local interior = enlazar(el.content)
         if interior then
           el.content = interior
@@ -204,7 +219,8 @@ local recorrido = {
     end
   end,
   Span = function(span)
-    if es_navegacion(span) then
+    -- La propia entrada de una ficha (autores.qmd) no se enlaza a sí misma.
+    if es_navegacion(span) or span.attributes.formas then
       return span, false
     end
   end,
@@ -266,7 +282,7 @@ function Pandoc(doc)
     return doc
   end
   local _, profundidad = relativa:gsub("/", "")
-  destino = string.rep("../", profundidad) .. "glosario.qmd"
+  prefijo = string.rep("../", profundidad)
 
   cargar_glosario(proyecto)
   if #terminos == 0 then

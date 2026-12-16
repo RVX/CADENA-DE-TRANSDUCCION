@@ -1,0 +1,125 @@
+---
+title: "Autores"
+subtitle: "Perfiles de los autores de referencia de la investigación"
+---
+
+Esta sección presenta a los autores cuya obra sirve de anclaje teórico a la tesis, organizados en tres ejes. Douglas Kahn y Timothy Morton tienen un perfil desarrollado; el resto, una ficha breve. Las obras mencionadas figuran en las [referencias](referencias.qmd).
+
+::: {.content-visible when-format="html"}
+En la edición web, la primera aparición del nombre completo de cada autor en cada capítulo enlaza con su ficha y la muestra al pasar el puntero.
+:::
+
+<!--
+MANTENIMIENTO (no se publica)
+- Cada ficha breve es una entrada de lista de definiciones: [Nombre Apellido]{#id formas="Nombre Apellido"} seguido de ":   texto".
+- El filtro assets/glosario-enlaces.lua lee estas fichas igual que las del glosario y usa el primer párrafo como tarjeta emergente.
+- Kahn y Morton tienen su tarjeta en glosario.qmd; no duplicar aquí sus formas.
+-->
+
+## I. Teoría del sonido, aelectrosonórica y ecología aural {#eje-sonido}
+
+### Douglas Kahn {#kahn}
+
+**Douglas Kahn** es un teórico de medios e historiador pionero en los estudios sobre el sonido y las artes experimentales, reconocido por obras fundamentales como *Noise, Water, Meat: A History of Sound in the Arts* (1999) y *Earth Sound Earth Signal: Energies and Earth Magnitude in the Arts* (2013) (Kahn, 1999, 2013). Para esta tesis, centrada en el arte sonoro, los entornos acústicos y las prácticas no cocleares, Kahn es un anclaje ontológico esencial: aborda el sonido no como una construcción puramente lingüística o musical, sino como una **fuerza material, energética e infraestructural autónoma**. Su propuesta teórica de la **aelectrosonórica** (*aelectrosonic*), término que acuña en *Earth Sound Earth Signal* (Kahn, 2013, p. 7) y desarrolla como *transducción en especie* (*transduction-in-kind*) en el capítulo «The Aelectrosonic» (Kahn, 2013, pp. 53–54), descentra la agencia humana al mostrar que los cuerpos tecnológicos y planetarios operaron como transductores de señales físicas —radio natural— décadas antes de la invención formal de los medios de comunicación de masas.
+
+- **Cita textual:** «In fact, nature was broadcasting globally before there was a globe. Radio was heard before it was invented, and radio, before it was heard, was» (Kahn, 2013, p. 3).
+- **Ubicación:** Kahn (2013), introducción, p. 3.
+- **Acuñación del término:** «Since there is no good reason, I have coined the term Aelectrosonic. Where the Aeolian operates between nature and music in acoustics, the Aelectrosonic does the same for electricity and electromagnetism» (Kahn, 2013, p. 7). El capítulo 4, «The Aelectrosonic», distingue la transducción mecánica eólica de la transducción electromagnética-acústica (Kahn, 2013, pp. 53–54).
+- **Aplicación en la tesis:** fundamenta la ontología del **flujo sónico material**: el planeta emite de forma continua ondas electromagnéticas preexistentes a cualquier acto de composición humana, lo que descentra la visión antropocéntrica del sonido.
+- **Afiliación:** [catedrático en la University of Technology Sydney]{.por-verificar title="Dato de la propuesta. Kahn consta también vinculado a la UNSW Sydney (National Institute for Experimental Arts) y a UC Davis; cotejar la afiliación actual"}.
+
+::: {.glosario .fichas-autores}
+
+[Brandon LaBelle]{#labelle formas="Brandon LaBelle"}
+:   Artista, ensayista y docente en la Academia de Arte de la Universidad de Bergen, autor de *Background Noise* ([2006]{.por-verificar title="La propuesta indicaba 2007; la primera edición de Continuum consta como 2006. La tesis cita la 2.ª edición (2015)"}/2015), *Acoustic Territories* (2010) y *Sonic Agency* (2018) (LaBelle, 2006, 2010, 2015, 2018). Su aportación principal a la tesis es la noción de *escucha sucia* (*dirty listening*) (LaBelle, 2015, pp. 297–298): una fenomenología sónica atenta a la irrupción táctil, imprevista e impura de los cuerpos y las interferencias del entorno.
+
+[Seth Kim-Cohen]{#kim-cohen formas="Seth Kim-Cohen"}
+:   Teórico cultural, artista y docente, autor de *In the Blink of an Ear: Toward a Non-Cochlear Sonic Art* (Kim-Cohen, 2009). Su contribución es clave para articular la crítica a la reducción meramente audiológica de la escucha: propone un arte sonoro *no coclear* que desplaza la atención hacia las mediaciones conceptuales, lingüísticas y sociopolíticas del sonido.
+
+[Christoph Cox]{#cox formas="Christoph Cox"}
+:   Filósofo, ensayista y profesor en Hampshire College, autor de *Sonic Flux: Sound, Art, and Metaphysics* (Cox, 2018). Aporta a esta tesis una [ontología materialista del flujo sónico]{.por-revisar title="El glosario define el «flujo sónico material» a partir de Kahn, pero la expresión «sonic flux» procede de Cox. Decidir si la entrada del glosario cita a Cox como fuente o distingue ambos usos"}: el sonido como una corriente física ininterrumpida que precede a la subjetividad humana y desborda los marcos de representación tradicionales.
+
+[Salomé Voegelin]{#voegelin formas="Salomé Voegelin"}
+:   Filósofa y teórica de la escucha, profesora en el London College of Communication y autora de *Listening to Noise and Silence* (Voegelin, 2010). Su marco fenomenológico fundamenta en la tesis la escucha como un acto inmersivo y relacional, en el que el sujeto no observa el sonido a distancia, sino que habita el fenómeno sónico.
+
+[Steve Goodman]{#goodman formas="Steve Goodman"}
+:   Teórico de la cultura sónica, músico (Kode9) y fundador del sello Hyperdub, autor de *Sonic Warfare: Sound, Affect, and the Ecology of Fear* (Goodman, 2010). Su investigación sustenta el análisis de la fuerza vibratoria infrasónica y del uso del sonido como presión táctil, política y neurobiológica sobre el cuerpo.
+
+[Makis Solomos]{#solomos formas="Makis Solomos"}
+:   Catedrático de Musicología en la Université Paris 8 y autor de *Exploring the Ecologies of Music and Sound* (Solomos, 2023). Aporta el marco integrador de las tres ecologías —ambiental, mental y social— de la música y el sonido, que conecta la creación sonora con las tensiones ecosóficas del Antropoceno.
+
+[Anette Vandsø]{#vandso formas="Anette Vandsø"}
+:   Investigadora y profesora asociada de Musicología y Cultura Auditiva en la Universidad de Aarhus, autora del capítulo «The Sonic Aftermath: The Anthropocene and Interdisciplinarity after the Apocalypse» (Vandsø, 2020). En esta tesis, la noción de *secuela sónica* (*sonic aftermath*) permite analizar cómo las prácticas sonoras contemporáneas abordan las huellas geofísicas [y la violencia ambiental]{.por-revisar title="Lectura de la propuesta: confirmar que Vandsø plantea la secuela sónica en estos términos o presentarlo como interpretación propia"} posteriores a la *Gran Aceleración*. Su capítulo aplica además la re-presenciación tecnológica de Wolfgang Ernst (Vandsø, 2020, p. 38).
+
+[Jonathan Sterne]{#sterne formas="Jonathan Sterne"}
+:   Historiador de la tecnología y del sonido, catedrático en la Universidad McGill y autor de *The Audible Past: Cultural Origins of Sound Reproduction* (Sterne, 2003). Su trabajo muestra cómo la otología y la física del siglo XIX abstrajeron y aislaron la «función timpánica» del cuerpo humano para convertir la membrana del tímpano en el modelo de micrófonos y altavoces. En esta tesis, su marco sustenta la crítica al monopolio timpánico en los instrumentos de escucha.
+
+:::
+
+## II. Filosofía, ecología oscura y arqueología de los medios {#eje-filosofia}
+
+### Timothy Morton {#morton}
+
+**Timothy Morton** es un filósofo y teórico ecológico, profesor en Rice University, y una de las figuras centrales de la ontología orientada a objetos (OOO), reconocido por obras clave como *Ecology Without Nature: Rethinking Environmental Aesthetics* (2007), *Hyperobjects: Philosophy and Ecology after the End of the World* (2013a) y *Realist Magic: Objects, Ontology, Causality* (2013b) (Morton, 2007, 2013a, 2013b). Para esta tesis, centrada en la estética sonora, la ecología aural y la sonificación, su relevancia radica en la deconstrucción de la noción romántica de «naturaleza» y en la formulación de la **ecología oscura** (*dark ecology*) (Morton, 2016). Morton sostiene que las manifestaciones estéticas no son meras representaciones contemplativas: concibe el arte como una **fuerza demoníaca** que transporta información desde entidades no humanas.
+
+- **Cita textual:** «In an age of ecological awareness we will come again to think of art as a demonic force, carrying information from the beyond, from nonhuman entities such as global warming, wind, water, sunlight and radiation» (Morton, 2013b, p. 22), pasaje analizado por Vandsø (2020, p. 38).
+- **Re-presenciación tecnológica:** el concepto no es de Morton, sino del arqueólogo de los medios Wolfgang Ernst (2013). Vandsø (2020, p. 38) lo aplica para explicar cómo la grabación y la sonificación de emisiones no humanas no representan la naturaleza, sino que la hacen físicamente presente de nuevo en el aparato sensorial.
+- **Aplicación en la tesis:** las prácticas sonoras pueden dotar de cuerpo sensorial a fenómenos masivos que superan la percepción biológica humana —los hiperobjetos— e insertar al oyente en una red material inagotable (*mesh*) en la que los objetos permanecen replegados en sus propias sombras ontológicas (Morton, 2013a).
+
+**El fondo perceptivo y la «escucha sucia»**
+
+- **Concepto (paráfrasis):** la experiencia estética del arte experimental (como *4'33"* de Cage) sitúa al sujeto ante su propio fondo perceptivo sin anular la distancia del objeto, y transforma la percepción en una relación ética con lo indeterminado (Morton, 2007, p. 144; véase también p. 185 sobre la dualidad sujeto-objeto; Groth y Schulze, 2020, p. 29).
+- **Autoría de «escucha sucia»:** la noción de *dirty listening* no es de Morton, sino de Brandon LaBelle, que la propone en el apéndice de *Background Noise* (LaBelle, 2015, pp. 297–298). La define como una escucha contorneada por la fuerza radicalmente heterogénea del sonido, que interrumpe e integra los cuerpos y las impresiones intrusivas del entorno. LaBelle la ilustra con un pasaje de *Realist Magic* en el que Morton describe el croar de las ranas en la noche (Morton, 2013b, pp. 110–111): «Timothy Morton gives a wonderful evocation of dirty listening in his book *Realist Magic*; as the author sits by an open window writing, he is suddenly caught by the croaking of frogs…» (LaBelle, 2015, p. 298).
+- **Aplicación en la tesis:** la escucha sucia permite abandonar la ilusión de neutralidad de la audición y asumir la inmersión contingente del cuerpo en la red molecular del mundo.
+
+::: {.propuesta}
+
+[En Sonic Acts trabajamos en el borrador de un ensayo que después se editó junto a Daniela Silvestrin y Mario de Vega para el libro *LIMEN: Ecologies of Transmission*.]{.por-citar title="Experiencia relatada por el autor; conservar como testimonio o vincular a documentación del encuentro"} Morton aportó allí un ensayo inédito sobre estos conceptos, «Cómo derrotar a dioses invisibles» (Morton, 2015a), [cuya paginación completa está pendiente de cotejo]{.por-verificar title="Consta la p. 274; comprobar en el índice de LIMEN las páginas inicial y final del capítulo"}. Posteriormente, [esta etapa se vinculó al simposio y festival OPERA en Ciudad de México]{.por-revisar title="Aclarar si fue el ensayo, el proyecto o una performance lo que formó parte de OPERA; añadir fecha y programa"}. Morton publicó una reseña de la performance de Víctor Mazón y Martin Howse realizada en Espacio X, Ciudad de México (Morton, 2015b). La identificación de Espacio X con la Sala X del Centro Cultural de España queda [pendiente de cotejo]{.por-verificar title="La entrada de blog de Morton confirma Espacio X en Ciudad de México, pero no identifica el espacio con el Centro Cultural de España"}.
+
+:::
+
+::: {.glosario .fichas-autores}
+
+[Wolfgang Ernst]{#ernst formas="Wolfgang Ernst"}
+:   Arqueólogo de los medios y catedrático en la Humboldt-Universität de Berlín, autor de *Digital Memory and the Archive* (2013) y *Sonic Time Machines* (2016) (Ernst, 2013, 2016). Su aporte analítico a la tesis radica en el concepto de *re-presenciación tecnológica* (*technological re-presencing*), que explica la capacidad del registro técnico para hacer presente la señal física original sin la mediación del relato humano (Ernst, 2013; Vandsø, 2020, p. 38).
+
+[Siegfried Zielinski]{#zielinski formas="Siegfried Zielinski"}
+:   Teórico de medios y profesor de arqueología de los medios, autor de *Deep Time of the Media* (Zielinski, 2006). La tesis emplea su noción de *tiempo profundo* para abordar la instrumentación técnica a través de sus variantes, desvíos e historia no lineal, frente a la narrativa del progreso técnico lineal.
+
+[Bruno Latour]{#latour formas="Bruno Latour"}
+:   Sociólogo, antropólogo de la ciencia y teórico de la teoría del actor-red (ANT), autor de *Pandora's Hope* (Latour, 1999). Aporta el concepto metodológico de *caja negra* (*blackboxing*), con el que la tesis analiza cómo el arte sonoro interrumpe la instrumentación técnica comercial para revelar sus mediaciones internas.
+
+[Martin Heidegger]{#heidegger formas="Martin Heidegger"}
+:   Filósofo alemán, autor de *Ser y tiempo* (1927). Su distinción ontológica entre el útil *a la mano* (*Zuhandenheit*) y lo que se muestra como mero *estar-ahí* (*Vorhandenheit*) sostiene el análisis de la avería y de la interrupción metódica de la tecnología en la práctica artística (Heidegger, 1927/2003, § 16). Su noción de *aletheia* o desocultamiento orienta además la lectura de lo que el dispositivo hace perceptible (Heidegger, 1995, 2010).
+
+[Daniela Silvestrin]{#silvestrin formas="Daniela Silvestrin"}
+:   Investigadora independiente y comisaria residente en Berlín, coeditora de *LIMEN: Ecologies of Transmission* (Mazón Gardoqui et al., 2015). Aporta los datos cuantitativos y el análisis sobre la saturación antropogénica del espectro electromagnético (Silvestrin, 2015) y sus implicaciones [estético-jurídicas]{.por-verificar title="Cotejar en el ensayo de Silvestrin si trata implicaciones jurídicas"} en el Antropoceno.
+
+[Bernard Stiegler]{#stiegler formas="Bernard Stiegler"}
+:   Filósofo francés de la técnica, cuya tesis doctoral dirigió Jacques Derrida, y autor de *La técnica y el tiempo* (1994–2001) (Stiegler, 1994/2002). Formula la *organología general* como estudio de las relaciones dinámicas entre los órganos fisiológicos y psíquicos del cuerpo, los órganos técnicos —herramientas, artefactos e instrumentos— y las organizaciones sociales ([Stiegler, 2004]{.por-verificar title="Localizar la obra y la página en que Stiegler formula la organología general; no figura como tal en el primer tomo de La técnica y el tiempo"}). Su marco permite a esta tesis pensar el instrumento de escucha como una prótesis técnica que condiciona y extiende la percepción. Los órganos arquitectónicos que la tesis añade a esa tríada son una ampliación propia.
+
+[Gilbert Simondon]{#simondon formas="Gilbert Simondon"}
+:   Filósofo francés de la técnica, autor de *El modo de existencia de los objetos técnicos* (Simondon, 1958/2007) y de *La individuación a la luz de las nociones de forma y de información* (Simondon, 2009). Cuestiona la visión instrumentalista que reduce el aparato a un medio para un fin humano y entiende el objeto técnico como una realidad con su propia génesis, su régimen de causalidad y su margen de indeterminación. Su teoría de la individuación fundamenta el estudio de la transducción como un proceso ontológico activo.
+
+:::
+
+## III. Historia del arte, semiótica y conceptualismo {#eje-arte}
+
+::: {.glosario .fichas-autores}
+
+[Rosalind Krauss]{#krauss formas="Rosalind Krauss"}
+:   Historiadora y crítica de arte estadounidense, cofundadora de la revista *October* y autora de «Notes on the Index» (Krauss, 1977). La tesis emplea su categoría semiótica de *índice* —la huella física que una causa deja en un soporte— para pensar la transducción como huella indicial de un fenómeno que no se percibe directamente.
+
+[Thierry de Duve]{#de-duve formas="Thierry de Duve"}
+:   Teórico e historiador del arte, autor de *Kant after Duchamp* (de Duve, 1996). Proporciona a la investigación la lectura crítico-filosófica del desplazamiento duchampiano y de sus consecuencias para la definición misma del arte y la ontología del objeto artístico.
+
+[Marcel Duchamp]{#duchamp formas="Marcel Duchamp"}
+:   Artista y figura seminal de las vanguardias del siglo XX. Su oposición a la pintura «retiniana» y su exploración del sonido oculto en *With Hidden Noise* (*À bruit secret*, 1916) constituyen el antecedente histórico principal del arte sonoro no coclear.
+
+[Tobin Siebers]{#siebers formas="Tobin Siebers"}
+:   Teórico crítico y profesor en la Universidad de Michigan, autor de *Disability Aesthetics* ([2005/2010]{.por-verificar title="Cotejar el artículo de 2005 y el libro de 2010 (University of Michigan Press)"}). Formula la estética de la discapacidad como un marco crítico que cuestiona los presupuestos sobre la perfección sensorial y la belleza corporal. En esta investigación, su perspectiva fundamenta las prácticas no cocleares y la conducción somática en diálogo con la diversidad sensorial de los cuerpos.
+
+[Laurie Anderson]{#anderson formas="Laurie Anderson"}
+:   Artista interdisciplinar pionera en la experimentación sónica y tecnológica. Su obra *Handphone Table* (1978) es un referente histórico de la transducción ósea en el arte sonoro: al apoyar los codos en una mesa de madera con transductores ocultos y cubrirse los oídos con las manos, el sonido se transmite por los huesos del brazo hasta el cráneo.
+
+:::

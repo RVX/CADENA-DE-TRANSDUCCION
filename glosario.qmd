@@ -80,8 +80,14 @@ MANTENIMIENTO (no se publica)
 [Deriva y escucha situada]{#g-deriva-y-escucha-situada formas="escucha situada|deriva de escucha|derivas de escucha"}
 :   Denomino deriva al recorrido exploratorio que atiende a encuentros y cambios del entorno; escucha situada, a la atención a sus condiciones materiales, espaciales y sociales. En cada caso debo explicitar el protocolo y la posición de quien investiga.
 
+[Douglas Kahn]{#g-douglas-kahn formas="Douglas Kahn"}
+:   Teórico de medios e historiador de las artes experimentales, autor de *Noise, Water, Meat* (1999) y *Earth Sound Earth Signal* (2013). En esta tesis, sus estudios sobre sonido, arte y energías electromagnéticas aportan un marco para pensar el sonido como fuerza material, energética e infraestructural, y la escucha más allá de la representación acústica. Véase su [perfil](autores.qmd#kahn).
+
 [Ecología acústica]{#g-ecologia-acustica formas="ecología acústica"}
 :   Campo de estudio de las relaciones entre los seres vivos y su entorno sonoro, desarrollado por el World Soundscape Project, dirigido por R. Murray Schafer en la Universidad Simon Fraser (Canadá) desde finales de los años sesenta. En esta tesis se amplía a las señales vibratorias y electromagnéticas que quedan fuera del umbral coclear.
+
+[Ecología oscura]{#g-ecologia-oscura formas="ecología oscura|Dark Ecology"}
+:   Enfoque de Timothy Morton que cuestiona la idea de una naturaleza exterior, armónica y separada de los seres humanos, y atiende a la implicación de estos en las ecologías que habitan (Morton, 2016). Su aplicación a esta tesis requiere precisar el vínculo con los casos analizados.
 
 [Ecologías de la escucha]{#g-ecologias-de-la-escucha formas="ecologías de la escucha|ecología de la escucha"}
 :   Marco de trabajo para estudiar relaciones entre cuerpos, tecnologías, espacios y prácticas de escucha. No presupone un equilibrio natural ni sustituye el análisis de esas relaciones.
@@ -97,6 +103,9 @@ MANTENIMIENTO (no se publica)
 
 [Escucha profunda (*deep listening*)]{#g-escucha-profunda formas="escucha profunda|deep listening"}
 :   Práctica de atención ampliada a la experiencia sonora y corporal. Su uso como tradición o metodología concreta requiere atribución y contextualización bibliográfica, no solo una traducción del término.
+
+[Escucha sucia (*dirty listening*)]{#g-escucha-sucia formas="escucha sucia|dirty listening"}
+:   Noción propuesta por Brandon LaBelle: escucha contorneada por la fuerza radicalmente heterogénea del sonido, que interrumpe e integra los cuerpos y las impresiones intrusivas del entorno (LaBelle, 2015, pp. 297–298). LaBelle la ilustra con la descripción que hace Timothy Morton del croar de las ranas en la noche (Morton, 2013b, pp. 110–111). En esta tesis designa una escucha que abandona la ilusión de neutralidad y asume la inmersión contingente del cuerpo en la red material del mundo. Véase el [perfil de Morton](autores.qmd#morton).
 
 [Espectro]{#g-espectro formas="espectro"}
 :   Descripción de cómo se distribuye una magnitud de una señal en frecuencia. Es necesario especificar si se representa amplitud, potencia u otra magnitud y con qué normalización.
@@ -118,6 +127,9 @@ MANTENIMIENTO (no se publica)
 
 [Filtrado]{#g-filtrado formas="filtrado"}
 :   Modificación selectiva de componentes de una señal, habitualmente según su frecuencia. Debo registrar tipo de filtro, frecuencias de corte, orden y fase cuando sean relevantes.
+
+[Flujo sónico material]{#g-flujo-sonico-material formas="flujo sónico material"}
+:   Concepto de esta tesis, formulado a partir de Kahn (2013): el planeta emite de forma continua ondas electromagnéticas preexistentes a cualquier acto de composición humana, y los cuerpos tecnológicos y planetarios operan como transductores de esas señales antes de toda intención comunicativa. Descentra la visión antropocéntrica del sonido y entiende el aparato tecnológico como prótesis sensorial extendida. No designa un fenómeno acústico audible por sí mismo: su escucha requiere [transducción](#g-transduccion) y escalado técnico. Véase el [perfil de Kahn](autores.qmd#kahn).
 
 [Frecuencia fundamental]{#g-frecuencia-fundamental formas="frecuencia fundamental"}
 :   Frecuencia base de una señal periódica cuya serie armónica está formada por múltiplos enteros de ella. No necesariamente coincide con el componente de mayor amplitud.
@@ -144,7 +156,7 @@ MANTENIMIENTO (no se publica)
 :   Transductor destinado a captar sonido en un medio acuático. Su sensibilidad, directividad, ruido propio y banda útil condicionan el registro.
 
 [Hiperobjeto]{#g-hiperobjeto formas="hiperobjeto|hiperobjetos"}
-:   Entidad distribuida en el tiempo y el espacio de tal modo que nunca se presenta entera a la percepción; Morton la describe como viscosa, fundida, no local, desfasada e interobjetiva (Morton, 2013). Morton aplica el concepto al «océano de ondas electromagnéticas» que nos rodea (Morton, 2016, p. 274).
+:   Entidad distribuida en el tiempo y el espacio de tal modo que nunca se presenta entera a la percepción; Morton la describe como viscosa, fundida, no local, desfasada e interobjetiva (Morton, 2013a). Morton aplica el concepto al «océano de ondas electromagnéticas» que nos rodea (Morton, 2015a, p. 274).
 
 [Índice]{#g-indice formas="huella indicial"}
 :   Signo producido por una conexión física con su causa, como una huella (Krauss, 1977). Toda transducción genera una huella indicial de un fenómeno que no se percibe directamente.
@@ -179,6 +191,9 @@ MANTENIMIENTO (no se publica)
 [Modos propios y resonancia]{#g-modos-propios-y-resonancia formas="modos propios|resonancia|resonancias"}
 :   Los modos propios son patrones de vibración característicos de un sistema. La resonancia es el aumento de respuesta que puede producirse al excitarlo cerca de sus frecuencias naturales; depende también del amortiguamiento y del acoplamiento.
 
+[Ontología orientada a objetos (OOO)]{#g-ontologia-orientada-a-objetos formas="ontología orientada a objetos|Ontología Orientada a Objetos|OOO"}
+:   [Tradición filosófica asociada, entre otros autores, a Timothy Morton; la caracterización del vínculo y la definición que emplea esta tesis están pendientes de cotejo bibliográfico.]{.por-verificar title="Precisar la relación entre Morton y la OOO y citar una fuente de referencia"}
+
 [Muestreo]{#g-muestreo formas="muestreo"}
 :   Obtención de valores discretos de una señal. La frecuencia de muestreo, el filtrado antialias y la resolución de cuantificación limitan qué información puede registrarse y analizarse.
 
@@ -204,7 +219,7 @@ MANTENIMIENTO (no se publica)
 :   Construcción de versiones de prueba para contrastar decisiones técnicas o artísticas. Registro versiones, materiales, fallos y criterios de evaluación para que el prototipo pueda analizarse como parte de la investigación.
 
 [Radionoosfera]{#g-radionoosfera formas="radionoosfera"}
-:   Término propuesto por el autor a partir de la *noosfera* de Vernadsky y Teilhard de Chardin: estado de la hertziosfera electromagnética que almacena los restos culturales y naturales de las transmisiones refractadas y reflejadas en la ionosfera terrestre (Mazón Gardoqui, 2023). En la tesis designa la envolvente electromagnética terrestre donde convergen emisiones geogénicas e ionosféricas y transmisiones humanas, en diálogo con el «océano de ondas electromagnéticas» que Morton describe como [hiperobjeto](#g-hiperobjeto) (Morton, 2016, p. 274).
+:   Término propuesto por el autor a partir de la *noosfera* de Vernadsky y Teilhard de Chardin: estado de la hertziosfera electromagnética que almacena los restos culturales y naturales de las transmisiones refractadas y reflejadas en la ionosfera terrestre (Mazón Gardoqui, 2023). En la tesis designa la envolvente electromagnética terrestre donde convergen emisiones geogénicas e ionosféricas y transmisiones humanas, en diálogo con el «océano de ondas electromagnéticas» que Morton describe como [hiperobjeto](#g-hiperobjeto) (Morton, 2015a, p. 274).
 
 [Ruido propio]{#g-ruido-propio formas="ruido propio"}
 :   Fluctuación no deseada generada por el propio sistema de medida. La expresión «ruido ultrabajo» requiere una especificación cuantitativa con banda, condiciones y unidad de medida.
@@ -223,6 +238,9 @@ MANTENIMIENTO (no se publica)
 
 [Tarima flotante]{#g-tarima-flotante formas="tarima flotante|tarimas flotantes"}
 :   Plataforma apoyada mediante elementos que modifican su conexión mecánica con el suelo. Su comportamiento vibratorio depende de masa, rigidez, amortiguamiento y apoyos; el nombre no garantiza aislamiento.
+
+[Timothy Morton]{#g-timothy-morton formas="Timothy Morton"}
+:   Filósofo y teórico ecológico vinculado a la ontología orientada a objetos, cuyas obras incluyen *Ecology Without Nature* (2007), *Hyperobjects* (2013), *Realist Magic* (2013) y *Dark Ecology* (2016). Sus conceptos de hiperobjeto y ecología oscura, y su concepción del arte como fuerza demoníaca (Morton, 2013b, p. 22), se emplean en la tesis para pensar fenómenos ecológicos y electromagnéticos que exceden la percepción directa. Véase su [perfil](autores.qmd#morton).
 
 [Tipos de evidencia (mediciones instrumentales, observaciones de proceso, experiencias relatadas e interpretaciones críticas)]{#g-tipos-de-evidencia formas="tipos de evidencia|tipo de evidencia|demarcación de las evidencias"}
 :   Los cuatro estatutos de los materiales de la investigación, cada uno con un valor probatorio distinto: *mediciones instrumentales* (parámetros físicos o eléctricos bajo condiciones declaradas), *observaciones de proceso* (bitácoras fechadas o sin fecha con procedencia declarada, versiones, montajes y decisiones de diseño), *experiencias relatadas* (descripciones perceptivas, somáticas o de mediación) e *interpretaciones críticas* (lecturas con fuentes identificables). Cada afirmación indica de qué tipo procede (véase la [Metodología](metodologia.qmd#epistemologia)). No deben confundirse con el *registro*, primer momento del ciclo recursivo, ni con los *materiales de archivo*.

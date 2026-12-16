@@ -31,6 +31,7 @@ book:
     - referencias.qmd
     - bibliografia.qmd
     - registro-materiales.qmd
+    - autores.qmd
     - glosario.qmd
 
 lang: es

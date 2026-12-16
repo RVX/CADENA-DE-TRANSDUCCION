@@ -79,6 +79,8 @@ website:
             text: "Bibliografía complementaria"
           - href: registro-materiales.qmd
             text: "Figuras y otros materiales"
+          - href: autores.qmd
+            text: "Autores"
       - href: glosario.qmd
         text: "Glosario"
     right:

@@ -123,7 +123,7 @@ Cada apartado se identifica con un código `C0X-NOD-NN` (por ejemplo, `C02-PRO-0
 2. **Inducción física.** En electromagnetismo, un campo magnético variable induce una corriente en un conductor (ley de Faraday). Es la operación con la que las antenas de C03 y C04 convierten el campo en señal; el término enlaza así el método con la materia de los casos.
 3. **Inducción como transferencia.** Inducir es también provocar en otros un proceso: talleres, mediación, publicación de código y esquemas FLOSSH que permiten replicar los dispositivos. Es el sentido que se evalúa con OE5.
 
-La inducción nunca es completa. Lo que el dispositivo revela es parcial, porque el hiperobjeto —la radionoosfera, el *océano electromagnético*— nunca se da entero en una sola manifestación (Morton, 2013). Esta reserva se piensa con la *aletheia* de Heidegger: la técnica es un modo de desocultar (Heidegger, 1995), y en la obra el desocultamiento se produce siempre junto con un ocultamiento (Heidegger, 2010); además, el útil que falla hace visible lo que en su uso pasaba inadvertido (Heidegger, 2003, § 16). La tesis denomina [*conocimiento artístico fallido*]{.por-verificar title="Concepto propio del autor: confirmar si tiene una fuente previa"} al saber que se obtiene precisamente en el límite, el error o la insuficiencia del dispositivo, y lo declara en cada nodo IND como límite explícito de la inducción.
+La inducción nunca es completa. Lo que el dispositivo revela es parcial, porque el hiperobjeto —la radionoosfera, el *océano electromagnético*— nunca se da entero en una sola manifestación (Morton, 2013a). Esta reserva se piensa con la *aletheia* de Heidegger: la técnica es un modo de desocultar (Heidegger, 1995), y en la obra el desocultamiento se produce siempre junto con un ocultamiento (Heidegger, 2010); además, el útil que falla hace visible lo que en su uso pasaba inadvertido (Heidegger, 2003, § 16). La tesis denomina [*conocimiento artístico fallido*]{.por-verificar title="Concepto propio del autor: confirmar si tiene una fuente previa"} al saber que se obtiene precisamente en el límite, el error o la insuficiencia del dispositivo, y lo declara en cada nodo IND como límite explícito de la inducción.
 
 Con este marco, H1 y H2 siguen siendo contrastables: el *Novum Organum Artium* no sustituye sus criterios de apoyo y refutación, sino que explica por qué sus resultados se generalizan con cautela.
 :::
@@ -170,25 +170,3 @@ Los testimonios de participantes, en especial en los procesos de mediación con 
 
 - **Lectura secuencial o nodal:** cada capítulo puede leerse completo, de `UMB` a `IND`, o consultarse por códigos concretos (`C02-PRO-01`, `C02-DER-01`, etc.).
 - **Escucha y documentación:** los materiales de archivo se consultan como documentación analítica. No es necesario reproducir las condiciones vibratorias de las obras para evaluar la tesis.
-
-## Referencias del capítulo
-
-::: {.referencias-capitulo}
-
-[Bacon, F. (1620). *Novum organum*. Apud Joannem Billium. (Falta la edición española consultada).]{.por-verificar}
-
-Beck, K., Beedle, M., van Bennekum, A., Cockburn, A., Cunningham, W., Fowler, M., … Thomas, D. (2001). *Manifesto for agile software development*. <https://agilemanifesto.org/>
-
-[Chion, M. (1998). *El sonido: Música, cine, literatura…* Paidós.]{.por-verificar}
-
-Heidegger, M. (1995). La pregunta por la técnica. En *Conferencias y artículos* ([E. Barjau, Trad.]{.por-verificar}). Ediciones del Serbal. (Obra original publicada en 1954)
-
-Heidegger, M. (2003). *Ser y tiempo* (J. E. Rivera, Trad.). Trotta.
-
-Heidegger, M. (2010). El origen de la obra de arte. En *Caminos de bosque* (H. Cortés y A. Leyte, Trads.). Alianza Editorial.
-
-Morton, T. (2013). *Hyperobjects: Philosophy and ecology after the end of the world*. University of Minnesota Press.
-
-Rheinberger, H.-J. (1997). *Toward a history of epistemic things: Synthesizing proteins in the test tube*. Stanford University Press.
-
-:::

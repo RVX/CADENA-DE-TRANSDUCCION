@@ -188,7 +188,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
 <script>
 
-// Definición emergente de los términos enlazados al glosario.
+// Definición emergente de los términos enlazados al glosario y de las fichas de autores.
 
 document.addEventListener("DOMContentLoaded", function () {
 
@@ -224,7 +224,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
     pie.className = "glosario-pie";
 
-    pie.textContent = "Glosario";
+    pie.textContent = a.getAttribute("data-fuente") || "Glosario";
 
     caja.append(titulo, texto, pie);
 
@@ -380,6 +380,10 @@ document.addEventListener("DOMContentLoaded", function () {
     <a class="dropdown-item" href="./registro-materiales.html">
  <span class="dropdown-text">Figuras y otros materiales</span></a>
   </li>  
+        <li>
+    <a class="dropdown-item" href="./autores.html">
+ <span class="dropdown-text">Autores</span></a>
+  </li>  
     </ul>
   </li>
   <li class="nav-item">
@@ -525,9 +529,17 @@ Unidad logarítmica que expresa una relación entre magnitudes. Un valor en dB n
 <dd>
 Denomino deriva al recorrido exploratorio que atiende a encuentros y cambios del entorno; escucha situada, a la atención a sus condiciones materiales, espaciales y sociales. En cada caso debo explicitar el protocolo y la posición de quien investiga.
 </dd>
+<dt><span id="g-douglas-kahn" data-formas="Douglas Kahn">Douglas Kahn</span></dt>
+<dd>
+Teórico de medios e historiador de las artes experimentales, autor de <em>Noise, Water, Meat</em> (1999) y <em>Earth Sound Earth Signal</em> (2013). En esta tesis, sus estudios sobre sonido, arte y energías electromagnéticas aportan un marco para pensar el sonido como fuerza material, energética e infraestructural, y la escucha más allá de la representación acústica. Véase su <a href="./autores.html#kahn">perfil</a>.
+</dd>
 <dt><span id="g-ecologia-acustica" data-formas="ecología acústica">Ecología acústica</span></dt>
 <dd>
 Campo de estudio de las relaciones entre los seres vivos y su entorno sonoro, desarrollado por el World Soundscape Project, dirigido por R. Murray Schafer en la Universidad Simon Fraser (Canadá) desde finales de los años sesenta. En esta tesis se amplía a las señales vibratorias y electromagnéticas que quedan fuera del umbral coclear.
+</dd>
+<dt><span id="g-ecologia-oscura" data-formas="ecología oscura|Dark Ecology">Ecología oscura</span></dt>
+<dd>
+Enfoque de Timothy Morton que cuestiona la idea de una naturaleza exterior, armónica y separada de los seres humanos, y atiende a la implicación de estos en las ecologías que habitan (Morton, 2016). Su aplicación a esta tesis requiere precisar el vínculo con los casos analizados.
 </dd>
 <dt><span id="g-ecologias-de-la-escucha" data-formas="ecologías de la escucha|ecología de la escucha">Ecologías de la escucha</span></dt>
 <dd>
@@ -548,6 +560,10 @@ Modos perceptivos hápticos, óseos, propioceptivos, somáticos e indiciales que
 <dt><span id="g-escucha-profunda" data-formas="escucha profunda|deep listening">Escucha profunda (<em>deep listening</em>)</span></dt>
 <dd>
 Práctica de atención ampliada a la experiencia sonora y corporal. Su uso como tradición o metodología concreta requiere atribución y contextualización bibliográfica, no solo una traducción del término.
+</dd>
+<dt><span id="g-escucha-sucia" data-formas="escucha sucia|dirty listening">Escucha sucia (<em>dirty listening</em>)</span></dt>
+<dd>
+Noción propuesta por Brandon LaBelle: escucha contorneada por la fuerza radicalmente heterogénea del sonido, que interrumpe e integra los cuerpos y las impresiones intrusivas del entorno (LaBelle, 2015, pp.&nbsp;297–298). LaBelle la ilustra con la descripción que hace Timothy Morton del croar de las ranas en la noche (Morton, 2013b, pp.&nbsp;110–111). En esta tesis designa una escucha que abandona la ilusión de neutralidad y asume la inmersión contingente del cuerpo en la red material del mundo. Véase el <a href="./autores.html#morton">perfil de Morton</a>.
 </dd>
 <dt><span id="g-espectro" data-formas="espectro">Espectro</span></dt>
 <dd>
@@ -576,6 +592,10 @@ Familia de algoritmos para calcular eficientemente la transformada discreta de F
 <dt><span id="g-filtrado" data-formas="filtrado">Filtrado</span></dt>
 <dd>
 Modificación selectiva de componentes de una señal, habitualmente según su frecuencia. Debo registrar tipo de filtro, frecuencias de corte, orden y fase cuando sean relevantes.
+</dd>
+<dt><span id="g-flujo-sonico-material" data-formas="flujo sónico material">Flujo sónico material</span></dt>
+<dd>
+Concepto de esta tesis, formulado a partir de Kahn (2013): el planeta emite de forma continua ondas electromagnéticas preexistentes a cualquier acto de composición humana, y los cuerpos tecnológicos y planetarios operan como transductores de esas señales antes de toda intención comunicativa. Descentra la visión antropocéntrica del sonido y entiende el aparato tecnológico como prótesis sensorial extendida. No designa un fenómeno acústico audible por sí mismo: su escucha requiere <a href="#g-transduccion">transducción</a> y escalado técnico. Véase el <a href="./autores.html#kahn">perfil de Kahn</a>.
 </dd>
 <dt><span id="g-frecuencia-fundamental" data-formas="frecuencia fundamental">Frecuencia fundamental</span></dt>
 <dd>
@@ -611,7 +631,7 @@ Transductor destinado a captar sonido en un medio acuático. Su sensibilidad, di
 </dd>
 <dt><span id="g-hiperobjeto" data-formas="hiperobjeto|hiperobjetos">Hiperobjeto</span></dt>
 <dd>
-Entidad distribuida en el tiempo y el espacio de tal modo que nunca se presenta entera a la percepción; Morton la describe como viscosa, fundida, no local, desfasada e interobjetiva (Morton, 2013). Morton aplica el concepto al «océano de ondas electromagnéticas» que nos rodea (Morton, 2016, p.&nbsp;274).
+Entidad distribuida en el tiempo y el espacio de tal modo que nunca se presenta entera a la percepción; Morton la describe como viscosa, fundida, no local, desfasada e interobjetiva (Morton, 2013a). Morton aplica el concepto al «océano de ondas electromagnéticas» que nos rodea (Morton, 2015a, p.&nbsp;274).
 </dd>
 <dt><span id="g-indice" data-formas="huella indicial">Índice</span></dt>
 <dd>
@@ -657,6 +677,10 @@ Representación sonora destinada a proporcionar señales espaciales diferenciada
 <dd>
 Los modos propios son patrones de vibración característicos de un sistema. La resonancia es el aumento de respuesta que puede producirse al excitarlo cerca de sus frecuencias naturales; depende también del amortiguamiento y del acoplamiento.
 </dd>
+<dt><span id="g-ontologia-orientada-a-objetos" data-formas="ontología orientada a objetos|Ontología Orientada a Objetos|OOO">Ontología orientada a objetos (OOO)</span></dt>
+<dd>
+<span class="por-verificar" title="Precisar la relación entre Morton y la OOO y citar una fuente de referencia">Tradición filosófica asociada, entre otros autores, a Timothy Morton; la caracterización del vínculo y la definición que emplea esta tesis están pendientes de cotejo bibliográfico.</span>
+</dd>
 <dt><span id="g-muestreo" data-formas="muestreo">Muestreo</span></dt>
 <dd>
 Obtención de valores discretos de una señal. La frecuencia de muestreo, el filtrado antialias y la resolución de cuantificación limitan qué información puede registrarse y analizarse.
@@ -691,7 +715,7 @@ Construcción de versiones de prueba para contrastar decisiones técnicas o art�
 </dd>
 <dt><span id="g-radionoosfera" data-formas="radionoosfera">Radionoosfera</span></dt>
 <dd>
-Término propuesto por el autor a partir de la <em>noosfera</em> de Vernadsky y Teilhard de Chardin: estado de la hertziosfera electromagnética que almacena los restos culturales y naturales de las transmisiones refractadas y reflejadas en la ionosfera terrestre (Mazón Gardoqui, 2023). En la tesis designa la envolvente electromagnética terrestre donde convergen emisiones geogénicas e ionosféricas y transmisiones humanas, en diálogo con el «océano de ondas electromagnéticas» que Morton describe como <a href="#g-hiperobjeto">hiperobjeto</a> (Morton, 2016, p.&nbsp;274).
+Término propuesto por el autor a partir de la <em>noosfera</em> de Vernadsky y Teilhard de Chardin: estado de la hertziosfera electromagnética que almacena los restos culturales y naturales de las transmisiones refractadas y reflejadas en la ionosfera terrestre (Mazón Gardoqui, 2023). En la tesis designa la envolvente electromagnética terrestre donde convergen emisiones geogénicas e ionosféricas y transmisiones humanas, en diálogo con el «océano de ondas electromagnéticas» que Morton describe como <a href="#g-hiperobjeto">hiperobjeto</a> (Morton, 2015a, p.&nbsp;274).
 </dd>
 <dt><span id="g-ruido-propio" data-formas="ruido propio">Ruido propio</span></dt>
 <dd>
@@ -716,6 +740,10 @@ Denominación de uso técnico para la región más baja del espectro reproducido
 <dt><span id="g-tarima-flotante" data-formas="tarima flotante|tarimas flotantes">Tarima flotante</span></dt>
 <dd>
 Plataforma apoyada mediante elementos que modifican su conexión mecánica con el suelo. Su comportamiento vibratorio depende de masa, rigidez, amortiguamiento y apoyos; el nombre no garantiza aislamiento.
+</dd>
+<dt><span id="g-timothy-morton" data-formas="Timothy Morton">Timothy Morton</span></dt>
+<dd>
+Filósofo y teórico ecológico vinculado a la ontología orientada a objetos, cuyas obras incluyen <em>Ecology Without Nature</em> (2007), <em>Hyperobjects</em> (2013), <em>Realist Magic</em> (2013) y <em>Dark Ecology</em> (2016). Sus conceptos de hiperobjeto y ecología oscura, y su concepción del arte como fuerza demoníaca (Morton, 2013b, p.&nbsp;22), se emplean en la tesis para pensar fenómenos ecológicos y electromagnéticos que exceden la percepción directa. Véase su <a href="./autores.html#morton">perfil</a>.
 </dd>
 <dt><span id="g-tipos-de-evidencia" data-formas="tipos de evidencia|tipo de evidencia|demarcación de las evidencias">Tipos de evidencia (mediciones instrumentales, observaciones de proceso, experiencias relatadas e interpretaciones críticas)</span></dt>
 <dd>
