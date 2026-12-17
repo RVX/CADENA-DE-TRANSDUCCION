@@ -10,7 +10,13 @@ subtitle: "Límites de la percepción coclear, conducción ósea y fisicalidad v
 **SERVER:** `/tesis/c02/umb-01` · `http://infra.soy/`
 :::
 
-¿Qué ocurre cuando el sonido deja de depender exclusivamente del tímpano y opera como presión acústica, vibración somática y transducción de campos o frecuencias imperceptibles en el cuerpo, la arquitectura y [la comunidad]{.por-revisar title="Coherencia: los tres cuerpos de escucha son humano, arquitectónico y tecnológico. Aquí «la comunidad» ocupa el lugar del cuerpo tecnológico; decidir si se sustituye o si se explica la relación."}?
+¿Cómo se reconfigura la escucha al atender a la presión acústica en el medio tópico o mesológico, a la vibración del cuerpo somático y a la transducción instrumental de campos o frecuencias imperceptibles, que corresponde al cuerpo organológico?
+
+::: {.propuesta title="Situar la comunidad en el análisis sin confundirla con un cuerpo de escucha"}
+
+La dimensión comunitaria se estudia como ámbito de mediación y escucha compartida, no como un cuerpo adicional.
+
+:::
 
 [La apertura del capítulo mediante la inscripción en braille (`.. ...`)]{.por-verificar} establece desde el primer gesto tipográfico una declaración metodológica: la percepción acústica y espacial no puede reducirse a la recepción visual del texto ni al funcionamiento exclusivo del oído medio y externo. En condiciones auditivas de referencia, el rango de audición humana suele situarse entre los 20 Hz y los 20 000 Hz, con una atenuación progresiva en las frecuencias agudas asociada tanto al envejecimiento como a la exposición prolongada a altas intensidades sonoras. Por debajo de los 20 Hz, el dominio del infrasonido corresponde a ondas mecánicas longitudinales cuya magnitud física se experimenta menos como tono definido que como presión atmosférica o vibración corporal —en fenómenos cotidianos como el desplazamiento de un ascensor, el tránsito de motores pesados o las obras de construcción—.
 

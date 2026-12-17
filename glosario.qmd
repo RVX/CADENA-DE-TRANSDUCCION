@@ -71,8 +71,23 @@ MANTENIMIENTO (no se publica)
 [Conocimiento artístico fallido]{#g-conocimiento-artistico-fallido formas="conocimiento artístico fallido|conocimiento fallido"}
 :   [Concepto propuesto por el autor]{.por-verificar}: saber que se obtiene en el límite, el error o la insuficiencia del dispositivo, cuando este no consigue hacer perceptible la totalidad del fenómeno. Se apoya en el útil averiado que se hace visible (Heidegger, 2003, § 16) y en la parcialidad del [hiperobjeto](#g-hiperobjeto). Cada nodo IND lo declara como límite explícito de la inducción.
 
-[Cuerpos de escucha]{#g-cuerpos-de-escucha formas="cuerpos de escucha"}
-:   Los tres ámbitos entre los que la tesis articula la escucha: **humano** (vía aérea timpánica y modos no cocleares: óseos, vibrotáctiles, hápticos y propioceptivos), **arquitectónico** (resonancia de estructuras, salas y suelos) y **tecnológico** (hardware y software de captación y de archivo: sensores, antenas, circuitos, algoritmos, código y datos versionados). La apertura y la memoria de los instrumentos no forman un cuarto cuerpo: se integran en el cuerpo tecnológico.
+[Cuerpo organológico]{#g-cuerpo-organologico formas="cuerpo organológico|cuerpo sin energía"}
+:   Del griego *órganon*, «instrumento» o «herramienta». Es la prótesis de captación, procesamiento, reemisión y archivo: reúne sensores, antenas, circuitos, algoritmos, código y datos versionados. Media entre el cuerpo tópico y el somático y hace perceptibles para este último señales que desbordan sus umbrales ordinarios. *Cuerpo sin energía* es una formulación heurística: no implica que la prótesis opere sin energía ni que sea neutra en su transformación.
+
+    El término pertenece a la [organología crítica de la transducción](#g-organologia-critica-de-la-transduccion) y dialoga con la [organología general de Stiegler](autores.qmd#stiegler), que distingue órganos somáticos, órganos técnicos y organizaciones sociales. No reproduce esa clasificación. La apertura y la memoria de los instrumentos forman parte del cuerpo organológico; no constituyen un cuarto cuerpo.
+
+[Cuerpo somático]{#g-cuerpo-somatico formas="cuerpo somático|cuerpo sin oídos"}
+:   Del griego *sôma*, «cuerpo». En la tesis designa la corporeidad vivida y sintiente del organismo inmerso en el medio. Su escucha comprende la vía aérea timpánica y los [modos no cocleares](#g-escucha-no-coclear): conducción ósea y percepción vibrotáctil, háptica y propioceptiva. *Cuerpo sin oídos* desplaza al oído como centro exclusivo de la escucha; no niega su participación, tampoco la de la cóclea en la conducción ósea.
+
+    [Esta atención al cuerpo vivido como lugar de percepción y de reflexión dialoga con la *somaestética* de Richard Shusterman.]{.por-citar title="Añadir la obra y el pasaje de Shusterman que fundamentan este vínculo; no se trata de una definición fisiológica"}
+
+[Cuerpo tópico o mesológico]{#g-cuerpo-topico-mesologico formas="cuerpo tópico o mesológico|cuerpo tópico|cuerpo mesológico|cuerpo sin cota"}
+:   Matriz física y aelectrosonora en la que se generan y propagan señales y tienen lugar los acoplamientos y las resonancias. *Tópico* destaca el [lugar concreto (*tópos*)](#g-lugar-topos); *mesológico*, las relaciones que se establecen en el [medio (*milieu*)](#g-mesologia-y-medio) entre el entorno, el organismo y la prótesis. Son dos perspectivas sobre el mismo cuerpo.
+
+    *Cuerpo sin cota* indica que no se reduce a una escala ni a una tipología: abarca desde paisajes, relieves y suelos hasta infraestructuras adaptadas y recintos edificados. La denominación no elimina los límites físicos que deben declararse en cada montaje.
+
+[Cuerpos de escucha]{#g-cuerpos-de-escucha formas="cuerpos de escucha|tríada organológica"}
+:   Matriz de análisis que parte del **cuerpo tópico o mesológico** (medio), sitúa en él al **cuerpo somático** (organismo) y estudia la mediación del **cuerpo organológico** (prótesis instrumental). Este orden es ecológico y analítico, no una secuencia física única. Véase la [formulación de la tríada](introduccion.qmd#tres-cuerpos).
 
 [Decibelio (dB)]{#g-decibelio formas="decibelio|decibelios"}
 :   Unidad logarítmica que expresa una relación entre magnitudes. Un valor en dB necesita su referencia: dB SPL, por ejemplo, expresa un nivel de presión sonora relativo a una presión de referencia. No debo comparar valores con referencias o ponderaciones distintas como si fueran equivalentes.
@@ -176,11 +191,21 @@ MANTENIMIENTO (no se publica)
 [Investigación guiada por la práctica (*practice-led*)]{#g-investigacion-guiada-por-la-practica formas="practice-led|investigación guiada por la práctica"}
 :   Orientación en la que la práctica contribuye a formular preguntas y generar conocimiento sobre ella. Debo justificar su relación concreta con la documentación, el análisis y los criterios de validación.
 
+[Lugar (*tópos*)]{#g-lugar-topos formas="tópos|topos"}
+:   Del griego *tópos*, «lugar». Aristóteles lo define por el primer límite inmóvil de lo que contiene al cuerpo, no por una extensión vacía (*Física*, IV, 4). La tesis no adopta esa definición como modelo físico: emplea *tópico* para atender al emplazamiento concreto de la escucha, desde un valle o una cueva hasta un parque eólico, un teatro o un auditorio.
+
+    [Las heterotopías de Michel Foucault ofrecen otra vía de lectura para determinados lugares configurados socialmente; no son el origen de *tópos* ni equivalen a cualquier lugar de escucha.]{.por-citar title="Citar la edición del texto de Foucault y justificar la lectura en el caso en que se aplique"}
+
 [Mediación y cocreación]{#g-mediacion-y-cocreacion formas="mediación|cocreación"}
 :   La mediación articula relaciones de interpretación y participación; la cocreación implica intervención compartida en decisiones creativas. La participación no equivale automáticamente a coautoría: ambas deben acordarse y reconocerse.
 
 [Memoria de núcleos de ferrita y RAM]{#g-memoria-de-nucleos-de-ferrita-y-ram formas="núcleos de ferrita"}
 :   La memoria de núcleos de ferrita almacena información mediante estados magnéticos. RAM designa memoria de acceso aleatorio, no una tecnología material única. Las capacidades y cronologías de equipos históricos deben verificarse con documentación específica.
+
+[Mesología y medio (*milieu*)]{#g-mesologia-y-medio formas="mesología|milieu|medio asociado"}
+:   Perspectiva que estudia las relaciones entre los seres y el medio que habitan. [En Georges Canguilhem destaca la relación del organismo con su medio; en Augustin Berque, la relación constitutiva entre los seres y su medio vivido.]{.por-citar title="Identificar las obras y los pasajes de Canguilhem y Berque que sustentan esta distinción"} [Para Gilbert Simondon, el *medio asociado* no es cualquier entorno: el objeto técnico contribuye a configurarlo y depende de él para funcionar.]{.por-verificar title="Cotejar la formulación y la página del medio asociado en El modo de existencia de los objetos técnicos"}
+
+    En la tesis, *medio* también tiene un sentido físico que no debe confundirse con el filosófico: el aire, el suelo o una estructura son medios de propagación mecánica. La ionosfera sobre la Antártida puede modificar la propagación radioeléctrica, sin que las ondas electromagnéticas necesiten un medio material para propagarse. El [cuerpo tópico o mesológico](#g-cuerpo-topico-mesologico) reúne estas condiciones de propagación y las relaciones de escucha que se dan en un entorno habitado, sin equipararlas.
 
 [Metodología recursiva y retroalimentación]{#g-metodologia-recursiva-y-retroalimentacion formas="retroalimentación recursiva|metodología recursiva|recursive feedback"}
 :   Proceso en el que los resultados de una fase modifican preguntas o decisiones posteriores. Debo registrar qué cambió y por qué para distinguir una iteración documentada de una reconstrucción retrospectiva.
@@ -207,7 +232,7 @@ MANTENIMIENTO (no se publica)
 :   Perturbación que se propaga en un medio material con oscilaciones paralelas a la dirección de propagación. El sonido en el aire se describe habitualmente mediante este modelo.
 
 [Organología crítica de la transducción]{#g-organologia-critica-de-la-transduccion formas="organología crítica de la transducción|organología crítica"}
-:   Estudio de los instrumentos de escucha como órganos —biológicos, técnicos y arquitectónicos— que configuran lo que puede percibirse, atendiendo a sus condiciones técnicas, perceptivas, sociales y políticas. *Crítica* indica que esos órganos no se consideran neutrales: se construyen, se documentan y se abren para examinar sus efectos.
+:   Estudio de cómo el medio tópico o mesológico, el organismo somático y la prótesis organológica configuran lo que puede percibirse, atendiendo a las condiciones técnicas, perceptivas, sociales y políticas de la escucha. *Crítica* indica que las prótesis no se consideran neutrales: se construyen, se documentan y se abren para examinar sus efectos. Las estructuras arquitectónicas se estudian como parte del medio, no como un cuerpo separado.
 
 [Preamplificación]{#g-preamplificacion formas="preamplificación"}
 :   Etapa que adapta una señal de bajo nivel antes de su procesamiento o conversión. Importan la impedancia de entrada, la ganancia, el ruido y el margen antes de la saturación.

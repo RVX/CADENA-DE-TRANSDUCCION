@@ -8,6 +8,22 @@ subtitle: "Límites cocleares, organología crítica y tres cuerpos de escucha"
 
 La audición coclear humana responde, de forma nominal, a variaciones de presión comprendidas entre unos 20 Hz y 20 kHz, con una sensibilidad que depende de la frecuencia, de la intensidad y de la edad. Fuera de esa franja, el entorno no queda en silencio: la Tierra vibra en el rango infrasónico, la atmósfera y la magnetosfera emiten señales electromagnéticas de muy baja frecuencia, y las infraestructuras técnicas saturan el espacio de radiofrecuencias que ningún órgano humano percibe directamente. Lo inaudible no equivale a lo inexistente; designa una relación entre un fenómeno y un cuerpo receptor.
 
+:::: {#fig-espectro-ondas}
+
+::: {.content-visible when-format="html"}
+![](assets/img/introduccion/espectro-ondas.svg){fig-alt="Dos filas comparten una escala logarítmica de frecuencia. En la mecánica aparecen el infrasonido, la audición nominal de 20 Hz a 20 kHz y el ultrasonido. En la electromagnética, un tramo de radiofrecuencia y la luz visible. Una marca a 10 kHz muestra que una onda de presión puede oírse, mientras que una señal de radio a la misma frecuencia requiere captación y conversión."}
+:::
+
+::: {.content-visible when-format="pdf"}
+![](assets/img/introduccion/espectro-ondas.pdf)
+:::
+
+Comparación entre ondas mecánicas y electromagnéticas en una escala logarítmica común. Los intervalos son orientativos y no agotan los espectros representados. Esquema de elaboración propia.
+
+::::
+
+La @fig-espectro-ondas señala un solapamiento: a 10 kHz, una variación de presión puede ser audible, pero una señal electromagnética a esa misma frecuencia necesita una cadena de transducción para escucharse.
+
 Douglas Kahn ha estudiado cómo en las artes del siglo XX un reducido número de artistas se han ocupado de las energías que emanan de la Tierra, y cómo las señales electromagnéticas naturales se escucharon en las líneas telefónicas antes de la invención de la radio (Kahn, 2013, p. 3, 14)[^kahn-radio]: la tecnología telefónica de 1876 funcionó como un receptor ambiental no intencional —su línea de ensayo actuó como una antena de onda larga improvisada— antes de que el dispositivo fuera codificado e industrializado como medio de comunicación comercial (Kahn, 2013, pp. 26–27). Esta tesis lee ese hallazgo como fundamento de la ontología del **flujo sónico material**, según la cual el planeta opera como un emisor continuo de señales físicas que desbordan los marcos antropocéntricos de la escucha y muestra que el aparato tecnológico es, ante todo, una prótesis sensorial extendida.
 
 
@@ -37,29 +53,57 @@ Para la segunda crítica, la arqueología de los medios de Siegfried Zielinski p
 
 La *transducción* designa la conversión de energía de un dominio físico a otro: presión en voltaje, campo electromagnético en corriente, datos en vibración. Todo instrumento de escucha es una cadena de transducciones, y cada conversión selecciona, escala y transforma el fenómeno de partida. Una **organología crítica de la transducción** estudia estos instrumentos como órganos técnicos que configuran lo que puede percibirse. El interés no reside solo en su función, sino en las decisiones materiales y epistémicas que incorporan.
 
-El término *organología* se toma aquí en un sentido amplio: no remite únicamente a la clasificación de instrumentos musicales, sino al estudio de los órganos —biológicos, técnicos y arquitectónicos— mediante los cuales un cuerpo se relaciona con su entorno. El calificativo *crítica* indica que esos órganos no se consideran neutrales: se construyen, se documentan y se abren para que sus efectos puedan examinarse. Por ello, la investigación desarrolla hardware y software propios, y no recurre a dispositivos cerrados.
+El término *organología* se toma aquí en un sentido amplio: no remite únicamente a la clasificación de instrumentos musicales, sino al estudio de las relaciones entre el medio —terrenos, infraestructuras y arquitecturas—, los órganos biológicos y las prótesis técnicas de escucha. El calificativo *crítica* indica que estas prótesis no se consideran neutrales: se construyen, se documentan y se abren para que sus efectos puedan examinarse. Por ello, la investigación desarrolla hardware y software propios, y no recurre a dispositivos cerrados.
 
 ::: {.propuesta}
 
-Esta ampliación tiene una genealogía identificable. La organología musicológica tradicional clasificó los instrumentos según su principio acústico de producción del sonido (Hornbostel &amp; Sachs, 1914). Por su parte, Bernard Stiegler propuso una *organología general* que estudia la coevolución entre los órganos fisiológicos/psíquicos, los órganos técnicos y las organizaciones sociales (Stiegler, 2004, pp. 185–187), en diálogo directo con la teoría de los objetos técnicos y la individuación de Gilbert Simondon (1958/2007). Esta tesis añade a esa tríada los órganos arquitectónicos, haciendo corresponder la matriz organológica con los [tres cuerpos de escucha](#tres-cuerpos).
+Esta ampliación tiene una genealogía identificable. La organología musicológica tradicional clasificó los instrumentos según su principio acústico de producción del sonido (Hornbostel &amp; Sachs, 1914). Por su parte, Bernard Stiegler propuso una *organología general* que estudia la coevolución entre los órganos fisiológicos/psíquicos, los órganos técnicos y las organizaciones sociales ([Stiegler, 2004, pp. 185–187]{.por-verificar title="Cotejar la obra y la paginación de la formulación de la organología general"}), en diálogo con la teoría de los objetos técnicos y la individuación de Gilbert Simondon (1958/2007). En diálogo con ese marco, esta tesis propone su propia [tríada de cuerpos de escucha](#tres-cuerpos), que parte del medio y sitúa los espacios arquitectónicos como una de sus escalas.
 
 La dimensión **crítica** de esta propuesta articula que los órganos técnicos no se aceptan como mediadores neutrales ni cerrados. Teóricamente, esta postura se alinea con la **arqueología de los medios** (Zielinski, 2006; Ernst, 2013), que examina la materialidad y las desviaciones de los aparatos técnicos más allá de su uso comercial. En la práctica, esta dimensión crítica se materializa en la filosofía del **hardware y software libres**: se diseñan y documentan instrumentos propios de código abierto para que la cadena de transducción sea transparente, auditable y metodológicamente cuestionable.
 
 :::
 
-## 1.4 Tres cuerpos de escucha {#tres-cuerpos}
+## 1.4 La tríada organológica de los cuerpos de escucha {#tres-cuerpos}
 
-La investigación articula la escucha entre tres cuerpos. Se emplean como *conceptos viajeros* en el sentido de Mieke Bal: nociones que se desplazan entre disciplinas y adquieren precisión en cada uso, en lugar de funcionar como definiciones cerradas (Bal, 2002).
+La investigación desarticula y analiza la escucha mediante una matriz de tres cuerpos interconectados. En lugar de adoptar categorías anatómicas o clasificaciones instrumentales rígidas, los concibe como *conceptos viajeros* (Bal, 2002): nociones que se desplazan entre disciplinas y adquieren precisión en cada uso. En este marco ontológico y ecológico, el análisis no parte del sujeto como centro aislado, sino del **medio envolvente** en el que la experiencia sónica cobra presencia.
 
-| Cuerpo | Formulación en el borrador | Vías de recepción y transducción | Casos donde predomina |
+**Vector de la escucha:** medio o entorno (*Topos*) → organismo (*Soma*) → prótesis instrumental (*Organon*).
+
+1. **Cuerpo tópico o mesológico (*Cuerpo sin cota*):** designa el medio y el lugar en toda su gradación: desde paisajes y relieves naturales, como los del continente antártico, pasando por entornos adaptados e infraestructurados, como las redes eléctricas de alta tensión y los parques eólicos, hasta los recintos y las estructuras edificadas, como los teatros y las salas. Es la matriz física y aelectrosonora en la que se generan, propagan y resuenan las señales.
+2. **Cuerpo somático (*Cuerpo sin oídos*):** designa el organismo inmerso en el medio. Su análisis no se restringe a la vía aérea timpánica: incluye la conducción ósea, la percepción vibrotáctil, háptica y propioceptiva, y atiende a la resonancia de los tejidos.
+3. **Cuerpo organológico (*Cuerpo sin energía*):** comprende las prótesis técnicas de captación, procesamiento y archivo: hardware abierto, circuitos, antenas, sensores, algoritmos y código. Actúa como interfaz de transducción y extiende la sensibilidad del cuerpo somático a fenómenos infra- y ultraumbrales del cuerpo tópico mediante el escalado y la conversión de señales.
+
+La @fig-triada-organologica sitúa el medio en el vértice superior y muestra el acoplamiento entre el organismo y la prótesis instrumental.
+
+:::: {#fig-triada-organologica}
+
+::: {.content-visible when-format="html"}
+![](assets/img/introduccion/triada-organologica.svg){fig-alt="El cuerpo tópico o mesológico ocupa el vértice superior y se conecta con el somático, abajo a la izquierda, y con el organológico, abajo a la derecha. Una flecha de doble sentido une los dos cuerpos de la base."}
+:::
+
+::: {.content-visible when-format="pdf"}
+![](assets/img/introduccion/triada-organologica.pdf)
+:::
+
+Tríada organológica de los cuerpos de escucha. Esquema elaborado a partir del modelo de la tesis.
+
+::::
+
+| Cuerpo | Formulación heurística | Vías de recepción y transducción | Casos donde predomina |
 | :--- | :--- | :--- | :--- |
-| **Humano** | Cuerpo sin oídos | Vía aérea timpánica y modos no cocleares: conducción ósea, percepción vibrotáctil, háptica y propioceptiva | C01, C02, C05 |
-| **Arquitectónico** | Cuerpo sin cercha | Resonancia de estructuras, salas y suelos; acoplamiento con el terreno | C01, C02, [C04]{.por-revisar title="La metodología asigna también el cuerpo arquitectónico a C04; confirmar cuando se suba el capítulo."}, C05 |
-| **Tecnológico** | Cuerpo sin energía | Hardware y software de captación y de archivo: sensores, antenas, circuitos y algoritmos, junto con el código y los datos versionados que los documentan | C03, C04, C05 |
+| **Tópico / mesológico** | Cuerpo sin cota | Resonancia de estructuras, teatros, salas y suelos; acoplamiento mecánico con el terreno en paisajes e infraestructuras; escuchas situadas (*site-specific*) | C01, C02, C04, C05 |
+| **Somático** | Cuerpo sin oídos | Vía aérea timpánica y modos no cocleares: conducción ósea, percepción vibrotáctil, háptica y propioceptiva | C01, C02, C05 |
+| **Organológico** | Cuerpo sin energía | Hardware y software de captación, procesamiento y archivo: sensores, antenas, circuitos, algoritmos, código y datos versionados | C03, C04, C05 |
 
-: Tres cuerpos de escucha y su papel en los casos de estudio. {#tbl-tres-cuerpos .column-page-right}
+: Matriz de la tríada organológica de los cuerpos de escucha y su papel en los casos de estudio. {#tbl-tres-cuerpos .column-page-right}
 
-El borrador de trabajo contemplaba un cuarto cuerpo, *sin memoria* o *abierto*, asociado al código y al archivo. En esta redacción no se trata como un cuerpo independiente, sino que se integra en el cuerpo tecnológico: el hardware capta y el software procesa, versiona y archiva, de modo que la apertura y la memoria de los instrumentos forman parte de ese mismo cuerpo. Sus condiciones se desarrollan en el [protocolo documental](metodologia.qmd#protocolo-documental). Esta decisión mantiene la coherencia con la [Síntesis y Proposición](sintesis.qmd).
+::: {.propuesta title="Precisar la prioridad del medio y distinguir el orden analítico de la cadena instrumental"}
+
+El medio antecede al encuentro de quien escucha con él, también cuando incorpora infraestructuras de origen humano. El vector ordena el análisis, no el recorrido de las señales: en una escucha mediada, la captación y la reemisión instrumentales pueden preceder a la percepción somática. Cada montaje sigue su propia [cadena de transducción](metodologia.qmd#modelo-operativo).
+
+:::
+
+El borrador de trabajo contemplaba un cuarto cuerpo, *sin memoria* o *abierto*, asociado al código y al archivo. En esta redacción no se trata como un cuerpo independiente, sino que se integra en el cuerpo organológico: el hardware capta y el software procesa, versiona y archiva, de modo que la apertura y la memoria de los instrumentos forman parte de ese mismo cuerpo. Sus condiciones se desarrollan en el [protocolo documental](metodologia.qmd#protocolo-documental). Esta decisión mantiene la coherencia con la [Síntesis y Proposición](sintesis.qmd).
 
 Es necesaria una precisión sobre el término *no coclear*. En esta tesis no depende de que la vibración llegue o no a la cóclea, sino de que la percepción desborde la vía aérea timpánica y el oído como receptor único. Por ello, la conducción ósea se incluye entre los modos no cocleares, aunque la vibración del cráneo estimule la cóclea sin pasar por el oído externo y medio; junto a ella se sitúan las percepciones vibrotáctiles mediadas por mecanorreceptores de la piel y de los tejidos profundos, y las hápticas, propioceptivas, somáticas e indiciales. El término conserva además el sentido estético que le da Kim-Cohen (2009): una escucha que no se agota en la sensación auditiva. Debe distinguirse de la escucha de fenómenos infra- o ultraumbral, que quedan fuera del rango aéreo audible o del espectro perceptible y requieren un escalado técnico.
 
@@ -69,7 +113,7 @@ La exploración de lo invisible y, más tarde, de lo inaudible acompaña mi prá
 
 El primer aprendizaje vino de la **fotografía y el revelado doméstico**. Revelar en casa junto a mi padre me permitió experimentar cómo la luz y la memoria podían fijarse en un soporte mediante procesos químicos. Después, la escucha y el montaje de receptores de radio de onda corta y onda larga, en amplitud modulada, abrieron otro campo: sintonizar señales distantes y encontrar voces en lenguas que no entendía —ruso, japonés, alemán—. Eran emisiones reconocibles como voces, pero cuyo contenido me resultaba opaco; las percibía como oralidades abstractas, atravesadas por ruido, interferencia y distancia. De esa escucha surgieron imágenes mentales y huellas sonoras que no pertenecían a la visión retiniana.
 
-Ese interés por la huella material me llevó a cursar los estudios de Licenciatura en Bellas Artes en la especialidad en Técnicas Graficas (Litografía y Grabdo) en la Universidad del País Vasco, en Leioa. Trabajé con planchas de cobre, procesos de abrasión, marcado y fricción, y herramientas que construía o adaptaba, como gubias; también con pigmentos orgánicos y la grasa de la piel. El primer entintado y las marcas que quedaban en la plancha orientaban la impresión: las formas y los contenidos aparecían durante el proceso, no siempre como resultado de un diseño previo. En esa experiencia, aprender a mirar implicaba atender a las huellas y deducir qué acciones las habían producido. Algunas marcas sugerían figuras o sentidos que no había previsto; esa lectura puede relacionarse con la pareidolia, aunque no la presento como una explicación científica del proceso perceptivo.
+Ese interés por la huella material me llevó a cursar los estudios de Licenciatura en Bellas Artes en la especialidad en Técnicas Gráficas (Litografía y Grabado) en la Universidad del País Vasco, en Leioa. Trabajé con planchas de cobre, procesos de abrasión, marcado y fricción, y herramientas que construía o adaptaba, como gubias; también con pigmentos orgánicos y la grasa de la piel. El primer entintado y las marcas que quedaban en la plancha orientaban la impresión: las formas y los contenidos aparecían durante el proceso, no siempre como resultado de un diseño previo. En esa experiencia, aprender a mirar implicaba atender a las huellas y deducir qué acciones las habían producido. Algunas marcas sugerían figuras o sentidos que no había previsto; esa lectura puede relacionarse con la pareidolia, aunque no la presento como una explicación científica del proceso perceptivo.
 
 La práctica gráfica me enseñó también que cada medio deja una firma. Un soporte no se limita a transportar un contenido: sus materiales y procedimientos intervienen en lo que puede aparecer. Más tarde reconocí algo afín en los medios digitales, que a veces se hacen perceptibles cuando fallan, se interrumpen o producen un *glitch*, antes de volver a integrarse en el uso cotidiano. Las voces recibidas por radio, el ruido y las cualidades de los propios aparatos fueron formando una librería personal de sonidos y afectos que alimentó performances, conciertos, acciones de escucha y composiciones desde finales de los noventa.
 
@@ -77,7 +121,9 @@ La escucha de receptores me llevó a construir transmisores y a experimentar con
 
 De esa experiencia surgieron algunas de las preguntas que siguen orientando la tesis:
 
-> ¿Qué sucede con el ruido que se descarta?
+> ¿Cómo discernir entre señal y ruido fuera de la AM/FM?
+
+¿Qué sucede con el ruido que se descarta?
 >
 > ¿Cómo suena la radionoosfera de señales portadoras que distribuyen contenidos por el planeta y se propagan hacia el cosmos?
 >
@@ -107,7 +153,7 @@ Esta trayectoria personal explica por qué la tesis reúne investigación teóri
 La tesis se organiza en una secuencia que articula la investigación teórica, el desarrollo organológico de hardware y software, y la práctica experimental:
 
 - **[Hipótesis y objetivos](hipotesis-objetivos.qmd):** formula las proposiciones centrales y los objetivos específicos que la investigación somete a contraste, y delimita el alcance de su aportación al arte y la ciencia y a las tecnologías de la escucha.
-- **[Metodología](metodologia.qmd):** establece el estatuto probatorio de la investigación basada en la práctica (*practice-led research*), el modelo operativo de la cadena de transducción, los tres cuerpos de escucha —humano, arquitectónico y tecnológico—, el diseño de los cinco casos y el [protocolo documental](metodologia.qmd#protocolo-documental), que organiza la trazabilidad de los materiales y evidencias.
+- **[Metodología](metodologia.qmd):** establece el estatuto probatorio de la investigación basada en la práctica (*practice-led research*), el modelo operativo de la cadena de transducción, los tres cuerpos de escucha —tópico o mesológico, somático y organológico—, el diseño de los cinco casos y el [protocolo documental](metodologia.qmd#protocolo-documental), que organiza la trazabilidad de los materiales y evidencias.
 - **Marco teórico:** desarrollará la organología crítica de la transducción en diálogo con la historia de los medios, la ontología de los hiperobjetos y las ecologías de la escucha. Este apartado está pendiente de incorporación, como se indica en el [índice general](indice.qmd).
 - **Desarrollo práctico-experimental (C01–C05):** constituye el núcleo de investigación y producción. Los casos se articulan mediante la secuencia nodal común: **UMB**, Umbral de inaudibilidad; **PRO**, El órgano protésico; **DER**, Acoplamiento y deriva; **RES**, Resonancia espacial; e **IND**, Inducción. En cada nodo, el ciclo de registro, análisis, reflexión y transformación permite documentar el proceso y examinar sus resultados. Los casos previstos son:
   - **C01 · Geogenia:** lo telúrico y lo abisal.

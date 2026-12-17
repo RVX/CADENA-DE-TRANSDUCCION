@@ -14,7 +14,7 @@ Esta sección se completará a partir del análisis conjunto de los capítulos. 
 Se responderá por separado a las tres preguntas formuladas en la [Síntesis y Proposición](sintesis.qmd#preguntas-premisas):
 
 1. **Umbral y régimen no coclear.** Qué fenómenos se han caracterizado en los nodos UMB y qué han revelado los modos no cocleares sobre los límites de la percepción.
-2. **Transducción y conocimiento situado.** Qué conocimiento material y relacional han producido las prótesis propias (PRO) y el acoplamiento entre los cuerpos humano, arquitectónico y tecnológico (DER, RES).
+2. **Transducción y conocimiento situado.** Qué conocimiento material y relacional han producido las prótesis propias (PRO) y el acoplamiento entre los cuerpos tópico o mesológico, somático y organológico (DER, RES).
 3. **Desvelamiento y estética crítica.** Qué ha aportado abrir las cajas negras técnicas a la práctica artística, la mediación y la estética (IND), y qué ha permanecido sin revelar ([*conocimiento artístico fallido*](hipotesis-objetivos.qmd#novum-organum-artium)).
 
 ## Contraste de las hipótesis {#contraste-hipotesis}

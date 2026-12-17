@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="552" viewBox="0 0 1120 552" role="img" aria-labelledby="titulo descripcion">
+  <title id="titulo">Ondas mecánicas y electromagnéticas</title>
+  <desc id="descripcion">En una escala logarítmica común, la franja audible nominal va de 20 Hz a 20 kHz; por debajo se sitúa el infrasonido y por encima, el ultrasonido. En otra fila se muestran un tramo de radiofrecuencia, de 3 kHz a 300 GHz, y la luz visible, aproximadamente de 430 a 750 THz. La marca de 10 kHz coincide con la franja audible y con la de radio: una variación de presión puede oírse, pero una señal de radio a esa frecuencia requiere captación y conversión para escucharse.</desc>
+  <rect width="1120" height="552" fill="#f6f3ef"/>
+  <rect x="32" y="188" width="1056" height="126" rx="14" fill="#fdfbf8" stroke="#d7ccc4"/>
+  <rect x="32" y="324" width="1056" height="126" rx="14" fill="#fdfbf8" stroke="#d7ccc4"/>
+  <rect x="32" y="466" width="1056" height="62" rx="12" fill="#f1e4dc"/>
+  <path d="M37 476v42" stroke="#b44d31" stroke-width="4" stroke-linecap="round"/>
+
+  <g fill="none" stroke="#d7ccc4" stroke-width="1.5">
+    <path d="M306 205v92m0 44v92"/>
+    <path d="M322 188v64m150-64v64m150-64v64m150-64v64m150-64v64m150-64v64"/>
+    <path d="M322 324v61m150-61v61m150-61v61m150-61v61m150-61v61m150-61v61"/>
+    <path d="M322 366h750"/>
+  </g>
+  <path d="M322 133h750m-750-5v10m150-10v10m150-10v10m150-10v10m150-10v10m150-10v10" fill="none" stroke="#687079" stroke-width="1.5"/>
+
+  <g stroke="#b44d31" stroke-width="1.5">
+    <path d="M387.052 223H328l-10 11 10 11h59.052Z" fill="#f1e4dc"/>
+    <rect x="387.052" y="223" width="150" height="22" fill="#b44d31"/>
+    <path d="M537.052 223H611l10 11-10 11h-73.948Z" fill="#f1e4dc"/>
+  </g>
+  <g stroke="#4d606a" stroke-width="1.5">
+    <rect x="495.856" y="355" width="400" height="22" rx="5" fill="#d2dfe4"/>
+    <rect x="1053.673" y="355" width="12.080" height="22" fill="#4d606a"/>
+    <path d="M1059.7 377v8l-14 5" fill="none"/>
+  </g>
+  <path d="M522 133v113m0 67v64" fill="none" stroke="#693629" stroke-width="1.5" stroke-dasharray="4 5"/>
+  <g fill="#fdfbf8" stroke="#693629" stroke-width="2">
+    <circle cx="522" cy="234" r="5.5"/>
+    <circle cx="522" cy="366" r="5.5"/>
+  </g>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="42" y="54" fill="#212529" font-size="34" font-weight="700">Ondas mecánicas y electromagnéticas</text>
+    <text x="42" y="85" fill="#4e565d" font-size="22">Una escala común de frecuencia para fenómenos físicos distintos.</text>
+    <text x="47" y="140" fill="#4e565d" font-size="18">Frecuencia (escala logarítmica)</text>
+
+    <g fill="#4e565d" font-size="17" text-anchor="middle">
+      <text x="322" y="162">1 Hz</text>
+      <text x="472" y="162">1 kHz</text>
+      <text x="622" y="162">1 MHz</text>
+      <text x="772" y="162">1 GHz</text>
+      <text x="922" y="162">1 THz</text>
+      <text x="1072" y="162" text-anchor="end">1 000 THz</text>
+    </g>
+    <text x="522" y="121" fill="#8d3926" font-size="19" font-weight="700" text-anchor="middle">10 kHz</text>
+
+    <g fill="#212529" font-size="24" font-weight="700">
+      <text x="49" y="230">Ondas mecánicas</text>
+      <text x="49" y="358">Ondas</text>
+      <text x="49" y="384">electromagnéticas</text>
+    </g>
+    <g fill="#4e565d" font-size="19">
+      <text x="49" y="261">Vibración de la materia.</text>
+      <text x="49" y="286">Requiere un medio material.</text>
+      <text x="49" y="411" font-size="17">Campos eléctricos y magnéticos.</text>
+      <text x="49" y="435" font-size="17">Pueden propagarse en el vacío.</text>
+    </g>
+
+    <g fill="#212529" font-size="20" font-weight="700" text-anchor="middle">
+      <text x="362" y="274">Infrasonido</text>
+      <text x="470" y="274">Audible</text>
+      <text x="609" y="274">Ultrasonido</text>
+      <text x="696" y="407">Radiofrecuencia</text>
+      <text x="1008" y="407">Luz visible</text>
+    </g>
+    <g fill="#4e565d" font-size="18" text-anchor="middle">
+      <text x="362" y="298">&lt; 20 Hz</text>
+      <text x="470" y="298">20 Hz–20 kHz</text>
+      <text x="609" y="298">&gt; 20 kHz</text>
+      <text x="696" y="431">3 kHz–300 GHz · tramo mostrado</text>
+      <text x="1008" y="431">≈ 430–750 THz</text>
+    </g>
+    <text x="53" y="493" fill="#8d3926" font-size="17" font-weight="700" letter-spacing="0.8">10 kHz · DOS VÍAS DE RECEPCIÓN</text>
+    <g fill="#212529" font-size="19">
+      <text x="53" y="516">Presión acústica → oído, si el nivel es suficiente.</text>
+      <text x="562" y="516">Señal de radio → antena → conversión a sonido.</text>
+    </g>
+  </g>
+</svg>

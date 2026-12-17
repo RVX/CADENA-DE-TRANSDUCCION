@@ -20,7 +20,7 @@ Al evaluar o editar un texto, señala primero los problemas de coherencia, salto
   - *observaciones de proceso*: bitácoras fechadas, versiones, montajes, decisiones de diseño;
   - *experiencias relatadas*: descripciones perceptivas, somáticas o de mediación en campo, ensayo, obra o taller;
   - *interpretaciones críticas*: lecturas conceptuales, estéticas, organológicas o fenomenológicas con fuentes identificables.
-- Evalúa la experimentación a través de los tres cuerpos de escucha: **humano**, **arquitectónico** y **tecnológico** (hardware/captación y software/archivo abierto).
+- Evalúa la experimentación en este orden analítico: **tópico o mesológico** (*Topos*: medio natural, infraestructurado o edificado), **somático** (*Soma*: organismo inmerso) y **organológico** (*Organon*: prótesis de captación, procesamiento y archivo abierto). Este orden no sustituye la cadena física de transducción.
 
 ## 3. Glosario canónico y coherencia conceptual
 

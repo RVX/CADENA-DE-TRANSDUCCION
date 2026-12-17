@@ -18,7 +18,7 @@ subtitle: "Auditory Bodies · Cuerpos Auditivos"
 - [1.1 El objeto: un entorno vibratorio más amplio que lo audible](introduccion.qmd#limites-cocleares)
 - [1.2 El problema: la escucha como representación y la opacidad de la instrumentación](introduccion.qmd#opacidad-instrumentacion)
 - [1.3 La propuesta: una organología crítica de la transducción](introduccion.qmd#organologia-critica)
-- [1.4 Tres cuerpos de escucha](introduccion.qmd#tres-cuerpos)
+- [1.4 La tríada organológica de los cuerpos de escucha](introduccion.qmd#tres-cuerpos)
 - [1.5 Motivación: una trayectoria entre la imagen, la radio y el hardware abierto](introduccion.qmd#motivacion)
 - [1.6 Estructura de la tesis](introduccion.qmd#estructura-tesis)
 

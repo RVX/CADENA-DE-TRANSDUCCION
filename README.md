@@ -316,7 +316,7 @@ Con la [extensión oficial de Quarto](https://marketplace.visualstudio.com/items
 En el chat de Copilot, elige un agente en el selector de agentes:
 
 - **Director/Revisor** ([director-revisor.agent.md](.github/agents/director-revisor.agent.md)):
-  - audita la coherencia argumental y conceptual, la secuencia nodal UMB → IND, los tipos de evidencia, los tres cuerpos de escucha y las citas;
+  - audita la coherencia argumental y conceptual, la secuencia nodal UMB → IND, los tipos de evidencia, la [tríada organológica de los cuerpos de escucha](introduccion.qmd#tres-cuerpos) y las citas;
   - entrega un informe y **no modifica archivos**;
   - con el botón **Aplicar cambios aprobados** pasa el trabajo al Editor.
 - **Editor Quarto** ([editor-quarto.agent.md](.github/agents/editor-quarto.agent.md)):

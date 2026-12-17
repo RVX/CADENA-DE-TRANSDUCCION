@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="510" viewBox="0 0 900 510" role="img" aria-labelledby="titulo descripcion">
+  <title id="titulo">Tríada organológica de los cuerpos de escucha</title>
+  <desc id="descripcion">El cuerpo tópico o mesológico, situado arriba, se relaciona con el somático y el organológico. Una flecha de doble sentido une estos dos últimos en la base.</desc>
+  <rect width="900" height="510" fill="#f6f3ef"/>
+  <g fill="none" stroke="#b44d31" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M182 310 450 200 718 310"/>
+    <path d="M348 408H552m-194-9-10 9 10 9m184-18 10 9-10 9"/>
+  </g>
+  <g stroke="#b44d31" stroke-width="2">
+    <rect x="231" y="28" width="438" height="172" rx="14" fill="#f1e4dc"/>
+    <rect x="30" y="310" width="304" height="172" rx="14" fill="#fdfbf8"/>
+    <rect x="566" y="310" width="304" height="172" rx="14" fill="#fdfbf8"/>
+  </g>
+  <g text-anchor="middle" font-family="Arial, Helvetica, sans-serif">
+    <g fill="#8d3926" font-size="17" font-weight="700" letter-spacing="2">
+      <text x="450" y="66">TOPOS</text>
+      <text x="182" y="348">SOMA</text>
+      <text x="718" y="348">ORGANON</text>
+    </g>
+    <g fill="#212529" font-size="28" font-weight="700">
+      <text x="450" y="106">Cuerpo tópico / mesológico</text>
+      <text x="182" y="388">Cuerpo somático</text>
+      <text x="718" y="388">Cuerpo organológico</text>
+    </g>
+    <g fill="#212529" font-size="23" font-style="italic">
+      <text x="450" y="141">Cuerpo sin cota</text>
+      <text x="182" y="423">Cuerpo sin oídos</text>
+      <text x="718" y="423">Cuerpo sin energía</text>
+    </g>
+    <g fill="#4e565d" font-size="20">
+      <text x="450" y="175">Matriz espacial y medio</text>
+      <text x="182" y="457">Recepción somática</text>
+      <text x="718" y="457">Transducción técnica</text>
+    </g>
+    <text x="450" y="388" fill="#8d3926" font-size="16" font-weight="700" letter-spacing="1.1">ACOPLAMIENTO</text>
+  </g>
+</svg>

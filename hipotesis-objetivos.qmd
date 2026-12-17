@@ -26,7 +26,7 @@ Las hipótesis se formulan como proposiciones que la práctica puede apoyar, mat
 - **Debilitarían H1:** que la experiencia dependa sobre todo de decisiones expresivas ajenas al fenómeno, que los rasgos percibidos sean artefactos de la cadena o que la trazabilidad no pueda mantenerse en la práctica.
 
 ::: hipotesis
-**H2 · Hipótesis organológica.** La configuración técnica de una cadena de transducción determina qué aspectos de un fenómeno inaudible se vuelven perceptibles para los cuerpos humano, arquitectónico y tecnológico. Esa configuración comprende el sensor, la escala temporal o frecuencial, el procesamiento y el medio de reemisión. Los instrumentos propios y abiertos permiten examinar, modificar y discutir esa determinación, algo que los dispositivos cerrados impiden.
+**H2 · Hipótesis organológica.** La configuración técnica de una cadena de transducción determina qué aspectos de un fenómeno inaudible pueden captarse o hacerse perceptibles y cómo se acoplan el medio (cuerpo tópico o mesológico), el organismo (cuerpo somático) y la prótesis (cuerpo organológico) en ese proceso. Esa configuración comprende el sensor, la escala temporal o frecuencial, el procesamiento y el medio de reemisión. Los instrumentos propios y abiertos permiten examinar, modificar y discutir esa determinación, algo que los dispositivos cerrados impiden.
 :::
 
 - **Apoyarían H2:** diferencias documentadas en las experiencias relatadas y en las mediciones al variar un solo elemento de la cadena entre versiones de un dispositivo (iteraciones A/B/C). También que terceros reproduzcan o modifiquen los instrumentos a partir de la documentación publicada.
@@ -55,7 +55,7 @@ Cada objetivo específico corresponde a uno de los cinco nodos que estructuran t
 | **OE1.** Caracterizar en cada caso el fenómeno, su rango y el umbral perceptivo que lo vuelve inaudible. | UMB | H1 | Ficha de fenómeno con rango, fuentes y límites perceptivos documentados. |
 | **OE2.** Diseñar, construir y versionar instrumentos propios de captación, escalado y reemisión. | PRO | H2 | Esquemas, código y registros de versiones bajo licencias abiertas. |
 | **OE3.** Ensayar los instrumentos en campo y en colaboración, y registrar las fricciones entre dispositivo, entorno y cuerpos. | DER | H1, H2 | Bitácoras fechadas, material bruto y procesado, notas de colaboración. |
-| **OE4.** Materializar las señales en obras o instalaciones y analizar la experiencia de los tres cuerpos de escucha. | RES | H1 | Documentación de obra, configuración espacial y testimonios recogidos. |
+| **OE4.** Materializar las señales en obras o instalaciones y analizar la experiencia de escucha en relación con los tres cuerpos. | RES | H1 | Documentación de obra, configuración espacial y testimonios recogidos. |
 | **OE5.** Transferir los instrumentos y el método mediante mediación, talleres y publicación abierta (FLOSSH). | IND | H2 | Materiales de taller, repositorios públicos y evidencias de reutilización. |
 
 : Correspondencia entre objetivos específicos, nodos, hipótesis y resultados.

@@ -7,6 +7,8 @@ Esta sección reúne, al final de la tesis, las fuentes citadas en todos los cap
 
 ::: {.referencias-capitulo}
 
+Aristóteles. (s. f.). *Physics* (R. P. Hardie y R. K. Gaye, Trads.), libro IV. The Internet Classics Archive. <https://classics.mit.edu/Aristotle/physics.4.iv.html>
+
 Artishock. (2021, 29 de enero). *«El hacinamiento le dio otra dinámica a la escucha». Colectivo Sur Aural entrevista a Sonandes*. <https://artishockrevista.com/2021/01/29/sur-aural-entrevista-a-sonandes/>
 
 [Bacon, F. (1620). *Novum organum*. Apud Joannem Billium. (Falta la edición española consultada).]{.por-verificar}

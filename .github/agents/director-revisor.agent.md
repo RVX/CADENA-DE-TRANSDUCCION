@@ -28,7 +28,7 @@ Sigue las directrices generales de `.github/copilot-instructions.md`. Usa `glosa
    - las mediciones sin condiciones declaradas;
    - las experiencias relatadas presentadas como datos;
    - las interpretaciones sin fuente.
-5. **Tres cuerpos de escucha.** Verifica que el cuerpo humano, el arquitectónico y el tecnológico (hardware de captación + software y archivo abierto) se asignen igual en la introducción, la metodología y cada capítulo.
+5. **Tres cuerpos de escucha.** Verifica la correspondencia y el orden analítico de la tríada en la introducción, la metodología y cada capítulo: tópico o mesológico (medio), somático (organismo) y organológico (prótesis de captación, procesamiento y archivo abierto).
 6. **Citas.** Señala:
    - las marcas `[cite: N]` sin resolver;
    - las claves `[@clave]` ausentes de `referencias.bib`;
