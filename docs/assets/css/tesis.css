@@ -19,8 +19,6 @@
   --citar-ink: #713f12;
   --revisar-bg: #dbeafe;
   --revisar-ink: #1e3a8a;
-  --propuesta-bg: #f3e8ff;
-  --propuesta-borde: #9333ea;
   --font-sans: "Segoe UI", system-ui, -apple-system, sans-serif;
   --font-serif: "Georgia", "Times New Roman", serif;
   --font-mono: "JetBrains Mono", Consolas, monospace;
@@ -450,8 +448,6 @@ body.modo-oscuro {
   --citar-ink: #fcd98b;
   --revisar-bg: #1c2f57;
   --revisar-ink: #bfd6fe;
-  --propuesta-bg: #2e1d42;
-  --propuesta-borde: #c084fc;
   background-color: var(--bg-page);
   color: var(--ink-main);
 }
@@ -459,7 +455,7 @@ body.modo-oscuro {
 /* Marcas de revisión del autor:
    verde = dato pendiente de verificación; ámbar = cita o fuente pendiente
    ([cite: N], experiencias e interpretaciones sin fuente); azul = coherencia
-   conceptual por revisar; violeta = texto propuesto pendiente de aprobación. */
+   conceptual por revisar; borde rojizo = texto propuesto pendiente de aprobación. */
 .por-verificar,
 .por-citar,
 span.por-revisar {
@@ -498,8 +494,8 @@ div.propuesta {
 }
 
 div.propuesta {
-  background-color: var(--propuesta-bg);
-  border-left-color: var(--propuesta-borde);
+  background-color: var(--bg-card);
+  border-left-color: var(--link-color);
 }
 
 div.por-revisar > :last-child,

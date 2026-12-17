@@ -9,7 +9,7 @@ Al evaluar o editar un texto, señala primero los problemas de coherencia, salto
 - Pregunta antes de resumir, comprimir, sintetizar o recortar textos, citas, análisis de artistas u obras, o detalles técnicos de hardware, software, transductores, antenas, circuitos o mediciones en los archivos `.qmd`.
 - Preserva las voces autobiográficas, el trabajo de campo, las bitácoras y la densidad analítica; pregunta antes de modificarlas.
 - No inventes hechos, fechas, valores ni citas. Señala los datos faltantes, erratas o huecos argumentales, o márcalos con `[texto]{.por-verificar}`.
-- Leyenda de marcas (web y PDF): `.por-verificar` (verde) para datos, fechas o referencias por cotejar; `.por-citar` (ámbar) para `[cite: N]` y experiencias o interpretaciones sin fuente; `.por-revisar` (azul) para incoherencias conceptuales que decide el autor; `::: {.propuesta}` (violeta) para texto redactado por el asistente pendiente de aprobación. Usa `title="…"` para explicar la marca.
+- Leyenda de marcas (web y PDF): `.por-verificar` (verde) para datos, fechas o referencias por cotejar; `.por-citar` (ámbar) para `[cite: N]` y experiencias o interpretaciones sin fuente; `.por-revisar` (azul) para incoherencias conceptuales que decide el autor; `::: {.propuesta}` (borde lateral rojizo y fondo gris en la web; violeta en el PDF) para texto redactado por el asistente pendiente de aprobación. Usa `title="…"` para explicar la marca.
 - Distingue la corrección lingüística (español de España, rigor ortográfico y ortotipográfico) de la validación científica y bibliográfica.
 
 ## 2. Matriz de demarcación y estructura nodal
