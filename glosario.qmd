@@ -26,6 +26,9 @@ MANTENIMIENTO (no se publica)
 [Acoplamiento]{#g-acoplamiento formas="acoplamiento|acoplamientos"}
 :   Interacción que permite transferir energía entre sistemas, por ejemplo, entre un altavoz, una tarima y un cuerpo. En el plano metodológico empleo también el término para estudiar sus relaciones, sin asumir que una relación social sea equivalente a un mecanismo físico.
 
+[Aelectrosonóricas]{#g-aelectrosonoricas formas="aelectrosonórico|aelectrosonórica|aelectrosonóricos|aelectrosonóricas|aelectrosonoro|aelectrosonora"}
+:   Concepto acuñado por Douglas Kahn (2013) que designa los fenómenos sonoros derivados de la transducción entre campos eléctricos/electromagnéticos y la vibración mecánica o acústica. En esta disertación califica la condición inmersiva de los entornos urbanos y territoriales (Cuerpo Tópico / Mesológico) impregnados por la radiación hertziana natural y antropogénica.
+
 [Aletheia (desocultamiento)]{#g-aletheia formas="aletheia|desocultamiento"}
 :   Término griego que Heidegger interpreta como desocultamiento (*Entbergung*): la verdad como salida de lo oculto, que conserva siempre una reserva de lo no desocultado (Heidegger, 2010). En «La pregunta por la técnica», la técnica moderna es también un modo de desocultar (Heidegger, 1995). En la tesis nombra lo que el dispositivo hace perceptible sin agotar el fenómeno; véase [Novum Organum Artium](#g-novum-organum-artium).
 
@@ -43,6 +46,10 @@ MANTENIMIENTO (no se publica)
 
 [Bioacústica]{#g-bioacustica formas="bioacústica"}
 :   Estudio de los sonidos producidos o utilizados por organismos y de sus relaciones con el medio. Una interpretación biológica requiere contexto y métodos de identificación, no solo una representación espectral.
+
+[Bluetooth]{#g-bluetooth formas="Bluetooth|bluetooth"}
+:   Estándar de red inalámbrica de área personal (WPAN, IEEE 802.15.1) diseñado para la transmisión de datos a corto alcance en la banda ISM de 2,4 GHz mediante saltos de frecuencia en espectro ensanchado (FHSS). En la tesis designa la capa micro-local de emisión electromagnética cotidiana, cuya actividad de rastreo y enlace entre dispositivos personales se hace perceptible mediante el uso de artefactos como \*LIMENIA\* y \*SIGNUM\*. 
+
 
 [Cadena de señal]{#g-cadena-de-senal formas="cadena de señal"}
 :   Secuencia de captación, conversión, procesamiento y reproducción por la que pasa una señal. Cada etapa introduce límites, ruido, filtrado o transformaciones que deben documentarse.
@@ -161,6 +168,12 @@ MANTENIMIENTO (no se publica)
 [Gran Aceleración]{#g-gran-aceleracion formas="Gran Aceleración"}
 :   Crecimiento simultáneo, desde mediados del siglo XX, de los indicadores socioeconómicos y de sus huellas en el sistema terrestre (Steffen et al., 2015).
 
+[GPS]{#g-gps formas="GPS|gps"}
+:   Sistema de posicionamiento y radionavegación por satélite (Global Positioning System) que emite señales continuas en la banda L de microondas (destacadamente L1 en 1575,42 MHz y L2 en 1227,60 MHz). En la investigación constituye una infraestructura satelital global cuyos pulsos radioeléctricos atraviesan de forma constante el entorno, siendo transducidos para audibilizar las señales vehiculares y de sincronización espacial que bañan la superficie terrestre.
+
+[GSM]{#g-gsm formas="GSM|gsm"}
+:   Estándar internacional de telefonía móvil digital (Global System for Mobile Communications) que opera primordialmente en las bandas de 850, 900, 1800 y 1900 MHz. En esta disertación constituye uno de los componentes principales de la saturación electromagnética antropogénica en el entorno urbano (\*Cuerpo Tópico\*), cuyas tramas de comunicación e impulsos de radiofrecuencia son transducidos al espectro audible mediante la instrumentación de hardware abierto (como \*IEEE 802.11X Direct Sequence\* o \*SIGNUM\*). 
+
 [Háptico, táctil y somático]{#g-haptico-tactil-y-somatico formas="háptico|háptica|somático|somática|somáticos|somáticas"}
 :   «Táctil» se refiere al tacto; «háptico» puede incluir exploración activa y componentes propioceptivos; «somático» alude más ampliamente al cuerpo. No los empleo como términos intercambiables.
 
@@ -225,14 +238,23 @@ MANTENIMIENTO (no se publica)
 [Nodos (UMB, PRO, DER, RES, IND)]{#g-nodos formas="cinco nodos|nodos"}
 :   Rejilla constante de cinco apartados que estructura cada caso C01–C05: umbral de inaudibilidad (UMB), órgano protésico (PRO), acoplamiento y deriva (DER), resonancia espacial (RES) e inducción (IND). Cada nodo corresponde a un objetivo específico; cada apartado se cita con un código `C0X-NOD-NN`.
 
+[Noosfera]{#g-noosfera formas="noosfera|noósfera|noosferas|noósferas"}
+:   Concepto filosófico y biogeoquímico desarrollado por Vladímir Vernadski y Pierre Teilhard de Chardin que designa la «esfera de la mente» o de la razón planetaria como una etapa evolutiva superior de la biosfera. Define la fase en la cual la actividad intelectual, técnica y cultural colectiva de la humanidad se convierte en una fuerza geofísica capaz de transformar el sistema terrestre y alterar sus flujos materiales. En esta tesis opera como el fundamento ontológico de la \*radionoosfera\*.
+
 [Novum Organum Artium]{#g-novum-organum-artium formas="Novum Organum Artium"}
 :   Marco de fondo de la tesis, propuesto por el autor a partir del *Novum organum* de Bacon (1620): una inducción estética y experiencial en la que instrumentos y obras funcionan como órganos de conocimiento de casos situados. El dispositivo desvela ([aletheia](#g-aletheia)) sin agotar la totalidad del [hiperobjeto](#g-hiperobjeto); de ahí la atención al [conocimiento artístico fallido](#g-conocimiento-artistico-fallido). No sustituye los criterios de contraste de H1 y H2 (véase [Hipótesis y objetivos](hipotesis-objetivos.qmd#novum-organum-artium)).
 
-[Onda mecánica longitudinal]{#g-onda-mecanica-longitudinal formas="onda mecánica longitudinal|ondas mecánicas"}
-:   Perturbación que se propaga en un medio material con oscilaciones paralelas a la dirección de propagación. El sonido en el aire se describe habitualmente mediante este modelo.
+[Onda mecánica]{#g-onda-mecanica formas="onda mecánica|ondas mecánicas|ondas mecanicas|onda mecanica"}
+:   Perturbación periódica de las propiedades mecánicas de un medio material (presión, densidad o velocidad de sus partículas) que se propaga a través de un entorno elástico. Requiere necesariamente de la masa del medio para transportar energía, por lo que no puede propagarse en el vacío. En el marco de esta tesis constituye la manifestación física directa del Cuerpo Somático y del Cuerpo Tópico mediante la transducción en grado (\*transduction-in-degree\*). 
+
+[Onda electromagnética]{#g-onda-electromagnetica formas="onda electromagnética|ondas electromagnéticas|ondas electromagneticas|onda electromagnetica"}
+:   Fluctuación periódica y acoplada de campos eléctricos y magnéticos perpendiculares entre sí que transporta energía radiante a la velocidad de la luz. No requiere de ningún medio material para su propagación, siendo capaz de viajar en el vacío. En esta investigación representa la masa invisible del hiperobjeto aelectrosonoro, cuya captación exige una transducción en clase (\*transduction-in-kind\*) operada por el Cuerpo Organológico.
 
 [Organología crítica de la transducción]{#g-organologia-critica-de-la-transduccion formas="organología crítica de la transducción|organología crítica"}
 :   Estudio de cómo el medio tópico o mesológico, el organismo somático y la prótesis organológica configuran lo que puede percibirse, atendiendo a las condiciones técnicas, perceptivas, sociales y políticas de la escucha. *Crítica* indica que las prótesis no se consideran neutrales: se construyen, se documentan y se abren para examinar sus efectos. Las estructuras arquitectónicas se estudian como parte del medio, no como un cuerpo separado.
+
+[OSHWA]{#g-oshwa formas="OSHWA|oshwa|Oshwa"}
+:   Open Source Hardware Association (Asociación de Hardware de Código Abierto). Organización sin fines de lucro encargada de promover, estandarizar y certificar el hardware libre a nivel internacional. OSHWA establece la definición formal de hardware abierto, exigiendo que los esquemáticos, diagramas de circuito, archivos de diseño de PCB y listas de componentes sean de acceso público y modificables [1]. En esta disertación, sus directivas garantizan la transparencia y auditabilidad del instrumental propio (como \*SIGNUM\* y \*Transmission\*), rechazando la opacidad de la tecnología comercial de caja negra [1, 2].
 
 [Preamplificación]{#g-preamplificacion formas="preamplificación"}
 :   Etapa que adapta una señal de bajo nivel antes de su procesamiento o conversión. Importan la impedancia de entrada, la ganancia, el ruido y el margen antes de la saturación.
@@ -284,5 +306,9 @@ MANTENIMIENTO (no se publica)
 
 [VLF (*very low frequency*)]{#g-vlf formas="VLF"}
 :   Banda radioeléctrica de 3 a 30 kHz. Aunque comparte unidades de frecuencia con el sonido, describe fenómenos electromagnéticos, no una banda acústica.
+
+[Wi-Fi]{#g-wifi formas="Wi-Fi|wifi|wi-fi|WiFi"}
+:   Conjunto de estándares para redes inalámbricas de área local (familia IEEE 802.11) que transmiten datos mediante microondas en las bandas ISM no licenciadas de 2,4 GHz y 5 GHz. En el marco de la investigación representa la masa de radiación hertziana parasitaria que impregna el espacio habitado, siendo captada y audibilizada por los dispositivos propios de transducción para revelar la infraestructura inaudible de las telecomunicaciones contemporáneas.
+
 
 :::

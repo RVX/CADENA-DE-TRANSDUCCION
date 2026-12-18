@@ -16,7 +16,7 @@ crossref:
       key: img
       reference-prefix: "Imagen"
       caption-prefix: "Imagen"
-      caption-location: margin
+      caption-location: bottom
       latex-env: imagen
       latex-list-of-description: "Índice de imágenes"
 
@@ -107,5 +107,7 @@ format:
       gutter-width: 2.5rem
     reference-location: margin
     citation-location: margin
+    fig-cap-location: bottom
+    tbl-cap-location: bottom
     code-overflow: wrap
     lightbox: true

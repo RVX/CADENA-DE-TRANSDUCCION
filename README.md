@@ -134,6 +134,8 @@ Dentro de una tarjeta `.material-tesis`, usa bloques de código con el atributo 
 
 Los reproductores HTML no se reproducen dentro del PDF. En los capítulos, envuélvelos en un bloque `.content-visible` con `when-format="html"` y proporciona para la edición PDF una imagen representativa, descripción y enlace estable. No subas originales audiovisuales pesados al repositorio sin evaluar su tamaño y el alojamiento; conserva los originales aparte y publica copias de consulta.
 
+Para un vídeo externo, enlaza el original y registra por separado los datos de la obra y los de la grabación. Si incluyes un reproductor, no cargues el servicio externo hasta que el lector lo active y conserva un enlace directo como alternativa. La Introducción muestra este patrón con *Music for Solo Performer*.
+
 ### Referencias audiovisuales y QR en PDF
 
 La maqueta independiente se configura en [_quarto-laboratorio.yml](./_quarto-laboratorio.yml). Se genera en `build/laboratorio-pdf/laboratorio-plataforma.pdf` y se publica como `docs/downloads/laboratorio-plataforma.pdf`, accesible desde el laboratorio, sin incorporarse al libro de la tesis.
@@ -142,7 +144,7 @@ La tarea **Generar laboratorio** actualiza solo esta maqueta y su página HTML; 
 
 El esquema de muestra dispone de una versión SVG para la web y una PDF vectorial del mismo nombre para la impresión. Este perfil utiliza la PDF existente sin depender de `rsvg-convert`. Si sustituyes un SVG, actualiza también su PDF; alternativamente, utiliza imágenes PNG o JPEG compatibles con ambas ediciones.
 
-Cada material real debe tener un identificador estable y una ficha con un ancla en el laboratorio. El ensayo enlaza esa ficha, donde se conservan archivo, descripción y contexto; el QR del PDF apunta a la **misma URL pública completa**, no a `localhost` ni al archivo local. No cambies identificadores ni anclas después de citarlos sin conservar los destinos antiguos. La numeración de figuras y los identificadores de materiales son sistemas distintos.
+Cada material real debe tener un identificador estable y una ficha con un ancla en la [mediateca](registro-materiales.qmd#registros-sonoros-y-audiovisuales), accesible también desde el laboratorio. El ensayo enlaza esa ficha, donde se conservan archivo o enlace de origen, descripción y contexto; el QR del PDF apunta a la **misma URL pública completa**, no a `localhost` ni al archivo local. No cambies identificadores ni anclas después de citarlos sin conservar los destinos antiguos. La numeración de figuras y los identificadores de materiales son sistemas distintos.
 
 Para generar un QR (no usa servicios externos):
 
@@ -177,6 +179,8 @@ El laboratorio ejecuta un bloque Python que lee el WAV y muestra código, valore
 - **Figura calculada:** una celda Python con `#| label: fig-identificador` y `#| fig-cap: "Pie"` genera un gráfico referenciable.
 
 En este proyecto se separan editorialmente las imágenes —incluidas fotografías y dibujos— de las figuras analíticas, como gráficos y esquemas. Cada una debe tener número, pie, referencia, texto alternativo, autoría y procedencia. La clasificación queda sujeta a la normativa institucional que se confirme. El libro numera cada serie de forma continua e independiente; la web numera por página. Un identificador de material permanece estable en ambas ediciones, aunque el número visible pueda cambiar.
+
+En HTML y en PDF, el número, el título o texto del pie, los créditos y las notas de figuras, imágenes (incluidos fotografías y dibujos) y tablas se colocan debajo del elemento, no encima ni en el margen.
 
 Ejemplo desde un nodo C02; sustituye archivo, pie y procedencia por datos comprobados:
 

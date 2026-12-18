@@ -191,7 +191,7 @@ function Span(span)
   return content
 end
 
-local function wide_float(float)
+local function wide_float(float, node)
   if not FORMAT:match("latex") or not float.classes:includes("column-page-right") then
     return
   end
@@ -200,12 +200,11 @@ local function wide_float(float)
     return class ~= "column-page-right"
   end)
   float.attributes["tbl-pos"] = "H"
-  float.attributes["tbl-cap-location"] = "top"
   return {
     pandoc.RawBlock("latex",
       "\\begin{addmargin}[0pt]{-\\dimexpr\\marginparwidth+\\marginparsep\\relax}"
       .. "\\setstretch{1}\\fontsize{9.5}{13}\\selectfont"),
-    float,
+    node,
     pandoc.RawBlock("latex", "\\end{addmargin}")
   }
 end

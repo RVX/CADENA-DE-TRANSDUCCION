@@ -115,7 +115,9 @@ En esta tesis se emplearán dos series editoriales independientes: **figuras** p
 
 Reservo `img-` para las imágenes y `fig-` para las figuras. El índice de imágenes reúne también fotografías y dibujos, sin crear series adicionales. La referencia cruzada es un identificador de localización, no sustituye la cita bibliográfica o la nota de derechos que corresponda.
 
-En APA 7, el número va en negrita y el título en cursiva sobre la figura; las notas se sitúan debajo. La salida habitual de Quarto puede necesitar ajustes para reproducir esa presentación. No consideraré que activar referencias cruzadas equivale a cumplir toda la maquetación APA.
+En la web y en el PDF de la tesis, el número, el título o texto del pie, los créditos y las notas de cada figura o imagen (incluidos fotografías y dibujos) se sitúan debajo del elemento, no encima ni en el margen.
+
+Esta es una decisión de maquetación del proyecto, sujeta a la normativa institucional que se confirme. En APA 7, el número va en negrita y el título en cursiva sobre la figura; las notas se sitúan debajo. No consideraré que activar referencias cruzadas equivale a cumplir toda la maquetación APA.
 
 Plantilla orientativa desde un nodo de C02; la imagen y la clave deben existir antes de copiarla al contenido:
 
@@ -131,7 +133,7 @@ Indicar procedencia, licencia o permiso, y modificaciones si corresponde.
 Antes de cerrar la maquetación revisaré en HTML y en el formato de entrega:
 
 - Numeración automática y coincidencia con todas las llamadas del texto; no numeraré manualmente las imágenes.
-- Posición del número, título y nota conforme a la norma institucional y APA 7.
+- Número, pie, créditos y notas debajo de cada material, según el criterio de maquetación de la tesis.
 - Texto alternativo descriptivo, no una repetición mecánica del título.
 - Autoría de la obra, autoría de la fotografía y derechos de reproducción, que pueden ser diferentes.
 - Nota de reproducción o adaptación y referencia bibliográfica cuando proceda. Una cita no sustituye un permiso.
@@ -140,7 +142,7 @@ Antes de cerrar la maquetación revisaré en HTML y en el formato de entrega:
 
 ## 4. Tablas y referencias cruzadas
 
-Utilizaré identificadores `tbl-` para tablas y `sec-` para secciones. Los títulos de las tablas irán encima y las notas debajo. Las tablas no son imágenes de texto: deben seguir siendo seleccionables y accesibles.
+Utilizaré identificadores `tbl-` para tablas y `sec-` para secciones. El número, el título, los créditos y las notas de la tabla también irán debajo en ambas ediciones. Las tablas no son imágenes de texto: deben seguir siendo seleccionables y accesibles.
 
 Plantilla de sintaxis, con datos ficticios que no deben presentarse como resultados:
 

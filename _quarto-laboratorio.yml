@@ -34,7 +34,10 @@ format:
     linkcolor: black
     urlcolor: black
     citecolor: black
-    fig-cap-location: margin
+    fig-cap-location: bottom
+    tbl-cap-location: bottom
+    pandoc-args:
+      - --table-caption-position=below
 
 reference-location: margin
 citation-location: margin

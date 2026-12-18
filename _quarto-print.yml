@@ -67,8 +67,10 @@ format:
     urlcolor: black
     citecolor: black
     filecolor: black
-    fig-cap-location: margin
-    tbl-cap-location: margin
+    fig-cap-location: bottom
+    tbl-cap-location: bottom
+    pandoc-args:
+      - --table-caption-position=below
 
 reference-location: margin
 citation-location: margin

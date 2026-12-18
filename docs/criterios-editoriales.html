@@ -513,11 +513,8 @@ document.addEventListener("DOMContentLoaded", function () {
 <p>Durante la redacción, el texto pendiente se señala con cuatro marcas visibles en la web y en el PDF. Al pasar el puntero, una nota explica el motivo de cada una. Todas deben desaparecer antes del depósito.</p>
 <div id="tbl-marcas-revision" class="quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-tbl figure">
-<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-marcas-revision-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Tabla&nbsp;1: Marcas de revisión del manuscrito.
-</figcaption>
 <div aria-describedby="tbl-marcas-revision-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<table class="caption-top table">
+<table class="table">
 <colgroup>
 <col style="width: 33%">
 <col style="width: 33%">
@@ -554,6 +551,9 @@ Tabla&nbsp;1: Marcas de revisión del manuscrito.
 </tbody>
 </table>
 </div>
+<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-tbl" id="tbl-marcas-revision-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Tabla&nbsp;1: Marcas de revisión del manuscrito.
+</figcaption>
 </figure>
 </div>
 </section>
@@ -581,7 +581,7 @@ Tabla&nbsp;1: Marcas de revisión del manuscrito.
 </ol>
 <section id="prioridades-de-revisión" class="level3">
 <h3 class="anchored" data-anchor-id="prioridades-de-revisión">Prioridades de revisión</h3>
-<table class="caption-top table">
+<table class="table">
 <colgroup>
 <col style="width: 50%">
 <col style="width: 50%">
@@ -664,7 +664,8 @@ Tabla&nbsp;1: Marcas de revisión del manuscrito.
 <p>Cada figura debe aportar evidencia o cumplir una función analítica, estar mencionada en el texto y contar con un identificador estable. Reservo el prefijo <code>fig-</code> y añado el nodo para evitar duplicados, por ejemplo <code>fig-c02-res-tarima</code>.</p>
 <p>En esta tesis se emplearán dos series editoriales independientes: <strong>figuras</strong> para gráficos y esquemas analíticos; <strong>imágenes</strong> para fotografías, dibujos y otros registros visuales. Ambas llevan número, pie, identificador estable, referencia en el texto y datos de autoría y procedencia. Una misma pieza se incluirá en una sola serie según su función; esta decisión es propia del proyecto y queda sujeta a las normas institucionales que se confirmen. El <a href="./laboratorio-plataforma.html#imagen-y-comentario">laboratorio de la plataforma</a> muestra las dos series con materiales de prueba.</p>
 <p>Reservo <code>img-</code> para las imágenes y <code>fig-</code> para las figuras. El índice de imágenes reúne también fotografías y dibujos, sin crear series adicionales. La referencia cruzada es un identificador de localización, no sustituye la cita bibliográfica o la nota de derechos que corresponda.</p>
-<p>En APA 7, el número va en negrita y el título en cursiva sobre la figura; las notas se sitúan debajo. La salida habitual de Quarto puede necesitar ajustes para reproducir esa presentación. No consideraré que activar referencias cruzadas equivale a cumplir toda la maquetación APA.</p>
+<p>En la web y en el PDF de la tesis, el número, el título o texto del pie, los créditos y las notas de cada figura o imagen (incluidos fotografías y dibujos) se sitúan debajo del elemento, no encima ni en el margen.</p>
+<p>Esta es una decisión de maquetación del proyecto, sujeta a la normativa institucional que se confirme. En APA 7, el número va en negrita y el título en cursiva sobre la figura; las notas se sitúan debajo. No consideraré que activar referencias cruzadas equivale a cumplir toda la maquetación APA.</p>
 <p>Plantilla orientativa desde un nodo de C02; la imagen y la clave deben existir antes de copiarla al contenido:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4"><pre class="sourceCode markdown code-with-copy"><code class="sourceCode markdown"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>Como se muestra en @fig-c02-res-tarima, …</span>
 <span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a></span>
@@ -675,7 +676,7 @@ Tabla&nbsp;1: Marcas de revisión del manuscrito.
 <p>Antes de cerrar la maquetación revisaré en HTML y en el formato de entrega:</p>
 <ul>
 <li>Numeración automática y coincidencia con todas las llamadas del texto; no numeraré manualmente las imágenes.</li>
-<li>Posición del número, título y nota conforme a la norma institucional y APA 7.</li>
+<li>Número, pie, créditos y notas debajo de cada material, según el criterio de maquetación de la tesis.</li>
 <li>Texto alternativo descriptivo, no una repetición mecánica del título.</li>
 <li>Autoría de la obra, autoría de la fotografía y derechos de reproducción, que pueden ser diferentes.</li>
 <li>Nota de reproducción o adaptación y referencia bibliográfica cuando proceda. Una cita no sustituye un permiso.</li>
@@ -685,7 +686,7 @@ Tabla&nbsp;1: Marcas de revisión del manuscrito.
 </section>
 <section id="tablas-y-referencias-cruzadas" class="level2">
 <h2 class="anchored" data-anchor-id="tablas-y-referencias-cruzadas">4. Tablas y referencias cruzadas</h2>
-<p>Utilizaré identificadores <code>tbl-</code> para tablas y <code>sec-</code> para secciones. Los títulos de las tablas irán encima y las notas debajo. Las tablas no son imágenes de texto: deben seguir siendo seleccionables y accesibles.</p>
+<p>Utilizaré identificadores <code>tbl-</code> para tablas y <code>sec-</code> para secciones. El número, el título, los créditos y las notas de la tabla también irán debajo en ambas ediciones. Las tablas no son imágenes de texto: deben seguir siendo seleccionables y accesibles.</p>
 <p>Plantilla de sintaxis, con datos ficticios que no deben presentarse como resultados:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb5"><pre class="sourceCode markdown code-with-copy"><code class="sourceCode markdown"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> Variable <span class="pp">|</span> Unidad <span class="pp">|</span></span>
 <span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a><span class="pp">|:---------|:-------|</span></span>
@@ -698,7 +699,7 @@ Tabla&nbsp;1: Marcas de revisión del manuscrito.
 </section>
 <section id="obras-registros-sonoros-vídeo-software-y-datos" class="level2">
 <h2 class="anchored" data-anchor-id="obras-registros-sonoros-vídeo-software-y-datos">5. Obras, registros sonoros, vídeo, software y datos</h2>
-<table class="caption-top table">
+<table class="table">
 <colgroup>
 <col style="width: 50%">
 <col style="width: 50%">

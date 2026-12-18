@@ -3,7 +3,7 @@ title: "Figuras y otros materiales"
 subtitle: "Índices documentales y localización de los registros"
 ---
 
-Esta sección reunirá los materiales efectivamente incorporados a la tesis. Los listados están pendientes: no se asignan números ni se simula la existencia de documentos aún no integrados.
+Esta sección reúne los materiales efectivamente incorporados a la tesis. Los índices se completan a medida que se incorporan los materiales.
 
 ## Índice de figuras
 
@@ -17,9 +17,17 @@ Reunirá imágenes, fotografías y dibujos en una serie numerada independiente d
 
 Cada entrada recogerá número, título y ubicación. Se distinguirán los datos originales de los reproducidos o adaptados.
 
-## Registros sonoros y audiovisuales
+## Mediateca: registros sonoros y audiovisuales {#registros-sonoros-y-audiovisuales}
 
 Cada registro incluirá identificador, título, autoría, fecha, duración, formato y enlace, junto con una descripción accesible o transcripción cuando corresponda. Se documentarán las transformaciones aplicadas al material original.
+
+### INTRO-VID-01 · Alvin Lucier: *Music for Solo Performer* {#lucier-music-for-solo-performer}
+
+**Obra:** composición de Alvin Lucier (1965) en la que se amplifican ondas cerebrales alfa para activar instrumentos de percusión. Se cita en el [apartado 1.1 de la Introducción](introduccion.qmd#limites-cocleares) como ejemplo de transducción de una señal bioeléctrica en vibración sonora.
+
+**Registro audiovisual:** vídeo publicado en YouTube por Carlos Conceição el 27 de noviembre de 2010, con una duración aproximada de 12 minutos. La fecha de composición (1965) no es la de grabación. [La fecha, el lugar, la interpretación y la autoría de la filmación están pendientes de identificación.]{.por-verificar title="La ficha de YouTube identifica al usuario que publicó el vídeo, no acredita estas condiciones del registro"}
+
+[Ver y escuchar *Music for Solo Performer* en YouTube](https://www.youtube.com/watch?v=bIPU2ynqy2Y){target="_blank" rel="noopener noreferrer"}. Se consulta en la plataforma de origen; la tesis no aloja una copia.
 
 ## Anexos y documentación técnica
 
