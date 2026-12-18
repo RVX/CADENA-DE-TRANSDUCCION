@@ -19,18 +19,34 @@ NOTA EDITORIAL (no se publica)
 Las hipótesis se formulan como proposiciones que la práctica puede apoyar, matizar o refutar. No se presentan como resultados. Cada una indica qué observaciones la sostendrían y cuáles la debilitarían, de acuerdo con la demarcación de las evidencias establecida en la [Metodología](metodologia.qmd#epistemologia).
 
 ::: hipotesis
-**H1 · Hipótesis epistemológica.** Cuando un fenómeno vibratorio o electromagnético situado fuera del umbral coclear se transduce mediante una cadena documentada y abierta, la experiencia resultante produce un conocimiento del fenómeno que no se reduce a su medición ni a su representación sonora. Esta condición se cumple siempre que se mantenga la trazabilidad entre la señal de origen, las transformaciones aplicadas y la experiencia.
+**H1 · Hipótesis epistemológica.** Cuando un fenómeno vibratorio o electromagnético no es directamente audible y se transduce mediante una cadena documentada y abierta, la experiencia resultante puede producir un conocimiento del fenómeno que no se reduce a su medición ni a su representación sonora. **La trazabilidad entre la señal de origen, las transformaciones aplicadas y la experiencia permite evaluar esa aportación, pero no la garantiza.**
 :::
 
 - **Apoyarían H1:** la posibilidad de reconstruir, para cada obra o dispositivo, qué conversiones intervienen y qué artefactos introducen. También la aparición en la experiencia de rasgos del fenómeno (ritmos, escalas, variaciones) que coincidan con lo medido, y testimonios o bitácoras que registren comprensiones no derivables solo de la medición.
-- **Debilitarían H1:** que la experiencia dependa sobre todo de decisiones expresivas ajenas al fenómeno, que los rasgos percibidos sean artefactos de la cadena o que la trazabilidad no pueda mantenerse en la práctica.
+- **Debilitarían H1:** que los rasgos atribuidos al fenómeno se expliquen principalmente por artefactos de la cadena o por decisiones expresivas ajenas al fenómeno. **Si se pierde la trazabilidad, esa atribución queda sin evaluar**; no por ello se niega el valor estético de la experiencia.
 
 ::: hipotesis
-**H2 · Hipótesis organológica.** La configuración técnica de una cadena de transducción determina qué aspectos de un fenómeno inaudible pueden captarse o hacerse perceptibles y cómo se acoplan el medio (cuerpo tópico o mesológico), el organismo (cuerpo somático) y la prótesis (cuerpo organológico) en ese proceso. Esa configuración comprende el sensor, la escala temporal o frecuencial, el procesamiento y el medio de reemisión. Los instrumentos propios y abiertos permiten examinar, modificar y discutir esa determinación, algo que los dispositivos cerrados impiden.
+**H2 · Hipótesis organológica.** La configuración técnica de una cadena de transducción condiciona qué aspectos de un fenómeno inaudible pueden captarse o hacerse perceptibles y cómo se acoplan el medio (cuerpo tópico o mesológico), el organismo (cuerpo somático) y la prótesis (cuerpo organológico) en ese proceso. Esa configuración comprende el sensor, la escala temporal o frecuencial, el procesamiento y el medio de reemisión. Los instrumentos propios y abiertos facilitan examinar, modificar y discutir ese condicionamiento, en comparación con dispositivos cuyo funcionamiento interno no es accesible. **La apertura no equivale por sí sola a una reutilización demostrada.**
 :::
 
-- **Apoyarían H2:** diferencias documentadas en las experiencias relatadas y en las mediciones al variar un solo elemento de la cadena entre versiones de un dispositivo (iteraciones A/B/C). También que terceros reproduzcan o modifiquen los instrumentos a partir de la documentación publicada.
-- **Debilitarían H2:** que los cambios de configuración no produzcan diferencias perceptibles o documentables, o que la apertura del instrumento no amplíe en la práctica la capacidad de examen de otras personas.
+- **Apoyarían H2:** diferencias documentadas en las experiencias relatadas y en las mediciones al variar un solo elemento de la cadena entre versiones comparables de un dispositivo (iteraciones A/B/C). Por separado, que terceros reproduzcan o modifiquen los instrumentos a partir de la documentación publicada apoyaría el criterio de apertura.
+- **Debilitarían H2:** que, en condiciones comparables y con un registro capaz de recoger la diferencia esperada, los cambios de configuración no produzcan diferencias perceptibles o documentables, o que los intentos documentados de reutilización revelen obstáculos que impidan el examen por otras personas. **Sin versiones comparables o sin evidencias de reutilización, el criterio correspondiente queda sin evaluar.**
+
+La @fig-contraste-hipotesis distingue qué se examina en cada hipótesis y cuándo la documentación no permite emitir un juicio.
+
+:::: {#fig-contraste-hipotesis}
+
+::: {.content-visible when-format="html"}
+![](assets/img/hipotesis-objetivos/contraste-hipotesis.svg){fig-alt="Dos vías de contraste: H1 reconstruye la relación entre señal y experiencia, distinguiendo los rasgos del fenómeno de los artefactos; H2 compara cambios de configuración y examina por separado la reutilización. Cada criterio puede quedar apoyado, debilitado o no evaluable."}
+:::
+
+::: {.content-visible when-format="pdf"}
+![](assets/img/hipotesis-objetivos/contraste-hipotesis.pdf){fig-alt="Dos vías de contraste: H1 reconstruye la relación entre señal y experiencia, distinguiendo los rasgos del fenómeno de los artefactos; H2 compara cambios de configuración y examina por separado la reutilización. Cada criterio puede quedar apoyado, debilitado o no evaluable."}
+:::
+
+Lógica de contraste de H1 y H2. La falta de evidencias adecuadas no equivale a evidencia contraria. El esquema no presenta resultados. Elaboración propia.
+
+::::
 
 ## 2.2 Marco de fondo: *Novum Organum Artium* {#novum-organum-artium}
 
@@ -44,21 +60,21 @@ Este marco se concreta metodológicamente en el [nodo IND](metodologia.qmd#induc
 
 ## 2.3 Objetivo general {#objetivo-general}
 
-Desarrollar, documentar y analizar una organología crítica de la transducción. Esta se compone de instrumentos, procesos de campo, obras y situaciones de mediación que hacen perceptibles fenómenos vibratorios y electromagnéticos situados fuera del umbral coclear, con el fin de contrastar H1 y H2 en cinco casos de estudio (C01–C05).
+Desarrollar, documentar y analizar una organología crítica de la transducción. Esta se compone de instrumentos, procesos de campo, obras y situaciones de mediación que hacen perceptibles fenómenos vibratorios y electromagnéticos no directamente audibles, con el fin de contrastar H1 y H2 en **cuatro casos experimentales (C01–C04) y un quinto caso de síntesis (C05)**, según el diseño de la [Metodología](metodologia.qmd).
 
 ## 2.4 Objetivos específicos {#objetivos-especificos}
 
 Cada objetivo específico corresponde a uno de los cinco nodos que estructuran todos los capítulos del desarrollo práctico-experimental. Así, el cumplimiento de los objetivos puede comprobarse caso por caso.
 
-| Objetivo | Nodo | Hipótesis | Resultados verificables |
+| Objetivo | Nodo | Hipótesis | Materiales y evidencias para la comprobación |
 |:-----------------|:-----------------|:-----------------|:-----------------|
-| **OE1.** Caracterizar en cada caso el fenómeno, su rango y el umbral perceptivo que lo vuelve inaudible. | UMB | H1 | Ficha de fenómeno con rango, fuentes y límites perceptivos documentados. |
+| **OE1.** Caracterizar en cada caso el fenómeno, su rango y las condiciones que limitan su percepción directa. | UMB | H1 | Ficha de fenómeno con rango, fuentes y límites perceptivos documentados. |
 | **OE2.** Diseñar, construir y versionar instrumentos propios de captación, escalado y reemisión. | PRO | H2 | Esquemas, código y registros de versiones bajo licencias abiertas. |
 | **OE3.** Ensayar los instrumentos en campo y en colaboración, y registrar las fricciones entre dispositivo, entorno y cuerpos. | DER | H1, H2 | Bitácoras fechadas, material bruto y procesado, notas de colaboración. |
 | **OE4.** Materializar las señales en obras o instalaciones y analizar la experiencia de escucha en relación con los tres cuerpos. | RES | H1 | Documentación de obra, configuración espacial y testimonios recogidos. |
 | **OE5.** Transferir los instrumentos y el método mediante mediación, talleres y publicación abierta (FLOSSH). | IND | H2 | Materiales de taller, repositorios públicos y evidencias de reutilización. |
 
-: Correspondencia entre objetivos específicos, nodos, hipótesis y resultados.
+: Correspondencia entre objetivos específicos, nodos, hipótesis y evidencias para la comprobación. {#tbl-objetivos-nodos}
 
 FLOSSH (*Free/Libre and Open Source Software and Hardware*) designa aquí la publicación conjunta del software y del hardware bajo licencias que permiten estudiarlos, modificarlos y redistribuirlos. Las definiciones de referencia son las de la Open Source Hardware Association (OSHWA). [Sobre los modelos de desarrollo colaborativo del software libre, véase la revisión de Crowston et al. (2012).]{.por-verificar} Los textos y materiales de la tesis se publican bajo licencia CC BY-SA 4.0.
 

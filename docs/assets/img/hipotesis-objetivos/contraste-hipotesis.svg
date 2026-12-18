@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="500" viewBox="0 0 1120 500" role="img" aria-labelledby="titulo descripcion">
+  <title id="titulo">Contraste de las hipótesis</title>
+  <desc id="descripcion">H1 contrasta la relación entre señal, transformaciones y experiencia. H2 compara versiones y examina la reutilización por separado. Ambos contrastes distinguen apoyo, evidencia contraria y evidencia insuficiente.</desc>
+  <rect width="1120" height="500" fill="#f6f3ef"/>
+  <g fill="#fdfbf8" stroke="#b44d31" stroke-width="1.5">
+    <rect x="36" y="115" width="508" height="200" rx="14"/>
+    <rect x="576" y="115" width="508" height="200" rx="14"/>
+  </g>
+  <path d="M290 315v27h540v-27M560 342v19m-7-8 7 8 7-8" fill="none" stroke="#b44d31" stroke-width="2.5"/>
+  <rect x="36" y="371" width="1048" height="96" rx="12" fill="#f1e4dc"/>
+  <path d="M374 390v58m372-58v58" fill="none" stroke="#b44d31" stroke-width="1"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#212529">
+    <text x="42" y="54" font-size="34" font-weight="700">Cómo se contrastan las hipótesis</text>
+    <text x="42" y="85" fill="#4e565d" font-size="22">Dos preguntas distintas; ningún resultado se da por supuesto.</text>
+    <g fill="#8d3926" font-size="22" font-weight="700">
+      <text x="60" y="154">H1 · Epistemológica</text>
+      <text x="600" y="154">H2 · Organológica</text>
+    </g>
+    <g font-size="24" font-weight="700">
+      <text x="60" y="198">¿Qué aporta la experiencia?</text>
+      <text x="600" y="198">¿Qué cambia con el instrumento?</text>
+    </g>
+    <g font-size="21">
+      <text x="60" y="241">Reconstruir la relación entre señal,</text>
+      <text x="60" y="268">transformaciones y experiencia.</text>
+      <text x="60" y="295">Distinguir rasgos y artefactos.</text>
+      <text x="600" y="241">Comparar configuraciones documentadas.</text>
+      <text x="600" y="268">Examinar por separado la reutilización</text>
+      <text x="600" y="295">por otras personas.</text>
+    </g>
+    <g text-anchor="middle" font-size="21" font-weight="700" fill="#8d3926">
+      <text x="205" y="411">Apoyo</text>
+      <text x="560" y="411">Evidencia contraria</text>
+      <text x="915" y="411">No evaluable</text>
+    </g>
+    <g text-anchor="middle" font-size="19">
+      <text x="205" y="441">El criterio se sostiene</text>
+      <text x="560" y="441">El criterio se debilita</text>
+      <text x="915" y="441">La evidencia no permite juzgar</text>
+    </g>
+  </g>
+</svg>
