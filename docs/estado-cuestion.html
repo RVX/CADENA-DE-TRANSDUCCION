@@ -1,0 +1,980 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="es" xml:lang="es"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.11.9">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>4.1 Estado de la cuestión – Auditory Bodies · Cuerpos Auditivos</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-63b27ef493cef3f6c692de3fa3d19941.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No se han encontrado resultados",
+    "search-matching-documents-text": "documentos encontrados",
+    "search-copy-link-title": "Copiar el enlace en la búsqueda",
+    "search-hide-matches-text": "Ocultar resultados adicionales",
+    "search-more-match-text": "resultado adicional en este documento",
+    "search-more-matches-text": "resultados adicionales en este documento",
+    "search-clear-button-title": "Borrar",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancelar",
+    "search-submit-button-title": "Enviar",
+    "search-label": "Buscar"
+  }
+}</script>
+<script>
+
+document.addEventListener("DOMContentLoaded", function () {
+
+  var STORAGE_KEY = "cadena-transduccion-theme";
+
+  var body = document.body;
+
+
+
+  var existingLink = document.querySelector('a[href="#toggle-dark"]');
+
+  if (existingLink && existingLink.parentElement) {
+
+    existingLink.parentElement.remove();
+
+  }
+
+
+
+  var btn = document.createElement("button");
+
+  btn.type = "button";
+
+  btn.id = "btn-modo-visual";
+
+  btn.className = "btn-modo-visual";
+
+  btn.setAttribute("aria-label", "Alternar entre modo claro y modo oscuro");
+
+
+
+  function aplicarTema(modo) {
+
+    if (modo === "dark") {
+
+      body.classList.add("modo-oscuro");
+
+      body.classList.remove("modo-claro");
+
+      btn.textContent = "Claro";
+
+      btn.title = "Cambiar a modo claro";
+
+    } else {
+
+      body.classList.remove("modo-oscuro");
+
+      body.classList.add("modo-claro");
+
+      btn.textContent = "Oscuro";
+
+      btn.title = "Cambiar a modo oscuro";
+
+    }
+
+    try {
+
+      localStorage.setItem(STORAGE_KEY, modo);
+
+    } catch (e) {}
+
+  }
+
+
+
+  btn.addEventListener("click", function (ev) {
+
+    ev.preventDefault();
+
+    var esOscuro = body.classList.contains("modo-oscuro");
+
+    aplicarTema(esOscuro ? "light" : "dark");
+
+  });
+
+
+
+  var navbar = document.querySelector(".navbar");
+
+  var searchBox = navbar ? navbar.querySelector("#quarto-search, .aa-Autocomplete, .search") : null;
+
+
+
+  if (navbar && searchBox && searchBox.parentElement) {
+
+    searchBox.parentElement.insertAdjacentElement("afterend", btn);
+
+  } else if (navbar) {
+
+    var rightContainer = navbar.querySelector(".navbar-nav.ms-auto") || navbar;
+
+    rightContainer.appendChild(btn);
+
+  }
+
+
+
+  var guardado = "light";
+
+  try {
+
+    guardado = localStorage.getItem(STORAGE_KEY) || "light";
+
+  } catch (e) {}
+
+  aplicarTema(guardado);
+
+});
+
+</script>
+
+<script>
+
+// Definición emergente de los términos enlazados al glosario y de las fichas de autores.
+
+document.addEventListener("DOMContentLoaded", function () {
+
+  var enlaces = document.querySelectorAll("a.termino-glosario[data-definicion]");
+
+  enlaces.forEach(function (a) {
+
+    var termino = a.getAttribute("data-termino") || a.textContent;
+
+    var definicion = a.getAttribute("data-definicion");
+
+    a.setAttribute("aria-description", termino + ": " + definicion);
+
+    if (typeof window.tippy !== "function") {
+
+      a.title = definicion;
+
+      return;
+
+    }
+
+    var caja = document.createElement("div");
+
+    var titulo = document.createElement("strong");
+
+    titulo.textContent = termino;
+
+    var texto = document.createElement("p");
+
+    texto.textContent = definicion;
+
+    var pie = document.createElement("span");
+
+    pie.className = "glosario-pie";
+
+    pie.textContent = a.getAttribute("data-fuente") || "Glosario";
+
+    caja.append(titulo, texto, pie);
+
+    window.tippy(a, {
+
+      content: caja,
+
+      theme: "glosario",
+
+      maxWidth: 360,
+
+      delay: [150, 0],
+
+      placement: "bottom-start",
+
+      appendTo: function () { return document.body; },
+
+    });
+
+  });
+
+});
+
+</script>
+
+
+<link rel="stylesheet" href="assets/css/tesis.css">
+</head>
+
+<body class="floating nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Saltar al contenido principal</a>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Sitio web">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="./index.html">
+    <span class="navbar-title">Auditory Bodies · Cuerpos Auditivos</span>
+    </a>
+  </div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Navegación de palanca" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./indice.html"> 
+<span class="menu-text">Índice</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./sintesis.html"> 
+<span class="menu-text">Síntesis</span></a>
+  </li>  
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-introducción" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Introducción</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-introducción">    
+        <li>
+    <a class="dropdown-item" href="./introduccion.html">
+ <span class="dropdown-text">1. Introducción y motivación</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./hipotesis-objetivos.html">
+ <span class="dropdown-text">2. Hipótesis y objetivos</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./metodologia.html">
+ <span class="dropdown-text">3. Metodología</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-c01-·-telúrico" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">C01 · Telúrico</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-c01-·-telúrico">    
+        <li>
+    <a class="dropdown-item" href="./c01/umb-01.html">
+ <span class="dropdown-text">C01-UMB-01 · Umbral</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./c01/pro-01.html">
+ <span class="dropdown-text">C01-PRO-01 · Prótesis</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./c01/der-01.html">
+ <span class="dropdown-text">C01-DER-01 · Deriva</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./c01/res-01.html">
+ <span class="dropdown-text">C01-RES-01 · Resonancia</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./c01/ind-01.html">
+ <span class="dropdown-text">C01-IND-01 · Inducción</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-c02-·-no-coclear" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">C02 · No coclear</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-c02-·-no-coclear">    
+        <li>
+    <a class="dropdown-item" href="./c02/index.html">
+ <span class="dropdown-text">Capítulo C02</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./c02/umb-01.html">
+ <span class="dropdown-text">C02-UMB-01 · Umbral</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./c02/pro-01.html">
+ <span class="dropdown-text">C02-PRO-01 · Prótesis</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./c02/der-01.html">
+ <span class="dropdown-text">C02-DER-01 · Deriva</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./c02/res-01.html">
+ <span class="dropdown-text">C02-RES-01 · Resonancia</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./c02/ind-01.html">
+ <span class="dropdown-text">C02-IND-01 · Inducción</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-documentación-final" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Documentación final</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-documentación-final">    
+        <li>
+    <a class="dropdown-item" href="./laboratorio-plataforma.html">
+ <span class="dropdown-text">Laboratorio · muestras de diseño</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./conclusiones.html">
+ <span class="dropdown-text">Conclusiones</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./referencias.html">
+ <span class="dropdown-text">Referencias</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./bibliografia.html">
+ <span class="dropdown-text">Bibliografía complementaria</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./registro-materiales.html">
+ <span class="dropdown-text">Figuras y otros materiales</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./autores.html">
+ <span class="dropdown-text">Autores</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="./glosario.html"> 
+<span class="menu-text">Glosario</span></a>
+  </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./downloads/auditory-bodies.pdf" rel="noopener noreferrer" target="_blank"> <i class="bi bi-file-pdf" role="img">
+</i> 
+<span class="menu-text">PDF · maqueta parcial</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+            <div id="quarto-search" class="" title="Buscar"></div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Sección">
+    <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">Contenido</h2>
+   
+  <ul>
+  <li><a href="#del-sonido-en-el-arte" id="toc-del-sonido-en-el-arte" class="nav-link active" data-scroll-target="#del-sonido-en-el-arte">4.1.1 Del sonido en el arte al arte sonoro</a></li>
+  <li><a href="#criterio-lectura-obras" id="toc-criterio-lectura-obras" class="nav-link" data-scroll-target="#criterio-lectura-obras">4.1.2 Criterio de lectura de las obras</a></li>
+  <li><a href="#russolo-ruido" id="toc-russolo-ruido" class="nav-link" data-scroll-target="#russolo-ruido">4.1.3 El ruido como material de composición: Luigi Russolo</a></li>
+  <li><a href="#escucha-latente" id="toc-escucha-latente" class="nav-link" data-scroll-target="#escucha-latente">4.1.4 La escucha latente: Duchamp y Oppenheim</a></li>
+  <li><a href="#continuacion-recorrido" id="toc-continuacion-recorrido" class="nav-link" data-scroll-target="#continuacion-recorrido">Continuación del recorrido</a></li>
+  </ul>
+</nav>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar zindex-bottom">
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content" tabindex="-1">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">4.1 Estado de la cuestión</h1>
+<p class="subtitle lead">Un recorrido por la estética aural: del sonido en el arte a las prácticas de escucha</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p><strong>Borrador de trabajo.</strong> Este primer tramo desarrolla el criterio de selección y la lectura de dos operaciones tempranas: disponer un objeto para una escucha posible y tratar el ruido como material de composición. Los demás apartados del borrador de origen siguen pendientes de incorporación.</p>
+<section id="del-sonido-en-el-arte" class="level2">
+<h2 class="anchored" data-anchor-id="del-sonido-en-el-arte">4.1.1 Del sonido en el arte al arte sonoro</h2>
+<div class="propuesta" title="Apertura y delimitación del recorrido; pendiente de aprobación del autor">
+<p>No basta con que una obra emita sonido para explicar el lugar que la escucha ocupa en ella. Un objeto puede guardar un ruido que solo se produce al moverlo; una grabación puede separar lo que se oye de la situación en que se produjo; un dispositivo puede convertir una variación electromagnética en una señal que se reemite como sonido. En los tres casos cambia algo distinto: la acción que permite oír, la relación con la fuente o el dominio físico en el que el fenómeno se hace perceptible. La pregunta que guía este recorrido es qué prácticas hicieron de esas condiciones de escucha parte de la obra y cuáles permiten pensar, desde el arte, la <a href="./glosario.html#g-mediacion-y-cocreacion" class="termino-glosario" data-definicion="La mediación articula relaciones de interpretación y participación; la cocreación implica intervención compartida en decisiones creativas. La participación no equivale automáticamente a coautoría: ambas deben acordarse y reconocerse." data-termino="Mediación y cocreación" data-fuente="Glosario">mediación</a> de lo inaudible.</p>
+<p>El paso del sonido en el arte al arte sonoro no describe aquí el nacimiento en una fecha única de una disciplina separada de la música. El estudio histórico de Kahn (1999) permite tratar el sonido a través de prácticas artísticas que no compartían necesariamente un nombre, un soporte ni un mismo propósito. Por ello, se distinguen los antecedentes que hoy se leen desde el arte sonoro de las obras que ya circularon bajo esa denominación. El orden cronológico orienta la lectura, pero no establece una sucesión de mejoras ni atribuye retrospectivamente a todas las obras la intención de expandir la escucha en el sentido que tiene en esta investigación.</p>
+<p>El corpus se selecciona por las operaciones que las obras permiten comparar: incorporar el ruido cotidiano a la composición; inscribir y reproducir una señal fuera de su situación inicial; hacer intervenir la <a href="./glosario.html#g-modos-propios-y-resonancia" class="termino-glosario" data-definicion="Los modos propios son patrones de vibración característicos de un sistema. La resonancia es el aumento de respuesta que puede producirse al excitarlo cerca de sus frecuencias naturales; depende también del amortiguamiento y del acoplamiento." data-termino="Modos propios y resonancia" data-fuente="Glosario">resonancia</a> del lugar o del objeto; y alterar las vías de acceso perceptivo, por contacto o por mediación técnica. Una escucha sin visión de la fuente puede seguir siendo plenamente audible por vía aérea. A su vez, la <a href="./glosario.html#g-escucha-no-coclear" class="termino-glosario" data-definicion="Modos perceptivos hápticos, óseos, propioceptivos, somáticos e indiciales que desbordan la vía aérea timpánica y el oído como receptor único. El criterio no es si la vibración llega a la cóclea: la conducción ósea la estimula y, sin embargo, se incluye. En sentido estético, siguiendo a Kim-Cohen (2009), designa también una escucha que no se agota en la sensación auditiva. No es un diagnóstico ni permite deducir mecanismos fisiológicos. Debe distinguirse de la escucha de fenómenos infra- o ultraumbral (infrasonido, ultrasonido, emisiones electromagnéticas): estos se sitúan fuera del rango aéreo audible o del espectro perceptible y requieren un escalado técnico para hacerse perceptibles." data-termino="Escucha no coclear" data-fuente="Glosario">escucha no coclear</a>, en el sentido estético de Kim-Cohen (2009), no equivale a una descripción fisiológica ni a la captación de fenómenos infra- o ultraumbrales. Esta distinción permite relacionar obras que plantean preguntas análogas sin atribuirles el mismo mecanismo.</p>
+</div>
+</section>
+<section id="criterio-lectura-obras" class="level2">
+<h2 class="anchored" data-anchor-id="criterio-lectura-obras">4.1.2 Criterio de lectura de las obras</h2>
+<div class="propuesta" title="Vinculación del estado de la cuestión con la metodología; pendiente de aprobación del autor">
+<p>La comparación parte del <strong><a href="./glosario.html#g-cuerpo-topico-mesologico" class="termino-glosario" data-definicion="Matriz física y aelectrosonora en la que se generan y propagan señales y tienen lugar los acoplamientos y las resonancias. Tópico destaca el lugar concreto (tópos); mesológico, las relaciones que se establecen en el medio (milieu) entre el entorno, el organismo y la prótesis. Son dos perspectivas sobre el mismo cuerpo.Cuerpo sin cota indica que no se reduce a una escala ni a una tipología: abarca desde paisajes, relieves y suelos hasta infraestructuras adaptadas y recintos edificados. La denominación no elimina los límites físicos que deben declararse en cada montaje." data-termino="Cuerpo tópico o mesológico" data-fuente="Glosario">cuerpo tópico o mesológico</a></strong>: dónde se produce la señal y qué hace el lugar en la obra. Atiende después al <strong><a href="./glosario.html#g-cuerpo-somatico" class="termino-glosario" data-definicion="Del griego sôma, «cuerpo». En la tesis designa la corporeidad vivida y sintiente del organismo inmerso en el medio. Su escucha comprende la vía aérea timpánica y los modos no cocleares: conducción ósea y percepción vibrotáctil, háptica y propioceptiva. Cuerpo sin oídos desplaza al oído como centro exclusivo de la escucha; no niega su participación, tampoco la de la cóclea en la conducción ósea.Esta atención al cuerpo vivido como lugar de percepción y de reflexión dialoga con la somaestética de Richard Shusterman." data-termino="Cuerpo somático" data-fuente="Glosario">cuerpo somático</a></strong>: qué acciones, posturas o modos de atención se solicitan, y qué experiencias se conocen por los testimonios disponibles. Por último, examina el <strong><a href="./glosario.html#g-cuerpo-organologico" class="termino-glosario" data-definicion="Del griego órganon, «instrumento» o «herramienta». Es la prótesis de captación, procesamiento, reemisión y archivo: reúne sensores, antenas, circuitos, algoritmos, código y datos versionados. Media entre el cuerpo tópico y el somático y hace perceptibles para este último señales que desbordan sus umbrales ordinarios. Cuerpo sin energía es una formulación heurística: no implica que la prótesis opere sin energía ni que sea neutra en su transformación.El término pertenece a la organología crítica de la transducción y dialoga con la organología general de Stiegler, que distingue órganos somáticos, órganos técnicos y organizaciones sociales. No reproduce esa clasificación. La apertura y la memoria de los instrumentos forman parte del cuerpo organológico; no constituyen un cuarto cuerpo." data-termino="Cuerpo organológico" data-fuente="Glosario">cuerpo organológico</a></strong>: qué dispositivo interviene, qué hace físicamente y qué documentación queda de su funcionamiento. Este es un orden de lectura, no la secuencia física de la señal. Tampoco todas las obras requieren una prótesis electrónica ni todas las funciones de una obra pueden reconstruirse a partir de su ficha.</p>
+<p>Una ficha de colección puede acreditar materiales, fecha o procedencia; una partitura o un esquema pueden documentar cómo se concibió un montaje. Ninguno basta por sí solo para conocer cómo se oyó la obra. Cuando no haya mediciones, observaciones de proceso o experiencias relatadas recuperables, se indicará qué puede sostenerse mediante documentos y qué se propone como interpretación crítica. También se distinguirán tres cosas que no siempre coinciden: el acceso público a la obra, el acceso a la documentación del dispositivo y los permisos para reproducirlo o modificarlo. Esta distinción es necesaria para comparar una obra con el enfoque <a href="./glosario.html#g-hardware-y-software-libres" class="termino-glosario" data-definicion="Dispositivos y programas cuyos términos de licencia permiten determinadas formas de estudio, modificación y redistribución. El acceso a un archivo no basta para considerarlo libre: debo comprobar licencia y documentación disponible. En la tesis, FLOSSH (Free/Libre and Open Source Software and Hardware) designa la publicación conjunta de software y hardware bajo esas condiciones, con las definiciones de la Open Source Hardware Association (OSHWA) como referencia. Su finalidad es que los instrumentos de la tesis sean auditables y replicables por terceros." data-termino="Hardware y software libres" data-fuente="Glosario">FLOSSH</a> sin atribuirle apertura o clausura por falta de información.</p>
+<p>Las obras históricas orientan las preguntas de los casos de estudio, pero no contrastan por sí mismas las <a href="./hipotesis-objetivos.html#hipotesis">hipótesis</a>. Ayudan a decidir qué conviene rastrear entre el fenómeno y la experiencia (H1) y qué parte de una variación perceptiva puede examinarse a partir del montaje o del instrumento (H2). El ciclo de <em>registro → análisis → reflexión → transformación</em> se aplica a la práctica de la tesis, con los requisitos de comparación entre versiones de la <a href="./metodologia.html#epistemologia">Metodología</a>; no se impone retrospectivamente a las obras del corpus.</p>
+</div>
+</section>
+<section id="russolo-ruido" class="level2">
+<h2 class="anchored" data-anchor-id="russolo-ruido">4.1.3 El ruido como material de composición: Luigi Russolo</h2>
+<div class="propuesta" title="Lectura del manifiesto y del tratado; pendiente de aprobación del autor">
+<p>En <em>L’arte dei rumori</em>, manifiesto fechado el 11 de marzo de 1913, Luigi Russolo propone ampliar la composición mediante ruidos que la orquesta de su tiempo no solía admitir como material. No pide reproducir sin más lo que se oye en la calle. Al prestar atención a los tranvías, las máquinas, las voces o las percusiones, encuentra timbres y ritmos que pueden seleccionarse, combinarse y obtenerse mediante mecanismos construidos para ello. Su propuesta de cambiar la altura de un ruido sin que pierda su carácter tímbrico sitúa el problema entre la escucha y la construcción del instrumento (Russolo, 1913).</p>
+<p>El argumento se apoya en una historia polémica de la audición: al supuesto silencio antiguo contrapone la proliferación de las máquinas, y en el desarrollo de la polifonía y la disonancia imagina una preparación para el ruido musical. Conviene separar esa retórica de las observaciones que el propio escrito permite recuperar. El manifiesto presenta la naturaleza como silenciosa salvo determinadas excepciones, pero recurre también al trueno, al viento, al agua y al follaje para mostrar la variedad de los ruidos. La tensión importa para esta tesis: la experiencia del entorno vibratorio no se origina con la máquina industrial, aunque la máquina modifique qué se oye y qué se reconoce como material. La ampliación de la paleta tímbrica tampoco obliga a adoptar el relato futurista del progreso técnico. Para situar el manifiesto en la trayectoria más amplia del movimiento, véase la retrospectiva del Solomon R. Guggenheim Museum (2014).</p>
+<p>Las <strong>seis familias de ruidos</strong> del manifiesto y los <strong>seis apartados de lectura</strong> del borrador cumplen funciones distintas. En las familias, Russolo combina rasgos perceptivos —estruendos, silbidos, murmullos o chirridos— con criterios de producción, como el golpe sobre materiales o la emisión de voces humanas y animales. No es una clasificación acústica en unidades medibles. Los seis apartados del borrador, en cambio, recorren la argumentación del texto: el supuesto silencio antiguo, los primeros sonidos, el acorde como «sonido completo», el ruido musical, el sonido-ruido y la expectativa de sonidos futuros. Distinguir ambos niveles permite conservar la lectura del autor sin convertirla en una taxonomía de Russolo. El libro homónimo de 1916 vuelve a incluir el manifiesto y desarrolla por separado cuestiones como los ruidos de la naturaleza y de la vida y la construcción de los <em>intonarumori</em> (Russolo, 1916).</p>
+<p>El interés organológico de este episodio no consiste en atribuir a los <em>intonarumori</em> una captación de lo inaudible que no está en juego en estos textos. El medio ofrece ruidos que pasan a ser objeto de atención; el oyente aprende a discriminar ritmos y timbres antes desatendidos; el instrumento los produce y permite variarlos. En la investigación de esta tesis, por el contrario, una prótesis puede captar una señal de origen externo y cambiar su escala para hacerla perceptible. La comparación se sostiene en una pregunta común —qué aspectos de una <a href="./glosario.html#g-vibracion" class="termino-glosario" data-definicion="Variación mecánica de posición o deformación alrededor de un estado de referencia. Puede describirse mediante desplazamiento, velocidad o aceleración; su percepción y transmisión dependen de la frecuencia, la amplitud y el contacto." data-termino="Vibración" data-fuente="Glosario">vibración</a> selecciona el instrumento— y en una diferencia que debe mantenerse: <strong>producir un ruido no equivale a captar y transformar una señal</strong>.</p>
+</div>
+<p><span class="por-verificar" title="Cotejar en el ejemplar utilizado la edición consignada como «Russolo, 1917, p. 12» y las páginas de la versión citada en el borrador a través de Cox y Warner. El cotejo confirma el manifiesto de 1913 y el libro de 1916, no la procedencia de esas traducciones.">Ediciones y citas literales de Russolo</span></p>
+</section>
+<section id="escucha-latente" class="level2">
+<h2 class="anchored" data-anchor-id="escucha-latente">4.1.4 La escucha latente: Duchamp y Oppenheim</h2>
+<div class="propuesta" title="Comparación entre objeto sonoro potencial y escultura de la oreja; pendiente de aprobación del autor">
+<p>En <em>À bruit secret</em> (<em>With Hidden Noise</em>, 1916), <a href="./autores.html#duchamp" class="termino-glosario" data-definicion="Artista y figura seminal de las vanguardias del siglo XX. Su oposición a la pintura «retiniana» y su exploración del sonido oculto en With Hidden Noise (À bruit secret, 1916) constituyen el antecedente histórico principal del arte sonoro no coclear." data-termino="Marcel Duchamp" data-fuente="Autores">Marcel Duchamp</a> dispone un ovillo de cordel entre dos placas de latón unidas por cuatro tornillos. En el interior se encuentra un objeto no identificado que añadió Walter Arensberg (Duchamp, 1916, ficha del Philadelphia Museum of Art). Hay que distinguir lo que la ficha documenta de lo que el montaje permite interpretar: al agitarlo se puede oír un ruido, pero lo que se oye no resuelve qué hay dentro. Si el objeto permanece inmóvil, por ejemplo en una vitrina, el visitante puede no tener acceso a la acción que lo haría sonar. La limitación no reside en el <a href="./glosario.html#g-umbral-perceptual" class="termino-glosario" data-definicion="Criterio de detección o discriminación bajo condiciones definidas. No es una frontera universal: depende del estímulo, el procedimiento, el entorno y la persona." data-termino="Umbral perceptual" data-fuente="Glosario">umbral auditivo</a>, sino en las condiciones materiales de acceso a la obra.</p>
+<p>La opacidad de <em>À bruit secret</em> es parte de la obra. No sería riguroso equipararla sin más a la <a href="./glosario.html#g-caja-negra-tecnologica" class="termino-glosario" data-definicion="Dispositivo cuyo éxito hace invisible su funcionamiento interno, de modo que solo se atiende a sus entradas y salidas (Latour, 1999). No implica necesariamente secreto deliberado ni equivale a una categoría de licencia." data-termino="Caja negra tecnológica" data-fuente="Glosario">caja negra</a> de un instrumento de medición o de captación. En el <em>readymade</em>, averiguar qué produce el ruido puede deshacer el secreto que organiza la experiencia. En los casos de esta tesis, desconocer el funcionamiento de la cadena impide atribuir con rigor un rasgo de la señal reemitida al fenómeno de partida. El contrapunto permite precisar por qué la opacidad puede ser un recurso estético en una obra y una limitación epistemológica en el protocolo experimental.</p>
+<p>El borrador propone una operación diferente en <span class="por-verificar" title="Localizar la ficha de colección o el catálogo razonado y cotejar el título, las fechas y la relación entre el dibujo, el relieve y la fundición en bronce antes de incorporar el análisis de cada versión."><em>Das Ohr von Giacometti</em>, de Meret Oppenheim</span>: el motivo de la oreja pone en relación el cuerpo y su exterior sin que sea necesario producir un sonido. El contraste inicial no depende de presentar ambas piezas como obras sonoras en sentido estricto. En Duchamp, una acción puede hacer sonar lo que permanece oculto; en Oppenheim, una forma visible permite interrogar la escucha sin solicitar por ello una audición. La primera obra dispone una posibilidad acústica y la segunda ofrece un contrapunto escultórico.</p>
+</div>
+<p><span class="por-citar" title="Localizar la entrevista o el texto de origen, fijar la edición y la página y cotejar la traducción antes de incorporar la cita literal del borrador.">Testimonio de Duchamp sobre el objeto y las inscripciones</span></p>
+</section>
+<section id="continuacion-recorrido" class="level2">
+<h2 class="anchored" data-anchor-id="continuacion-recorrido">Continuación del recorrido</h2>
+<div class="propuesta" title="Enlaces argumentales para los tramos siguientes; pendientes de aprobación del autor">
+<p>El paso de los objetos y el ruido compuesto a la inscripción y la reproducción requiere examinar qué se separa de la fuente y qué reaparece por el altavoz. El registro de un sonido audible no es el mismo problema que convertir una oscilación electromagnética en sonido. En este segundo hilo, el episodio de Thomas Watson estudiado por Kahn (2013, cap. 1) funciona como antecedente técnico: el teléfono hizo audibles señales que Kahn identifica con la <a href="./glosario.html#g-espectro-electromagnetico-antropogenico-y-radio-natural" class="termino-glosario" data-definicion="Distingo las señales asociadas a actividad técnica humana de las emisiones electromagnéticas originadas por procesos naturales. Esa distinción necesita datos sobre captación y procedencia; no se establece solo por la apariencia sonora del registro." data-termino="Espectro electromagnético antropogénico y radio natural" data-fuente="Glosario">radio natural</a>. Su utilidad para la tesis no depende de conceder a Watson la prioridad histórica de haber oído «la radio» ni de convertir el episodio en el origen del arte sonoro.</p>
+<p>El recorrido por los ochenta y noventa debe dar continuidad a las prácticas espaciales y corporales sin suponer que todas desembocan en la escucha electromagnética. Un caso documentado para ese tramo es <em>The Missing Voice (Case Study B)</em>, de Janet Cardiff (1999). Según Artangel, el paseo original comenzaba en la biblioteca de Whitechapel, en Londres, y el público recibía un reproductor portátil de CD. Aquí el interés no es la conversión de una señal fuera del umbral. Es la relación entre una voz previamente inscrita, el desplazamiento del cuerpo y un lugar que se sigue oyendo durante el recorrido. Esta diferencia permitirá contrastar más adelante el paseo sonoro grabado con las derivas en las que se capta una señal del entorno durante la marcha.</p>
+</div>
+<p><span class="por-revisar" title="Decidir si se mantienen como discusión de la mediación técnica o si se trasladan al marco conceptual. Los pasajes sobre Serdyukov, el automóvil, Bruno y Galileo no se han recortado ni sustituido en el borrador de origen.">Función de los excursos de innovación y humanismo</span></p>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copiado");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copiado");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/rvx\.github\.io\/CADENA-DE-TRANSDUCCION\/");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+          if (!link.classList.contains('no-external-icon')) {
+          }
+        }
+      }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
+          if (lineIds.length > 0) {
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            placeBand(gutterDiv, el, lastEl);
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Código desplazable","output":"Salida desplazable"};
+  </script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

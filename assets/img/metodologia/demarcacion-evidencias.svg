@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="570" viewBox="0 0 1120 570" role="img" aria-labelledby="titulo descripcion">
+  <title id="titulo">Qué permite sostener cada tipo de evidencia</title>
+  <desc id="descripcion">Cuatro tipos de evidencia y sus límites: las mediciones sostienen afirmaciones sobre señales dentro de sus límites instrumentales, las observaciones de proceso sobre trazabilidad, las experiencias relatadas sobre vivencias situadas y las interpretaciones críticas sobre alcance conceptual. Ninguna permite por sí sola sostener las afirmaciones que exceden su estatuto.</desc>
+  <rect width="1120" height="570" fill="#f6f3ef"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#212529">
+    <text x="42" y="56" font-size="31" font-weight="700">Relacionar cada afirmación con su evidencia</text>
+    <text x="42" y="91" font-size="20" fill="#4e565d">Cada tipo de material sostiene preguntas distintas y tiene límites propios.</text>
+  </g>
+  <g fill="#fdfbf8" stroke="#b44d31" stroke-width="1.8">
+    <rect x="38" y="130" width="252" height="365" rx="14"/>
+    <rect x="318" y="130" width="252" height="365" rx="14"/>
+    <rect x="598" y="130" width="252" height="365" rx="14"/>
+    <rect x="878" y="130" width="204" height="365" rx="14"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <g fill="#8d3926" font-size="19" font-weight="700">
+      <text x="58" y="174">MEDICIONES</text>
+      <text x="338" y="174">PROCESO</text>
+      <text x="618" y="174">EXPERIENCIAS</text>
+      <text x="898" y="174">INTERPRETACIÓN</text>
+    </g>
+    <g fill="#212529" font-size="20" font-weight="700">
+      <text x="58" y="224">¿Qué señal</text><text x="58" y="250">se obtuvo?</text>
+      <text x="338" y="224">¿Qué cambió</text><text x="338" y="250">y cuándo?</text>
+      <text x="618" y="224">¿Cómo se vivió</text><text x="618" y="250">esta situación?</text>
+      <text x="898" y="224">¿Qué significa</text><text x="898" y="250">el resultado?</text>
+    </g>
+    <g fill="#4e565d" font-size="17">
+      <text x="58" y="301">Parámetros físicos</text><text x="58" y="325">o eléctricos bajo</text><text x="58" y="349">condiciones declaradas.</text>
+      <text x="338" y="301">Bitácoras, versiones,</text><text x="338" y="325">montajes, fallos y</text><text x="338" y="349">decisiones de diseño.</text>
+      <text x="618" y="301">Descripciones perceptivas,</text><text x="618" y="325">somáticas o de mediación,</text><text x="618" y="349">en un contexto situado.</text>
+      <text x="898" y="301">Lecturas conceptuales,</text><text x="898" y="325">estéticas y organológicas</text><text x="898" y="349">con fuentes identificables.</text>
+    </g>
+    <g fill="#8d3926" font-size="17" font-weight="700">
+      <text x="58" y="399">SOSTIENE</text>
+      <text x="338" y="399">SOSTIENE</text>
+      <text x="618" y="399">SOSTIENE</text>
+      <text x="898" y="399">SOSTIENE</text>
+    </g>
+    <g fill="#212529" font-size="16">
+      <text x="58" y="426">Presencia y evolución</text><text x="58" y="449">de la señal dentro del</text><text x="58" y="472">alcance del instrumento.</text>
+      <text x="338" y="426">Trazabilidad del</text><text x="338" y="449">proceso y secuencia</text><text x="338" y="472">documentada de cambios.</text>
+      <text x="618" y="426">Experiencia de una</text><text x="618" y="449">configuración situada;</text><text x="618" y="472">no causalidad general.</text>
+      <text x="898" y="426">Alcance crítico y</text><text x="898" y="449">conceptual; no hechos</text><text x="898" y="472">empíricos sin registro.</text>
+    </g>
+  </g>
+  <text x="560" y="540" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" fill="#4d606a" font-size="18">Ninguna medida agota la experiencia; ningún testimonio demuestra por sí solo un mecanismo físico.</text>
+</svg>

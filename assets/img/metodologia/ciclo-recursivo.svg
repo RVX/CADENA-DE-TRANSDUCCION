@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" role="img" aria-labelledby="titulo descripcion">
+  <title id="titulo">Ciclo recursivo de investigación</title>
+  <desc id="descripcion">Cuatro momentos conectados en ciclo: registro, análisis, reflexión y transformación. La transformación puede producir una nueva versión documentada y devolver el proceso al registro.</desc>
+  <rect width="1000" height="560" fill="#f6f3ef"/>
+  <g fill="#fdfbf8" stroke="#b44d31" stroke-width="2">
+    <rect x="70" y="115" width="350" height="125" rx="14"/>
+    <rect x="580" y="115" width="350" height="125" rx="14"/>
+    <rect x="580" y="320" width="350" height="125" rx="14"/>
+    <rect x="70" y="320" width="350" height="125" rx="14"/>
+  </g>
+  <g fill="none" stroke="#b44d31" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M420 177h142m-12-10 12 10-12 10"/>
+    <path d="M755 240v62m-10-12 10 12 10-12"/>
+    <path d="M580 382H438m12 10-12-10 12-10"/>
+    <path d="M245 320v-62m-10 12 10-12 10 12"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+    <g fill="#8d3926" font-size="18" font-weight="700" letter-spacing="1.5">
+      <text x="245" y="151">1 · REGISTRO</text>
+      <text x="755" y="151">2 · ANÁLISIS</text>
+      <text x="755" y="356">3 · REFLEXIÓN</text>
+      <text x="245" y="356">4 · TRANSFORMACIÓN</text>
+    </g>
+    <g fill="#212529" font-size="22">
+      <text x="245" y="190">Captar y documentar</text>
+      <text x="245" y="218">señal, configuración y contexto</text>
+      <text x="755" y="190">Examinar la señal</text>
+      <text x="755" y="218">y los artefactos de la cadena</text>
+      <text x="755" y="395">Contrastar experiencia,</text>
+      <text x="755" y="423">fuentes e hipótesis</text>
+      <text x="245" y="395">Modificar la cadena,</text>
+      <text x="245" y="423">el montaje o la mediación</text>
+    </g>
+    <text x="500" y="512" fill="#4e565d" font-size="21">La transformación puede abrir otro ciclo; documentar cada versión: v1 → v2 → v3</text>
+  </g>
+</svg>

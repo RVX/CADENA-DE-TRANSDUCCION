@@ -17,6 +17,8 @@ Bal, M. (2002). *Travelling concepts in the humanities: A rough guide*. Universi
 
 Beck, K., Beedle, M., van Bennekum, A., Cockburn, A., Cunningham, W., Fowler, M., … Thomas, D. (2001). *Manifesto for Agile Software Development*. <https://agilemanifesto.org/>
 
+Cardiff, J. (1999). *The missing voice (Case study B)* [Paseo sonoro]. Artangel. <https://www.artangel.org.uk/project/the-missing-voice-case-study-b/>
+
 [Chion, M. (1998). *El sonido: Música, cine, literatura…* Paidós.]{.por-verificar}
 
 [Berger, J. (2022). *Disability art and disability aesthetics: Contextualizing disabled embodiment in contemporary art*. Routledge.]{.por-verificar title="Ficha aportada por la fuente externa: cotejar con el ejemplar"}
@@ -29,6 +31,8 @@ Crowston, K., Wei, K., Howison, J., y Wiggins, A. (2012). Free/Libre open-source
 
 de Duve, T. (1996). *Kant after Duchamp*. MIT Press.
 
+Duchamp, M. (1916). *With hidden noise* [Readymade]. Philadelphia Museum of Art. <https://www.philamuseum.org/collection/object/51541>
+
 Ernst, W. (2013). *Digital memory and the archive* (J. Parikka, Ed.). University of Minnesota Press.
 
 [Ernst, W. (2016). *Sonic time machines: Explicit sound, sirenic voices, and implicit sonicity*. Amsterdam University Press.]{.por-verificar title="Ficha completada por el asistente: cotejar editorial y año con el ejemplar"}
@@ -38,6 +42,8 @@ Gallagher, M., Kanngieser, A., y Prior, J. (2017). Listening geographies: Landsc
 [Goodman, S. (2010). *Sonic warfare: Sound, affect, and the ecology of fear*. MIT Press.]{.por-verificar title="Ficha completada por el asistente: cotejar editorial y año con el ejemplar"}
 
 Groth, S. K., y Schulze, H. (Eds.). (2020). *The Bloomsbury handbook of sound art*. Bloomsbury Academic.
+
+Heidegger, M. (1971). The origin of the work of art. En *Poetry, language, thought* (A. Hofstadter, Trad.). Harper & Row. (Obra original publicada en 1950).
 
 Heidegger, M. (1995). La pregunta por la técnica. En *Conferencias y artículos* ([E. Barjau, Trad.]{.por-verificar}). Ediciones del Serbal. (Obra original publicada en 1954).
 
@@ -55,11 +61,11 @@ I N F R A. (s. f.-b). [Página del equipo de mediación]. <https://infra.soy/med
 
 International Commission on Non-Ionizing Radiation Protection. (1998). Guidelines for limiting exposure to time-varying electric, magnetic, and electromagnetic fields (up to 300 GHz). *Health Physics*, *74*(4), 494–522.
 
-[Kahn, D. (1999). *Noise, water, meat: A history of sound in the arts*. MIT Press.]{.por-verificar}
+Kahn, D. (1999). *Noise, water, meat: A history of sound in the arts*. MIT Press. <https://doi.org/10.7551/mitpress/5030.001.0001>
 
-Kahn, D. (2013). *Earth sound earth signal: Energies and earth magnitude in the arts*. University of California Press.
+Kahn, D. (2013). *Earth sound earth signal: Energies and earth magnitude in the arts*. University of California Press. <https://www.ucpress.edu/books/earth-sound-earth-signal/paper>
 
-Kim-Cohen, S. (2009). *In the blink of an ear: Toward a non-cochlear sonic art*. Continuum.
+Kim-Cohen, S. (2009). *In the blink of an ear: Toward a non-cochlear sonic art*. Continuum. <https://doi.org/10.5040/9781501382796>
 
 Krauss, R. (1977). Notes on the index: Seventies art in America. *October*, *3*, 68–81. Segunda parte en *October*, *4*, 58–67.
 
@@ -95,6 +101,10 @@ Organización Mundial de la Salud. (1998). *Electromagnetic fields and public he
 
 Rheinberger, H.-J. (1997). *Toward a history of epistemic things: Synthesizing proteins in the test tube*. Stanford University Press.
 
+Russolo, L. (1913, 11 de marzo). *L’arte dei rumori* [Manifiesto futurista]. Direzione del Movimento Futurista. <https://archive.org/details/larte-dei-rumori.-manifesto-futurista-11-marzo-1913>
+
+Russolo, L. (1916). *L’arte dei rumori*. Edizioni futuriste di Poesia. <https://archive.org/details/luigi-russolo-larte-dei-rumori-1916>
+
 [Simondon, G. (2007). *El modo de existencia de los objetos técnicos* (M. Martínez y P. Rodríguez, Trads.). Prometeo. (Obra original publicada en 1958).]{.por-verificar title="Ficha completada por el asistente: cotejar editorial, traductor y año con el ejemplar"}
 
 [Simondon, G. (2009). *La individuación a la luz de las nociones de forma y de información* (P. Ires, Trad.). Cactus; La Cebra. (Obra original publicada en 1964). Confirmar año y traductor.]{.por-verificar}
@@ -102,6 +112,8 @@ Rheinberger, H.-J. (1997). *Toward a history of epistemic things: Synthesizing p
 [Siebers, T. (2005). Disability aesthetics. *Journal for Cultural and Religious Theory*, *6*(2), 542–546.]{.por-verificar title="Ficha aportada por la fuente externa: cotejar con el ejemplar"}
 
 [Silvestrin, D. (2015). La emoción de montar la ola / The thrill of riding the wave. En V. Mazón Gardoqui, M. de Vega y D. Silvestrin (Eds.), *LIMEN: Ecologies of transmission* (pp. 14–18 en inglés; pp. 342–358 en español). 17, Instituto de Estudios Críticos. ISBN 978-607-96131-6-7.]{.por-verificar title="Cotejar la paginación con el índice del libro: la fuente que la aporta sitúa otro texto en la p. 274 de la sección española, donde la tesis ya cotejó la cita de Morton"}
+
+Solomon R. Guggenheim Museum. (2014). *Italian futurism, 1909–1944: Reconstructing the universe* [Exposición]. <https://www.guggenheim.org/exhibition/italian-futurism-1909-1944-reconstructing-the-universe>
 
 [Solomos, M. (2023). *Exploring the ecologies of music and sound: Environmental, mental and social ecologies in music, sound art and artivisms*. Routledge.]{.por-verificar title="Ficha completada por el asistente: cotejar editorial y año con el ejemplar"}
 

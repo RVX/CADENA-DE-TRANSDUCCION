@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-labelledby="titulo descripcion">
+  <title id="titulo">Cuatro indagaciones, cinco nodos y tres decisiones</title>
+  <desc id="descripcion">La indagación colectiva formula hipótesis y se relaciona con UMB. La tecnológica desarrolla el sistema experimental en laboratorio y se relaciona con PRO; A decide avanzar o iterar. La artística ensaya en campo y se relaciona con DER y RES; B decide avanzar o iterar. La transdisciplinar transcribe la experiencia y se relaciona con IND; C decide si la formación se incorpora al concepto de cuerpo auditivo.</desc>
+  <rect width="1200" height="700" fill="#f6f3ef"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#212529">
+    <text x="46" y="56" font-size="32" font-weight="700">Modalidades de indagación y estructura nodal</text>
+    <text x="46" y="91" font-size="20" fill="#4e565d">Las cuatro indagaciones no son los cinco nodos: se articulan con ellos mediante decisiones.</text>
+  </g>
+  <g fill="#fdfbf8" stroke="#b44d31" stroke-width="2">
+    <rect x="42" y="132" width="255" height="263" rx="14"/>
+    <rect x="337" y="132" width="255" height="263" rx="14"/>
+    <rect x="632" y="132" width="255" height="263" rx="14"/>
+    <rect x="927" y="132" width="230" height="263" rx="14"/>
+  </g>
+  <g fill="none" stroke="#b44d31" stroke-width="2.5">
+    <path d="M297 263h32m-10-9 10 9-10 9"/>
+    <path d="M592 263h32m-10-9 10 9-10 9"/>
+    <path d="M887 263h32m-10-9 10 9-10 9"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+    <g fill="#8d3926" font-size="17" font-weight="700">
+      <text x="169" y="170">1 · COLECTIVA</text>
+      <text x="464" y="170">2 · TECNOLÓGICA</text>
+      <text x="759" y="170">3 · ARTÍSTICA</text>
+      <text x="1042" y="170">4 · TRANSDISCIPLINAR</text>
+    </g>
+    <g fill="#212529" font-size="21" font-weight="700">
+      <text x="169" y="211">Hipótesis de</text><text x="169" y="237">cuerpo auditivo</text>
+      <text x="464" y="211">Laboratorio</text><text x="464" y="237">sistema experimental</text>
+      <text x="759" y="211">Campo</text><text x="759" y="237">ensayo y materialización</text>
+      <text x="1042" y="211">Transcripción</text><text x="1042" y="237">de lo sentido</text>
+    </g>
+    <g fill="#4e565d" font-size="17">
+      <text x="169" y="285">Equipo interdisciplinar;</text><text x="169" y="310">seminarios, laboratorios,</text><text x="169" y="335">grupos y comunidades</text>
+      <text x="464" y="285">Tecnologías abiertas;</text><text x="464" y="310">detección, cuantificación</text><text x="464" y="335">y diseño de prótesis</text>
+      <text x="759" y="285">Performance, instalación</text><text x="759" y="310">y taller; experiencia,</text><text x="759" y="335">análisis y acción</text>
+      <text x="1042" y="285">Lectura fenomenológica;</text><text x="1042" y="310">decisión conceptual</text><text x="1042" y="335">sobre la formación</text>
+    </g>
+    <g fill="#8d3926" font-size="19" font-weight="700">
+      <text x="169" y="373">UMB · hipótesis</text>
+      <text x="464" y="373">PRO · A</text>
+      <text x="759" y="373">DER–RES · B</text>
+      <text x="1042" y="373">IND · C</text>
+    </g>
+  </g>
+  <g fill="#f1e4dc" stroke="#b44d31" stroke-width="1.5">
+    <rect x="337" y="438" width="255" height="76" rx="12"/>
+    <rect x="632" y="438" width="255" height="76" rx="12"/>
+    <rect x="927" y="438" width="230" height="76" rx="12"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#212529">
+    <text x="464" y="469" font-size="18" font-weight="700">A · ¿Avanzar o iterar?</text>
+    <text x="464" y="496" font-size="17">tras la indagación tecnológica</text>
+    <text x="759" y="469" font-size="18" font-weight="700">B · ¿Avanzar o iterar?</text>
+    <text x="759" y="496" font-size="17">tras la indagación artística</text>
+    <text x="1042" y="469" font-size="18" font-weight="700">C · ¿Incorporar?</text>
+    <text x="1042" y="496" font-size="17">al concepto de cuerpo</text>
+  </g>
+  <path d="M1042 515v60H169v-176m-9 10 9-10 9 10" fill="none" stroke="#4d606a" stroke-width="2.5"/>
+  <text x="650" y="609" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" fill="#4d606a" font-size="19">El resultado de C puede volver a la hipótesis colectiva y reorientar el sistema experimental</text>
+  <text x="600" y="660" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" fill="#8d3926" font-size="18" font-weight="700">A, B y C son puntos de decisión; las versiones se identifican como v1, v2, v3…</text>
+</svg>

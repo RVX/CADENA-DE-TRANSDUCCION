@@ -37,9 +37,17 @@ subtitle: "Auditory Bodies · Cuerpos Auditivos"
 - [3.3 Diseño experimental](metodologia.qmd#diseno-experimental) · cinco casos y cinco nodos
 - [3.4 Protocolo documental](metodologia.qmd#protocolo-documental) · texto, archivo y corpus
 
-## 4. Marco teórico: organología crítica de la transducción y ecologías de la escucha
+## 4. Marco teórico: organología crítica de la transducción y ecologías de la escucha {#marco-teorico}
 
-Apartado pendiente de incorporación.
+::: {.content-visible when-format="html"}
+[4.1 Estado de la cuestión](estado-cuestion.qmd) · primer tramo en revisión.
+:::
+
+::: {.content-hidden when-format="html"}
+**4.1 Estado de la cuestión.** En preparación para la edición impresa.
+:::
+
+**4.2 Formar el cuerpo auditivo.** Marco conceptual pendiente de incorporación.
 
 ## 5. Desarrollo práctico-experimental
 
