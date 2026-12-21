@@ -29,6 +29,324 @@ Cada registro incluirá identificador, título, autoría, fecha, duración, form
 
 [Ver y escuchar *Music for Solo Performer* en YouTube](https://www.youtube.com/watch?v=bIPU2ynqy2Y){target="_blank" rel="noopener noreferrer"}. Se consulta en la plataforma de origen; la tesis no aloja una copia.
 
+### Estado de la cuestión {#mediateca-estado-cuestion}
+
+Los registros siguientes acompañan el [capítulo 4](estado-cuestion.qmd). Se han seleccionado por la procedencia identificable de la publicación: canales de los artistas o de las instituciones, sellos discográficos (canales «Topic» generados por YouTube a partir de la distribución del sello) o el archivo UbuWeb. Ninguno se aloja en la tesis. Salvo que se indique, se trata de reducciones estereofónicas o de documentaciones parciales, no de la situación de escucha original.
+
+Las obras que son solo sonido se escuchan en el margen del capítulo con un reproductor de audio propio, que muestra la forma de onda de la grabación. El reproductor solo se usa con archivos abiertos que publican el sonido de forma directa (UbuWeb, Internet Archive): el audio se transmite desde el archivo de origen y la tesis guarda únicamente el perfil de la forma de onda. Los registros publicados en YouTube, incluidos los canales «Topic» de los sellos, se mantienen como vídeo, porque las condiciones de la plataforma no permiten separar el audio de su reproductor.
+
+#### EC-AUD-01 · Luigi Russolo: *Risveglio di una città* {#ec-russolo-risveglio}
+
+**Obra:** composición para *intonarumori* de 1913, citada en el [apartado 4.2](estado-cuestion.qmd#russolo-ruido).
+
+**Registro:** «Risveglio Di Una Citta (Fragment, 1977 Recording)», publicado por el canal Luigi Russolo – Topic (distribución de The Orchard) el 20 de noviembre de 2014, a partir del álbum *Futurism and Dada Reviewed 1912–1959*; 3:58. Es una grabación de 1977, no un registro de época. [Intérpretes, instrumentos (originales o réplicas) y procedencia de la grabación de 1977]{.por-verificar title="La ficha del sello no identifica a los intérpretes ni los instrumentos."} UbuWeb reúne además grabaciones de 1921 con *intonarumori* (*Corale* y *Serenata*).
+
+[Escuchar en YouTube](https://www.youtube.com/watch?v=sDXcRaOtVas){target="_blank" rel="noopener noreferrer"} · [Russolo en UbuWeb](https://www.ubu.com/sound/russolo_l.html){target="_blank" rel="noopener noreferrer"}
+
+#### EC-AUD-02 · Fortunato Depero: verbalizaciones abstractas {#ec-depero-verbalizzazioni}
+
+**Obra:** *SiiO VLUMMIA – torrente*, *Tramvai* y *Verbalizzazione astratta di signora* (1916), citadas en el [apartado 4.2](estado-cuestion.qmd#depero-schwitters-voz).
+
+**Registro:** interpretación de Luigi Pennone, Arrigo Lora-Totino y Sergio Cena, grabada en Turín en febrero de 1976 y publicada en el LP *Futura Poesia Sonora* (Cramps Records), según UbuWeb. Es una realización posterior a partir de las partituras, no una ejecución del autor. El margen del [apartado 4.2](estado-cuestion.qmd#depero-schwitters-voz) reproduce *SiiO VLUMMIA – torrente* (1:12) desde UbuWeb.
+
+[Escuchar en UbuWeb](https://www.ubu.com/sound/depero.html){target="_blank" rel="noopener noreferrer"}
+
+#### EC-VID-01 · Kurt Schwitters: *Ursonate* {#ec-schwitters-ursonate}
+
+**Obra:** *Sonate in Urlauten* (1922–1932), citada en el [apartado 4.2](estado-cuestion.qmd#depero-schwitters-voz).
+
+**Registro audiovisual:** interpretación de Jaap Blonk con tipografía computacional en tiempo real de Golan Levin (*Ursonography*), en el STUK kunstencentrum de Lovaina, en enero de 2007. Publicado por Golan Levin el 31 de agosto de 2008; 7:35. UbuWeb ofrece una grabación completa difundida durante años como interpretación de Kurt Schwitters; según el peritaje de 2006 que recoge la propia página, corresponde a su hijo, Ernst Schwitters.
+
+[Ver en YouTube](https://www.youtube.com/watch?v=rs0yapSIRmM){target="_blank" rel="noopener noreferrer"} · [Schwitters en UbuWeb](https://www.ubu.com/sound/schwitters.html){target="_blank" rel="noopener noreferrer"}
+
+#### EC-AUD-03 · Arseni Avraamov: *Sinfonía de sirenas* {#ec-avraamov-sirenas}
+
+**Obra:** acontecimiento público en el puerto de Bakú, 7 de noviembre de 1922, citado en el [apartado 4.2](estado-cuestion.qmd#avraamov-baku-infraestructura).
+
+**Registro:** reconstrucción de Leopoldo Amigo y Miguel Molina (2003), 28′10″, publicada en el libro-audio *Del Mono Azul al Cuello Blanco* (Generalitat Valenciana, 2003) y en el doble CD *Noises and Whispers in Avant Gardes* (UPV-Allegro Records, 2004), según UbuWeb. No es una grabación de 1922. El margen del [apartado 4.2](estado-cuestion.qmd#avraamov-baku-infraestructura) la reproduce desde UbuWeb; el archivo dura 28:13, algo más que la duración indicada en la edición. [Relación entre esta reconstrucción y la edición de ReR Megacorp (2008)]{.por-verificar title="Cotejar si la edición de 2008 reproduce la misma reconstrucción."}
+
+[Escuchar en UbuWeb](https://www.ubu.com/sound/avraamov.html){target="_blank" rel="noopener noreferrer"}
+
+#### EC-AUD-04 · Pierre Schaeffer: *Étude aux chemins de fer* {#ec-schaeffer-chemins-de-fer}
+
+**Obra:** primera de las *Cinq études de bruits* (1948), citada en el [apartado 4.3](estado-cuestion.qmd#schaeffer-acusmatica).
+
+**Registro:** «Trois directions: Étude aux chemins de fer (Railway Study)», publicado por el canal Pierre Schaeffer – Topic (distribución de Cherry Red Records) el 21 de diciembre de 2021, a partir del álbum *Panorama de Musique Concrète* (℗ 2010, él Records); 2:53.
+
+[Escuchar en YouTube](https://www.youtube.com/watch?v=ioMr0dQLctI){target="_blank" rel="noopener noreferrer"} · [Las cinco *Études* en UbuWeb](https://www.ubu.com/sound/schaeffer.html){target="_blank" rel="noopener noreferrer"}
+
+#### EC-AUD-05 · Karlheinz Stockhausen: *Gesang der Jünglinge* {#ec-stockhausen-gesang}
+
+**Obra:** obra electrónica realizada en el estudio de la WDR de Colonia (1955–1956), citada en el [apartado 4.3](estado-cuestion.qmd#schaeffer-acusmatica).
+
+**Registro:** publicado por el canal Karlheinz Stockhausen – Topic (distribución de The Orchard) el 1 de marzo de 2015, a partir de la recopilación *High Voltage! Giant Steps & Flashpoints in 20th-Century Experimental & Electronic Sound* (℗ 2013, Future Noise Music); 13:03. Reducción estereofónica de una obra concebida para varios grupos de altavoces.
+
+[Escuchar en YouTube](https://www.youtube.com/watch?v=0gTGB9xryJE){target="_blank" rel="noopener noreferrer"}
+
+#### EC-AUD-06 · Edgard Varèse: *Poème électronique* {#ec-varese-poeme}
+
+**Obra:** obra electrónica para el Pabellón Philips de la Expo 58 de Bruselas, citada en el [apartado 4.3](estado-cuestion.qmd#pabellon-philips).
+
+**Registro:** «Poème électronique (1958)», publicado por el canal Kees Tazelaar – Topic (distribución de Kontor New Media), a partir del álbum *Les Espaces Électroacoustiques* (℗ ICST/ZHdK, col legno), editado el 1 de noviembre de 2016; 8:08. Es una edición para escucha doméstica; no reproduce la distribución por altavoces del pabellón.
+
+[Escuchar en YouTube](https://www.youtube.com/watch?v=UWsuDV0KN94){target="_blank" rel="noopener noreferrer"}
+
+#### EC-AUD-07 · Iannis Xenakis: *Concret PH* {#ec-xenakis-concret-ph}
+
+**Obra:** obra para los tránsitos del Pabellón Philips (1958), citada en el [apartado 4.3](estado-cuestion.qmd#pabellon-philips).
+
+**Registro:** publicado por Karlrecords en su canal oficial el 27 de enero de 2022, a partir del álbum *Diamorphoses / Concret PH / Orient Occident / Bohor* (KR089, edición digital del 28 de enero de 2022); 2:52. [Material sonoro de partida de *Concret PH*]{.por-verificar title="Se describe a menudo como grabaciones de carbón ardiendo; cotejar con una fuente documental antes de incorporarlo al texto."}
+
+[Escuchar en YouTube](https://www.youtube.com/watch?v=rC1Ml0mAFcg){target="_blank" rel="noopener noreferrer"}
+
+#### EC-VID-02 · John Cage: *4′33″* {#ec-cage-433}
+
+**Obra:** estrenada por David Tudor el 29 de agosto de 1952 en Woodstock (Nueva York), citada en el [apartado 4.3](estado-cuestion.qmd#cage-indeterminacion).
+
+**Registro audiovisual:** interpretación de la Berliner Philharmoniker, dirigida por Kirill Petrenko e incorporada al concierto del 31 de octubre de 2020, antes del cierre de la Philharmonie por la pandemia. Publicado por el canal de la orquesta el 3 de noviembre de 2020; 3:42. Lo que se oye es la sala y la cadena de captación y transmisión de esa interpretación.
+
+[Ver en YouTube](https://www.youtube.com/watch?v=AWVUp12XPpU){target="_blank" rel="noopener noreferrer"}
+
+#### EC-VID-03 · Maryanne Amacher: *The Problem with Recordings* {#ec-amacher-grabaciones}
+
+**Contexto:** fragmento de entrevista con Frank J. Oteri, citado en el [apartado 4.3](estado-cuestion.qmd#amacher-city-links). No documenta *City-Links*, de cuya realización de 1967 no se ha localizado un registro audiovisual publicado.
+
+**Registro audiovisual:** publicado por New Music USA el 14 de marzo de 2019; 1:29. La entrevista completa se publicó en NewMusicBox.
+
+[Ver en YouTube](https://www.youtube.com/watch?v=Dh3toDzOO5s){target="_blank" rel="noopener noreferrer"} · [Entrevista en NewMusicBox](https://nmbx.newmusicusa.org/extremities-maryanne-amacher-in-conversation-with-frank-j-oteri/){target="_blank" rel="noopener noreferrer"}
+
+#### EC-VID-04 · Janet Cardiff: *The Missing Voice (Case Study B)* {#ec-cardiff-missing-voice}
+
+**Obra:** paseo sonoro producido por Artangel (1999), citado en la [continuación del recorrido](estado-cuestion.qmd#continuacion-recorrido).
+
+**Registro audiovisual:** documentación publicada por Cardiff y Miller en su canal el 20 de febrero de 2024; 2:44. La pista es binaural y se recomienda escucharla con auriculares. La descripción indica que el paseo se entregaba en la biblioteca de Whitechapel con reproductores de casete; Artangel menciona un reproductor de CD.
+
+[Ver en YouTube](https://www.youtube.com/watch?v=upM61BPJ99Q){target="_blank" rel="noopener noreferrer"}
+
+#### EC-VID-05 · Fluxus: *Fluxfilm Anthology* {#ec-fluxfilm}
+
+**Obra:** antología de 37 películas breves (1962–1970), de entre 10 segundos y 10 minutos, reunida por George Maciunas, citada en el [apartado 4.4](estado-cuestion.qmd#fluxus-instruccion). Incluye obras de Nam June Paik, Dick Higgins, Chieko Shiomi, Yoko Ono, George Brecht y Robert Watts, entre otros.
+
+**Registro audiovisual:** copias digitales en el archivo UbuWeb. Algunas películas se concibieron para proyectarse en bucle durante acontecimientos y *happenings*; la visualización individual en pantalla no reproduce esas condiciones.
+
+[Ver en UbuWeb](https://www.ubu.com/film/fluxfilm.html){target="_blank" rel="noopener noreferrer"}
+
+#### EC-VID-06 · Robert Morris: *Box with the Sound of Its Own Making* {#ec-morris-box}
+
+**Obra:** cubo de madera con altavoz interno y grabación de tres horas y media (1961), Seattle Art Museum (n.º de registro 82.190), citado en el [apartado 4.4](estado-cuestion.qmd#morris-caja).
+
+**Registro audiovisual:** «My Favorite Things: Dan Webb on Robert Morris' "Box with the Sound of Its Own Making"», publicado por el Seattle Art Museum el 30 de marzo de 2017; 2:31. Es un comentario sobre la obra en sala, no una reproducción de la grabación completa.
+
+[Ver en YouTube](https://www.youtube.com/watch?v=o8-RyQEg7FU){target="_blank" rel="noopener noreferrer"}
+
+#### EC-DOC-01 · La Monte Young y Marian Zazeela: *Dream House* {#ec-young-dream-house}
+
+**Obra:** entorno de sonido y luz con frecuencias sostenidas, Nueva York, citado en el [apartado 4.4](estado-cuestion.qmd#young-feldman).
+
+**Documentación:** sitio de la MELA Foundation, que gestiona *Dream House* y publica el comunicado del fallecimiento de La Monte Young (4 de diciembre de 2026). No se ha seleccionado un registro audiovisual: la obra depende de la posición del oyente en la sala y una grabación estereofónica no la representa. [Fecha de la primera realización de *Dream House* y de la apertura del espacio actual]{.por-verificar title="Fijar las fechas con la documentación de la MELA Foundation."}
+
+[MELA Foundation](https://www.melafoundation.org/){target="_blank" rel="noopener noreferrer"}
+
+#### EC-VID-07 · Alvin Lucier: *I am sitting in a room* {#ec-lucier-room}
+
+**Obra:** partitura para voz y cinta electromagnética (1969), citada en el [apartado 4.4](estado-cuestion.qmd#lucier-sala).
+
+**Registro audiovisual:** «Alvin Lucier on "I am sitting in a room"», publicado por Arts at MIT el 4 de noviembre de 2014; 6:12. Recoge la prueba de sonido y la interpretación de Lucier en el simposio *Seeing, Sounding, Sensing* del Center for Art, Science & Technology (CAST) del MIT, con una entrevista de Evan Ziporyn.
+
+**Otros registros:** la grabación original de 1969 (15′23″), procedente de *Source: Music of the Avant-Garde*, y el texto de la partitura, en UbuWeb (el margen del [apartado 4.4](estado-cuestion.qmd#lucier-sala) reproduce esta grabación); una versión de Simone Conforti en el álbum *Alvin Lucier: Two Circles* (℗ 2016, Mode Records), publicada por el canal Alvin Lucier – Topic.
+
+[Ver en YouTube](https://www.youtube.com/watch?v=v9XJWBZBzq4){target="_blank" rel="noopener noreferrer"} · [Grabación de 1969 en UbuWeb](https://www.ubu.com/sound/lucier.html){target="_blank" rel="noopener noreferrer"} · [Versión de Mode Records](https://www.youtube.com/watch?v=OgYpKTWY4iE){target="_blank" rel="noopener noreferrer"}
+
+#### EC-VID-08 · David Tudor: *Rainforest IV* {#ec-tudor-rainforest}
+
+**Obra:** obra colectiva de carácter ambiental (1973), derivada de *Rainforest* (1968), citada en el [apartado 4.4](estado-cuestion.qmd#tudor-rainforest).
+
+**Registro audiovisual:** «David Tudor discusses Rainforest IV», publicado por Neuma Records el 20 de abril de 2022; 6:36. Tudor y John Driscoll muestran la instalación en un fragmento de *re: Soundings* (Kit Fitzgerald y John Sanborn, 1983), vinculado a la exposición *Soundings* del Neuberger Museum (SUNY Purchase).
+
+**Otros registros:** grabación completa en el álbum *David Tudor: Rainforest (Versions 1 & 4)* (℗ 1998, Mode Records), publicada por el canal David Tudor – Topic (51:53); instalación realizada por el Eastman Audio Research Studio en el Memorial Art Gallery de Rochester (7–10 de septiembre de 2017).
+
+[Ver en YouTube](https://www.youtube.com/watch?v=Qu_M-HkLkfM){target="_blank" rel="noopener noreferrer"} · [Grabación de Mode Records](https://www.youtube.com/watch?v=rtHpUT8oPig){target="_blank" rel="noopener noreferrer"} · [Instalación de EARS (2017)](https://www.youtube.com/watch?v=6-gOQBOU8QA){target="_blank" rel="noopener noreferrer"} · [Documentación en davidtudor.org](https://davidtudor.org/Works/rainforest.html){target="_blank" rel="noopener noreferrer"}
+
+#### EC-VID-09 · Max Neuhaus: *Times Square* {#ec-neuhaus-times-square}
+
+**Obra:** obra sonora permanente (propuesta en 1973; activa entre 1977 y 1992 y desde 2002), colección de la Dia Art Foundation, citada en el [apartado 4.4](estado-cuestion.qmd#neuhaus-lugar).
+
+**Registro audiovisual:** «Max Neuhaus at Dia: Times Square», publicado por la Dia Art Foundation el 13 de enero de 2025; 9:35. Producido con motivo del 50.º aniversario de la fundación (© 2024 Dia Art Foundation; obras © Max Neuhaus Estate). La captación de un campo sonoro que cambia con la posición del cuerpo no sustituye la escucha en el lugar.
+
+**Otros registros:** el legado de Max Neuhaus publica vídeos y audios, entre ellos el cortometraje *Max Neuhaus – Times Square* (Rory Logsdail, Firefly Pictures para Rai Sat Art, 2002) y las grabaciones de *Public Supply I* (WBAI, 1966) y *Radio Net* (National Public Radio, 1977).
+
+[Ver en YouTube](https://www.youtube.com/watch?v=MLU8e8ePa3A){target="_blank" rel="noopener noreferrer"} · [Audio y vídeo del legado de Neuhaus](https://www.max-neuhaus.estate/en/audio-and-video){target="_blank" rel="noopener noreferrer"}
+
+#### EC-VID-10 · Pauline Oliveros: *The difference between hearing and listening* {#ec-oliveros-listening}
+
+**Contexto:** conferencia sobre la escucha profunda, citada en el [apartado 4.4](estado-cuestion.qmd#oliveros-escucha). No es una interpretación de las *Sonic Meditations*.
+
+**Registro audiovisual:** TEDxIndianapolis, publicado por TEDx Talks el 12 de noviembre de 2015; 11:37.
+
+**Otros registros:** conferencia de Oliveros en la Red Bull Music Academy (2016; 1:27:36), sobre la construcción de instrumentos, el *Expanded Instrument System* y la escucha profunda.
+
+[Ver en YouTube](https://www.youtube.com/watch?v=_QHfOuRrJB8){target="_blank" rel="noopener noreferrer"} · [Conferencia en la Red Bull Music Academy](https://www.youtube.com/watch?v=xMo5j3ebJw0){target="_blank" rel="noopener noreferrer"}
+
+#### EC-AUD-08 · Brian Eno: *Ambient 1: Music for Airports* {#ec-eno-airports}
+
+**Obra:** álbum de 1978, citado en el [apartado 4.4](estado-cuestion.qmd#eno-ambient).
+
+**Registro:** «1/1 (Remastered 2004)», publicado por el canal Brian Eno – Topic (distribución de Universal Music Group) el 5 de abril de 2019, a partir de la remasterización de 2004 (℗ 2004 Virgin Records); 17:22. Primera pieza del álbum.
+
+[Escuchar en YouTube](https://www.youtube.com/watch?v=LKZ3fGR2SDY){target="_blank" rel="noopener noreferrer"}
+
+#### EC-DOC-02 · Encuentros de Pamplona (1972) {#ec-encuentros-pamplona}
+
+**Acontecimiento:** festival celebrado en Pamplona del 26 de junio al 3 de julio de 1972, citado en el [apartado 4.4](estado-cuestion.qmd#encuentros-pamplona).
+
+**Documentación:** páginas de las exposiciones del Museo Nacional Centro de Arte Reina Sofía *Los encuentros de Pamplona 25 años después* (1997) y *Encuentros de Pamplona 1972: fin de fiesta del arte experimental* (2009–2010), con galería de imágenes y relación de artistas. [Registros sonoros o audiovisuales del festival]{.por-verificar title="Localizar en la Biblioteca y Centro de Documentación del Museo Reina Sofía o en otros archivos los registros sonoros conservados."}
+
+[Exposición de 2009](https://www.museoreinasofia.es/exposiciones/encuentros-pamplona-1972-fin-fiesta-arte-experimental){target="_blank" rel="noopener noreferrer"} · [Exposición de 1997](https://www.museoreinasofia.es/exposiciones/encuentros-pamplona-25-anos-despues){target="_blank" rel="noopener noreferrer"}
+
+#### EC-VID-11 · Lawrence Abu Hamdan: investigación acústica de Saydnaya {#ec-abu-hamdan-saydnaya}
+
+**Obra:** *Saydnaya (The Missing 19db)* (2017) y la práctica del *testigo auricular*, citadas en el [apartado 4.5](estado-cuestion.qmd#abu-hamdan-escucha).
+
+**Registro audiovisual:** vídeo sobre la investigación acústica de la prisión de Saydnaya, episodio 292 de la serie de Art21, dirigido por Ian Forster y publicado por Art21 el 7 de febrero de 2024; 15:04. Sigue al artista en la exposición *Walled Unwalled and Other Monologues* del MoMA (2023).
+
+[Ver en YouTube](https://www.youtube.com/watch?v=2Y4HK_GsfKY){target="_blank" rel="noopener noreferrer"}
+
+#### EC-VID-12 · R. Murray Schafer: *Listen* {#ec-schafer-listen}
+
+**Contexto:** ecología acústica y World Soundscape Project, citados en el [apartado 4.5](estado-cuestion.qmd#ecologia-acustica-krause).
+
+**Registro audiovisual:** *Listen*, cortometraje de David New (National Film Board of Canada, 2009), realizado con motivo del Governor General's Performing Arts Award a Schafer. Publicado por la NFB el 4 de abril de 2017; 6:23.
+
+[Ver en YouTube](https://www.youtube.com/watch?v=rOlxuXHWfHw){target="_blank" rel="noopener noreferrer"}
+
+#### EC-VID-13 · Bernie Krause: *The voice of the natural world* {#ec-krause-ted}
+
+**Contexto:** bioacústica y distinción entre geofonía, biofonía y antropofonía, citadas en el [apartado 4.5](estado-cuestion.qmd#ecologia-acustica-krause).
+
+**Registro audiovisual:** conferencia TEDGlobal, publicada por TED el 15 de julio de 2013; 14:48. Incluye fragmentos de grabaciones de campo del archivo Wild Sanctuary. Las condiciones de uso de Wild Sanctuary no permiten reproducir sus grabaciones en la tesis, por lo que se remite a la conferencia.
+
+[Ver en YouTube](https://www.youtube.com/watch?v=uTbA-mxo858){target="_blank" rel="noopener noreferrer"} · [Wild Sanctuary](https://www.wildsanctuary.com/){target="_blank" rel="noopener noreferrer"}
+
+#### EC-VID-14 · Eli Keszler: *Swarms* {#ec-keszler-swarms}
+
+**Obra:** instalación en el SculptureCenter de Nueva York (2016), citada en el [apartado 4.5](estado-cuestion.qmd#keszler-escultura-sonora).
+
+**Registro audiovisual:** «Eli Keszler: Swarms», publicado por el SculptureCenter el 9 de febrero de 2016; 4:07. Documenta la instalación en las tuberías del sótano.
+
+[Ver en YouTube](https://www.youtube.com/watch?v=iSFCSOvgjfM){target="_blank" rel="noopener noreferrer"} · [Sitio del artista](https://www.elikeszler.com/){target="_blank" rel="noopener noreferrer"}
+
+#### EC-AUD-09 · Christina Kubisch: *Electrical Walk* en Oxford {#ec-kubisch-oxford}
+
+**Obra:** *Electrical Walks* (desde 2004), citados en el [apartado 4.5](estado-cuestion.qmd#kubisch-electrical-walks).
+
+**Registro:** «audiograft festival Oxford: electro-magnetic walk at Oxford Brooks campus, part 1», grabado el 14 de marzo de 2014 por Felicity Ford y Udo Noll con los auriculares de inducción diseñados por Kubisch y publicado en radio aporee; copia en Internet Archive, unos 30 min. Mezcla el entorno audible con las señales de inducción. No es una grabación de la artista, sino de dos participantes en un paseo del festival audiograft. Licencia Creative Commons BY-SA 3.0; la tesis la reproduce en el margen desde la copia de Internet Archive.
+
+[Escuchar en Internet Archive](https://archive.org/details/radio_aporee_log_2014_03_14_12_49_17){target="_blank" rel="noopener noreferrer"} · [*Electrical Walks* en el sitio de la artista](https://christinakubisch.de/electrical-walks){target="_blank" rel="noopener noreferrer"}
+
+#### EC-DOC-04 · Francisco López: *Avant #3* {#ec-lopez-avant}
+
+**Contexto:** fisicalidad del sonido y escucha sin referencia visual, citadas en el [apartado 4.5](estado-cuestion.qmd#fisicalidad-sonido).
+
+**Registro:** programa monográfico *Avant #3* de Ràdio Web MACBA, con entrevistas y una selección de obras, reproducido en UbuWeb. La página original de Ràdio Web MACBA no estaba disponible en la consulta. [Fecha y autoría del programa]{.por-verificar title="Cotejar con el archivo de Ràdio Web MACBA."}
+
+[Escuchar en UbuWeb](https://www.ubu.com/sound/lopez.html){target="_blank" rel="noopener noreferrer"}
+
+#### EC-DOC-03 · Ryoji Ikeda: *db* {#ec-ikeda-db}
+
+**Obra:** instalación presentada en el NTT InterCommunication Center de Tokio (2002) y en el Hamburger Bahnhof de Berlín (2012), citada en el [apartado 4.5](estado-cuestion.qmd#fisicalidad-sonido).
+
+**Documentación:** página de la obra en el sitio del artista. No se ha seleccionado un registro audiovisual: la obra depende de la sala anecoica y de la posición del oyente.
+
+[Ver en ryojiikeda.com](https://www.ryojiikeda.com/project/db/){target="_blank" rel="noopener noreferrer"}
+
+#### EC-VID-15 · Mark Bain: *The Sound of Fear* {#ec-bain-artez}
+
+**Contexto:** vibración estructural y escucha no coclear, citadas en el [apartado 4.5](estado-cuestion.qmd#fisicalidad-sonido).
+
+**Registro audiovisual:** taller *The Sound of Fear* en el studium generale de ArtEZ (14 de diciembre de 2012), publicado por ArtEZ studium generale el 19 de octubre de 2016; 40:10.
+
+[Ver en YouTube](https://www.youtube.com/watch?v=TRmjiTHX9CQ){target="_blank" rel="noopener noreferrer"}
+
+#### EC-VID-16 · Janet Cardiff: *The Forty Part Motet* {#ec-cardiff-motet}
+
+**Obra:** instalación para cuarenta altavoces (2001), citada en el [apartado 4.5](estado-cuestion.qmd#multicanal-cardiff-philipsz).
+
+**Registro audiovisual:** documentación de la exposición *40 Part Motet*, publicada por la National Gallery of Canada el 13 de mayo de 2020; 3:43. Con Josée Drouin-Brisebois. Una grabación estereofónica no reproduce la escucha por desplazamiento entre los altavoces.
+
+[Ver en YouTube](https://www.youtube.com/watch?v=E0YvHA0Z0UY){target="_blank" rel="noopener noreferrer"} · [Documentación de Cardiff y Miller](https://cardiffmiller.com/installations/the-forty-part-motet/){target="_blank" rel="noopener noreferrer"}
+
+#### EC-VID-17 · Susan Philipsz: *Surround Me* {#ec-philipsz-surround-me}
+
+**Obra:** *Surround Me: A Song Cycle for the City of London*, encargo de Artangel (2010–2011), citada en el [apartado 4.5](estado-cuestion.qmd#multicanal-cardiff-philipsz).
+
+**Registro audiovisual:** *Surround Me: From Moorfields to Milk Street*, publicado por Artangel el 11 de enero de 2016; 11:36. El canal no permite insertarlo, por lo que se enlaza.
+
+[Ver en YouTube](https://www.youtube.com/watch?v=dwfHvMpMNUc){target="_blank" rel="noopener noreferrer"} · [Página de Artangel](https://www.artangel.org.uk/project/surround-me/){target="_blank" rel="noopener noreferrer"}
+
+#### EC-VID-18 · Carsten Nicolai: *crt mgn* {#ec-nicolai-crt-mgn}
+
+**Obra:** instalación de 2013, citada en el [apartado 4.5](estado-cuestion.qmd#campos-invisibles).
+
+**Registro audiovisual:** publicado por el canal Creators (VICE e Intel) el 19 de abril de 2013; 3:04.
+
+[Ver en YouTube](https://www.youtube.com/watch?v=Sji_R58KVLE){target="_blank" rel="noopener noreferrer"} · [Sitio del artista](https://www.carstennicolai.de/?c=works&w=crt_mgn){target="_blank" rel="noopener noreferrer"}
+
+#### EC-DOC-05 · Sam Conran: *Kabbalistic Synthesizer* {#ec-conran-kabbalistic}
+
+**Obra:** sintetizador de 2015, citado en el [apartado 4.5](estado-cuestion.qmd#campos-invisibles).
+
+**Documentación:** página de la obra en el sitio del artista, servida sin cifrado (http). No se ha localizado un registro audiovisual del artista o de una institución.
+
+[Ver en samconran.com](http://www.samconran.com/personal/kabbalistic_synthesizer.html){target="_blank" rel="noopener noreferrer"}
+
+#### EC-VID-19 · David Haines y Joyce Hinterding: *Energies* {#ec-haines-hinterding-energies}
+
+**Contexto:** antenas y captación de emisiones de muy baja frecuencia, citadas en el [apartado 4.5](estado-cuestion.qmd#campos-invisibles).
+
+**Registro audiovisual:** publicado por la Christchurch Art Gallery el 11 de diciembre de 2016, con motivo de la exposición *Energies*; 3:24.
+
+[Ver en YouTube](https://www.youtube.com/watch?v=cPnJAL207Kk){target="_blank" rel="noopener noreferrer"}
+
+#### EC-AUD-10 · George Gouraud (Edison): *Israel in Egypt* en el Crystal Palace {#ec-edison-crystal-palace}
+
+**Obra:** fragmento de *Israel in Egypt* de G. F. Händel, interpretado en el Festival Händel bajo la dirección de August Manns; citado en el [apartado 4.6](estado-cuestion.qmd#fonografia-presencia).
+
+**Registro:** grabado el 29 de junio de 1888 en el Crystal Palace de Londres por el coronel George Gouraud, agente de Edison en el extranjero, en un cilindro de parafina amarilla de Edison (Thomas Edison National Historical Park, ENHS E-2440-20). Anotación del cilindro: «A chorus of 4000 voices recorded with phonograph over 100 yards away». Transferencia del National Park Service en Internet Archive, 2 min 28 s. Dominio público; la tesis la reproduce en el margen desde la copia de Internet Archive.
+
+[Escuchar en Internet Archive](https://archive.org/details/EDIS-SRP-0154-17){target="_blank" rel="noopener noreferrer"}
+
+#### EC-DOC-06 · Édouard-Léon Scott de Martinville: *Au clair de la lune* {#ec-scott-au-clair}
+
+**Obra:** fonautograma inscrito el 9 de abril de 1860, citado en el [apartado 4.6](estado-cuestion.qmd#fonografia-presencia).
+
+**Registro:** conversión de la imagen del trazo en sonido realizada por First Sounds; versión corregida de Patrick Feaster (2010), n.º 36 de su discografía anotada. La página de First Sounds no indica una licencia abierta, por lo que la tesis no aloja ni reproduce el archivo: se escucha en la fuente. La primera versión, de 2008, circula con licencia CC BY 2.5, pero está superada por la de 2010.
+
+[Escuchar en firstsounds.org](https://www.firstsounds.org/sounds/scott.php){target="_blank" rel="noopener noreferrer"}
+
+#### EC-VID-20 · Salomé Voegelin: *Listening as Strategy for Research for and from the Arts* {#ec-voegelin-rmc}
+
+**Contexto:** la escucha inmersiva y la complicidad del oyente, discutidas en el [apartado 4.6](estado-cuestion.qmd#giro-acusmatico-voegelin).
+
+**Registro audiovisual:** conferencia en línea para el alumnado del Rytmisk Musikkonservatorium de Copenhague, impartida el 2 de febrero de 2021 y publicada por la institución el 25 de febrero de 2021; 1:55:33.
+
+[Ver en YouTube](https://www.youtube.com/watch?v=AF0TanfJIp8){target="_blank" rel="noopener noreferrer"}
+
+#### EC-VID-21 · Bill Fontana: *The makings of a sound sculptor* {#ec-fontana-sfmoma}
+
+**Contexto:** la escultura sonora de Fontana y *Harmonic Bridge* (Tate Modern, 2006), citadas en el [apartado 4.6](estado-cuestion.qmd#fontana-shaw).
+
+**Registro audiovisual:** publicado por el San Francisco Museum of Modern Art el 18 de octubre de 2018; 3:35. No documenta *Harmonic Bridge*, sino el método general del artista.
+
+[Ver en YouTube](https://www.youtube.com/watch?v=wOBkVw2QyPo){target="_blank" rel="noopener noreferrer"} · [*Harmonic Bridge* en la Tate](https://www.tate.org.uk/whats-on/tate-modern/bill-fontana-harmonic-bridge){target="_blank" rel="noopener noreferrer"}
+
+#### EC-VID-22 · Jeffrey Shaw: *Legible City Hong Kong* {#ec-shaw-legible-city}
+
+**Obra:** *The Legible City* (1989–1991), de Jeffrey Shaw y Dirk Groeneveld, citada en el [apartado 4.6](estado-cuestion.qmd#fontana-shaw).
+
+**Registro audiovisual:** publicado por M+ (Hong Kong) el 26 de septiembre de 2024; 7:09. Documenta una nueva versión de 2024, realizada con el escritor Dung Kai-cheung, no las versiones originales de Manhattan, Ámsterdam y Karlsruhe.
+
+[Ver en YouTube](https://www.youtube.com/watch?v=N0bvoDF2zpk){target="_blank" rel="noopener noreferrer"} · [*The Legible City* en el compendio del artista](https://www.jeffreyshawcompendium.com/portfolio/legible-city/){target="_blank" rel="noopener noreferrer"}
+
 ## Anexos y documentación técnica
 
 Se relacionarán las bitácoras, esquemas, protocolos, versiones de dispositivos, código y conjuntos de datos utilizados como evidencia. Cada material tendrá una identificación estable y una relación explícita con el capítulo correspondiente.

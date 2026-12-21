@@ -78,6 +78,9 @@ MANTENIMIENTO (no se publica)
 [Conocimiento artístico fallido]{#g-conocimiento-artistico-fallido formas="conocimiento artístico fallido|conocimiento fallido"}
 :   [Concepto propuesto por el autor]{.por-verificar}: saber que se obtiene en el límite, el error o la insuficiencia del dispositivo, cuando este no consigue hacer perceptible la totalidad del fenómeno. Se apoya en el útil averiado que se hace visible (Heidegger, 2003, § 16) y en la parcialidad del [hiperobjeto](#g-hiperobjeto). Cada nodo IND lo declara como límite explícito de la inducción.
 
+[Cuerpo auditivo]{#g-cuerpo-auditivo formas="cuerpo auditivo|cuerpos auditivos"}
+:   [Configuración situada que se forma cuando un medio, un organismo y una prótesis quedan acoplados por una cadena de transducción documentada. Los [cuerpos de escucha](#g-cuerpos-de-escucha) son las tres dimensiones con las que se analiza; el cuerpo auditivo es su resultado en cada caso y se revisa en la decisión C de la metodología.]{.por-revisar title="Definición de trabajo pendiente de aprobación por el autor."} Véase el [marco teórico](marco-conceptual.qmd#mc-cuerpo-auditivo).
+
 [Cuerpo organológico]{#g-cuerpo-organologico formas="cuerpo organológico|cuerpo sin energía"}
 :   Del griego *órganon*, «instrumento» o «herramienta». Es la prótesis de captación, procesamiento, reemisión y archivo: reúne sensores, antenas, circuitos, algoritmos, código y datos versionados. Media entre el cuerpo tópico y el somático y hace perceptibles para este último señales que desbordan sus umbrales ordinarios. *Cuerpo sin energía* es una formulación heurística: no implica que la prótesis opere sin energía ni que sea neutra en su transformación.
 

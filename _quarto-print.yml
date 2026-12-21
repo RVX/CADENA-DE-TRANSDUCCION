@@ -19,6 +19,8 @@ book:
     - introduccion.qmd
     - hipotesis-objetivos.qmd
     - metodologia.qmd
+    - estado-cuestion.qmd
+    - marco-conceptual.qmd
     - part: "Material disponible · C02 No coclear"
       chapters:
         - c02/index.qmd

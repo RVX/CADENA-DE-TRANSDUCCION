@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="850" viewBox="0 0 1200 850" role="img" aria-labelledby="titulo descripcion">
+  <title id="titulo">Modelo conceptual del cuerpo auditivo</title>
+  <desc id="descripcion">Las ecologías de la escucha enmarcan tres cuerpos: el tópico o mesológico, el somático y el organológico, cada uno con sus conceptos y autores. La transducción los acopla y da lugar al cuerpo auditivo, una configuración situada que se relaciona con las hipótesis H1 y H2 y con el límite del conocimiento artístico fallido. La decisión C de la metodología devuelve al modelo lo que forma cada caso.</desc>
+  <rect width="1200" height="850" fill="#f6f3ef"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#212529">
+    <text x="46" y="56" font-size="32" font-weight="700">Modelo conceptual del cuerpo auditivo</text>
+    <text x="46" y="91" font-size="20" fill="#4e565d">La transducción acopla el medio, el organismo y la prótesis en una configuración situada.</text>
+  </g>
+  <rect x="42" y="120" width="1116" height="70" rx="14" fill="#fdfbf8" stroke="#4d606a" stroke-width="2" stroke-dasharray="8 6"/>
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+    <text x="600" y="150" font-size="18" font-weight="700" fill="#8d3926">5.5 · ECOLOGÍAS DE LA ESCUCHA</text>
+    <text x="600" y="177" font-size="17" fill="#4e565d">de la ecología acústica a la ecología oscura · Schafer · Solomos · Morton · LaBelle</text>
+  </g>
+  <g fill="#fdfbf8" stroke="#b44d31" stroke-width="2">
+    <rect x="42" y="215" width="352" height="255" rx="14"/>
+    <rect x="424" y="215" width="352" height="255" rx="14"/>
+    <rect x="806" y="215" width="352" height="255" rx="14"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+    <g fill="#8d3926" font-size="17" font-weight="700">
+      <text x="218" y="250">5.2 · MEDIO</text>
+      <text x="600" y="250">5.3 · CUERPO</text>
+      <text x="982" y="250">5.4 · ORGANOLOGÍA CRÍTICA</text>
+    </g>
+    <g fill="#212529" font-size="21" font-weight="700">
+      <text x="218" y="288">Cuerpo tópico</text><text x="218" y="314">o mesológico</text>
+      <text x="600" y="288">Cuerpo</text><text x="600" y="314">somático</text>
+      <text x="982" y="288">Cuerpo</text><text x="982" y="314">organológico</text>
+    </g>
+    <g fill="#4e565d" font-size="17">
+      <text x="218" y="355">Mesología y medio asociado</text><text x="218" y="380">Radionoosfera e hiperobjeto</text><text x="218" y="405">Señales geogénicas y antropogénicas</text>
+      <text x="600" y="355">Escucha no coclear</text><text x="600" y="380">Conducción ósea y vibrotacto</text><text x="600" y="405">Experiencia inmersa y relatada</text>
+      <text x="982" y="355">Prótesis abiertas (FLOSSH)</text><text x="982" y="380">Caja negra y sistema experimental</text><text x="982" y="405">Arqueología de los medios</text>
+    </g>
+    <g fill="#8d3926" font-size="15" font-style="italic">
+      <text x="218" y="448">Simondon · Vernadski · Kahn · Morton</text>
+      <text x="600" y="448">Kim-Cohen · Voegelin · Oliveros · Siebers</text>
+      <text x="982" y="448">Stiegler · Latour · Rheinberger · Zielinski</text>
+    </g>
+  </g>
+  <g fill="none" stroke="#b44d31" stroke-width="2.5">
+    <path d="M218 470v38H390"/>
+    <path d="M982 470v38H810"/>
+    <path d="M600 470v18"/>
+    <path d="M600 556v28m-9-10 9 10 9-10"/>
+  </g>
+  <rect x="390" y="488" width="420" height="40" rx="20" fill="#b44d31"/>
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+    <text x="600" y="514" font-size="18" font-weight="700" fill="#ffffff">5.1 · TRANSDUCCIÓN</text>
+    <text x="600" y="549" font-size="16" fill="#4e565d">conversión entre dominios físicos · individuación (Simondon) · huella indicial (Krauss)</text>
+  </g>
+  <rect x="330" y="592" width="540" height="96" rx="14" fill="#f1e4dc" stroke="#b44d31" stroke-width="2.5"/>
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+    <text x="600" y="624" font-size="19" font-weight="700" fill="#8d3926">5.6 · CUERPO AUDITIVO</text>
+    <text x="600" y="653" font-size="18" fill="#212529">medio, organismo y prótesis acoplados</text>
+    <text x="600" y="677" font-size="16" fill="#4e565d">por una cadena de transducción documentada</text>
+  </g>
+  <g fill="#fdfbf8" stroke="#4d606a" stroke-width="1.5">
+    <rect x="42" y="600" width="250" height="80" rx="12"/>
+    <rect x="908" y="600" width="250" height="80" rx="12"/>
+  </g>
+  <g fill="none" stroke="#4d606a" stroke-width="2" stroke-dasharray="6 5">
+    <path d="M292 640h38"/>
+    <path d="M870 640h38"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+    <text x="167" y="630" font-size="17" font-weight="700" fill="#4d606a">2.1 · H1 y H2</text>
+    <text x="167" y="656" font-size="15" fill="#4e565d">qué conocimiento produce</text>
+    <text x="167" y="674" font-size="15" fill="#4e565d">y qué condiciona la cadena</text>
+    <text x="1033" y="630" font-size="17" font-weight="700" fill="#4d606a">2.2 · Límite</text>
+    <text x="1033" y="656" font-size="15" fill="#4e565d">aletheia y conocimiento</text>
+    <text x="1033" y="674" font-size="15" fill="#4e565d">artístico fallido</text>
+  </g>
+  <path d="M600 688v52H22V155h12m-8-8 8 8-8 8" fill="none" stroke="#4d606a" stroke-width="2.5"/>
+  <text x="610" y="772" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" fill="#4d606a" font-size="18">Decisión C (cap. 3): lo que forma cada caso, C01–C05, puede revisar el modelo</text>
+  <text x="600" y="818" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" fill="#8d3926" font-size="17" font-weight="700">El orden tópico → somático → organológico es de análisis, no el recorrido de la señal</text>
+</svg>

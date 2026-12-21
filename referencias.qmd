@@ -7,17 +7,31 @@ Esta sección reúne, al final de la tesis, las fuentes citadas en todos los cap
 
 ::: {.referencias-capitulo}
 
+Adams, J. D. S., y Gray, D. P. (s. f.). *David Tudor: Rainforest*. Electronic Music Foundation. <https://davidtudor.org/Works/rainforest.html>
+
 Aristóteles. (s. f.). *Physics* (R. P. Hardie y R. K. Gaye, Trads.), libro IV. The Internet Classics Archive. <https://classics.mit.edu/Aristotle/physics.4.iv.html>
+
+Art21. (2024, 7 de febrero). *Acoustic investigation into the Syrian regime prison (ft. artist Lawrence Abu Hamdan)* [Vídeo]. YouTube. <https://www.youtube.com/watch?v=2Y4HK_GsfKY>
+
+Artangel. (s. f.). *Surround me: A song cycle for the City of London* [Página del proyecto de Susan Philipsz]. <https://www.artangel.org.uk/project/surround-me/>
 
 Artishock. (2021, 29 de enero). *«El hacinamiento le dio otra dinámica a la escucha». Colectivo Sur Aural entrevista a Sonandes*. <https://artishockrevista.com/2021/01/29/sur-aural-entrevista-a-sonandes/>
 
 [Bacon, F. (1620). *Novum organum*. Apud Joannem Billium. (Falta la edición española consultada).]{.por-verificar}
 
+*Baku: Symphony of sirens: Sound experiments in the Russian avant-garde* [Libreto de la edición discográfica]. (2008). ReR Megacorp. <https://archive.org/details/baku-symphony-of-sirens>
+
 Bal, M. (2002). *Travelling concepts in the humanities: A rough guide*. University of Toronto Press.
 
 Beck, K., Beedle, M., van Bennekum, A., Cockburn, A., Cunningham, W., Fowler, M., … Thomas, D. (2001). *Manifesto for Agile Software Development*. <https://agilemanifesto.org/>
 
+Cage, J. (2013). *Silence: Lectures and writings*. Wesleyan University Press. <https://www.weslpress.org/9780819573650/silence/>
+
 Cardiff, J. (1999). *The missing voice (Case study B)* [Paseo sonoro]. Artangel. <https://www.artangel.org.uk/project/the-missing-voice-case-study-b/>
+
+Cardiff, J., y Miller, G. B. (s. f.). *The forty part motet* [Página de la instalación]. <https://cardiffmiller.com/installations/the-forty-part-motet/>
+
+Center for Deep Listening. (s. f.). *Deep listening*. Rensselaer Polytechnic Institute. <https://www.deeplistening.rpi.edu/deep-listening/>
 
 [Chion, M. (1998). *El sonido: Música, cine, literatura…* Paidós.]{.por-verificar}
 
@@ -25,21 +39,33 @@ Cardiff, J. (1999). *The missing voice (Case study B)* [Paseo sonoro]. Artangel.
 
 *¿Cómo perciben los sonidos las personas sordas?* (2019, 30 de octubre). Radiónica. <https://www.radionica.rocks/musica/artistas-colombianos/como-perciben-los-sonidos-las-personas-sordas>
 
+Conran, S. (s. f.). *Kabbalistic synthesizer* [Página de la obra]. <http://www.samconran.com/personal/kabbalistic_synthesizer.html>
+
 [Cox, C. (2018). *Sonic flux: Sound, art, and metaphysics*. University of Chicago Press.]{.por-verificar title="Ficha completada por el asistente: cotejar editorial y año con el ejemplar"}
 
 Crowston, K., Wei, K., Howison, J., y Wiggins, A. (2012). Free/Libre open-source software development: What we know and what we do not know. *ACM Computing Surveys*, *44*(2), 1–35. <https://doi.org/10.1145/2089125.2089127>
 
 de Duve, T. (1996). *Kant after Duchamp*. MIT Press.
 
+Depero Official Web Site. (s. f.). *La verbalizzazione astratta*. <https://depero.it/la-verbalizzazione-astratta/>
+
+Dia Art Foundation. (2025, 13 de enero). *Max Neuhaus at Dia: Times Square* [Vídeo]. YouTube. <https://www.youtube.com/watch?v=MLU8e8ePa3A>
+
 Duchamp, M. (1916). *With hidden noise* [Readymade]. Philadelphia Museum of Art. <https://www.philamuseum.org/collection/object/51541>
+
+[Eno, B. (1978). *Ambient 1: Music for airports* [Álbum]. Polydor; EG Records.]{.por-verificar title="Cotejar el sello y el país de la primera edición con el ejemplar o con las notas del disco."}
 
 Ernst, W. (2013). *Digital memory and the archive* (J. Parikka, Ed.). University of Minnesota Press.
 
 [Ernst, W. (2016). *Sonic time machines: Explicit sound, sirenic voices, and implicit sonicity*. Amsterdam University Press.]{.por-verificar title="Ficha completada por el asistente: cotejar editorial y año con el ejemplar"}
 
+First Sounds. (s. f.). *Édouard-Léon Scott de Martinville* [Página de las fonautografías de Scott; transcripciones sonoras de P. Feaster]. <https://www.firstsounds.org/sounds/scott.php>
+
 Gallagher, M., Kanngieser, A., y Prior, J. (2017). Listening geographies: Landscape, affect and geotechnologies. *Progress in Human Geography*, *41*(5), 618–637.
 
 [Goodman, S. (2010). *Sonic warfare: Sound, affect, and the ecology of fear*. MIT Press.]{.por-verificar title="Ficha completada por el asistente: cotejar editorial y año con el ejemplar"}
+
+Gouraud, G. (Grab.). (1888, 29 de junio). *Handel Festival: Israel in Egypt* (A. Manns, Dir.) [Cilindro fonográfico de parafina; ENHS E-2440-20]. Thomas Edison National Historical Park, National Park Service. Internet Archive. <https://archive.org/details/EDIS-SRP-0154-17>
 
 Groth, S. K., y Schulze, H. (Eds.). (2020). *The Bloomsbury handbook of sound art*. Bloomsbury Academic.
 
@@ -59,15 +85,29 @@ I N F R A. (s. f.-a). [Página de información del proyecto]. <https://infra.soy
 
 I N F R A. (s. f.-b). [Página del equipo de mediación]. <https://infra.soy/mediadores/>
 
+Ikeda, R. (s. f.). *db* [Página de la instalación]. <https://www.ryojiikeda.com/project/db/>
+
 International Commission on Non-Ionizing Radiation Protection. (1998). Guidelines for limiting exposure to time-varying electric, magnetic, and electromagnetic fields (up to 300 GHz). *Health Physics*, *74*(4), 494–522.
+
+Johnson, T. A. (1994). Minimalism: Aesthetic, style, or technique? *The Musical Quarterly*, *78*(4), 742–773. <https://doi.org/10.1093/mq/78.4.742>
+
+Kahn, D. (1997). John Cage: Silence and silencing. *The Musical Quarterly*, *81*(4), 556–598. <https://doi.org/10.1093/mq/81.4.556>
 
 Kahn, D. (1999). *Noise, water, meat: A history of sound in the arts*. MIT Press. <https://doi.org/10.7551/mitpress/5030.001.0001>
 
 Kahn, D. (2013). *Earth sound earth signal: Energies and earth magnitude in the arts*. University of California Press. <https://www.ucpress.edu/books/earth-sound-earth-signal/paper>
 
+Kane, B. (2014). *Sound unseen: Acousmatic sound in theory and practice*. Oxford University Press. <https://doi.org/10.1093/acprof:oso/9780199347841.001.0001>
+
+Keszler, E. (2018). *Stadium* [Álbum]. Shelter Press.
+
 Kim-Cohen, S. (2009). *In the blink of an ear: Toward a non-cochlear sonic art*. Continuum. <https://doi.org/10.5040/9781501382796>
 
+Krause, B. (2012). *The great animal orchestra: Finding the origins of music in the world's wild places*. Little, Brown and Company.
+
 Krauss, R. (1977). Notes on the index: Seventies art in America. *October*, *3*, 68–81. Segunda parte en *October*, *4*, 58–67.
+
+Kubisch, C. (s. f.). *Electrical walks* [Página del proyecto]. <https://christinakubisch.de/electrical-walks>
 
 [LaBelle, B. (2006). *Background noise: Perspectives on sound art*. Continuum.]{.por-verificar title="Ficha completada por el asistente: cotejar editorial y año con el ejemplar"}
 
@@ -81,9 +121,23 @@ Latour, B. (1999). *Pandora's hope: Essays on the reality of science studies*. H
 
 Lucier, A. (1965). *Music for solo performer* [Composición para ondas cerebrales amplificadas e instrumentos de percusión].
 
+Lucier, A. (1969). *I am sitting in a room* [Partitura para voz y cinta electromagnética; grabación original de 1969]. UbuWeb. <https://www.ubu.com/sound/lucier.html>
+
+M+. (2024, 26 de septiembre). *Behind the facade | Jeffrey Shaw's ‘Legible City Hong Kong’* [Vídeo]. YouTube. <https://www.youtube.com/watch?v=N0bvoDF2zpk>
+
+Maciunas, G. (Comp.). (1962–1970). *Fluxfilm anthology* [Antología de películas]. UbuWeb. <https://www.ubu.com/film/fluxfilm.html>
+
+Max Neuhaus Estate. (s. f.-a). *Drive In Music(s)*. <https://www.max-neuhaus.estate/en/sound-works/vectors/passage/drive-in-music-a-sound-installation-for-people-in-automobiles-max-neuhaus-1974>
+
+Max Neuhaus Estate. (s. f.-b). *Networks*. <https://www.max-neuhaus.estate/en/sound-works/vectors/networks>
+
+Max Neuhaus Estate. (s. f.-c). *Times Square*. <https://www.max-neuhaus.estate/en/sound-works/vectors/place/-time-square-pedestrian-island-between-46th-and-45th-streets-new-york-city-r-ndimensions-triangle-6-x-12-meters-r-nproposed-1973-r-nextant-1977-1992-and-2002-present>
+
 Mazón Gardoqui, V. (2023, 9 de septiembre). *Radio)))noosphere*. Terra Ignota. <https://terra-ignota.net/2023/09/09/radionoosphere/>. Versión en español: *Radio)))noosfera* (2024, 7 de junio), <https://terra-ignota.net/es/2024/06/07/radionoosfera/>.
 
 Mazón Gardoqui, V., de Vega, M., y Silvestrin, D. (Eds.). (2015). *LIMEN: Ecologies of transmission*. 17, Instituto de Estudios Críticos. ISBN 978-607-96131-6-7. <http://r-aw.cc/limen>
+
+MELA Foundation. (2026). *MELA Foundation* [Sitio web; comunicado del fallecimiento de La Monte Young]. <https://www.melafoundation.org/>
 
 Morton, T. (2007). *Ecology without nature: Rethinking environmental aesthetics*. Harvard University Press.
 
@@ -97,13 +151,37 @@ Morton, T. (2015b, 26 de junio). Victor Mazón and Martin Howse. *Ecology Withou
 
 [Morton, T. (2016). *Dark ecology: For a logic of future coexistence*. Columbia University Press.]{.por-verificar title="Cotejar el año de publicación de la edición consultada y completar los datos editoriales"}
 
+Museo Nacional Centro de Arte Reina Sofía. (1997). *Los encuentros de Pamplona 25 años después* [Exposición]. <https://www.museoreinasofia.es/exposiciones/encuentros-pamplona-25-anos-despues>
+
+Museo Nacional Centro de Arte Reina Sofía. (2009). *Encuentros de Pamplona 1972: fin de fiesta del arte experimental* [Exposición]. <https://www.museoreinasofia.es/exposiciones/encuentros-pamplona-1972-fin-fiesta-arte-experimental>
+
+O'Brien, K. (2016, 9 de diciembre). Listening as activism: The «Sonic Meditations» of Pauline Oliveros. *The New Yorker*. <https://www.newyorker.com/culture/culture-desk/listening-as-activism-the-sonic-meditations-of-pauline-oliveros>
+
+Oliveros, P. (2005). *Deep listening: A composer's sound practice*. iUniverse.
+
 Organización Mundial de la Salud. (1998). *Electromagnetic fields and public health: Extremely low frequency (ELF) fields* (Nota descriptiva n.º 205; WHO/EHG/98.13). OMS.
+
+radio aporee. (2014, 14 de marzo). *audiograft festival Oxford: electro-magnetic walk at Oxford Brooks campus, part 1* [Grabación sonora de F. Ford y U. Noll; licencia CC BY-SA 3.0]. Internet Archive. <https://archive.org/details/radio_aporee_log_2014_03_14_12_49_17>
 
 Rheinberger, H.-J. (1997). *Toward a history of epistemic things: Synthesizing proteins in the test tube*. Stanford University Press.
 
 Russolo, L. (1913, 11 de marzo). *L’arte dei rumori* [Manifiesto futurista]. Direzione del Movimento Futurista. <https://archive.org/details/larte-dei-rumori.-manifesto-futurista-11-marzo-1913>
 
 Russolo, L. (1916). *L’arte dei rumori*. Edizioni futuriste di Poesia. <https://archive.org/details/luigi-russolo-larte-dei-rumori-1916>
+
+Rytmisk Musikkonservatorium. (2021, 25 de febrero). *Salomé Voegelin on listening as strategy for research for and from the arts | RMC CPH online lecture* [Vídeo]. YouTube. <https://www.youtube.com/watch?v=AF0TanfJIp8>
+
+San Francisco Museum of Modern Art. (2018, 18 de octubre). *Bill Fontana: The makings of a sound sculptor* [Vídeo]. YouTube. <https://www.youtube.com/watch?v=wOBkVw2QyPo>
+
+Schaeffer, P. (1966). *Traité des objets musicaux: Essai interdisciplines*. Éditions du Seuil. [Traducción inglesa: *Treatise on musical objects: An essay across disciplines* (C. North y J. Dack, Trads.). University of California Press.]{.por-verificar title="Cotejar el año de la edición impresa de la traducción (2017) con el ejemplar; Crossref registra la edición digital en 2019."} <https://doi.org/10.1525/9780520967465>
+
+[Schafer, R. M. (1977). *The tuning of the world*. Knopf.]{.por-verificar title="Cotejar la editorial y la página en la que atribuye el término soundscape a Southworth."}
+
+SculptureCenter. (2016, 9 de febrero). *Eli Keszler: Swarms* [Vídeo]. YouTube. <https://www.youtube.com/watch?v=iSFCSOvgjfM>
+
+Seattle Art Museum. (2017, 30 de marzo). *My favorite things: Dan Webb on Robert Morris' «Box with the Sound of Its Own Making»* [Vídeo]. YouTube. <https://www.youtube.com/watch?v=o8-RyQEg7FU>
+
+Shaw, J., y Groeneveld, D. (1989). *The legible city* [Instalación interactiva; versiones de Manhattan, 1989; Ámsterdam, 1990, y Karlsruhe, 1991]. Jeffrey Shaw Compendium. <https://www.jeffreyshawcompendium.com/portfolio/legible-city/>
 
 [Simondon, G. (2007). *El modo de existencia de los objetos técnicos* (M. Martínez y P. Rodríguez, Trads.). Prometeo. (Obra original publicada en 1958).]{.por-verificar title="Ficha completada por el asistente: cotejar editorial, traductor y año con el ejemplar"}
 
@@ -112,6 +190,8 @@ Russolo, L. (1916). *L’arte dei rumori*. Edizioni futuriste di Poesia. <https:
 [Siebers, T. (2005). Disability aesthetics. *Journal for Cultural and Religious Theory*, *6*(2), 542–546.]{.por-verificar title="Ficha aportada por la fuente externa: cotejar con el ejemplar"}
 
 [Silvestrin, D. (2015). La emoción de montar la ola / The thrill of riding the wave. En V. Mazón Gardoqui, M. de Vega y D. Silvestrin (Eds.), *LIMEN: Ecologies of transmission* (pp. 14–18 en inglés; pp. 342–358 en español). 17, Instituto de Estudios Críticos. ISBN 978-607-96131-6-7.]{.por-verificar title="Cotejar la paginación con el índice del libro: la fuente que la aporta sitúa otro texto en la p. 274 de la sección española, donde la tesis ya cotejó la cita de Morton"}
+
+[Soldani, M. T. (2026). Long distance music and tele-presences in Maryanne Amacher’s *City-Links*. *De Musica*.]{.por-verificar title="Completar volumen, número y páginas; Crossref registra la publicación en línea el 24 de noviembre de 2026."} <https://doi.org/10.54103/2465-0137/31778>
 
 Solomon R. Guggenheim Museum. (2014). *Italian futurism, 1909–1944: Reconstructing the universe* [Exposición]. <https://www.guggenheim.org/exhibition/italian-futurism-1909-1944-reconstructing-the-universe>
 
@@ -123,13 +203,27 @@ Sterne, J. (2003). *The audible past: Cultural origins of sound reproduction*. D
 
 Steffen, W., Broadgate, W., Deutsch, L., Gaffney, O., y Ludwig, C. (2015). The trajectory of the Anthropocene: The Great Acceleration. *The Anthropocene Review*, *2*(1), 81–98. <https://doi.org/10.1177/2053019614564785>
 
+Tate. (2006). *Bill Fontana: Harmonic bridge* [Exposición, Tate Modern, 16 de junio–28 de agosto de 2006]. <https://www.tate.org.uk/whats-on/tate-modern/bill-fontana-harmonic-bridge>
+
+Treib, M. (1996). *Space calculated in seconds: The Philips Pavilion, Le Corbusier, Edgard Varèse*. Princeton University Press.
+
 Tsonami Arte Sonoro. (2022, 14 de noviembre). *Lanzamiento: XVI Festival Tsonami, del 3 al 10 de diciembre de 2022*. <https://tsonami.cl/2022/11/lanzamiento-xvi-festival-tsonami-del-3-al-10-de-diciembre-2022/>
 
 Tsonami Arte Sonoro [\@tsonamiartesonoro]. (2022, 17 de noviembre). *XVI Festival Tsonami: Sonandes* [Publicación de Instagram]. Instagram. <https://www.instagram.com/p/ClE6hPHuJTa/>
 
+UbuWeb. (s. f.). *Kurt Schwitters*. <https://www.ubu.com/sound/schwitters.html>
+
 Vandsø, A. (2020). The sonic aftermath: The Anthropocene and interdisciplinarity after the apocalypse. En S. K. Groth y H. Schulze (Eds.), *The Bloomsbury handbook of sound art* (pp. 21–40). Bloomsbury Academic.
 
-[Voegelin, S. (2010). *Listening to noise and silence: Towards a philosophy of sound art*. Continuum.]{.por-verificar title="Ficha completada por el asistente: cotejar editorial y año con el ejemplar"}
+Varèse, E., y Chou, W.-C. (1966). The liberation of sound. *Perspectives of New Music*, *5*(1), 11–19. <https://doi.org/10.2307/832385>
+
+Voegelin, S. (2010). *Listening to noise and silence: Towards a philosophy of sound art*. Continuum. <https://doi.org/10.5040/9781501382901>
+
+Wendel, D. D. B. (2012). The 1922 ‘Symphony of Sirens’ in Baku, Azerbaijan. *Journal of Urban Design*, *17*(4), 549–572. <https://doi.org/10.1080/13574809.2012.706366>
+
+Wild Sanctuary. (s. f.). *Wild Sanctuary* [Sitio web del archivo de Bernie Krause]. <https://www.wildsanctuary.com/>
+
+[Xenakis, I. (1980). [Esbozo autobiográfico]. En G. Montassier, *Le fait culturel*. Fayard.]{.por-verificar title="Cotejar el título del texto y las páginas en la edición francesa. Se ha consultado la traducción inglesa que reproduce UbuWeb."} <https://www.ubu.com/sound/xenakis.html>
 
 Zielinski, S. (2006). *Deep time of the media: Toward an archaeology of hearing and seeing by technical means*. MIT Press.
 

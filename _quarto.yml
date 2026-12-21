@@ -28,6 +28,7 @@ website:
     background: "#fcfcfc"
     foreground: "#242424"
     border: true
+    collapse-below: xxl
     left:
       - href: indice.qmd
         text: "Índice"
@@ -41,6 +42,38 @@ website:
             text: "2. Hipótesis y objetivos"
           - href: metodologia.qmd
             text: "3. Metodología"
+      - text: "Estado de la cuestión"
+        menu:
+          - href: estado-cuestion.qmd
+            text: "4. Estado de la cuestión"
+          - href: estado-cuestion.qmd#vanguardias
+            text: "4.2 · Vanguardias"
+          - href: estado-cuestion.qmd#escucha-separada-fuente
+            text: "4.3 · La escucha separada de su fuente"
+          - href: estado-cuestion.qmd#decadas-sesenta-setenta
+            text: "4.4 · Décadas de 1960 y 1970"
+          - href: estado-cuestion.qmd#arte-sonoro-hoy
+            text: "4.5 · Arte sonoro hoy"
+          - href: estado-cuestion.qmd#tecnologia-fonografia
+            text: "4.6 · Tecnología y escucha"
+          - href: estado-cuestion.qmd#sintesis-estado-cuestion
+            text: "4.7 · Lo que el recorrido deja abierto"
+      - text: "Marco teórico"
+        menu:
+          - href: marco-conceptual.qmd
+            text: "5. Marco teórico"
+          - href: marco-conceptual.qmd#mc-transduccion
+            text: "5.1 · Transducción"
+          - href: marco-conceptual.qmd#mc-medio
+            text: "5.2 · El medio"
+          - href: marco-conceptual.qmd#mc-cuerpo
+            text: "5.3 · El cuerpo"
+          - href: marco-conceptual.qmd#mc-organologia
+            text: "5.4 · Organología crítica"
+          - href: marco-conceptual.qmd#mc-ecologias
+            text: "5.5 · Ecologías de la escucha"
+          - href: marco-conceptual.qmd#mc-cuerpo-auditivo
+            text: "5.6 · El cuerpo auditivo"
       - text: "C01 · Telúrico"
         menu:
           - href: c01/umb-01.qmd
@@ -85,7 +118,7 @@ website:
         text: "Glosario"
     right:
       - href: /downloads/auditory-bodies.pdf
-        text: "PDF · maqueta parcial"
+        text: "PDF"
         icon: file-pdf
         target: _blank
         rel: "noopener noreferrer"

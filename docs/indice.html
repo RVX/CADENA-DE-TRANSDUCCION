@@ -188,6 +188,42 @@ document.addEventListener("DOMContentLoaded", function () {
 
 <script>
 
+// Divide el título de la barra en dos filas («Auditory Bodies» / «Cuerpos Auditivos»).
+
+document.addEventListener("DOMContentLoaded", function () {
+
+  document.querySelectorAll(".navbar .navbar-title").forEach(function (t) {
+
+    var partes = t.textContent.split("·");
+
+    if (partes.length !== 2) return;
+
+    var en = document.createElement("span");
+
+    en.className = "logo-en";
+
+    en.textContent = partes[0].trim();
+
+    var es = document.createElement("span");
+
+    es.className = "logo-es";
+
+    es.textContent = partes[1].trim();
+
+    t.textContent = "";
+
+    t.append(en, es);
+
+    t.classList.add("logo-tesis");
+
+  });
+
+});
+
+</script>
+
+<script>
+
 // Definición emergente de los términos enlazados al glosario y de las fichas de autores.
 
 document.addEventListener("DOMContentLoaded", function () {
@@ -258,7 +294,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Sitio web">
+    <nav class="navbar navbar-expand-xxl " data-bs-theme="dark" aria-label="Sitio web">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="./index.html">
@@ -294,6 +330,76 @@ document.addEventListener("DOMContentLoaded", function () {
         <li>
     <a class="dropdown-item" href="./metodologia.html">
  <span class="dropdown-text">3. Metodología</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-estado-de-la-cuestión" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Estado de la cuestión</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-estado-de-la-cuestión">    
+        <li>
+    <a class="dropdown-item" href="./estado-cuestion.html">
+ <span class="dropdown-text">4. Estado de la cuestión</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./estado-cuestion.html#vanguardias">
+ <span class="dropdown-text">4.2 · Vanguardias</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./estado-cuestion.html#escucha-separada-fuente">
+ <span class="dropdown-text">4.3 · La escucha separada de su fuente</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./estado-cuestion.html#decadas-sesenta-setenta">
+ <span class="dropdown-text">4.4 · Décadas de 1960 y 1970</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./estado-cuestion.html#arte-sonoro-hoy">
+ <span class="dropdown-text">4.5 · Arte sonoro hoy</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./estado-cuestion.html#tecnologia-fonografia">
+ <span class="dropdown-text">4.6 · Tecnología y escucha</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./estado-cuestion.html#sintesis-estado-cuestion">
+ <span class="dropdown-text">4.7 · Lo que el recorrido deja abierto</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-marco-teórico" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Marco teórico</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-marco-teórico">    
+        <li>
+    <a class="dropdown-item" href="./marco-conceptual.html">
+ <span class="dropdown-text">5. Marco teórico</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./marco-conceptual.html#mc-transduccion">
+ <span class="dropdown-text">5.1 · Transducción</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./marco-conceptual.html#mc-medio">
+ <span class="dropdown-text">5.2 · El medio</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./marco-conceptual.html#mc-cuerpo">
+ <span class="dropdown-text">5.3 · El cuerpo</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./marco-conceptual.html#mc-organologia">
+ <span class="dropdown-text">5.4 · Organología crítica</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./marco-conceptual.html#mc-ecologias">
+ <span class="dropdown-text">5.5 · Ecologías de la escucha</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./marco-conceptual.html#mc-cuerpo-auditivo">
+ <span class="dropdown-text">5.6 · El cuerpo auditivo</span></a>
   </li>  
     </ul>
   </li>
@@ -395,7 +501,7 @@ document.addEventListener("DOMContentLoaded", function () {
   <li class="nav-item">
     <a class="nav-link" href="./downloads/auditory-bodies.pdf" rel="noopener noreferrer" target="_blank"> <i class="bi bi-file-pdf" role="img">
 </i> 
-<span class="menu-text">PDF · maqueta parcial</span></a>
+<span class="menu-text">PDF</span></a>
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
@@ -480,16 +586,36 @@ document.addEventListener("DOMContentLoaded", function () {
 <li><a href="./metodologia.html#protocolo-documental">3.4 Protocolo documental</a> · texto, archivo y corpus</li>
 </ul>
 </section>
+<section id="estado-cuestion-cap" class="level2">
+<h2 class="anchored" data-anchor-id="estado-cuestion-cap">4. Estado de la cuestión: un recorrido por la estética aural</h2>
+<p><a href="./estado-cuestion.html">Estado de la cuestión</a> · borrador en revisión</p>
+<ul>
+<li><a href="./estado-cuestion.html#del-sonido-en-el-arte">4.1 Del sonido en el arte al arte sonoro</a> · criterio de lectura de las obras</li>
+<li><a href="./estado-cuestion.html#vanguardias">4.2 Las vanguardias: ruido, voz, registro e infraestructura</a> · Russolo, Duchamp y Oppenheim, Depero y Schwitters, Bérard y Cage, Avraamov</li>
+<li><a href="./estado-cuestion.html#escucha-separada-fuente">4.3 La escucha separada de su fuente: acusmática, arquitectura, indeterminación y distancia</a> · Schaeffer, Pabellón Philips, Cage, Amacher</li>
+<li><a href="./estado-cuestion.html#decadas-sesenta-setenta">4.4 Las décadas de 1960 y 1970: instrucción, objeto y lugar</a> · Fluxus, Morris, Young y Feldman, Lucier, Tudor, Neuhaus, Oliveros, Eno, Encuentros de Pamplona</li>
+<li><a href="./estado-cuestion.html#arte-sonoro-hoy">4.5 Arte sonoro hoy: un campo de prácticas</a> · Abu Hamdan, Schafer y Krause, Keszler, Cardiff y Miller, Kubisch, López, Ikeda y Bain, Philipsz, campos invisibles</li>
+<li><a href="./estado-cuestion.html#tecnologia-fonografia">4.6 Los avances de la tecnología y su repercusión en el arte sonoro</a> · fonografía, giro acusmático, electrónica, arte medial</li>
+<li><a href="./estado-cuestion.html#sintesis-estado-cuestion">4.7 Lo que el recorrido deja abierto</a> · de la radio natural al lugar de esta investigación</li>
+</ul>
+</section>
 <section id="marco-teorico" class="level2">
-<h2 class="anchored" data-anchor-id="marco-teorico">4. Marco teórico: organología crítica de la transducción y ecologías de la escucha</h2>
-<p><a href="./estado-cuestion.html">4.1 Estado de la cuestión</a> · primer tramo en revisión.</p>
-<p><strong>4.2 Formar el cuerpo auditivo.</strong> Marco conceptual pendiente de incorporación.</p>
+<h2 class="anchored" data-anchor-id="marco-teorico">5. Marco teórico: organología crítica de la transducción y ecologías de la escucha</h2>
+<p><a href="./marco-conceptual.html">Marco teórico</a> · modelo de trabajo, pendiente de redacción</p>
+<ul>
+<li><a href="./marco-conceptual.html#mc-transduccion">5.1 Transducción: conversión técnica e individuación</a></li>
+<li><a href="./marco-conceptual.html#mc-medio">5.2 El medio: mesología, radionoosfera e hiperobjeto</a></li>
+<li><a href="./marco-conceptual.html#mc-cuerpo">5.3 El cuerpo: escucha no coclear y experiencia inmersa</a></li>
+<li><a href="./marco-conceptual.html#mc-organologia">5.4 Organología crítica: del instrumento a la prótesis abierta</a></li>
+<li><a href="./marco-conceptual.html#mc-ecologias">5.5 Ecologías de la escucha</a></li>
+<li><a href="./marco-conceptual.html#mc-cuerpo-auditivo">5.6 El cuerpo auditivo: definición de trabajo y límites</a></li>
+</ul>
 </section>
 <section id="desarrollo-práctico-experimental" class="level2">
-<h2 class="anchored" data-anchor-id="desarrollo-práctico-experimental">5. Desarrollo práctico-experimental</h2>
+<h2 class="anchored" data-anchor-id="desarrollo-práctico-experimental">6. Desarrollo práctico-experimental</h2>
 <p>Los cinco capítulos se organizan en nodos de umbral, prótesis, acoplamiento y deriva, resonancia e inducción.</p>
 <section id="c01-geogenia-lo-telúrico-y-lo-abisal" class="level3">
-<h3 class="anchored" data-anchor-id="c01-geogenia-lo-telúrico-y-lo-abisal">5.1 (C01) · Geogenia: lo telúrico y lo abisal</h3>
+<h3 class="anchored" data-anchor-id="c01-geogenia-lo-telúrico-y-lo-abisal">6.1 (C01) · Geogenia: lo telúrico y lo abisal</h3>
 <ul>
 <li><code>C01-UMB-01</code> · Umbral: la escucha geológica temporal de la Tierra y el límite coclear</li>
 <li><code>C01-PRO-01</code> · Prótesis: geófonos, hidrófonos de ruido ultrabajo y algoritmos de compresión temporal en Python</li>
@@ -499,7 +625,7 @@ document.addEventListener("DOMContentLoaded", function () {
 </ul>
 </section>
 <section id="c02-conducción-ósea-y-táctil-lo-somático-y-la-escucha-expandida" class="level3">
-<h3 class="anchored" data-anchor-id="c02-conducción-ósea-y-táctil-lo-somático-y-la-escucha-expandida">5.2 (C02) · Conducción ósea y táctil: lo somático y la escucha expandida</h3>
+<h3 class="anchored" data-anchor-id="c02-conducción-ósea-y-táctil-lo-somático-y-la-escucha-expandida">6.2 (C02) · Conducción ósea y táctil: lo somático y la escucha expandida</h3>
 <p><a href="./c02/index.html">Presentación del capítulo C02</a>.</p>
 <ul>
 <li><a href="./c02/umb-01.html">C02-UMB-01</a> · Umbral: límites de la percepción coclear, conducción ósea y fisicalidad vibratoria</li>
@@ -510,7 +636,7 @@ document.addEventListener("DOMContentLoaded", function () {
 </ul>
 </section>
 <section id="c03-radio-natural-3-khz30-khz-el-espectro-electromagnético" class="level3">
-<h3 class="anchored" data-anchor-id="c03-radio-natural-3-khz30-khz-el-espectro-electromagnético">5.3 (C03) · Radio natural (3 kHz–30 kHz): el espectro electromagnético</h3>
+<h3 class="anchored" data-anchor-id="c03-radio-natural-3-khz30-khz-el-espectro-electromagnético">6.3 (C03) · Radio natural (3 kHz–30 kHz): el espectro electromagnético</h3>
 <ul>
 <li><code>C03-UMB-01</code> · Umbral: campos electromagnéticos de muy baja frecuencia y umbrales de percepción mediada</li>
 <li><code>C03-PRO-01</code> · Prótesis: receptores, antenas y preamplificación para el rango VLF</li>
@@ -520,7 +646,7 @@ document.addEventListener("DOMContentLoaded", function () {
 </ul>
 </section>
 <section id="c04-human-made-radio-mhzghz-infraestructuras-silenciosas" class="level3">
-<h3 class="anchored" data-anchor-id="c04-human-made-radio-mhzghz-infraestructuras-silenciosas">5.4 (C04) · <em>Human Made Radio</em> (MHz–GHz): infraestructuras silenciosas</h3>
+<h3 class="anchored" data-anchor-id="c04-human-made-radio-mhzghz-infraestructuras-silenciosas">6.4 (C04) · <em>Human Made Radio</em> (MHz–GHz): infraestructuras silenciosas</h3>
 <p>Capítulo pendiente de incorporación. El contenido y los nodos se definirán para el ámbito de la radio de origen humano.</p>
 <!-- Esquema anterior sobre ultrasonidos, conservado hasta decidir su ubicación:
 - `C04-UMB-01` · 4.1 Umbral: Frecuencias ultrasónicas, atenuación coclear y emisiones silenciosas de dispositivos
@@ -531,7 +657,7 @@ document.addEventListener("DOMContentLoaded", function () {
 -->
 </section>
 <section id="c05-síntesis-espectral-ecologías-de-la-escucha" class="level3">
-<h3 class="anchored" data-anchor-id="c05-síntesis-espectral-ecologías-de-la-escucha">5.5 (C05) · Síntesis espectral: ecologías de la escucha</h3>
+<h3 class="anchored" data-anchor-id="c05-síntesis-espectral-ecologías-de-la-escucha">6.5 (C05) · Síntesis espectral: ecologías de la escucha</h3>
 <ul>
 <li><code>C05-UMB-01</code> · Umbral: continuidad entre bandas perceptuales y ecologías de la escucha</li>
 <li><code>C05-PRO-01</code> · Prótesis: interoperabilidad instrumental y arquitectura de sistemas abiertos</li>
@@ -542,7 +668,7 @@ document.addEventListener("DOMContentLoaded", function () {
 </section>
 </section>
 <section id="conclusiones-finales-el-cuerpo-como-transductor" class="level2">
-<h2 class="anchored" data-anchor-id="conclusiones-finales-el-cuerpo-como-transductor">6. Conclusiones finales: el cuerpo como transductor</h2>
+<h2 class="anchored" data-anchor-id="conclusiones-finales-el-cuerpo-como-transductor">7. Conclusiones finales: el cuerpo como transductor</h2>
 <p><a href="./conclusiones.html">Conclusiones</a></p>
 <p><a href="./conclusiones.html">Aportaciones</a></p>
 <p><a href="./conclusiones.html">Limitaciones</a></p>
@@ -554,7 +680,7 @@ document.addEventListener("DOMContentLoaded", function () {
 <p><a href="./bibliografia.html">Bibliografía complementaria</a></p>
 <p><a href="./autores.html">Autores de referencia</a></p>
 <p><a href="./glosario.html">Glosario de conceptos técnicos y metodológicos</a>.</p>
-<p>Consulta también el <a href="./registro-materiales.html">registro de figuras y otros materiales</a>.</p>
+<p><a href="./registro-materiales.html">Registro de figuras y otros materiales</a>.</p>
 </section>
 </div>
 

@@ -1,0 +1,119 @@
+---
+title: "5. Marco teórico"
+subtitle: "Organología crítica de la transducción y ecologías de la escucha: el cuerpo auditivo"
+---
+
+**Modelo de trabajo.** Este capítulo todavía no está redactado en prosa. Aquí se fija su estructura y se reúnen los conceptos, las fuentes y las relaciones con el resto de la tesis que cada apartado tiene que desarrollar.
+
+## Función del capítulo {#mc-funcion}
+
+La [introducción](introduccion.qmd#estructura-tesis) anuncia que el marco teórico desarrollará la organología crítica de la transducción en diálogo con la historia de los medios, la ontología de los hiperobjetos y las ecologías de la escucha. El [estado de la cuestión](estado-cuestion.qmd) (capítulo 4) no cumple ese anuncio, porque su función es otra: lee las obras y, en su último apartado, [delimita el vacío](estado-cuestion.qmd#vacio-investigacion) que ocupa esta investigación, pero no desarrolla las nociones con las que se formulan sus preguntas.
+
+Hay además un hueco que afecta al método. La [decisión C](metodologia.qmd#modalidades-indagacion) de la metodología valora si lo que se forma en cada caso «se incorpora al marco conceptual del cuerpo auditivo específico», y la indagación colectiva parte de una hipótesis de cuerpo auditivo «como entidad conceptual». Sin embargo, la tesis no define en ningún lugar qué es un *cuerpo auditivo*, aunque el concepto le da título, ni cómo se relaciona con la [tríada de los cuerpos de escucha](introduccion.qmd#tres-cuerpos). Este capítulo es el lugar de esa definición y del marco al que la decisión C devuelve los resultados.
+
+El capítulo no repite lo que ya está escrito; cada parte de la tesis cumple una función distinta:
+
+| Lugar | Función respecto a los conceptos |
+| :--- | :--- |
+| [1.3](introduccion.qmd#organologia-critica) y [1.4](introduccion.qmd#tres-cuerpos) | Presentan la organología crítica y la tríada de los cuerpos de escucha. |
+| [2.2](hipotesis-objetivos.qmd#novum-organum-artium) | Formula la tesis de fondo: el *Novum Organum Artium*, el hiperobjeto y el conocimiento artístico fallido. |
+| [3](metodologia.qmd) | Convierte los conceptos en procedimientos: cadena de transducción, nodos y decisiones A, B y C. |
+| [4](estado-cuestion.qmd) | Lee las obras y delimita el vacío. |
+| **5** | Fundamenta los conceptos con sus fuentes y define el cuerpo auditivo. |
+| [Glosario](glosario.qmd) | Fija la definición breve de cada término. |
+
+: Reparto de funciones entre los capítulos que tratan los conceptos de la tesis. {#tbl-reparto-conceptos}
+
+### Ubicación {#mc-ubicacion}
+
+El marco teórico es un capítulo propio, situado entre el estado de la cuestión y el desarrollo práctico-experimental. Los dos capítulos tienen funciones distintas: el 4 lee las obras con un criterio declarado y termina (4.7) señalando lo que no resuelven; el 5 aporta las nociones con las que la tesis lo aborda y que los casos C01–C05 ponen a prueba en el capítulo 6. Separarlos evita que el estado de la cuestión se lea como ilustración de una teoría previa y permite que el marco tenga la extensión que exigen sus fuentes. Se han descartado dos alternativas:
+
+- **Situarlo antes del estado de la cuestión.** El capítulo 4 ya tiene su propio criterio de lectura (4.1), y anticipar el marco haría que las obras se leyeran como ilustraciones de una teoría previa.
+- **Integrarlo en la introducción.** Los apartados 1.3 y 1.4 ya son densos, y su función es presentar la propuesta, no fundamentarla con fuentes.
+
+## Modelo conceptual {#mc-modelo}
+
+:::: {#fig-modelo-cuerpo-auditivo}
+
+::: {.content-visible when-format="html"}
+![](assets/img/marco-conceptual/modelo-cuerpo-auditivo.svg){fig-alt="Las ecologías de la escucha enmarcan tres cuerpos: el tópico o mesológico, el somático y el organológico, cada uno con sus conceptos y autores. La transducción los acopla y da lugar al cuerpo auditivo, que se relaciona con las hipótesis H1 y H2 y con el límite del conocimiento artístico fallido. La decisión C devuelve al modelo lo que forma cada caso."}
+:::
+
+::: {.content-visible when-format="pdf"}
+![](assets/img/marco-conceptual/modelo-cuerpo-auditivo.pdf){fig-alt="Las ecologías de la escucha enmarcan tres cuerpos: el tópico o mesológico, el somático y el organológico, cada uno con sus conceptos y autores. La transducción los acopla y da lugar al cuerpo auditivo, que se relaciona con las hipótesis H1 y H2 y con el límite del conocimiento artístico fallido. La decisión C devuelve al modelo lo que forma cada caso."}
+:::
+
+Modelo conceptual del cuerpo auditivo. Los números remiten a los apartados del capítulo 5. Esquema de elaboración propia.
+
+::::
+
+El modelo ordena el capítulo en seis apartados. El primero trata la transducción, que acopla los tres cuerpos. Los tres siguientes recorren esos cuerpos en el orden de análisis de la tesis: el medio, el organismo y la prótesis. El quinto sitúa el conjunto en las ecologías de la escucha, y el sexto define el cuerpo auditivo y sus límites. Para cada uno se indican la pregunta a la que responde, sus conceptos y fuentes, dónde aparece ya en la tesis, qué queda por desarrollar y con qué hipótesis, nodos y casos se relaciona.
+
+## 5.1 Transducción: conversión técnica e individuación {#mc-transduccion}
+
+**Pregunta.** ¿Qué se transforma cuando una señal pasa de un dominio físico a otro, y qué se forma en quien la recibe?
+
+- **Conceptos.** Transducción en sentido técnico (conversión de energía) y en sentido simondoniano (operación por la que una estructura se propaga y se individúa en un medio); cadena de transducción; índice o huella física.
+- **Fuentes disponibles.** Simondon (1958/2007; 2009); Krauss (1977); Sterne (2003); Kahn (2013).
+- **Fuentes que faltan.** [Edición de referencia de *La individuación* (Simondon, 2009), con año y traductor]{.por-verificar title="La ficha de referencias está pendiente de cotejo."}.
+- **Presencia actual.** [1.3](introduccion.qmd#organologia-critica), con el [esquema de la cadena de transducción](introduccion.qmd#fig-cadena-transduccion); [3.2](metodologia.qmd#modelo-operativo); entrada del [glosario](glosario.qmd).
+- **Por desarrollar.** Articular los dos sentidos del término sin confundirlos. La conversión técnica se describe con mediciones instrumentales; la individuación, con experiencias relatadas e interpretaciones críticas. El apartado debe justificar por qué la tesis usa la misma palabra para ambos planos y en qué punto se separan.
+- **Relaciones.** H1; nodos PRO y DER; todos los casos.
+
+## 5.2 El medio: mesología, radionoosfera e hiperobjeto {#mc-medio}
+
+**Pregunta.** ¿Qué es el medio que se escucha cuando la mayor parte de sus señales no son sonido ni están dirigidas a ningún oyente?
+
+- **Conceptos.** Cuerpo tópico o mesológico; mesología y medio; medio asociado (Simondon); noosfera y radionoosfera; hiperobjeto y océano electromagnético; señales geogénicas y antropogénicas; espectro electromagnético antropogénico; radio natural; Gran Aceleración; flujo sónico material.
+- **Fuentes disponibles.** Mazón Gardoqui (2023); Morton (2013a; 2015a, p. 274); Kahn (2013); Steffen et al. (2015); Simondon (1958/2007).
+- **Fuentes que faltan.** [Canguilhem y Berque, para la mesología]{.por-citar title="Falta la ficha bibliográfica."}; [Vernadski y Teilhard de Chardin, para la noosfera]{.por-citar title="Falta la ficha bibliográfica."}.
+- **Presencia actual.** [1.1](introduccion.qmd#limites-cocleares); [1.4](introduccion.qmd#tres-cuerpos); [2.2](hipotesis-objetivos.qmd#novum-organum-artium); el último bloque del [4.5](estado-cuestion.qmd#arte-sonoro-hoy) y el [4.7](estado-cuestion.qmd#continuacion-recorrido); glosario.
+- **Por desarrollar.** Distinguir medio, lugar y entorno. Explicar por qué la radionoosfera es un hiperobjeto, es decir, por qué ninguna escucha la abarca entera, y qué parte de ella hace perceptible cada caso.
+- **Relaciones.** Cuerpo tópico (*Topos*); nodos UMB y RES; casos C01, C03 y C04.
+
+## 5.3 El cuerpo: escucha no coclear y experiencia inmersa {#mc-cuerpo}
+
+**Pregunta.** ¿Con qué escucha el organismo cuando la señal llega por el hueso, la piel o los tejidos, y cómo se convierte esa experiencia en conocimiento comunicable?
+
+- **Conceptos.** Cuerpo somático; escucha no coclear; conducción ósea; percepción háptica, vibrotáctil y propioceptiva; escucha profunda; estética de la discapacidad.
+- **Fuentes disponibles.** Kim-Cohen (2009); Voegelin (2010); Oliveros (2005); Siebers (2005); Gallagher et al. (2017).
+- **Fuentes que faltan.** [Bibliografía fisiológica sobre conducción ósea y percepción vibrotáctil]{.por-citar title="Se necesita al menos una fuente de psicofisiología para los umbrales y las vías de recepción."}.
+- **Presencia actual.** [1.4](introduccion.qmd#tres-cuerpos), con la precisión sobre el término *no coclear*; [3.1](metodologia.qmd#epistemologia), en la demarcación de las experiencias relatadas; glosario.
+- **Por desarrollar.** Resolver la doble acepción de *no coclear*, que en la tesis es fisiológica y en Kim-Cohen es estética, y establecer cómo se registra la experiencia somática sin confundirla con una medición.
+- **Relaciones.** Cuerpo somático (*Soma*); nodo DER; casos C01, C02 y C05.
+
+## 5.4 Organología crítica: del instrumento a la prótesis abierta {#mc-organologia}
+
+**Pregunta.** ¿Qué condiciona el instrumento en lo que se percibe, y por qué abrirlo cambia el estatuto del conocimiento que produce?
+
+- **Conceptos.** Cuerpo organológico; organología general; instrumento epistémico; sistema experimental; caja negra tecnológica; arqueología de los medios; FLOSSH; estar a la mano y útil averiado.
+- **Fuentes disponibles.** Hornbostel y Sachs (1914); Stiegler (2002); Simondon (1958/2007); Rheinberger (1997); Latour (1999); Zielinski (2006); Ernst (2013; 2016); Heidegger (1995; 2003).
+- **Fuentes que faltan.** [La introducción cita «Stiegler, 2004, pp. 185–187», pero la lista de referencias solo contiene Stiegler (2002)]{.por-verificar title="Decidir qué edición se cita y unificar el año y las páginas."}.
+- **Presencia actual.** [1.3](introduccion.qmd#organologia-critica); [2.1](hipotesis-objetivos.qmd#hipotesis), en la H2; [3.2](metodologia.qmd#modelo-operativo) y [3.4](metodologia.qmd#protocolo-documental); glosario.
+- **Por desarrollar.** Recorrer el paso de la clasificación de instrumentos a la organología general y de esta a la prótesis abierta. Fundamentar por qué la apertura del hardware y del software es una condición epistémica y no solo una preferencia de licencia.
+- **Posible destino.** [Los excursos sobre Serdyukov, el automóvil, Bruno y Galileo]{.por-revisar title="Decisión pendiente del 4.7: podrían incorporarse aquí como discusión de la mediación técnica, sin recortarlos."}.
+- **Relaciones.** Cuerpo organológico (*Organon*); H2; nodo PRO; casos C03, C04 y C05.
+
+## 5.5 Ecologías de la escucha {#mc-ecologias}
+
+**Pregunta.** ¿En qué tradición ecológica se inscribe la tesis, y por qué no basta la ecología acústica para escuchar un medio que incluye infraestructuras, ruido y señales técnicas?
+
+- **Conceptos.** Ecología acústica y paisaje sonoro; ecologías de la escucha; las tres ecologías (medioambiental, mental y social); ecología oscura; escucha sucia.
+- **Fuentes disponibles.** Schafer (1977); Krause (2012); Solomos (2023); Morton (2007; 2013b; 2016); LaBelle (2015, pp. 297–298); Vandsø (2020).
+- **Fuentes que faltan.** [Guattari, *Las tres ecologías*]{.por-citar title="Falta la ficha bibliográfica; Solomos (2023) parte de ella."}.
+- **Presencia actual.** [4.5](estado-cuestion.qmd#arte-sonoro-hoy), con Schafer y Krause; glosario.
+- **Por desarrollar.** Exponer el paso de un modelo que separa lo natural de lo contaminado a otro que acepta el ruido y la infraestructura como parte del medio. De ahí procede la posición de la tesis ante las señales antropogénicas.
+- **Relaciones.** Marco común a los tres cuerpos; nodo IND; caso C05.
+
+## 5.6 El cuerpo auditivo: definición de trabajo y límites {#mc-cuerpo-auditivo}
+
+**Pregunta.** ¿Qué es un cuerpo auditivo, cómo se distingue de los cuerpos de escucha y cómo se revisa con cada caso?
+
+::: {.propuesta title="Definición de trabajo redactada por el asistente a partir de la metodología y de la introducción. Pendiente de aprobación por el autor."}
+Un **cuerpo auditivo** es la configuración situada que se forma cuando un medio, un organismo y una prótesis quedan acoplados por una cadena de transducción documentada. Los cuerpos de escucha son las tres dimensiones con las que se analiza esa configuración; el cuerpo auditivo es su resultado en cada caso concreto. Por eso hay tantos cuerpos auditivos como montajes, y cada uno es a la vez una hipótesis y un dispositivo: se formula en la indagación colectiva, se encarna en la tecnológica, se ensaya en la artística y, mediante la decisión C, puede modificar el modelo general. Ningún cuerpo auditivo agota el medio que escucha; lo que deja fuera se declara como límite de la inducción.
+:::
+
+- **Fuentes.** La definición se apoya en las del resto del apartado. No se ha localizado una fuente externa que use el término en este sentido; [conviene comprobar si existe un uso previo en la literatura]{.por-verificar title="Buscar «auditory body» y «cuerpo auditivo» en estudios sonoros y fenomenología."}.
+- **Presencia actual.** Título de la tesis; [3.3](metodologia.qmd#modalidades-indagacion), en la indagación colectiva, la tecnológica y la decisión C; [2.2](hipotesis-objetivos.qmd#novum-organum-artium), en la inducción y el conocimiento artístico fallido.
+- **Por desarrollar.** Confirmar o corregir la definición. Precisar si cada caso C01–C05 forma un único cuerpo auditivo o varios, y cómo se documenta en el nodo IND.
+- **Relaciones.** H1 y H2; decisión C; nodo IND; todos los casos.

@@ -188,6 +188,42 @@ document.addEventListener("DOMContentLoaded", function () {
 
 <script>
 
+// Divide el título de la barra en dos filas («Auditory Bodies» / «Cuerpos Auditivos»).
+
+document.addEventListener("DOMContentLoaded", function () {
+
+  document.querySelectorAll(".navbar .navbar-title").forEach(function (t) {
+
+    var partes = t.textContent.split("·");
+
+    if (partes.length !== 2) return;
+
+    var en = document.createElement("span");
+
+    en.className = "logo-en";
+
+    en.textContent = partes[0].trim();
+
+    var es = document.createElement("span");
+
+    es.className = "logo-es";
+
+    es.textContent = partes[1].trim();
+
+    t.textContent = "";
+
+    t.append(en, es);
+
+    t.classList.add("logo-tesis");
+
+  });
+
+});
+
+</script>
+
+<script>
+
 // Definición emergente de los términos enlazados al glosario y de las fichas de autores.
 
 document.addEventListener("DOMContentLoaded", function () {
@@ -258,7 +294,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Sitio web">
+    <nav class="navbar navbar-expand-xxl " data-bs-theme="dark" aria-label="Sitio web">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="../index.html">
@@ -294,6 +330,76 @@ document.addEventListener("DOMContentLoaded", function () {
         <li>
     <a class="dropdown-item" href="../metodologia.html">
  <span class="dropdown-text">3. Metodología</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-estado-de-la-cuestión" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Estado de la cuestión</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-estado-de-la-cuestión">    
+        <li>
+    <a class="dropdown-item" href="../estado-cuestion.html">
+ <span class="dropdown-text">4. Estado de la cuestión</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../estado-cuestion.html#vanguardias">
+ <span class="dropdown-text">4.2 · Vanguardias</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../estado-cuestion.html#escucha-separada-fuente">
+ <span class="dropdown-text">4.3 · La escucha separada de su fuente</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../estado-cuestion.html#decadas-sesenta-setenta">
+ <span class="dropdown-text">4.4 · Décadas de 1960 y 1970</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../estado-cuestion.html#arte-sonoro-hoy">
+ <span class="dropdown-text">4.5 · Arte sonoro hoy</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../estado-cuestion.html#tecnologia-fonografia">
+ <span class="dropdown-text">4.6 · Tecnología y escucha</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../estado-cuestion.html#sintesis-estado-cuestion">
+ <span class="dropdown-text">4.7 · Lo que el recorrido deja abierto</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-marco-teórico" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Marco teórico</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-marco-teórico">    
+        <li>
+    <a class="dropdown-item" href="../marco-conceptual.html">
+ <span class="dropdown-text">5. Marco teórico</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../marco-conceptual.html#mc-transduccion">
+ <span class="dropdown-text">5.1 · Transducción</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../marco-conceptual.html#mc-medio">
+ <span class="dropdown-text">5.2 · El medio</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../marco-conceptual.html#mc-cuerpo">
+ <span class="dropdown-text">5.3 · El cuerpo</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../marco-conceptual.html#mc-organologia">
+ <span class="dropdown-text">5.4 · Organología crítica</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../marco-conceptual.html#mc-ecologias">
+ <span class="dropdown-text">5.5 · Ecologías de la escucha</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../marco-conceptual.html#mc-cuerpo-auditivo">
+ <span class="dropdown-text">5.6 · El cuerpo auditivo</span></a>
   </li>  
     </ul>
   </li>
@@ -395,7 +501,7 @@ document.addEventListener("DOMContentLoaded", function () {
   <li class="nav-item">
     <a class="nav-link" href="../downloads/auditory-bodies.pdf" rel="noopener noreferrer" target="_blank"> <i class="bi bi-file-pdf" role="img">
 </i> 
-<span class="menu-text">PDF · maqueta parcial</span></a>
+<span class="menu-text">PDF</span></a>
   </li>  
 </ul>
           </div> <!-- /navcollapse -->

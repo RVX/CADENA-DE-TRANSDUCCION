@@ -188,6 +188,42 @@ document.addEventListener("DOMContentLoaded", function () {
 
 <script>
 
+// Divide el título de la barra en dos filas («Auditory Bodies» / «Cuerpos Auditivos»).
+
+document.addEventListener("DOMContentLoaded", function () {
+
+  document.querySelectorAll(".navbar .navbar-title").forEach(function (t) {
+
+    var partes = t.textContent.split("·");
+
+    if (partes.length !== 2) return;
+
+    var en = document.createElement("span");
+
+    en.className = "logo-en";
+
+    en.textContent = partes[0].trim();
+
+    var es = document.createElement("span");
+
+    es.className = "logo-es";
+
+    es.textContent = partes[1].trim();
+
+    t.textContent = "";
+
+    t.append(en, es);
+
+    t.classList.add("logo-tesis");
+
+  });
+
+});
+
+</script>
+
+<script>
+
 // Definición emergente de los términos enlazados al glosario y de las fichas de autores.
 
 document.addEventListener("DOMContentLoaded", function () {
@@ -258,7 +294,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Sitio web">
+    <nav class="navbar navbar-expand-xxl " data-bs-theme="dark" aria-label="Sitio web">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="../index.html">
@@ -294,6 +330,76 @@ document.addEventListener("DOMContentLoaded", function () {
         <li>
     <a class="dropdown-item" href="../metodologia.html">
  <span class="dropdown-text">3. Metodología</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-estado-de-la-cuestión" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Estado de la cuestión</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-estado-de-la-cuestión">    
+        <li>
+    <a class="dropdown-item" href="../estado-cuestion.html">
+ <span class="dropdown-text">4. Estado de la cuestión</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../estado-cuestion.html#vanguardias">
+ <span class="dropdown-text">4.2 · Vanguardias</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../estado-cuestion.html#escucha-separada-fuente">
+ <span class="dropdown-text">4.3 · La escucha separada de su fuente</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../estado-cuestion.html#decadas-sesenta-setenta">
+ <span class="dropdown-text">4.4 · Décadas de 1960 y 1970</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../estado-cuestion.html#arte-sonoro-hoy">
+ <span class="dropdown-text">4.5 · Arte sonoro hoy</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../estado-cuestion.html#tecnologia-fonografia">
+ <span class="dropdown-text">4.6 · Tecnología y escucha</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../estado-cuestion.html#sintesis-estado-cuestion">
+ <span class="dropdown-text">4.7 · Lo que el recorrido deja abierto</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-marco-teórico" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Marco teórico</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-marco-teórico">    
+        <li>
+    <a class="dropdown-item" href="../marco-conceptual.html">
+ <span class="dropdown-text">5. Marco teórico</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../marco-conceptual.html#mc-transduccion">
+ <span class="dropdown-text">5.1 · Transducción</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../marco-conceptual.html#mc-medio">
+ <span class="dropdown-text">5.2 · El medio</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../marco-conceptual.html#mc-cuerpo">
+ <span class="dropdown-text">5.3 · El cuerpo</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../marco-conceptual.html#mc-organologia">
+ <span class="dropdown-text">5.4 · Organología crítica</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../marco-conceptual.html#mc-ecologias">
+ <span class="dropdown-text">5.5 · Ecologías de la escucha</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="../marco-conceptual.html#mc-cuerpo-auditivo">
+ <span class="dropdown-text">5.6 · El cuerpo auditivo</span></a>
   </li>  
     </ul>
   </li>
@@ -395,7 +501,7 @@ document.addEventListener("DOMContentLoaded", function () {
   <li class="nav-item">
     <a class="nav-link" href="../downloads/auditory-bodies.pdf" rel="noopener noreferrer" target="_blank"> <i class="bi bi-file-pdf" role="img">
 </i> 
-<span class="menu-text">PDF · maqueta parcial</span></a>
+<span class="menu-text">PDF</span></a>
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
@@ -442,9 +548,9 @@ document.addEventListener("DOMContentLoaded", function () {
 <strong>PROYECTO:</strong> I N F R A — Variaciones para Cuerpo, Espacio y Sistema de amplificación<br>
 <strong>SERVER:</strong> <code>/tesis/c02/res-01</code> · <code>http://infra.soy/</code></p>
 </div>
-<p>Como obra, <em>I N F R A — Variaciones para Cuerpo, Espacio y Sistema de amplificación</em> constituye un dispositivo escénico-espacial donde la vibración de baja frecuencia, la presión acústica y la arquitectura resonante articulan una experiencia de <span class="por-verificar"><a href="../glosario.html#g-escucha-profunda" class="termino-glosario" data-fuente="Glosario" data-termino="Escucha profunda (deep listening)" data-definicion="Práctica de atención ampliada a la experiencia sonora y corporal. Su uso como tradición o metodología concreta requiere atribución y contextualización bibliográfica, no solo una traducción del término.">escucha profunda</a> (<em>deep listening</em>)</span> centrada en la fisicalidad del sonido <span class="por-citar" title="Cita numerada del borrador: falta identificar la fuente">[cite: 10]</span>. Sobre la tarima flotante de madera, la interacción entre las ondas y ruidos generados en directo, la amplificación de subgraves, el desplazamiento de las fuentes y la presencia de intérpretes y asistentes configura un campo vibratorio continuo <span class="por-citar" title="Cita numerada del borrador: falta identificar la fuente">[cite: 10]</span>.</p>
+<p>Como obra, <em>I N F R A — Variaciones para Cuerpo, Espacio y Sistema de amplificación</em> constituye un dispositivo escénico-espacial donde la vibración de baja frecuencia, la presión acústica y la arquitectura resonante articulan una experiencia de <span class="por-verificar"><a href="../glosario.html#g-escucha-profunda" class="termino-glosario" data-termino="Escucha profunda (deep listening)" data-fuente="Glosario" data-definicion="Práctica de atención ampliada a la experiencia sonora y corporal. Su uso como tradición o metodología concreta requiere atribución y contextualización bibliográfica, no solo una traducción del término.">escucha profunda</a> (<em>deep listening</em>)</span> centrada en la fisicalidad del sonido <span class="por-citar" title="Cita numerada del borrador: falta identificar la fuente">[cite: 10]</span>. Sobre la tarima flotante de madera, la interacción entre las ondas y ruidos generados en directo, la amplificación de subgraves, el desplazamiento de las fuentes y la presencia de intérpretes y asistentes configura un campo vibratorio continuo <span class="por-citar" title="Cita numerada del borrador: falta identificar la fuente">[cite: 10]</span>.</p>
 <p><span class="por-citar" title="Interpretación crítica: indicar qué autor o tradición fenomenológica se sigue">Desde una lectura fenomenológica</span>, la obra subvierte la convención de un sistema de sonido relegado a la periferia invisible de la sala: al situarse sobre las cajas, asirlas o trasladarlas a puntos determinados del escenario, la experiencia descrita pone en relación la vibración, los cuerpos y la estructura arquitectónica <span class="por-citar" title="Cita numerada del borrador: falta identificar la fuente">[cite: 10]</span>. La afirmación de que la vibración se transmite al esqueleto requiere distinguirse de una observación somática o táctil y contrastarse con mediciones si se plantea como mecanismo físico. Del mismo modo, la hipótesis de que la presencia de intérpretes y público modifica la absorción y la resonancia del espacio requiere evidencia acústica para sostenerse como resultado <span class="por-citar" title="Cita numerada del borrador: falta identificar la fuente">[cite: 10]</span>.</p>
-<p>En términos metodológicos, es necesario señalar los límites de la documentación: ni un registro audiovisual ni una mezcla estéreo o <a href="../glosario.html#g-mezcla-binaural" class="termino-glosario" data-fuente="Glosario" data-termino="Mezcla binaural" data-definicion="Representación sonora destinada a proporcionar señales espaciales diferenciadas a ambos oídos, habitualmente mediante auriculares. No reproduce por sí misma las vibraciones del suelo ni las condiciones corporales de una instalación.">binaural</a> pueden reproducir íntegramente la presión física en el pecho, la vibración transmitida por el suelo o la copresencia espacial de la sala <span class="por-citar" title="Cita numerada del borrador: falta identificar la fuente">[cite: 10]</span>. Por ello, los archivos alojados en <a href="http://infra.soy">infra.soy</a> y en el repositorio de la tesis (<code>/tesis/c02/res-01</code>) se presentan como registros analíticos y guías de escucha que requieren ser leídos junto con el análisis arquitectónico y somático <span class="por-citar" title="Cita numerada del borrador: falta identificar la fuente">[cite: 10]</span>.</p>
+<p>En términos metodológicos, es necesario señalar los límites de la documentación: ni un registro audiovisual ni una mezcla estéreo o <a href="../glosario.html#g-mezcla-binaural" class="termino-glosario" data-termino="Mezcla binaural" data-fuente="Glosario" data-definicion="Representación sonora destinada a proporcionar señales espaciales diferenciadas a ambos oídos, habitualmente mediante auriculares. No reproduce por sí misma las vibraciones del suelo ni las condiciones corporales de una instalación.">binaural</a> pueden reproducir íntegramente la presión física en el pecho, la vibración transmitida por el suelo o la copresencia espacial de la sala <span class="por-citar" title="Cita numerada del borrador: falta identificar la fuente">[cite: 10]</span>. Por ello, los archivos alojados en <a href="http://infra.soy">infra.soy</a> y en el repositorio de la tesis (<code>/tesis/c02/res-01</code>) se presentan como registros analíticos y guías de escucha que requieren ser leídos junto con el análisis arquitectónico y somático <span class="por-citar" title="Cita numerada del borrador: falta identificar la fuente">[cite: 10]</span>.</p>
 <div class="navegacion-nodos" role="navigation" aria-label="Navegación entre nodos">
 <p><a href="../c02/der-01.html">← Anterior: Acoplamiento y deriva</a></p>
 <p><a href="../c02/ind-01.html">Siguiente: Inducción →</a></p>

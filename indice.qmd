@@ -37,23 +37,34 @@ subtitle: "Auditory Bodies · Cuerpos Auditivos"
 - [3.3 Diseño experimental](metodologia.qmd#diseno-experimental) · cinco casos y cinco nodos
 - [3.4 Protocolo documental](metodologia.qmd#protocolo-documental) · texto, archivo y corpus
 
-## 4. Marco teórico: organología crítica de la transducción y ecologías de la escucha {#marco-teorico}
+## 4. Estado de la cuestión: un recorrido por la estética aural {#estado-cuestion-cap}
 
-::: {.content-visible when-format="html"}
-[4.1 Estado de la cuestión](estado-cuestion.qmd) · primer tramo en revisión.
-:::
+[Estado de la cuestión](estado-cuestion.qmd) · borrador en revisión
 
-::: {.content-hidden when-format="html"}
-**4.1 Estado de la cuestión.** En preparación para la edición impresa.
-:::
+- [4.1 Del sonido en el arte al arte sonoro](estado-cuestion.qmd#del-sonido-en-el-arte) · criterio de lectura de las obras
+- [4.2 Las vanguardias: ruido, voz, registro e infraestructura](estado-cuestion.qmd#vanguardias) · Russolo, Duchamp y Oppenheim, Depero y Schwitters, Bérard y Cage, Avraamov
+- [4.3 La escucha separada de su fuente: acusmática, arquitectura, indeterminación y distancia](estado-cuestion.qmd#escucha-separada-fuente) · Schaeffer, Pabellón Philips, Cage, Amacher
+- [4.4 Las décadas de 1960 y 1970: instrucción, objeto y lugar](estado-cuestion.qmd#decadas-sesenta-setenta) · Fluxus, Morris, Young y Feldman, Lucier, Tudor, Neuhaus, Oliveros, Eno, Encuentros de Pamplona
+- [4.5 Arte sonoro hoy: un campo de prácticas](estado-cuestion.qmd#arte-sonoro-hoy) · Abu Hamdan, Schafer y Krause, Keszler, Cardiff y Miller, Kubisch, López, Ikeda y Bain, Philipsz, campos invisibles
+- [4.6 Los avances de la tecnología y su repercusión en el arte sonoro](estado-cuestion.qmd#tecnologia-fonografia) · fonografía, giro acusmático, electrónica, arte medial
+- [4.7 Lo que el recorrido deja abierto](estado-cuestion.qmd#sintesis-estado-cuestion) · de la radio natural al lugar de esta investigación
 
-**4.2 Formar el cuerpo auditivo.** Marco conceptual pendiente de incorporación.
+## 5. Marco teórico: organología crítica de la transducción y ecologías de la escucha {#marco-teorico}
 
-## 5. Desarrollo práctico-experimental
+[Marco teórico](marco-conceptual.qmd) · modelo de trabajo, pendiente de redacción
+
+- [5.1 Transducción: conversión técnica e individuación](marco-conceptual.qmd#mc-transduccion)
+- [5.2 El medio: mesología, radionoosfera e hiperobjeto](marco-conceptual.qmd#mc-medio)
+- [5.3 El cuerpo: escucha no coclear y experiencia inmersa](marco-conceptual.qmd#mc-cuerpo)
+- [5.4 Organología crítica: del instrumento a la prótesis abierta](marco-conceptual.qmd#mc-organologia)
+- [5.5 Ecologías de la escucha](marco-conceptual.qmd#mc-ecologias)
+- [5.6 El cuerpo auditivo: definición de trabajo y límites](marco-conceptual.qmd#mc-cuerpo-auditivo)
+
+## 6. Desarrollo práctico-experimental
 
 Los cinco capítulos se organizan en nodos de umbral, prótesis, acoplamiento y deriva, resonancia e inducción.
 
-### 5.1 (C01) · Geogenia: lo telúrico y lo abisal
+### 6.1 (C01) · Geogenia: lo telúrico y lo abisal
 
 - `C01-UMB-01` · Umbral: la escucha geológica temporal de la Tierra y el límite coclear
 - `C01-PRO-01` · Prótesis: geófonos, hidrófonos de ruido ultrabajo y algoritmos de compresión temporal en Python
@@ -61,7 +72,7 @@ Los cinco capítulos se organizan en nodos de umbral, prótesis, acoplamiento y 
 - `C01-RES-01` · Resonancia: instalación multicanal y arquitectura vibracional
 - `C01-IND-01` · Inducción: seminarios y transferencia metodológica
 
-### 5.2 (C02) · Conducción ósea y táctil: lo somático y la escucha expandida
+### 6.2 (C02) · Conducción ósea y táctil: lo somático y la escucha expandida
 
 [Presentación del capítulo C02](c02/index.qmd).
 
@@ -71,7 +82,7 @@ Los cinco capítulos se organizan en nodos de umbral, prótesis, acoplamiento y 
 - [C02-RES-01](c02/res-01.qmd) · Resonancia espacial: *I N F R A — Variaciones para Cuerpo, Espacio y Sistema de amplificación*
 - [C02-IND-01](c02/ind-01.qmd) · Inducción: mediación con comunidades sordas, laboratorios abiertos, banco de herramientas, gira de 2019 y residencia de 2022
 
-### 5.3 (C03) · Radio natural (3 kHz–30 kHz): el espectro electromagnético
+### 6.3 (C03) · Radio natural (3 kHz–30 kHz): el espectro electromagnético
 
 - `C03-UMB-01` · Umbral: campos electromagnéticos de muy baja frecuencia y umbrales de percepción mediada
 - `C03-PRO-01` · Prótesis: receptores, antenas y preamplificación para el rango VLF
@@ -79,7 +90,7 @@ Los cinco capítulos se organizan en nodos de umbral, prótesis, acoplamiento y 
 - `C03-RES-01` · Resonancia: traducción espacial y sonora del espectro VLF
 - `C03-IND-01` · Inducción: seminarios, talleres y transferencia abierta
 
-### 5.4 (C04) · *Human Made Radio* (MHz–GHz): infraestructuras silenciosas
+### 6.4 (C04) · *Human Made Radio* (MHz–GHz): infraestructuras silenciosas
 
 Capítulo pendiente de incorporación. El contenido y los nodos se definirán para el ámbito de la radio de origen humano.
 
@@ -93,7 +104,7 @@ Capítulo pendiente de incorporación. El contenido y los nodos se definirán pa
 -->
 ```
 
-### 5.5 (C05) · Síntesis espectral: ecologías de la escucha
+### 6.5 (C05) · Síntesis espectral: ecologías de la escucha
 
 - `C05-UMB-01` · Umbral: continuidad entre bandas perceptuales y ecologías de la escucha
 - `C05-PRO-01` · Prótesis: interoperabilidad instrumental y arquitectura de sistemas abiertos
@@ -101,7 +112,7 @@ Capítulo pendiente de incorporación. El contenido y los nodos se definirán pa
 - `C05-RES-01` · Resonancia: dispositivos integradores y espacialidad expandida
 - `C05-IND-01` · Inducción: pedagogías de la escucha expandida y archivo vivo
 
-## 6. Conclusiones finales: el cuerpo como transductor
+## 7. Conclusiones finales: el cuerpo como transductor
 
 [Conclusiones](conclusiones.qmd)
 
@@ -121,5 +132,5 @@ Capítulo pendiente de incorporación. El contenido y los nodos se definirán pa
 
 [Glosario de conceptos técnicos y metodológicos](glosario.qmd).
 
-Consulta también el [registro de figuras y otros materiales](registro-materiales.qmd).
+[Registro de figuras y otros materiales](registro-materiales.qmd).
 :::

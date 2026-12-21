@@ -77,8 +77,8 @@ assets/
     c01/                 # Imágenes del capítulo 1
     c02/                 # Imágenes del capítulo 2
     c03/                 # Imágenes del capítulo 3
-    c04/                 # Imágenes del capítulo 4
-    c05/                 # Imágenes del capítulo 5
+    c04/                 # Imágenes del caso C04
+    c05/                 # Imágenes del caso C05
     introduccion/
     conclusiones/
     criterios-editoriales/
@@ -106,7 +106,7 @@ scripts/publish-pdf.ts   # Copia el PDF a la web generada
 
 Guarda las imágenes en `assets/img/`, el audio en `assets/audio/` y los vídeos en `assets/video/`, dentro de la carpeta de su capítulo o sección. Los tres tipos de material comparten la organización: `c01`–`c05`, `introduccion`, `conclusiones` y `criterios-editoriales`. Utiliza nombres en minúsculas, sin espacios ni tildes, por ejemplo `c02-res-tarima.jpg`. Los archivos `.gitkeep` permiten conservar estas carpetas en Git aunque todavía no contengan materiales.
 
-El [índice general](./indice.qmd) recoge el orden previsto: Síntesis y Proposición, introducción y motivación, hipótesis y objetivos, metodología, marco teórico, desarrollo práctico-experimental (capítulos C01–C05), conclusiones finales, referencias y glosario. También enlaza a la bibliografía complementaria y al registro de materiales. Los apartados pendientes se indican en el índice sin crear páginas vacías. La edición actual sigue siendo un sitio Quarto de tipo `website`, no una edición `book` con numeración global.
+El [índice general](./indice.qmd) recoge el orden previsto: Síntesis y Proposición, introducción y motivación, hipótesis y objetivos, metodología, estado de la cuestión, marco teórico, desarrollo práctico-experimental (capítulos C01–C05), conclusiones finales, referencias y glosario. También enlaza a la bibliografía complementaria y al registro de materiales. Los apartados pendientes se indican en el índice sin crear páginas vacías. La edición actual sigue siendo un sitio Quarto de tipo `website`, no una edición `book` con numeración global.
 
 El nombre del sitio enlaza a la portada, sin duplicar una entrada «Portada» en el menú. La barra superior muestra **Síntesis**; el índice y el PDF usan **Síntesis y Proposición**. La fuente es [sintesis.qmd](./sintesis.qmd) y Quarto redirige la antigua URL `abstract.html` a `sintesis.html`.
 
@@ -169,6 +169,29 @@ MUESTRA-AUD-01 · Escanear para consultar el audio.
 Sustituye identificador, enlace y QR por los del material real. El laboratorio muestra audio y vídeo con este patrón. Conserva el QR negro sobre blanco y su borde libre; comprueba su lectura en el PDF y en una impresión. Los enlaces de las muestras funcionarán públicamente después de publicar los archivos en GitHub Pages.
 
 Sitúa el bloque del QR al comienzo del material, cerca de su título, para reservar espacio en el margen. Revisa que no choque con otros comentarios ni quede cortado al final de una página.
+
+### Vídeo y audio en el margen (extensión `mediateca`)
+
+La extensión [_extensions/mediateca/](./_extensions/mediateca/) ofrece dos *shortcodes* para los márgenes del ensayo. Ambos enlazan la ficha de la mediateca y, en el PDF, se sustituyen por un enlace a la URL pública.
+
+- `mediateca-video`: vídeo de YouTube con vista previa en grises, en modo `youtube-nocookie`. Úsalo para todo registro publicado en YouTube, incluidos los canales «Topic» de los sellos: las condiciones de la plataforma no permiten extraer el audio.
+- `mediateca-audio`: reproductor minimalista, con forma de onda en cobre, para obras que son solo sonido y que un archivo abierto (UbuWeb, Internet Archive) publica como archivo de audio directo. El sonido se transmite desde el origen; el repositorio solo guarda el perfil de la onda. No lo uses con grabaciones cuya licencia lo prohíba.
+
+```markdown
+::: {.column-margin}
+{{< mediateca-video id="ID_DE_YOUTUBE" etiqueta="Escucha · Autor" titulo="Obra" fecha="Año" codigo="EC-VID-NN" ficha="registro-materiales.qmd#ancla" >}}
+
+{{< mediateca-audio src="https://archivo.org/ruta/obra.mp3" etiqueta="Escucha · Autor" titulo="Obra" fecha="Año" codigo="EC-AUD-NN" fuente="UbuWeb" fuente-url="https://archivo.org/pagina" ficha="registro-materiales.qmd#ancla" >}}
+:::
+```
+
+`src` y `fuente-url` deben ser direcciones `https`. Antes de usar un audio nuevo, genera su forma de onda (requiere `ffmpeg` en el `PATH`, instalable con `scoop install ffmpeg`, y `numpy` en `.venv`):
+
+```powershell
+.\.venv\Scripts\python.exe .\tools\mediateca_peaks.py EC-AUD-NN "https://archivo.org/ruta/obra.mp3"
+```
+
+El script escribe `assets/mediateca/peaks/EC-AUD-NN.json` con la duración y 160 barras. Si la forma de onda corresponde a otro código (por ejemplo, una grabación secundaria de una ficha de vídeo), indícalo con `peaks="CODIGO"`. Sin ese archivo, el reproductor funciona con una línea plana y Quarto muestra un aviso.
 
 ### Código Python, imágenes y figuras
 
@@ -299,7 +322,7 @@ Sustituye `indice.qmd` por la ruta del archivo que estés editando, por ejemplo 
 
 Si prefieres que Quarto vuelva a renderizar automáticamente al guardar, ejecuta **Previsualizar página actual** con el `.qmd` activo y abre la dirección que indique Quarto en la terminal, no la del puerto `5500`. Desde PowerShell, usa `quarto preview indice.qmd --to html` en lugar de `quarto render` en el bloque anterior. Detén la tarea con **Ctrl + C** en su terminal antes de previsualizar otro archivo o iniciar otro renderizado.
 
-Estas dos tareas activan `TESIS_SOLO_HTML=1`: no necesitan PDF previos ni actualizan sus descargas. Los cambios se ven en local; no se publican. Los PDF que ya existan pueden corresponder a una revisión anterior.
+Estas dos tareas activan `TESIS_SOLO_HTML=1`: no necesitan PDF previos ni actualizan sus descargas. Los cambios se ven en local; no se publican. Los PDF que ya existan pueden corresponder a una revisión anterior. Si en este modo se genera la web completa (`quarto render --to html`), Quarto vacía `docs/`; el script [scripts/publish-pdf.ts](./scripts/publish-pdf.ts) repone entonces en `docs/downloads/` los PDF publicados tal como están en Git, sin recompilarlos.
 
 **Generar web de tesis** genera el HTML del sitio completo y copia los PDF existentes, sin recompilarlos. Úsala para comprobar navegación o cambios globales; no como rutina de redacción. **Generar ediciones completas** recompila ambos PDF y después toda la web: se reserva para preparar una publicación coherente.
 
@@ -415,13 +438,13 @@ quarto render --profile print --to pdf
 
 También puedo ejecutar la tarea **Generar PDF de tesis** desde el menú de tareas de VS Code.
 
-El libro se genera en `build/edicion-pdf/auditory-bodies.pdf`. Después, el renderizado HTML copia ese mismo archivo a `docs/downloads/auditory-bodies.pdf`, que sí se publica en GitHub Pages. El enlace **PDF · maqueta parcial** del menú superior, también accesible en la navegación móvil, abre el libro completo disponible en una nueva pestaña, no una exportación aislada de la página consultada.
+El libro se genera en `build/edicion-pdf/auditory-bodies.pdf`. Después, el renderizado HTML copia ese mismo archivo a `docs/downloads/auditory-bodies.pdf`, que sí se publica en GitHub Pages. El enlace **PDF** del menú superior, también accesible en la navegación móvil, abre el libro completo disponible en una nueva pestaña, no una exportación aislada de la página consultada.
 
 Quarto genera la ruta del enlace del menú para cada página. El script de posrenderizado copia el PDF; el proceso falla con un mensaje explícito si falta el archivo o su cabecera no es válida, sin descargar ni generar un sustituto.
 
 La salida PDF requiere una distribución LaTeX y las fuentes Segoe UI, Segoe UI Semibold, Segoe UI Light y Georgia instaladas en el sistema (disponibles en esta máquina Windows 11). No se incluyen ni se redistribuyen esos archivos tipográficos. En otro sistema habrá que disponer de las fuentes con su licencia correspondiente o elegir sustitutas en el perfil y la cabecera, y volver a revisar la composición. Si falta LaTeX, Quarto permite instalar TinyTeX con `quarto install tinytex`; comprueba después el entorno con `quarto check`.
 
-**Esta salida es solo una maqueta parcial, no una versión de tesis para entregar.** El índice describe el recorrido previsto; el cuerpo del libro incluye la introducción, las hipótesis y objetivos, la metodología, el material disponible de C02 y las secciones finales de trabajo. C01 tiene archivos fuente vacíos y todavía no existen fuentes para C03–C05. Las marcas `[cite: ...]` que quedan en C02 no son citas Quarto ni se convertirán en referencias APA: primero hay que recuperar y verificar las fuentes originales. La paginación, los márgenes de encuadernación, las notas y el cumplimiento de las normas de la universidad deben revisarse sobre un PDF renderizado antes de ampliar o aprobar esta edición.
+**Esta salida es solo una maqueta parcial, no una versión de tesis para entregar.** El índice describe el recorrido previsto; el cuerpo del libro incluye la introducción, las hipótesis y objetivos, la metodología, el estado de la cuestión, el modelo de trabajo del marco teórico, el material disponible de C02 y las secciones finales de trabajo. C01 tiene archivos fuente vacíos y todavía no existen fuentes para C03–C05. Las marcas `[cite: ...]` que quedan en C02 no son citas Quarto ni se convertirán en referencias APA: primero hay que recuperar y verificar las fuentes originales. La paginación, los márgenes de encuadernación, las notas y el cumplimiento de las normas de la universidad deben revisarse sobre un PDF renderizado antes de ampliar o aprobar esta edición.
 
 1. Abre el archivo `.qmd` del nodo que quieras modificar (por ejemplo, [c02/umb-01.qmd](/C:/Users/ubema/OneDrive/Documents/000000_PHD/CADENA-DE-TRANSDUCCION/c02/umb-01.qmd)).
 2. Edita el texto en Markdown respetando el encabezado YAML (`title`, `subtitle`) y el bloque `::: {.ficha-nodo}`.

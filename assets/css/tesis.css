@@ -52,6 +52,79 @@ body {
   letter-spacing: 0.075em;
 }
 
+/* Logotipo en dos filas: el script de head-theme.html divide el título. */
+.navbar .navbar-title.logo-tesis {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  line-height: 1.1;
+  white-space: nowrap;
+}
+
+.logo-tesis .logo-en {
+  color: var(--link-color);
+  font-family: var(--font-sans);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.logo-tesis .logo-es {
+  border-top: 1px solid var(--link-color);
+  color: var(--ink-soft);
+  font-family: var(--font-serif);
+  font-size: 0.92rem;
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  margin-top: 0.18rem;
+  padding-top: 0.12rem;
+}
+
+.navbar .navbar-nav .nav-link,
+.navbar .navbar-nav .dropdown-toggle {
+  white-space: nowrap;
+}
+
+.navbar .navbar-brand-container,
+.navbar .navbar-brand {
+  flex-shrink: 0;
+}
+
+@media (min-width: 1400px) {
+  .navbar .navbar-nav .nav-link {
+    padding-left: 0.42rem;
+    padding-right: 0.42rem;
+  }
+}
+
+@media (min-width: 1400px) and (max-width: 1599.98px) {
+  .navbar .navbar-nav .nav-link,
+  .navbar .navbar-nav .dropdown-toggle {
+    font-size: 0.8rem;
+    padding-left: 0.28rem;
+    padding-right: 0.28rem;
+  }
+
+  .navbar .btn-modo-visual {
+    margin-left: 0.35rem;
+  }
+}
+
+@media (max-width: 1399.98px) {
+  .navbar {
+    position: relative;
+  }
+
+  .navbar .btn-modo-visual {
+    position: absolute;
+    right: 4.1rem;
+    top: 1.15rem;
+    margin-left: 0;
+  }
+}
+
 .navbar .nav-link,
 .navbar .dropdown-toggle {
   color: var(--ink-soft);

@@ -55,6 +55,24 @@ document.addEventListener("DOMContentLoaded", function () {
 });
 </script>
 <script>
+// Divide el título de la barra en dos filas («Auditory Bodies» / «Cuerpos Auditivos»).
+document.addEventListener("DOMContentLoaded", function () {
+  document.querySelectorAll(".navbar .navbar-title").forEach(function (t) {
+    var partes = t.textContent.split("·");
+    if (partes.length !== 2) return;
+    var en = document.createElement("span");
+    en.className = "logo-en";
+    en.textContent = partes[0].trim();
+    var es = document.createElement("span");
+    es.className = "logo-es";
+    es.textContent = partes[1].trim();
+    t.textContent = "";
+    t.append(en, es);
+    t.classList.add("logo-tesis");
+  });
+});
+</script>
+<script>
 // Definición emergente de los términos enlazados al glosario y de las fichas de autores.
 document.addEventListener("DOMContentLoaded", function () {
   var enlaces = document.querySelectorAll("a.termino-glosario[data-definicion]");
