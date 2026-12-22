@@ -613,7 +613,7 @@ El recorrido termina en dos cuestiones que el arte sonoro, por sí solo, no resu
 
 El paso de los objetos y el ruido compuesto a la inscripción y la reproducción requiere examinar qué se separa de la fuente y qué reaparece por el altavoz. El registro de un sonido audible no es el mismo problema que convertir una oscilación electromagnética en sonido. En este segundo hilo, el episodio de Thomas Watson estudiado por Kahn (2013, cap. 1) funciona como antecedente técnico: el teléfono hizo audibles señales que Kahn identifica con la radio natural. Su utilidad para la tesis no depende de conceder a Watson la prioridad histórica de haber oído «la radio» ni de convertir el episodio en el origen del arte sonoro.
 
-[Función de los excursos de innovación y humanismo]{.por-revisar title="Decidir si se mantienen como discusión de la mediación técnica o si se trasladan al marco teórico (capítulo 5). Los pasajes sobre Serdyukov, el automóvil, Bruno y Galileo no se han recortado ni sustituido en el borrador de origen."}
+Los excursos del borrador sobre la innovación técnica y el método científico se desarrollan en el [apartado 5.4](marco-conceptual.qmd#mc-excursos).
 
 ### El lugar de esta investigación {#vacio-investigacion}
 

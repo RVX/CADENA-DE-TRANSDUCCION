@@ -541,7 +541,7 @@ Flujo recomendado para cada actualización:
 
 © 2026, **Víctor Mazón Gardoqui**.
 
-Fecha de preparación: 2026-12-08
+Fecha de preparación: 2026-12-22
 
 Todo el contenido de este repositorio (textos, imágenes, audio y demás materiales de la tesis "Cadena de Transducción" / proyecto *I N F R A*) se publica bajo licencia **Creative Commons Atribución-CompartirIgual 4.0 Internacional (CC BY-SA 4.0)**.
 
@@ -549,5 +549,16 @@ Eres libre de compartir y adaptar el material, incluso con fines comerciales, si
 
 - **Atribución**: reconocer la autoría de Víctor Mazón Gardoqui, enlazar a la licencia e indicar si se hicieron cambios.
 - **Compartir igual**: cualquier obra derivada debe distribuirse bajo esta misma licencia.
+
+### Materiales y citas de terceros
+
+La licencia CC BY-SA 4.0 solo cubre los derechos que el autor puede otorgar. **Quedan excluidos de ella** los materiales de terceros que la tesis reproduce o enlaza:
+
+- **Citas textuales** de otros autores, reproducidas al amparo del derecho de cita con fines de investigación y análisis (art. 32 del texto refundido de la Ley de Propiedad Intelectual, Real Decreto Legislativo 1/1996).
+- **Imágenes de obras ajenas**, como *With Hidden Noise* (1916) de Marcel Duchamp. La imagen se reproduce con fines de análisis académico; aunque WikiArt la presenta como de dominio público en EE. UU., la obra sigue protegida en la Unión Europea.
+- **Grabaciones, vídeos, figuras y documentos** de otras personas o instituciones, que conservan su licencia original (por ejemplo, CC BY-SA 3.0 en los registros de radio aporee) o sus condiciones particulares.
+- **El estilo [apa.csl](apa.csl)**, distribuido con su propia licencia CC BY-SA 3.0.
+
+Cada uno de estos materiales indica junto a él su autoría, su fuente y, cuando la tiene, su licencia. Para reutilizarlos fuera de este repositorio deben respetarse sus condiciones originales, no las de la tesis.
 
 Consulta el texto completo en [LICENSE](/C:/Users/ubema/OneDrive/Documents/000000_PHD/CADENA-DE-TRANSDUCCION/LICENSE) o el resumen legible en https://creativecommons.org/licenses/by-sa/4.0/deed.es

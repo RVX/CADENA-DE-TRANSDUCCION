@@ -15,6 +15,10 @@ Art21. (2024, 7 de febrero). *Acoustic investigation into the Syrian regime pris
 
 Artangel. (s. f.). *Surround me: A song cycle for the City of London* [Página del proyecto de Susan Philipsz]. <https://www.artangel.org.uk/project/surround-me/>
 
+Artaud, A. (1947). *Pour en finir avec le jugement de dieu* [Obra radiofónica; grabación de estudio, Radiodiffusion française, 22–29 de noviembre de 1947]. UbuWeb Sound. <https://www.ubu.com/sound/artaud.html>
+
+[Artaud, A. (1977). *Van Gogh, el suicidado de la sociedad; Para acabar de una vez con el juicio de Dios; El teatro de la crueldad; Cartas sobre «Para acabar de una vez con el juicio de Dios»* (R. Font, Trad.). Fundamentos. (Obras originales publicadas en 1947 y 1948).]{.por-verificar title="Ficha localizada en Open Library (Fundamentos, Madrid, 1977; trad. de Ramón Font; 380 pp.): cotejar título exacto y páginas con el ejemplar."}
+
 Artishock. (2021, 29 de enero). *«El hacinamiento le dio otra dinámica a la escucha». Colectivo Sur Aural entrevista a Sonandes*. <https://artishockrevista.com/2021/01/29/sur-aural-entrevista-a-sonandes/>
 
 [Bacon, F. (1620). *Novum organum*. Apud Joannem Billium. (Falta la edición española consultada).]{.por-verificar}
@@ -25,7 +29,15 @@ Bal, M. (2002). *Travelling concepts in the humanities: A rough guide*. Universi
 
 Beck, K., Beedle, M., van Bennekum, A., Cockburn, A., Cunningham, W., Fowler, M., … Thomas, D. (2001). *Manifesto for Agile Software Development*. <https://agilemanifesto.org/>
 
+[Békésy, G. von. (1960). *Experiments in hearing* (E. G. Wever, Ed. y Trad.). McGraw-Hill.]{.por-verificar title="Ficha completada por el asistente: cotejar editor, traductor y páginas con el ejemplar"}
+
+[Berque, A. (2000). *Écoumène: Introduction à l'étude des milieux humains*. Belin.]{.por-verificar title="Ficha completada por el asistente: cotejar edición y páginas con el ejemplar"}
+
+[Blumenberg, H. (1987). *The genesis of the Copernican world* (R. M. Wallace, Trad.). MIT Press. (Obra original publicada en 1975).]{.por-verificar title="Ficha completada por el asistente: cotejar con el ejemplar; original: Die Genesis der kopernikanischen Welt, Suhrkamp, 1975."}
+
 Cage, J. (2013). *Silence: Lectures and writings*. Wesleyan University Press. <https://www.weslpress.org/9780819573650/silence/>
+
+[Canguilhem, G. (1976). *El conocimiento de la vida* (F. Cid, Trad.). Anagrama. (Obra original publicada en 1952).]{.por-verificar title="Ficha completada por el asistente: cotejar traductora, año y páginas del capítulo «El viviente y su medio»"}
 
 Cardiff, J. (1999). *The missing voice (Case study B)* [Paseo sonoro]. Artangel. <https://www.artangel.org.uk/project/the-missing-voice-case-study-b/>
 
@@ -45,7 +57,11 @@ Conran, S. (s. f.). *Kabbalistic synthesizer* [Página de la obra]. <http://www.
 
 Crowston, K., Wei, K., Howison, J., y Wiggins, A. (2012). Free/Libre open-source software development: What we know and what we do not know. *ACM Computing Surveys*, *44*(2), 1–35. <https://doi.org/10.1145/2089125.2089127>
 
+[Dachy, M. (2012). Un avatar de tous les diables: Histoire d'une émission interdite [Introducción histórica]. En A. Artaud, *Pour en finir avec le jugement de dieu* [Álbum digital]. Sub Rosa. <https://subrosalabel.bandcamp.com/album/pour-en-finir-avec-le-jugement-de-dieu> (Traducción inglesa de C. Marette: «A devil of a snag»: The story of a banned broadcast. UbuWeb. <https://www.ubu.com/sound/artaud.html>).]{.por-verificar title="Fecha de publicación digital (1 de diciembre de 2012) y autoría de la introducción confirmadas en la página de Sub Rosa en Bandcamp. Se ha consultado la traducción inglesa de UbuWeb; si existe una edición anterior en CD, cotejar su año y su número de catálogo."}
+
 de Duve, T. (1996). *Kant after Duchamp*. MIT Press.
+
+[Deleuze, G., y Guattari, F. (1988). *Mil mesetas: Capitalismo y esquizofrenia* (J. Vázquez Pérez y U. Larraceleta, Trads.). Pre-Textos. (Obra original publicada en 1980 como *Mille plateaux: Capitalisme et schizophrénie 2*, Éditions de Minuit).]{.por-verificar title="ISBN 84-85081-95-1 confirmado en Open Library; cotejar el apellido de la traductora y la paginación con el ejemplar (reedición de 2020: ISBN 978-84-18178-35-1)."}
 
 Depero Official Web Site. (s. f.). *La verbalizzazione astratta*. <https://depero.it/la-verbalizzazione-astratta/>
 
@@ -69,6 +85,8 @@ Gouraud, G. (Grab.). (1888, 29 de junio). *Handel Festival: Israel in Egypt* (A.
 
 Groth, S. K., y Schulze, H. (Eds.). (2020). *The Bloomsbury handbook of sound art*. Bloomsbury Academic.
 
+[Guattari, F. (1990). *Las tres ecologías* (J. Vázquez Pérez y U. Larraceleta, Trads.). Pre-Textos. (Obra original publicada en 1989).]{.por-verificar title="Ficha completada por el asistente: cotejar traductores, año y páginas con el ejemplar"}
+
 Heidegger, M. (1971). The origin of the work of art. En *Poetry, language, thought* (A. Hofstadter, Trad.). Harper & Row. (Obra original publicada en 1950).
 
 Heidegger, M. (1995). La pregunta por la técnica. En *Conferencias y artículos* ([E. Barjau, Trad.]{.por-verificar}). Ediciones del Serbal. (Obra original publicada en 1954).
@@ -76,6 +94,8 @@ Heidegger, M. (1995). La pregunta por la técnica. En *Conferencias y artículos
 Heidegger, M. (2003). *Ser y tiempo* (J. E. Rivera, Trad.). Trotta. (Obra original publicada en 1927).
 
 Heidegger, M. (2010). El origen de la obra de arte. En *Caminos de bosque* (H. Cortés y A. Leyte, Trads.). Alianza Editorial.
+
+[Hertz, G., y Parikka, J. (2012). Zombie media: Circuit bending media archaeology into an art method. *Leonardo*, *45*(5), 424–430.]{.por-verificar title="Ficha completada por el asistente: cotejar volumen y páginas con el artículo."}
 
 [Holmes, T., y Moore, S. (2022). *Sound art: Concepts and practices*. Routledge.]{.por-verificar title="No se ha podido identificar esta obra: cotejar autoría y título"}
 
@@ -161,6 +181,12 @@ Oliveros, P. (2005). *Deep listening: A composer's sound practice*. iUniverse.
 
 Organización Mundial de la Salud. (1998). *Electromagnetic fields and public health: Extremely low frequency (ELF) fields* (Nota descriptiva n.º 205; WHO/EHG/98.13). OMS.
 
+[Parikka, J. (2012). *What is media archaeology?* Polity Press.]{.por-verificar title="Ficha completada por el asistente: cotejar con el ejemplar."}
+
+[Parikka, J. (2015). *A geology of media*. University of Minnesota Press.]{.por-verificar title="Ficha completada por el asistente: cotejar con el ejemplar."}
+
+Pérez de Arce, J., y Gili, F. (2013). Clasificación Sachs-Hornbostel de instrumentos musicales: Una revisión y aplicación desde la perspectiva americana. *Revista Musical Chilena*, *67*(219), 42–80. <https://doi.org/10.4067/S0716-27902013000100003>
+
 radio aporee. (2014, 14 de marzo). *audiograft festival Oxford: electro-magnetic walk at Oxford Brooks campus, part 1* [Grabación sonora de F. Ford y U. Noll; licencia CC BY-SA 3.0]. Internet Archive. <https://archive.org/details/radio_aporee_log_2014_03_14_12_49_17>
 
 Rheinberger, H.-J. (1997). *Toward a history of epistemic things: Synthesizing proteins in the test tube*. Stanford University Press.
@@ -197,13 +223,19 @@ Solomon R. Guggenheim Museum. (2014). *Italian futurism, 1909–1944: Reconstruc
 
 [Solomos, M. (2023). *Exploring the ecologies of music and sound: Environmental, mental and social ecologies in music, sound art and artivisms*. Routledge.]{.por-verificar title="Ficha completada por el asistente: cotejar editorial y año con el ejemplar"}
 
+[Stenfelt, S., y Goode, R. L. (2005). Bone-conducted sound: Physiological and clinical aspects. *Otology & Neurotology*, *26*(6), 1245–1261.]{.por-verificar title="Ficha completada por el asistente: cotejar volumen, páginas y DOI"}
+
 Sterne, J. (2003). *The audible past: Cultural origins of sound reproduction*. Duke University Press.
 
 [Stiegler, B. (2002). *La técnica y el tiempo 1: El pecado de Epimeteo* (B. Morales Bastos, Trad.). Hiru. (Obra original publicada en 1994).]{.por-verificar title="Ficha completada por el asistente: cotejar editorial, traductor y año con el ejemplar"}
 
+Stiegler, B. (2020). *Nanjing lectures 2016–2019* (D. Ross, Ed. y Trad.). Open Humanities Press. <https://www.openhumanitiespress.org/books/titles/nanjing-lectures/>
+
 Steffen, W., Broadgate, W., Deutsch, L., Gaffney, O., y Ludwig, C. (2015). The trajectory of the Anthropocene: The Great Acceleration. *The Anthropocene Review*, *2*(1), 81–98. <https://doi.org/10.1177/2053019614564785>
 
 Tate. (2006). *Bill Fontana: Harmonic bridge* [Exposición, Tate Modern, 16 de junio–28 de agosto de 2006]. <https://www.tate.org.uk/whats-on/tate-modern/bill-fontana-harmonic-bridge>
+
+[Teilhard de Chardin, P. (1955). *Le phénomène humain*. Éditions du Seuil.]{.por-verificar title="Ficha completada por el asistente: cotejar edición y páginas, o sustituir por la traducción que se use"}
 
 Treib, M. (1996). *Space calculated in seconds: The Philips Pavilion, Le Corbusier, Edgard Varèse*. Princeton University Press.
 
@@ -216,6 +248,10 @@ UbuWeb. (s. f.). *Kurt Schwitters*. <https://www.ubu.com/sound/schwitters.html>
 Vandsø, A. (2020). The sonic aftermath: The Anthropocene and interdisciplinarity after the apocalypse. En S. K. Groth y H. Schulze (Eds.), *The Bloomsbury handbook of sound art* (pp. 21–40). Bloomsbury Academic.
 
 Varèse, E., y Chou, W.-C. (1966). The liberation of sound. *Perspectives of New Music*, *5*(1), 11–19. <https://doi.org/10.2307/832385>
+
+[Vernadsky, V. I. (1945). The biosphere and the noösphere. *American Scientist*, *33*(1), 1–12.]{.por-verificar title="Ficha completada por el asistente: cotejar volumen y páginas"}
+
+[Vernadsky, V. I. (1998). *The biosphere* (D. B. Langmuir, Trad.; M. A. S. McMenamin, Ed.). Copernicus; Springer. (Obra original publicada en 1926).]{.por-verificar title="Ficha completada por el asistente: cotejar traductor, editor y año con el ejemplar"}
 
 Voegelin, S. (2010). *Listening to noise and silence: Towards a philosophy of sound art*. Continuum. <https://doi.org/10.5040/9781501382901>
 

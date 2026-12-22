@@ -79,12 +79,19 @@ MANTENIMIENTO (no se publica)
 :   [Concepto propuesto por el autor]{.por-verificar}: saber que se obtiene en el límite, el error o la insuficiencia del dispositivo, cuando este no consigue hacer perceptible la totalidad del fenómeno. Se apoya en el útil averiado que se hace visible (Heidegger, 2003, § 16) y en la parcialidad del [hiperobjeto](#g-hiperobjeto). Cada nodo IND lo declara como límite explícito de la inducción.
 
 [Cuerpo auditivo]{#g-cuerpo-auditivo formas="cuerpo auditivo|cuerpos auditivos"}
-:   [Configuración situada que se forma cuando un medio, un organismo y una prótesis quedan acoplados por una cadena de transducción documentada. Los [cuerpos de escucha](#g-cuerpos-de-escucha) son las tres dimensiones con las que se analiza; el cuerpo auditivo es su resultado en cada caso y se revisa en la decisión C de la metodología.]{.por-revisar title="Definición de trabajo pendiente de aprobación por el autor."} Véase el [marco teórico](marco-conceptual.qmd#mc-cuerpo-auditivo).
+:   Configuración situada que se forma cuando un medio, un organismo y una prótesis abierta quedan acoplados por una cadena de transducción documentada. No es un órgano ni un organismo que oye. Los [cuerpos de escucha](#g-cuerpos-de-escucha) son las tres dimensiones con las que se analiza; el cuerpo auditivo es su resultado en cada caso y se revisa en la decisión C de la metodología. Véase el [marco teórico](marco-conceptual.qmd#mc-cuerpo-auditivo).
 
 [Cuerpo organológico]{#g-cuerpo-organologico formas="cuerpo organológico|cuerpo sin energía"}
 :   Del griego *órganon*, «instrumento» o «herramienta». Es la prótesis de captación, procesamiento, reemisión y archivo: reúne sensores, antenas, circuitos, algoritmos, código y datos versionados. Media entre el cuerpo tópico y el somático y hace perceptibles para este último señales que desbordan sus umbrales ordinarios. *Cuerpo sin energía* es una formulación heurística: no implica que la prótesis opere sin energía ni que sea neutra en su transformación.
 
     El término pertenece a la [organología crítica de la transducción](#g-organologia-critica-de-la-transduccion) y dialoga con la [organología general de Stiegler](autores.qmd#stiegler), que distingue órganos somáticos, órganos técnicos y organizaciones sociales. No reproduce esa clasificación. La apertura y la memoria de los instrumentos forman parte del cuerpo organológico; no constituyen un cuarto cuerpo.
+
+::: {.propuesta title="Entrada redactada por el asistente; pendiente de aprobación."}
+
+[Cuerpo sin órganos (CsO)]{#g-cuerpo-sin-organos formas="cuerpo sin órganos|cuerpos sin órganos|CsO"}
+:   Expresión de Antonin Artaud en la obra radiofónica *Pour en finir avec le jugement de dieu* (grabada en 1947 y prohibida antes de su emisión), convertida en concepto por Gilles Deleuze y Félix Guattari en *Mil mesetas* (*Mille plateaux*, 1980). No designa un cuerpo privado de órganos, sino sustraído al organismo, es decir, a la organización que fija a cada órgano una función jerárquica. En la tesis, a partir de su lectura se completaron las formulaciones heurísticas de los [cuerpos de escucha](#g-cuerpos-de-escucha): *sin cota*, *sin oídos* y *sin energía*. Véase el [marco teórico](marco-conceptual.qmd#mc-cuerpo-sin-organos).
+
+:::
 
 [Cuerpo somático]{#g-cuerpo-somatico formas="cuerpo somático|cuerpo sin oídos"}
 :   Del griego *sôma*, «cuerpo». En la tesis designa la corporeidad vivida y sintiente del organismo inmerso en el medio. Su escucha comprende la vía aérea timpánica y los [modos no cocleares](#g-escucha-no-coclear): conducción ósea y percepción vibrotáctil, háptica y propioceptiva. *Cuerpo sin oídos* desplaza al oído como centro exclusivo de la escucha; no niega su participación, tampoco la de la cóclea en la conducción ósea.
@@ -259,6 +266,9 @@ MANTENIMIENTO (no se publica)
 [OSHWA]{#g-oshwa formas="OSHWA|oshwa|Oshwa"}
 :   Open Source Hardware Association (Asociación de Hardware de Código Abierto). Organización sin fines de lucro encargada de promover, estandarizar y certificar el hardware libre a nivel internacional. OSHWA establece la definición formal de hardware abierto, exigiendo que los esquemáticos, diagramas de circuito, archivos de diseño de PCB y listas de componentes sean de acceso público y modificables [1]. En esta disertación, sus directivas garantizan la transparencia y auditabilidad del instrumental propio (como \*SIGNUM\* y \*Transmission\*), rechazando la opacidad de la tecnología comercial de caja negra [1, 2].
 
+[Postulado de visibilidad]{#g-postulado-de-visibilidad formas="postulado de visibilidad|postulado de la visibilidad"}
+:   Supuesto, analizado por Hans Blumenberg (1975/1987, [p. 642]{.por-verificar title="Cotejar con la edición de MIT Press"}), de que la realidad coincide con lo que se da a la vista. Su quiebra moderna invierte la relación: lo visible es solo el primer plano, una configuración excéntrica y accidental en la que procesos y fuerzas se muestran sintomáticamente. La tesis traslada el diagnóstico a la escucha con un concepto propio: la [quiebra del postulado de audibilidad](#g-quiebra-del-postulado-de-audibilidad).
+
 [Preamplificación]{#g-preamplificacion formas="preamplificación"}
 :   Etapa que adapta una señal de bajo nivel antes de su procesamiento o conversión. Importan la impedancia de entrada, la ganancia, el ruido y el margen antes de la saturación.
 
@@ -268,8 +278,14 @@ MANTENIMIENTO (no se publica)
 [Prototipado]{#g-prototipado formas="prototipado|prototipo|prototipos"}
 :   Construcción de versiones de prueba para contrastar decisiones técnicas o artísticas. Registro versiones, materiales, fallos y criterios de evaluación para que el prototipo pueda analizarse como parte de la investigación.
 
+[Quiebra del postulado de audibilidad]{#g-quiebra-del-postulado-de-audibilidad formas="quiebra del postulado de audibilidad|postulado de audibilidad"}
+:   Concepto propuesto por el autor en diálogo con la quiebra del [postulado de visibilidad](#g-postulado-de-visibilidad) que analiza Blumenberg. Designa la no coincidencia entre lo audible por la vía habitual y la realidad vibratoria: lo que el oído capta por vía aérea es solo una franja accidental de un medio mecánico y electromagnético mucho más amplio. Una señal electromagnética no es sonido por sí misma; una prótesis puede captarla, transformarla y hacer perceptibles algunos de sus efectos. Esa mediación no revela el fenómeno entero ([hiperobjeto](#g-hiperobjeto)): produce una experiencia situada que se distingue de la medición y de la interpretación. El término no afirma que solo sea real lo que se oye, sino lo contrario.
+
 [Radionoosfera]{#g-radionoosfera formas="radionoosfera"}
 :   Término propuesto por el autor a partir de la *noosfera* de Vernadsky y Teilhard de Chardin: estado de la hertziosfera electromagnética que almacena los restos culturales y naturales de las transmisiones refractadas y reflejadas en la ionosfera terrestre (Mazón Gardoqui, 2023). En la tesis designa la envolvente electromagnética terrestre donde convergen emisiones geogénicas e ionosféricas y transmisiones humanas, en diálogo con el «océano de ondas electromagnéticas» que Morton describe como [hiperobjeto](#g-hiperobjeto) (Morton, 2015a, p. 274).
+
+[RSSI (indicador de intensidad de la señal recibida)]{#g-rssi formas="RSSI|indicador de intensidad de la señal recibida"}
+:   *Received Signal Strength Indicator*. Medida de la potencia de radiofrecuencia que recibe un aparato inalámbrico. Suele obtenerse con un detector logarítmico, que convierte esa potencia en una tensión proporcional a su valor en decibelios. En los dispositivos comerciales se reduce a un indicador visual, como un LED de conexión o las barras de cobertura del wifi. En *LIMEN* y *LIMENIA*, la salida del detector se amplifica y se envía a una salida de auriculares monofónica, cuyo volumen y tono varían con los cambios de las señales de telecomunicaciones cercanas.
 
 [Ruido propio]{#g-ruido-propio formas="ruido propio"}
 :   Fluctuación no deseada generada por el propio sistema de medida. La expresión «ruido ultrabajo» requiere una especificación cuantitativa con banda, condiciones y unidad de medida.

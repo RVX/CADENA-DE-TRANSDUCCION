@@ -12,11 +12,11 @@ NOTA EDITORIAL (no se publica)
 -->
 ```
 
-> La verdad es no-verdad, en la medida en que le pertenece la reserva de lo no-revelado, de lo no-descubierto.
->
 > *Truth is un-truth, insofar as there belongs to it the reservoir of the not-yet-revealed, the un-uncovered.*
 >
-> (Heidegger, 1971, [p. 48]{.por-verificar title="Cotejar la paginación con la edición de Hofstadter (Harper & Row, 1971)"}; traducción propia)
+> La verdad es no-verdad, en la medida en que le pertenece la reserva de lo no-revelado, de lo no-descubierto.
+>
+> (Heidegger, 1971, p. 48)
 
 ## 2.1 Hipótesis epistemológica y organológica {#hipotesis}
 

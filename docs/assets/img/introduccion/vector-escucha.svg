@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="300" viewBox="0 0 1120 300" role="img" aria-labelledby="titulo descripcion">
+  <title id="titulo">Vector de la escucha</title>
+  <desc id="descripcion">Tres etapas ordenadas para el análisis, indicadas con los números 01, 02 y 03: medio o entorno, Topos; organismo, Soma; prótesis instrumental, Organon. La numeración no representa una cadena física de transducción.</desc>
+  <rect width="1120" height="300" fill="#f6f3ef"/>
+  <g stroke="#b44d31" stroke-width="1.8">
+    <rect x="44" y="86" width="310" height="134" rx="14" fill="#f1e4dc"/>
+    <rect x="405" y="86" width="310" height="134" rx="14" fill="#fdfbf8"/>
+    <rect x="766" y="86" width="310" height="134" rx="14" fill="#fdfbf8"/>
+  </g>
+  <g fill="#b44d31">
+    <circle cx="199" cy="85" r="21"/>
+    <circle cx="560" cy="85" r="21"/>
+    <circle cx="921" cy="85" r="21"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+    <g fill="#ffffff" font-size="15" font-weight="700">
+      <text x="199" y="90">01</text>
+      <text x="560" y="90">02</text>
+      <text x="921" y="90">03</text>
+    </g>
+    <g fill="#212529" font-size="23" font-weight="700">
+      <text x="199" y="148">Medio o Entorno</text>
+      <text x="560" y="148">Organismo</text>
+      <text x="921" y="148" font-size="21">Prótesis Instrumental</text>
+    </g>
+    <g fill="#8d3926" font-size="22" font-style="italic">
+      <text x="199" y="187">Topos</text>
+      <text x="560" y="187">Soma</text>
+      <text x="921" y="187">Organon</text>
+    </g>
+    <text x="560" y="265" fill="#4d606a" font-size="18">Secuencia analítica numerada · no cadena física de transducción</text>
+  </g>
+</svg>
